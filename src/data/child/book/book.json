@@ -12,15 +12,15 @@
     "pages": {
       "arrival": {
         "text": "We arrive at the hospital",
-        "sub": "There is a desk by the entrance. There they write down your name, ask what happened, and write everything down. You can answer the questions yourself, or let your parents answer."
+        "sub": "There is a desk by the entrance. There they ask your name and what happened, and write everything down. You can answer by yourself, or let your parents answer."
       },
       "triage": {
         "text": "A nurse comes to check",
-        "sub": "They measure your temperature, blood pressure and pulse. It takes a few minutes and does not hurt."
+        "sub": "They measure your temperature, blood pressure and pulse, and you step on the scale. It takes a few minutes and does not hurt."
       },
       "wait-doctor": {
-        "text": "We wait",
-        "sub": "We wait until the doctor is free. You can sit, breathe, and wait quietly."
+        "text": "We wait for the doctor",
+        "sub": "We wait until the doctor is free. You can sit, breathe slowly and wait quietly."
       },
       "doctor": {
         "text": "In the doctor's room",
@@ -40,23 +40,23 @@
       },
       "consult": {
         "text": "Another doctor comes",
-        "sub": "Another doctor needs to check you. They will say what to do next."
+        "sub": "Another doctor comes to check you. They will say what happens next."
       },
       "wait-results": {
         "text": "We wait for results",
-        "sub": "Tests take time. We wait, and then the doctor tells what they found."
+        "sub": "Test results take time. Meanwhile you can play, rest or ask for virtual reality glasses. Then the doctor tells us what they found."
       },
       "decision": {
-        "text": "The doctor explains what happens now",
-        "sub": "Sometimes we go home. Sometimes more tests are needed. In any case, we explain."
+        "text": "The doctor explains what comes next",
+        "sub": "Sometimes we go home, and sometimes more tests are needed. Either way, they explain it to us."
       },
       "end": {
         "text": "We did it!",
-        "sub": "The hospital visit is over. You can be proud."
+        "sub": "The hospital visit is over. We can be proud of ourselves."
       },
       "disposition": {
         "text": "Do we go home or stay?",
-        "sub": "Sometimes we go home, and sometimes we stay in the hospital for a few days. The doctor decides together with you."
+        "sub": "Sometimes we go home, and sometimes we stay in the hospital for a few days. This is decided together with you."
       },
       "home": {
         "text": "We go home",
@@ -64,7 +64,7 @@
       },
       "hospital": {
         "text": "We stay in the hospital",
-        "sub": "Here they keep a close watch on us, and someone is always nearby. You can ask how many nights."
+        "sub": "Here they keep a close watch on us, and there is always someone with us. You can ask how many nights we will stay."
       },
       "wait-before-triage": {
         "text": "We wait until we are called",
@@ -77,19 +77,19 @@
         "hint": "We open a file for the visit"
       },
       "wait-before-triage": {
-        "label": "Waiting for the health check",
-        "hint": "We wait for the nurse"
+        "label": "Waiting for the nurse",
+        "hint": "We wait for the nurse to call us"
       },
       "triage": {
-        "label": "Assessment and measurements",
-        "hint": "A nurse measures and checks"
+        "label": "Measurements with the nurse",
+        "hint": "The nurse measures and weighs"
       },
       "wait-doctor": {
         "label": "Waiting for the doctor",
         "hint": "We wait in the waiting room"
       },
       "doctor": {
-        "label": "Doctor examination",
+        "label": "Check-up with the doctor",
         "hint": "The doctor checks and decides"
       },
       "decision": {
@@ -102,7 +102,7 @@
       },
       "treatment": {
         "label": "Treatment",
-        "hint": "The treatment that was decided"
+        "hint": "The treatment the doctor decided on"
       },
       "consult": {
         "label": "Specialist consult",
@@ -127,15 +127,15 @@
     "pages": {
       "arrival": {
         "text": "Приезжаем в больницу",
-        "sub": "У входа есть стол. Там записывают твоё имя, спрашивают, что случилось, и всё записывают. Ты можешь ответить на вопросы, или пусть ответят родители."
+        "sub": "У входа есть стол. Там спрашивают, как тебя зовут и что случилось, и всё записывают. Можно ответить самостоятельно, а можно дать ответить родителям."
       },
       "triage": {
         "text": "Медсестра приходит проверить",
-        "sub": "У тебя измеряют температуру, давление и пульс. Это занимает несколько минут и не больно."
+        "sub": "У тебя измеряют температуру, давление и пульс и взвешивают. Это занимает несколько минут и не больно."
       },
       "wait-doctor": {
-        "text": "Ждём",
-        "sub": "Ждём, пока освободится врач. Можно сидеть, дышать и ждать спокойно."
+        "text": "Ждём врача",
+        "sub": "Ждём, пока освободится врач. Можно посидеть, медленно подышать и спокойно подождать."
       },
       "doctor": {
         "text": "В кабинете врача",
@@ -155,23 +155,23 @@
       },
       "consult": {
         "text": "Приходит другой врач",
-        "sub": "Еще один врач должен осмотреть тебя. Он скажет, что делать дальше."
+        "sub": "Ещё один врач приходит тебя осмотреть. Он скажет, что будет дальше."
       },
       "wait-results": {
         "text": "Ждём результатов",
-        "sub": "Анализы занимают время. Ждём, а потом врач рассказывает, что нашли."
+        "sub": "Результаты анализов приходят не сразу. Пока можно поиграть, отдохнуть или попросить очки виртуальной реальности. Потом врач рассказывает, что нашли."
       },
       "decision": {
         "text": "Врач объясняет, что будет дальше",
-        "sub": "Иногда возвращаемся домой. Иногда нужны ещё обследования. В любом случае нам всё объяснят."
+        "sub": "Иногда возвращаемся домой, а иногда нужны ещё обследования. В любом случае нам всё объясняют."
       },
       "end": {
         "text": "У нас получилось!",
-        "sub": "Визит в больницу закончился. Можно гордиться."
+        "sub": "Визит в больницу закончился. Можно гордиться собой."
       },
       "disposition": {
         "text": "Домой или остаёмся?",
-        "sub": "Иногда возвращаемся домой, а иногда остаёмся в больнице на несколько дней. Врач решает вместе с вами."
+        "sub": "Иногда возвращаемся домой, а иногда остаёмся в больнице на несколько дней. Это решают вместе с вами."
       },
       "home": {
         "text": "Едем домой",
@@ -179,7 +179,7 @@
       },
       "hospital": {
         "text": "Остаёмся в больнице",
-        "sub": "Здесь за нами внимательно следят, и рядом всегда кто-то есть. Можно спросить, сколько ночей."
+        "sub": "Здесь за нами внимательно следят, и рядом всегда кто-то есть. Можно спросить, сколько ночей мы здесь пробудем."
       },
       "wait-before-triage": {
         "text": "Ждём, пока нас позовут",
@@ -192,19 +192,19 @@
         "hint": "Открываем карту визита"
       },
       "wait-before-triage": {
-        "label": "Ожидание осмотра медсестры",
-        "hint": "Ждём медсестру"
+        "label": "Ожидание медсестры",
+        "hint": "Ждём, когда медсестра нас позовёт"
       },
       "triage": {
-        "label": "Оценка состояния и измерения",
-        "hint": "Медсестра измеряет и проверяет"
+        "label": "Измерения у медсестры",
+        "hint": "Медсестра измеряет и взвешивает"
       },
       "wait-doctor": {
         "label": "Ожидание врача",
         "hint": "Ждём в зале ожидания"
       },
       "doctor": {
-        "label": "Осмотр врача",
+        "label": "Осмотр у врача",
         "hint": "Врач осматривает и решает"
       },
       "decision": {
@@ -217,7 +217,7 @@
       },
       "treatment": {
         "label": "Лечение",
-        "hint": "Лечение, которое назначили"
+        "hint": "Лечение, которое назначил врач"
       },
       "consult": {
         "label": "Консультация специалиста",
@@ -242,7 +242,7 @@
     "pages": {
       "disposition": {
         "text": "הולכים הביתה או נשארים?",
-        "sub": "לפעמים חוזרים הביתה, ולפעמים נשארים בבית החולים כמה ימים. ההחלטה מתקבלת יחד איתכם."
+        "sub": "לפעמים חוזרים הביתה, ולפעמים נשארים בבית החולים כמה ימים. מחליטים על זה יחד איתכם."
       },
       "home": {
         "text": "חוזרים הביתה",
@@ -250,10 +250,10 @@
       },
       "hospital": {
         "text": "נשארים בבית החולים",
-        "sub": "כאן שומרים עלינו מקרוב, ותמיד יש מי שיהיה לידנו. אפשר לשאול כמה לילות."
+        "sub": "כאן שומרים עלינו מקרוב, ותמיד יש מישהו לידנו. אפשר לשאול כמה לילות נישאר."
       },
       "arrival": {
-        "sub": "ליד הכניסה יש שולחן. שם רושמים את השם שלך, שואלים מה קרה ורושמים הכול. אפשר לענות בעצמך, ואפשר לתת להורים לענות.",
+        "sub": "ליד הכניסה יש שולחן. שם שואלים איך קוראים לך ומה קרה, ורושמים הכול. אפשר לענות לבד, ואפשר לתת להורים לענות.",
         "text": "מגיעים לבית החולים"
       },
       "wait-before-triage": {
@@ -265,16 +265,16 @@
         "sub": "בחרו את השלבים הבאים שנקבעו"
       },
       "triage": {
-        "text": "אחות מגיעה לבדוק",
-        "sub": "מודדים לך חום, לחץ דם ודופק. זה לוקח כמה דקות ולא כואב."
+        "text": "אחות באה לבדוק",
+        "sub": "מודדים חום, לחץ דם ודופק, ועולים על משקל. זה לוקח כמה דקות ולא כואב."
       },
       "wait-doctor": {
-        "text": "ממתינים",
-        "sub": "מחכים עד שהרופא פנוי. אפשר לשבת, לנשום, ולחכות בשקט."
+        "text": "מחכים לרופא",
+        "sub": "מחכים עד שהרופא יתפנה. אפשר לשבת, לנשום לאט ולחכות בשקט."
       },
       "doctor": {
         "text": "בחדר הבדיקה",
-        "sub": "שואלים שאלות ובודקים. גם לך מותר לשאול."
+        "sub": "הרופא שואל שאלות ובודק. גם לך מותר לשאול."
       },
       "tests": {
         "text": "הולכים לבדיקות",
@@ -286,19 +286,19 @@
       },
       "consult": {
         "text": "רופא נוסף מגיע",
-        "sub": "רופא נוסף צריך לבדוק אותך. הוא יגיד מה לעשות הלאה."
+        "sub": "עוד רופא בא לבדוק אותך. הוא יגיד מה עושים הלאה."
       },
       "wait-results": {
         "text": "ממתינים לתוצאות",
-        "sub": "הבדיקות לוקחות זמן. ממתינים — ואז הרופא מספר מה גילו."
+        "sub": "התשובות של הבדיקות לוקחות זמן. בינתיים אפשר לשחק, לנוח או לבקש משקפי מציאות מדומה. אחר כך הרופא מספר מה מצאו."
       },
       "decision": {
-        "text": "הרופא מסביר מה עכשיו",
-        "sub": "לפעמים חוזרים הביתה. לפעמים צריך עוד בדיקות. בכל מקרה — מסבירים."
+        "text": "הרופא מסביר מה הלאה",
+        "sub": "לפעמים חוזרים הביתה, ולפעמים צריך עוד בדיקות. בכל מקרה, מסבירים לנו."
       },
       "end": {
         "text": "עשינו את זה!",
-        "sub": "הביקור בבית החולים הסתיים. אפשר להיות גאים."
+        "sub": "הביקור בבית החולים נגמר. אפשר להיות גאים בעצמנו."
       }
     },
     "stages": {
@@ -307,19 +307,19 @@
         "hint": "פותחים תיק ביקור"
       },
       "wait-before-triage": {
-        "label": "המתנה לבדיקת מצב בריאות",
-        "hint": "ממתינים לבדיקה של האחות"
+        "label": "המתנה לאחות",
+        "hint": "מחכים שהאחות תקרא לנו"
       },
       "triage": {
-        "label": "הערכת מצב ומדידות",
-        "hint": "אחות מודדת ובודקת"
+        "label": "מדידות אצל האחות",
+        "hint": "האחות מודדת ושוקלת"
       },
       "wait-doctor": {
-        "label": "המתנה לבדיקה",
+        "label": "המתנה לרופא",
         "hint": "ממתינים בחדר ההמתנה"
       },
       "doctor": {
-        "label": "בדיקה בחדר הרופאים",
+        "label": "בדיקה אצל הרופא",
         "hint": "בודקים ומחליטים מה הלאה"
       },
       "decision": {
@@ -332,7 +332,7 @@
       },
       "treatment": {
         "label": "טיפול",
-        "hint": "הטיפול שהוחלט עליו"
+        "hint": "הטיפול שהרופא החליט עליו"
       },
       "consult": {
         "label": "ייעוץ מומחה",

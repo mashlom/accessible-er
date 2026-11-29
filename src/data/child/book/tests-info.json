@@ -2,25 +2,25 @@
   "ru": {
     "blood-test": {
       "title": "Анализ крови",
-      "what": "Из пальца или из руки берут немного крови. Это делают тонкой иголкой, и это быстро.",
-      "feel": "Может быть один укол и немного щиплет. Потом место прижимают ватой.",
-      "prepare": "Можно попросить, чтобы сказали перед иголкой, и посмотреть в другую сторону."
+      "what": "Немного крови берут из пальца или из руки тонкой иголкой. Это быстро.",
+      "feel": "Чувствуется один укол, и немного щиплет. Потом место прижимают ваткой.",
+      "prepare": "Можно попросить, чтобы сказали перед иголкой, посмотреть на что-то другое или попросить очки виртуальной реальности."
     },
     "urine": {
       "title": "Анализ мочи",
       "what": "Нужно немного мочи в маленький стаканчик. Иногда дают специальную баночку.",
-      "feel": "Ничего болезненного. Может быть неловко, если нужно немного подождать.",
+      "feel": "Это совсем не больно. Если нужно подождать, может быть немного неловко.",
       "prepare": "Можно попросить объяснить, как это сделать, и попросить маму или папу помочь."
     },
     "xray": {
       "title": "Рентген",
-      "what": "Тебя просят постоять или полежать, пока аппарат делает снимок. Это занимает несколько секунд.",
+      "what": "Нужно постоять или полежать не двигаясь, пока аппарат делает снимок. Это занимает несколько секунд.",
       "feel": "Не больно. Нужно замереть на секунду, и это может быть трудно.",
-      "prepare": "Можно попросить, чтобы сказали «сейчас» и «можно дышать». Иногда надевают фартук, чтобы защитить тело."
+      "prepare": "Можно попросить, чтобы сказали «сейчас» и «можно дышать». Иногда надевают тяжёлый фартук, чтобы защитить тело."
     },
     "ultrasound": {
       "title": "УЗИ",
-      "what": "По коже водят маленьким датчиком, на который нанесён немного геля. Экран показывает, что внутри тела.",
+      "what": "По коже водят маленьким датчиком с небольшим количеством геля. На экране видно, что внутри тела.",
       "feel": "Гель холодный, но не больно. Датчик может немного давить.",
       "prepare": "Можно попросить сказать, что сейчас будет, и смотреть на экран вместе с врачом."
     },
@@ -34,25 +34,25 @@
   "en": {
     "blood-test": {
       "title": "Blood test",
-      "what": "A little blood is taken from a finger or from the arm. It is done with a thin needle, and it is quick.",
-      "feel": "It may be one prick and a little sting. Then the place is pressed with cotton wool.",
-      "prepare": "You can ask them to tell you before the needle, and look away while it happens."
+      "what": "A little blood is taken from a finger or the arm, with a thin needle. It is quick.",
+      "feel": "You feel one prick and a little sting. Then the spot is pressed with cotton wool.",
+      "prepare": "You can ask them to tell you before the needle, look at something else, or ask for virtual reality glasses."
     },
     "urine": {
       "title": "Urine test",
       "what": "You need a little urine in a small cup. Sometimes a special pot is given.",
-      "feel": "Nothing painful. It can feel awkward if you have to wait a little.",
+      "feel": "It does not hurt at all. If you have to wait, it can feel a little awkward.",
       "prepare": "You can ask them to explain how to do it, and ask mum or dad to help."
     },
     "xray": {
       "title": "X-ray",
-      "what": "You are asked to stand or lie still while the machine takes a picture. It takes a few seconds.",
+      "what": "You need to stand or lie without moving while the machine takes a picture. It takes a few seconds.",
       "feel": "It does not hurt. You need to stay still for a second, and that can be hard.",
-      "prepare": "You can ask them to say \"now\" and \"you can breathe\". Sometimes an apron is put on to protect the body."
+      "prepare": "You can ask them to say \"now\" and \"you can breathe\". Sometimes a heavy apron is put on to protect the body."
     },
     "ultrasound": {
       "title": "Ultrasound",
-      "what": "A small probe with a little gel on it is moved over the skin. The screen shows what is inside the body.",
+      "what": "A small probe with a little gel is moved over the skin. On the screen you can see what is inside the body.",
       "feel": "The gel is cold, but it does not hurt. The probe may press a little.",
       "prepare": "You can ask them to say what is about to happen, and look at the screen together with the doctor."
     },
@@ -66,26 +66,26 @@
   "he": {
     "blood-test": {
       "title": "בדיקת דם",
-      "what": "לוקחים מעט דם מהאצבע או מהיד. עושים את זה במחט דקה, וזה מהיר.",
-      "feel": "יכול להיות דקירה אחת וצריבה קטנה. אחר כך לוחצים על המקום בצמר גפן.",
-      "prepare": "אפשר לבקש שיגידו לפני המחט, ולהסתכל לצד בזמן שזה קורה."
+      "what": "לוקחים קצת דם מהאצבע או מהיד, עם מחט דקה. זה מהיר.",
+      "feel": "מרגישים דקירה אחת וצריבה קטנה. אחר כך לוחצים על המקום עם צמר גפן.",
+      "prepare": "אפשר לבקש שיגידו לפני הדקירה, להסתכל על משהו אחר, או לבקש משקפי מציאות מדומה."
     },
     "urine": {
       "title": "בדיקת שתן",
-      "what": "צריך מעט שתן בכוס קטנה. לפעמים נותנים קופסה מיוחדת.",
-      "feel": "שום דבר לא כואב. יכול להיות קצת מביך אם צריך לחכות.",
+      "what": "צריך קצת שתן בכוס קטנה. לפעמים נותנים קופסה מיוחדת.",
+      "feel": "זה לא כואב בכלל. אם צריך לחכות, זה יכול להיות קצת מביך.",
       "prepare": "אפשר לבקש שיסבירו איך עושים את זה, ולבקש מאמא או מאבא לעזור."
     },
     "xray": {
       "title": "צילום רנטגן",
-      "what": "מבקשים ממך לעמוד או לשכב בשקט, בזמן שהמכשיר מצלם. זה לוקח כמה שניות.",
-      "feel": "לא כואב. צריך להיות בלי תזוזה לשנייה, וזה יכול להיות קשה.",
-      "prepare": "אפשר לבקש שיגידו \"עכשיו\" ו\"אפשר לנשום\". לפעמים מלבישים סינר כדי להגן על הגוף."
+      "what": "צריך לעמוד או לשכב בלי לזוז, בזמן שהמכשיר מצלם. זה לוקח כמה שניות.",
+      "feel": "לא כואב. רק צריך לא לזוז לרגע, וזה יכול להיות קשה.",
+      "prepare": "אפשר לבקש שיגידו \"עכשיו\" ו\"אפשר לנשום\". לפעמים שמים סינר כבד כדי להגן על הגוף."
     },
     "ultrasound": {
       "title": "אולטרסאונד",
-      "what": "מזיזים על העור חיישן קטן עם מעט ג'ל. המסך מראה מה יש בתוך הגוף.",
-      "feel": "הג'ל קר, אבל לא כואב. החיישן יכול ללחוץ קצת.",
+      "what": "מעבירים על העור חיישן קטן עם קצת ג'ל. על המסך רואים מה יש בתוך הגוף.",
+      "feel": "הג'ל קר, אבל זה לא כואב. החיישן יכול ללחוץ קצת.",
       "prepare": "אפשר לבקש שיגידו מה עומד לקרות, ולהסתכל על המסך יחד עם הצוות."
     },
     "ct": {

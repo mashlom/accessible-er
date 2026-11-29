@@ -19,7 +19,7 @@ export const journeyStages: Omit<JourneyStage, 'title' | 'meaning' | 'whatHappen
     id: 'triage',
     emoji: '🩺',
     waitKind: 'duration',
-    procedureIds: ['temperature', 'saturation', 'blood-pressure'],
+    procedureIds: ['weight', 'temperature', 'saturation', 'blood-pressure'],
     sensory: { sound: 2, light: 3, smell: 1, people: 2 },
   },
   {

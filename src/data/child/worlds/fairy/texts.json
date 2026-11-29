@@ -4,42 +4,42 @@
     "stages": {
       "reception": {
         "label": "שער הגן",
-        "hint": "נרשמים בגן הקסמים ומקבלים צמיד קסמים",
-        "story": "כשמגיעים לשער גן הקסמים, נרשמים בכניסה ומקבלים צמיד קסמים, איתו אפשר לטייל בכל הגן. גם בקבלה של המיון נקבל מספר שילווה אותנו בין התחנות.",
+        "hint": "נרשמים בשער ומקבלים צמיד קסמים",
+        "story": "בשער של גן הקסמים נרשמים ומקבלים צמיד קסמים. איתו אפשר לטייל בכל הגן. גם במיון נרשמים בקבלה ומקבלים מספר, שילווה אותנו בכל התחנות.",
         "done": "קיבלנו צמיד!"
       },
       "wait-before-triage": {
         "label": "גשר הפרפרים",
-        "hint": "מחכים על הגשר עד שהשדון העוזר קורא",
-        "story": "על גשר הפרפרים מחכים עד שהשדון העוזר קורא לנו. גם במיון, מחכים בחדר ההמתנה עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש.",
+        "hint": "מחכים על הגשר עד שהשדון העוזר קורא לנו",
+        "story": "על גשר הפרפרים מחכים עד שהשדון העוזר קורא לנו. גם במיון מחכים בחדר ההמתנה עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש.",
         "done": "חיכינו!"
       },
       "triage": {
         "label": "בדיקת הקסמים",
-        "hint": "השדון העוזר בודק את הקסם שלנו",
-        "story": "לפני שממשיכים בשביל הגן, השדון העוזר בודק את הקסם שלנו. גם במיון, האחות בודקת איך אנחנו מרגישים: מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע.",
+        "hint": "השדון העוזר בודק שאנחנו מוכנים להמשיך",
+        "story": "לפני שממשיכים בשביל של הגן, השדון העוזר בודק אותנו. גם במיון האחות בודקת איך אנחנו מרגישים: היא שוקלת אותנו, מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע.",
         "done": "הכול נמדד!"
       },
       "wait-doctor": {
         "label": "פינת הפרחים",
         "hint": "יושבים בין הפרחים ומחכים",
-        "story": "פיית הריפוי עוזרת לכל האורחים בגן, ולכן לפעמים מחכים לה בפינת הפרחים. גם במיון, מחכים לרופא או לרופאה. ההמתנה יכולה להיות ארוכה, אבל לא שכחו אותנו.",
+        "story": "פיית הריפוי עוזרת לכל מי שבא לגן, ולכן לפעמים מחכים לה בפינת הפרחים. גם במיון מחכים לרופא או לרופאה. לפעמים מחכים הרבה זמן, אבל לא שכחו אותנו.",
         "done": "הפיה הגיעה!"
       },
       "doctor": {
         "label": "פגישה עם פיית הריפוי",
-        "hint": "הפיה מחליטה איזה קסם תרפא",
-        "story": "פיית הריפוי מקשיבה ובודקת, ואז מחליטה איזה קסם יעזור. גם במיון, הרופא או הרופאה מדברים איתנו ובודקים את הגוף, ובסוף הבדיקה הם יודעים מה כדאי לעשות."
+        "hint": "פיית הריפוי מחליטה איך לעזור",
+        "story": "פיית הריפוי מקשיבה לנו ובודקת אותנו, ואז מחליטה איך לעזור. גם במיון הרופא או הרופאה מדברים איתנו ובודקים אותנו, ובסוף הבדיקה הם יודעים מה כדאי לעשות."
       },
       "decision": {
         "label": "יוצאים מהגן היפה",
         "hint": "להתראות, פיות!",
-        "story": "בסוף המסע יוצאים מגן הקסמים ונפרדים מהפיות. גם במיון, בסוף הצוות מסכם איתנו מה הלאה: לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים כדי להמשיך לטפל בנו."
+        "story": "בסוף המסע יוצאים מגן הקסמים ונפרדים מהפיות. גם במיון, בסוף הצוות אומר לנו מה הלאה: לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים כדי להמשיך לטפל בנו."
       },
       "tests": {
         "label": "קסם הראייה",
-        "hint": "הגביש מראה מה שבפנים",
-        "story": "הגביש הקסום מראה דברים שלא רואים בעיניים. גם במיון, לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת שתן או צילום. עושים רק את הבדיקות שהרופא החליט עליהן.",
+        "hint": "הגביש מראה מה יש בפנים",
+        "story": "הגביש הקסום מראה דברים שלא רואים בעיניים. גם במיון לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת שתן או צילום. עושים רק את הבדיקות שהרופא החליט עליהן.",
         "done": "הכול נבדק!"
       },
       "treatment": {
@@ -51,175 +51,162 @@
       "consult": {
         "label": "מועצת הפיות",
         "hint": "הפיה החכמה מגיעה לעזור",
-        "story": "לפעמים פיית הריפוי קוראת לפיה החכמה ממועצת הפיות. גם במיון, לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא סימן שמשהו רע — רק שרוצים לדעת עוד.",
+        "story": "לפעמים פיית הריפוי קוראת לפיה החכמה ממועצת הפיות. גם במיון, לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא אומר שמשהו רע. פשוט רוצים לדעת עוד.",
         "done": "הכרנו!"
       },
       "wait-results": {
-        "label": "ממתינים לקסם",
-        "hint": "הקסם בהכנה",
-        "story": "הגביש הקסום בודק את הדגימות, ומחכים לשמוע מה הוא גילה. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
+        "label": "מחכים לגביש",
+        "hint": "הגביש בודק את הדגימות",
+        "story": "הגביש הקסום בודק את הדגימות, ומחכים לשמוע מה הוא מצא. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
         "done": "התשובות מוכנות!"
       }
     },
     "procedureNarratives": {
-      "temperature": "השדון העוזר בודק את אש הפנים של האורח — כדי לדעת איזה קסם יעזור.",
-      "saturation": "טבעת הקסם הוורודה על האצבע בודקת שקסם האוויר זורם בדם כמו שצריך.",
-      "blood-pressure": "שרוול הפיות לוחץ קלות ובודק את עוצמת הלב הקסום של האורח.",
-      "doctor-exam": "פיית הריפוי בוחנת בעדינות את כוחות האורח — מהם יבוא הקסם המתאים.",
-      "blood-test": "הפיה צריכה טיפה קסומה קטנה כדי לבשל את הקסם הנכון לריפוי.",
-      "urine": "כוסית קטנה תגלה לפיית הריפוי את סודות הגוף.",
-      "xray": "מראת הגן מסתכלת לעומק הגוף ורואה הכל — בלי שמרגישים כלום.",
-      "ultrasound": "ג׳ל הגן על העור מאפשר לשרביט לשוטט בפנים ולמצוא מה שצריך לרפא.",
-      "ct": "הטבעת הקסומה סורקת לאט ומצלמת תמונה של כל מה שנמצא בפנים.",
-      "iv": "הצינור הדק של הגמד הגנן שולח קסם ריפוי ישירות לדם של האורח.",
-      "medication": "הגמד הגנן הכין קסם מיוחד — סירופ או תרכובת שתחזק את האורח.",
-      "inhalation": "אדי הקסם מגיעים דרך המסכה ועוזרים לנשימה לזרום בקלות ובשמחה.",
-      "stitches": "הגמד הגנן סוגר את הפצע בזהירות עם דבק הקסמים או חוט הריפוי הזהוב.",
-      "cast": "פקעת גבס, כמו של פרפר, עוטפת את העצם ומחזיקה אותה עד שתחלים לגמרי.",
-      "bandage": "תחבושת הגן עוטפת את הפצע ומגנה עליו עד שהקסם יעשה את שלו.",
-      "waiting-results": "הגביש הקסום מעבד את הבדיקות — עוד מעט תגיע תשובת הקסם."
+      "weight": "השדון העוזר שוקל אותנו.",
+      "temperature": "השדון העוזר מודד לנו חום, כדי שפיית הריפוי תדע איך לעזור.",
+      "saturation": "אטב קטן עם אור ורוד על האצבע בודק שיש לנו מספיק אוויר בדם.",
+      "blood-pressure": "שרוול רך על הזרוע מתנפח, לוחץ קצת ובודק איך הלב עובד.",
+      "doctor-exam": "פיית הריפוי בודקת אותנו בעדינות, ואז מחליטה איך לעזור.",
+      "blood-test": "הפיה צריכה טיפת דם קטנה, כדי לגלות מה קורה בגוף.",
+      "urine": "קצת פיפי בכוסית קטנה יספר לפיית הריפוי מה קורה בגוף.",
+      "xray": "מראת הגן מצלמת את מה שבתוך הגוף, ולא מרגישים כלום.",
+      "ultrasound": "מורחים ג׳ל על העור, ומכשיר קטן מחליק עליו ומראה מה יש בפנים.",
+      "ct": "הטבעת הקסומה מצלמת לאט את כל מה שיש בתוך הגוף.",
+      "iv": "דרך הצינורית הרכה שביד, הגמד הגנן נותן לגוף נוזלים שעוזרים לו.",
+      "medication": "הגמד הגנן מביא תרופה שעוזרת לגוף. שותים אותה, או שהיא נכנסת דרך הצינורית.",
+      "inhalation": "דרך מסכה רכה נושמים אדים של תרופה, והם עוזרים לנשום יותר בקלות.",
+      "stitches": "הגמד הגנן סוגר את הפצע בזהירות, בדבק מיוחד או בתפרים קטנים.",
+      "cast": "הגבס עוטף את היד או הרגל, כמו גולם של פרפר, ושומר על העצם עד שהיא מחלימה.",
+      "bandage": "תחבושת רכה עוטפת את הפצע ושומרת עליו עד שהוא מחלים.",
+      "waiting-results": "הגביש הקסום בודק את הדגימות שלנו, ומחכים לתשובה."
     },
-    "distractTitle": "שרביט הקסומים ✨",
+    "distractTitle": "שרביט הקסמים ✨",
     "procedureVariants": {
       "temperature": [
         {
           "label": "בפה",
           "steps": [
-            "השדון העוזר נותן לנו מדחום קטן — שמים אותו בפה.",
-            "סוגרים את הפה חזק־חזק, כאילו יש בפנים פרי קסום.",
-            "מחכים בשקט עד שהמדחום מסיים — אפשר לספור את הפרחים בגן.",
-            "שומעים ביפ קטן — השדון כותב ביומן הקסמים, וסיימנו."
+            "השדון העוזר נותן לנו מדחום קטן, ושמים אותו בפה.",
+            "סוגרים את הפה, כאילו יש סוכריה בפה.",
+            "מחכים בשקט עד שהמדחום מסיים. אפשר לספור את הפרחים בגן.",
+            "שומעים ביפ קטן, השדון כותב ביומן הקסמים, וסיימנו."
           ]
         },
         {
           "label": "מתחת לבית השחי",
           "steps": [
             "השדון העוזר שם מדחום קטן מתחת לבית השחי.",
-            "מצמידים את הזרוע לגוף, כמו מקפלים כנף קטנה.",
-            "מחכים בשקט עד שהמדחום מסיים — אפשר לספור את הפרחים בגן.",
-            "שומעים ביפ קטן — השדון כותב ביומן הקסמים, וסיימנו."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "עם אלחוש",
-          "steps": [
-            "קודם הגמד מורח חומר קריר שמרדים את האזור, ומכסה במעין קורי עכביש שקופים.",
-            "מחכים קצת עד שהאזור של החתך \"הולך לישון\", כמו פרח בניצן.",
-            "הגמד מחזיק את האזור וסוגר אותו בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים — לא כואב.",
-            "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, והגמד שם חבישה נקייה מלמעלה."
-          ]
-        },
-        {
-          "label": "בלי אלחוש",
-          "steps": [
-            "לא צריך להרדים את האזור — הגמד מתחיל מיד.",
-            "הגמד מחזיק את האזור ושם עליו דבק (כמו דבק מהגן, רק נקי) — לא כואב.",
-            "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, והגמד שם חבישה נקייה מלמעלה."
+            "מצמידים את היד לגוף, כמו פיה שמקפלת כנף.",
+            "מחכים בשקט עד שהמדחום מסיים. אפשר לספור את הפרחים בגן.",
+            "שומעים ביפ קטן, השדון כותב ביומן הקסמים, וסיימנו."
           ]
         }
       ]
     },
     "procedureSteps": {
+      "weight": [
+        "השדון העוזר מראה לנו משקל קטן.",
+        "עולים עליו ועומדים רגע בלי לזוז, כמו פרח שעומד בשקט.",
+        "המשקל מראה כמה אנחנו שוקלים.",
+        "יורדים מהמשקל, וזהו, סיימנו."
+      ],
       "temperature": [
-        "השדון העוזר נותן לנו מדחום קטן — שמים אותו בפה.",
-        "סוגרים את הפה חזק־חזק, כאילו יש בפנים פרי קסום.",
-        "מחכים בשקט עד שהמדחום מסיים — אפשר לספור את הפרחים בגן.",
-        "שומעים ביפ קטן — השדון כותב ביומן הקסמים, וסיימנו."
+        "השדון העוזר נותן לנו מדחום קטן, ושמים אותו בפה.",
+        "סוגרים את הפה, כאילו יש סוכריה בפה.",
+        "מחכים בשקט עד שהמדחום מסיים. אפשר לספור את הפרחים בגן.",
+        "שומעים ביפ קטן, השדון כותב ביומן הקסמים, וסיימנו."
       ],
       "saturation": [
         "השדון העוזר שם אטב קטן ורך על האצבע.",
-        "נדלק בו אור ורוד — כמו גחלילית בדשא.",
-        "הוא רק מסתכל — לא עושה כלום.",
+        "נדלק בו אור ורוד, כמו גחלילית בדשא.",
+        "האטב רק מסתכל, ולא עושה כלום.",
         "אחרי רגע השדון מוריד אותו."
       ],
       "blood-pressure": [
         "השדון העוזר שם שרוול רך על הזרוע.",
-        "הוא מתנפח ומחבק את הזרוע, כמו עלה שמחבק ענף.",
-        "סופרים יחד עם השדון, והשרוול משחרר לבד.",
-        "אחר כך מורידים את השרוול — וזהו, סיימנו."
+        "השרוול מתנפח ולוחץ קצת על הזרוע, כמו מצופים בבריכה.",
+        "סופרים יחד עם השדון, והשרוול משתחרר לבד.",
+        "אחר כך מורידים את השרוול, וסיימנו."
       ],
       "doctor-exam": [
-        "נפגוש את פיית הריפוי שרוצה לעזור לנו.",
-        "הפיה מקשיבה לגוף עם צינור קסום — קצת קריר, לא כואב.",
-        "אולי הפיה תסתכל בגרון ובאוזניים עם אור קסום קטן.",
-        "בסוף הפיה תדע איזה קסם יעזור לנו."
+        "פוגשים את פיית הריפוי, שרוצה לעזור לנו.",
+        "הפיה מקשיבה לגוף עם סטטוסקופ. הוא קצת קר, אבל לא כואב.",
+        "אולי הפיה תסתכל בגרון ובאוזניים עם פנס קטן.",
+        "בסוף הפיה תדע איך לעזור לנו."
       ],
       "blood-test": [
         "השדון העוזר מורח משחה שעושה את העור פחות רגיש.",
-        "סרט רך מתעטף סביב הזרוע, כמו עלה כותרת.",
-        "דקירה קטנה וקצרה — ומסתכלים על הפרחים בגן.",
-        "טיפת הדם נשלחת למעבדת הקסמים, והשדון מדביק פלסטר עם פרח — כל הכבוד לנו!"
+        "גומייה רכה מתעטפת סביב הזרוע, כמו עלה כותרת.",
+        "דקירה קטנה וקצרה. אפשר להסתכל על הפרחים בגן, או לבקש משקפי מציאות מדומה.",
+        "טיפת הדם הולכת למעבדת הקסמים, והשדון מדביק פלסטר עם פרח. כל הכבוד לנו!"
       ],
       "urine": [
         "הולכים לשירותים, כמו תמיד.",
         "עושים קצת פיפי לתוך כוס קטנה.",
-        "נותנים את הכוס לשדון, והוא לוקח את הדגימה למעבדת הקסמים.",
+        "נותנים את הכוס לשדון, והוא לוקח אותה למעבדת הקסמים.",
         "זהו!"
       ],
       "xray": [
         "נכנסים לחדר עם מראת הגן.",
-        "לפעמים מלבישים לבוש כבד שמגן על הגוף.",
-        "עומדים או שוכבים בנחת, כמו פרח בגן.",
-        "המראה מצלמת תמונה — לא מרגישים כלום.",
-        "סיימנו, אפשר לזוז שוב."
+        "לפעמים שמים עלינו בגד כבד ששומר על הגוף.",
+        "עומדים או שוכבים בלי לזוז, כמו פרח בגן.",
+        "המראה מצלמת תמונה, ולא מרגישים כלום.",
+        "סיימנו, אפשר לזוז."
       ],
       "ultrasound": [
-        "שוכבים בנחת על מיטה רכה, כמו על עלה כותרת.",
-        "מורחים ג׳ל קצת קר על הבטן.",
-        "מקל חלק מחליק ומצייר תמונה על המסך — לפעמים לוחצים קצת, וזה בסדר.",
-        "אם מפריע אפשר לבקש רגע הפסקה.",
-        "מנגבים את הג׳ל — וסיימנו."
+        "שוכבים בנוח על מיטה רכה, כמו על עלה כותרת.",
+        "מורחים על הבטן ג׳ל קצת קר.",
+        "מכשיר חלק מחליק על הבטן ומראה תמונה על המסך. לפעמים הוא לוחץ קצת, וזה בסדר.",
+        "אם מפריע, אפשר לבקש הפסקה קטנה.",
+        "מנגבים את הג׳ל, וסיימנו."
       ],
       "ct": [
         "שוכבים על מיטה נוחה.",
-        "המיטה זזה לאט לתוך טבעת קסומה גדולה.",
-        "שומעים זמזום שקט, ושוכבים בנחת כמו פרח.",
-        "המיטה חוזרת החוצה — סיימנו."
+        "המיטה נכנסת לאט לתוך טבעת קסומה גדולה.",
+        "שומעים זמזום שקט, ושוכבים בלי לזוז, כמו פרח.",
+        "המיטה יוצאת החוצה, וסיימנו."
       ],
       "iv": [
-        "גמד הגן מורח משחה שמרגיעה את העור.",
-        "דקירה קצרה, ואז הגמד מכניס צינור רך ודק.",
-        "מוציאים את המחט, והצינור הרך נשאר כדי שהמים יטפטפו לאט — כמו מהמשקה של הגן.",
-        "הגמד מדביק מדבקה בצורת עלה שמחזיקה את הצינור במקום."
+        "הצינורית הרכה כבר נמצאת ביד. שמו אותה בהתחלה, אז אין עוד דקירה.",
+        "הגמד הגנן מחבר אליה צינור דק, והנוזלים נכנסים לאט.",
+        "בהתחלה אולי מרגישים קצת קר, ואחר כך כמעט לא מרגישים כלום.",
+        "הגמד מדביק מדבקה בצורת עלה, שמחזיקה את הצינורית במקום."
       ],
       "medication": [
-        "גמד הגן מביא תרופה שעוזרת לגוף.",
-        "לפעמים שותים קצת סירופ פירות מכפית קטנה.",
-        "ולפעמים התרופה נכנסת דרך הצינור הרך.",
-        "ואפשר לשתות מים מהמשקה אחרי, בשביל הטעם."
+        "הגמד הגנן מביא תרופה שעוזרת לגוף.",
+        "לפעמים שותים קצת סירופ בטעם פטל מכפית קטנה.",
+        "ולפעמים התרופה נכנסת דרך הצינורית הרכה ביד.",
+        "אם מותר, אפשר לשתות מים אחרי."
       ],
       "inhalation": [
-        "הגמד שם על הפנים מסכה רכה עם אוויר קריר.",
-        "לא צריך לנשום בכוח — רק נושמים רגיל, כאילו מריחים פרחים.",
-        "לפעמים טיפה מדגדג באף, ואפשר לבקש שהאוויר ייצא לאט יותר.",
-        "אפשר לצפות בסרטון בזמן הזה. אחרי כמה דקות הגמד מוריד את המסכה — סיימנו."
+        "הגמד הגנן שם על הפנים מסכה רכה עם אוויר קריר.",
+        "לא צריך לנשום חזק. נושמים רגיל, כאילו מריחים פרחים.",
+        "לפעמים זה קצת מדגדג באף, ואפשר לבקש שהאוויר ייצא לאט יותר.",
+        "אפשר לראות סרטון או לבקש משקפי מציאות מדומה. כשהנוזל בכוסית נגמר, הגמד מוריד את המסכה, וסיימנו."
       ],
       "stitches": [
-        "לא צריך להרדים את האזור — הגמד מתחיל מיד.",
-        "הגמד מחזיק את האזור ושם עליו דבק (כמו דבק מהגן, רק נקי) — לא כואב.",
-        "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-        "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, והגמד שם חבישה נקייה מלמעלה."
+        "קודם הגמד מורח חומר קריר שמרדים את המקום, ומכסה אותו במדבקה שקופה.",
+        "מחכים קצת עד שהמקום \"נרדם\", כמו פרח שנסגר בלילה. לפעמים לא צריך להרדים, ואז מתחילים ישר.",
+        "הגמד סוגר את החתך בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים. זה לא כואב.",
+        "בינתיים אפשר לראות משהו בטלפון, לדבר עם אמא ואבא או לשמוע סיפור.",
+        "אם הדבק קצת מתחמם, נושפים לנו אוויר קר על הפנים. בסוף הגמד שם תחבושת נקייה מלמעלה."
       ],
       "cast": [
         "בוחרים אם לשבת או לשכב, ואם אמא או אבא יהיו לידנו.",
         "הגמד עוטף את היד או הרגל בשכבות רכות.",
-        "עכשיו מחכים רגע בסבלנות בלי לזוז, כמו פרפר בתוך גולם — אי אפשר לעצור באמצע, כדי שהגבס יתאים בדיוק.",
-        "הגבס מתקשה לאט, כמו גולם, ושומר על העצם — וכך היא מחלימה."
+        "עכשיו מחכים בלי לזוז, כמו פרפר בתוך גולם. לא עוצרים באמצע, כדי שהגבס יתאים בדיוק.",
+        "הגבס מתקשה לאט ושומר על העצם, וכך היא מחלימה."
       ],
       "bandage": [
-        "הגמד עוטף תחבושת רכה סביב האזור.",
+        "הגמד עוטף את המקום בתחבושת רכה.",
         "בעדינות, שכבה על שכבה, כמו עלה סביב ענף.",
-        "בסוף הגמד מדביק — נעים ומוגן, ואפשר להמשיך בשביל הגן."
+        "בסוף הגמד מדביק אותה, ואפשר להמשיך בשביל של הגן."
       ],
       "waiting-results": [
-        "סיימנו את כל הבדיקות — כל הכבוד לנו!",
-        "עכשיו מחכים לתשובות בגן. אפשר לשחק, לנוח או לראות סרטון.",
-        "הגביש הקסום במעבדה בודק את הדגימות שלנו, והשדון והגמד לא שכחו אותנו.",
-        "כשיהיו תשובות — הפיה תבוא לספר לנו."
+        "סיימנו את כל הבדיקות. כל הכבוד לנו!",
+        "עכשיו מחכים לתשובות בגן. אפשר לשחק, לנוח, לראות סרטון או לבקש משקפי מציאות מדומה.",
+        "הגביש הקסום בודק את הדגימות שלנו. השדון והגמד לא שכחו אותנו.",
+        "כשיהיו תשובות, פיית הריפוי תבוא לספר לנו."
       ]
     },
     "calmLines": [
@@ -228,9 +215,9 @@
       "אפשר גם לספור איתי לאט עד עשר. אחת… שתיים… שלוש…"
     ],
     "ui": {
-      "decision": "החלטת פיית הריפוי ←",
-      "decisionTitle": "החלטת פיית הריפוי",
-      "intro": "המסע במיון הילדים דומה למסע בגן הקסמים. מוכנים להיכנס לגן?"
+      "decision": "ההחלטה של פיית הריפוי ←",
+      "decisionTitle": "ההחלטה של פיית הריפוי",
+      "intro": "המסע במיון הילדים דומה לטיול בגן הקסמים. מוכנים להיכנס לגן?"
     },
     "shop": {
       "wings": "כנפיים",
@@ -248,32 +235,32 @@
     "stages": {
       "reception": {
         "label": "Garden Gate",
-        "hint": "We register in the magic garden and get a magic bracelet",
-        "story": "When we reach the gate of the magic garden, we sign in at the entrance and get a magic bracelet, so we can walk around the whole garden. At the ER's registration desk we also get a number that goes with us from station to station.",
+        "hint": "We register at the gate and get a magic bracelet",
+        "story": "At the gate of the magic garden we register and get a magic bracelet. With it we can walk around the whole garden. In the ER too, we register at the reception desk and get a number that stays with us at every station.",
         "done": "Got our bracelet!"
       },
       "wait-before-triage": {
         "label": "Butterfly Bridge",
-        "hint": "We wait on the bridge until the elf helper calls",
+        "hint": "We wait on the bridge until the elf helper calls us",
         "story": "On the butterfly bridge we wait until the elf helper calls us. In the ER too, we wait in the waiting room until the nurse calls us. Sometimes it is busy and noisy there.",
         "done": "We waited!"
       },
       "triage": {
         "label": "Magic Check",
-        "hint": "The elf helper checks our magic",
-        "story": "Before we go on along the garden path, the elf helper checks our magic. In the ER too, the nurse checks how we feel: takes our temperature, puts a little clip on a finger and a soft cuff on the arm.",
+        "hint": "The elf helper checks that we are ready to go on",
+        "story": "Before we go on along the garden path, the elf helper checks us. In the ER too, the nurse checks how we feel: weighs us, takes our temperature, puts a little clip on a finger and a soft cuff on the arm.",
         "done": "All measured!"
       },
       "wait-doctor": {
         "label": "Flower Corner",
         "hint": "We sit among the flowers and wait",
-        "story": "The healing fairy helps every guest in the garden, so sometimes we wait for her in the flower corner. In the ER too, we wait for the doctor. The wait can be long, but nobody has forgotten us.",
+        "story": "The healing fairy helps everyone who comes to the garden, so sometimes we wait for her in the flower corner. In the ER too, we wait for the doctor. Sometimes we wait a long time, but nobody has forgotten us.",
         "done": "The fairy is here!"
       },
       "doctor": {
         "label": "Meeting the Healing Fairy",
-        "hint": "The fairy decides which magic will heal",
-        "story": "The healing fairy listens and checks, and then decides which magic will help. In the ER too, the doctor talks with us and checks the body, and at the end of the check the doctor knows what is best to do."
+        "hint": "The healing fairy decides how to help",
+        "story": "The healing fairy listens to us and checks us, and then decides how to help. In the ER too, the doctor talks with us and checks us, and at the end of the check the doctor knows what is best to do."
       },
       "decision": {
         "label": "Leaving the Beautiful Garden",
@@ -295,33 +282,34 @@
       "consult": {
         "label": "Council of Fairies",
         "hint": "The wise fairy comes to help",
-        "story": "Sometimes the healing fairy calls the wise fairy from the council of fairies. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong — they just want to know more.",
+        "story": "Sometimes the healing fairy calls the wise fairy from the council of fairies. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong. They just want to know more.",
         "done": "We met!"
       },
       "wait-results": {
-        "label": "Waiting for the Magic",
-        "hint": "The magic is being prepared",
-        "story": "The magic crystal is studying the samples, and we wait to hear what it found. In the ER too, after the tests we wait for the answers, and sometimes it takes a while. When the answers are ready, the doctor will come and tell us.",
+        "label": "Waiting for the Crystal",
+        "hint": "The crystal is checking the samples",
+        "story": "The magic crystal is checking the samples, and we wait to hear what it found. In the ER too, after the tests we wait for the answers, and sometimes it takes a while. When the answers are ready, the doctor will come and tell us.",
         "done": "The answers are ready!"
       }
     },
     "procedureNarratives": {
-      "temperature": "The elf helper checks the guest's inner fire — to know which magic will help.",
-      "saturation": "The pink magic ring on the finger checks that the magic of air flows in the blood as it should.",
-      "blood-pressure": "The fairies' sleeve presses gently and checks the strength of the guest's magic heart.",
-      "doctor-exam": "The healing fairy gently examines the guest's powers — the right magic will come from it.",
-      "blood-test": "The fairy needs one small magic drop to brew the right healing magic.",
-      "urine": "A small cup will reveal the body's secrets to the healing fairy.",
-      "xray": "The garden mirror looks deep into the body and sees everything — without us feeling anything.",
-      "ultrasound": "The garden gel on the skin lets the wand wander inside and find what needs healing.",
-      "ct": "The magic ring scans slowly and takes a picture of everything inside.",
-      "iv": "The garden gnome's thin tube sends healing magic straight into the guest's blood.",
-      "medication": "The garden gnome has prepared a special magic — a syrup or a mixture that will strengthen the guest.",
-      "inhalation": "Magic vapours come through the mask and help breathing flow easily and happily.",
-      "stitches": "The garden gnome carefully closes the wound with magic glue or a golden healing thread.",
-      "cast": "A plaster cocoon, like a butterfly's, wraps the bone and holds it until it fully heals.",
-      "bandage": "The garden dressing wraps the wound and protects it until the magic does its work.",
-      "waiting-results": "The magic crystal processes the tests — soon the magic answer will come."
+      "weight": "The elf helper weighs us.",
+      "temperature": "The elf helper takes our temperature, so the healing fairy knows how to help.",
+      "saturation": "A little clip with a pink light on the finger checks that we have enough air in our blood.",
+      "blood-pressure": "A soft cuff on the arm fills with air, squeezes a little and checks how the heart is working.",
+      "doctor-exam": "The healing fairy checks us gently, and then decides how to help.",
+      "blood-test": "The fairy needs a small drop of blood, to find out what is happening in the body.",
+      "urine": "A little pee in a small cup will tell the healing fairy what is happening in the body.",
+      "xray": "The garden mirror takes a picture of what is inside the body, and we don't feel anything.",
+      "ultrasound": "They spread gel on the skin, and a small device glides over it and shows what is inside.",
+      "ct": "The magic ring slowly takes pictures of everything inside the body.",
+      "iv": "Through the soft tube in the hand, the garden gnome gives the body fluids that help it.",
+      "medication": "The garden gnome brings medicine that helps the body. We drink it, or it goes in through the soft tube.",
+      "inhalation": "Through a soft mask we breathe in medicine vapour, and it helps us breathe more easily.",
+      "stitches": "The garden gnome carefully closes the wound, with special glue or tiny stitches.",
+      "cast": "The cast wraps the arm or leg, like a butterfly's cocoon, and keeps the bone safe until it heals.",
+      "bandage": "A soft bandage wraps the wound and keeps it safe until it heals.",
+      "waiting-results": "The magic crystal is checking our samples, and we wait for the answer."
     },
     "distractTitle": "The Magic Wand ✨",
     "procedureVariants": {
@@ -329,141 +317,127 @@
         {
           "label": "In the mouth",
           "steps": [
-            "The elf helper gives us a little thermometer — we put it in the mouth.",
-            "We close the mouth tight-tight, as if there is a magic berry inside.",
-            "We wait quietly until the thermometer is done — we can count the flowers in the garden.",
-            "We hear a little beep — the elf writes it in the magic journal, and we're done."
+            "The elf helper gives us a little thermometer, and we put it in the mouth.",
+            "We close the mouth, as if there is a sweet in it.",
+            "We wait quietly until the thermometer is done. We can count the flowers in the garden.",
+            "We hear a little beep, the elf writes it in the magic journal, and we're done."
           ]
         },
         {
           "label": "Under the armpit",
           "steps": [
             "The elf helper puts a little thermometer under the arm.",
-            "We press the arm to the body, as if tucking in a little wing.",
-            "We wait quietly until the thermometer is done — we can count the flowers in the garden.",
-            "We hear a little beep — the elf writes it in the magic journal, and we're done."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "With numbing",
-          "steps": [
-            "First the gnome puts something cool on the spot to make it sleepy, and covers it with a clear cobweb.",
-            "We wait a little until the spot around the cut “goes to sleep”, like a flower in bud.",
-            "The gnome holds the spot and closes it with glue (like kindergarten glue, only clean) or with tiny stitches — it doesn't hurt.",
-            "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-            "If the glue gets a little warm, someone blows cool air on the face, and the gnome puts a clean bandage on top."
-          ]
-        },
-        {
-          "label": "Without numbing",
-          "steps": [
-            "There's no need to make the spot sleepy — the gnome starts right away.",
-            "The gnome holds the spot and puts glue on it (like kindergarten glue, only clean) — it doesn't hurt.",
-            "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-            "If the glue gets a little warm, someone blows cool air on the face, and the gnome puts a clean bandage on top."
+            "We press the arm to the body, like a fairy folding a wing.",
+            "We wait quietly until the thermometer is done. We can count the flowers in the garden.",
+            "We hear a little beep, the elf writes it in the magic journal, and we're done."
           ]
         }
       ]
     },
     "procedureSteps": {
+      "weight": [
+        "The elf helper shows us a small scale.",
+        "We step on and stand still for a moment, like a flower standing still.",
+        "The scale shows how much we weigh.",
+        "We step off the scale, and that's it, done."
+      ],
       "temperature": [
-        "The elf helper gives us a little thermometer — we put it in the mouth.",
-        "We close the mouth tight-tight, as if there is a magic berry inside.",
-        "We wait quietly until the thermometer is done — we can count the flowers in the garden.",
-        "We hear a little beep — the elf writes it in the magic journal, and we're done."
+        "The elf helper gives us a little thermometer, and we put it in the mouth.",
+        "We close the mouth, as if there is a sweet in it.",
+        "We wait quietly until the thermometer is done. We can count the flowers in the garden.",
+        "We hear a little beep, the elf writes it in the magic journal, and we're done."
       ],
       "saturation": [
         "The elf helper puts a small, soft clip on the finger.",
-        "A pink light turns on inside it — like a firefly in the grass.",
-        "It only looks — it doesn't do anything.",
+        "A pink light turns on inside it, like a firefly in the grass.",
+        "The clip only looks, and doesn't do anything.",
         "After a moment the elf takes it off."
       ],
       "blood-pressure": [
         "The elf helper puts a soft cuff on the arm.",
-        "It fills with air and hugs the arm, like a leaf hugs a branch.",
+        "It fills with air and squeezes the arm a little, like armbands in the pool.",
         "We count together with the elf, and the cuff lets go by itself.",
-        "Then the cuff comes off — and that's it, all done."
+        "Then the cuff comes off, and we're done."
       ],
       "doctor-exam": [
         "We meet the healing fairy, who wants to help us.",
-        "The fairy listens to the body with a magic tube — a little cool, but it does not hurt.",
-        "Maybe the fairy will look in the throat and ears with a small magic light.",
-        "At the end, the fairy will know which magic will help us."
+        "The fairy listens to the body with a stethoscope. It is a little cold, but it doesn't hurt.",
+        "Maybe the fairy will look in the throat and ears with a small torch.",
+        "At the end, the fairy will know how to help us."
       ],
       "blood-test": [
         "The elf helper puts a cream on the skin that makes it less sensitive.",
-        "A soft ribbon wraps around the arm, like a petal.",
-        "A tiny, quick prick — and we look at the flowers in the garden.",
-        "The drop of blood goes to the magic lab, and the elf puts on a plaster with a flower — well done!"
+        "A soft band wraps around the arm, like a petal.",
+        "A tiny, quick prick. We can look at the flowers in the garden, or ask for virtual reality glasses.",
+        "The drop of blood goes to the magic lab, and the elf puts on a plaster with a flower. Well done!"
       ],
       "urine": [
         "We go to the toilet, like always.",
         "We pee a little into a small cup.",
-        "We give the cup to the elf, who takes the sample to the magic lab.",
+        "We give the cup to the elf, who takes it to the magic lab.",
         "That's it!"
       ],
       "xray": [
         "We go into a room with a garden mirror.",
-        "Sometimes they put a heavy cover on that protects the body.",
-        "We stand or lie calmly, like a flower in the garden.",
-        "The mirror takes a picture — we don't feel anything.",
-        "We're done, we can move again."
+        "Sometimes they put a heavy cover on us to protect the body.",
+        "We stand or lie without moving, like a flower in the garden.",
+        "The mirror takes a picture, and we don't feel anything.",
+        "We're done, we can move."
       ],
       "ultrasound": [
-        "We lie calmly on a soft bed, like on a petal.",
+        "We lie comfortably on a soft bed, like on a petal.",
         "They spread a slightly cold gel on the tummy.",
-        "A smooth wand glides and draws a picture on the screen — sometimes it presses a little, and that's okay.",
+        "A smooth device glides over the tummy and shows a picture on the screen. Sometimes it presses a little, and that's okay.",
         "If it bothers us, we can ask for a little break.",
-        "They wipe off the gel — and we're done."
+        "They wipe off the gel, and we're done."
       ],
       "ct": [
         "We lie on a comfy bed.",
         "The bed slowly moves into a big magic ring.",
-        "We hear a quiet hum and lie calmly, like a flower.",
-        "The bed comes back out — we're done."
+        "We hear a quiet hum, and lie without moving, like a flower.",
+        "The bed comes out, and we're done."
       ],
       "iv": [
-        "The garden gnome puts a cream on the skin that calms it.",
-        "A short prick, and then the gnome puts in a soft, thin tube.",
-        "They take the needle out, and the soft tube stays so water can drip in slowly — like from a garden watering can.",
+        "The soft tube is already in the hand. It was put there at the start, so there is no new prick.",
+        "The garden gnome connects a thin tube to it, and the fluids go in slowly.",
+        "At first it may feel a little cold, and then we barely feel anything.",
         "The gnome puts on a leaf-shaped sticker that holds the tube in place."
       ],
       "medication": [
         "The garden gnome brings medicine that helps the body.",
-        "Sometimes we drink a little berry syrup from a tiny spoon.",
-        "Sometimes the medicine goes in through the soft tube.",
-        "And we can have some water from the watering can afterwards for the taste."
+        "Sometimes we drink a little raspberry syrup from a tiny spoon.",
+        "Sometimes the medicine goes in through the soft tube in the hand.",
+        "If it is allowed, we can drink some water afterwards."
       ],
       "inhalation": [
-        "The gnome puts a soft mask with cool air on the face.",
-        "We don't need to breathe hard — we just breathe normally, as if smelling the flowers.",
+        "The garden gnome puts a soft mask with cool air on the face.",
+        "We don't need to breathe hard. We just breathe normally, as if smelling flowers.",
         "Sometimes it tickles the nose a little, and we can ask for the air to come out slower.",
-        "We can watch a video meanwhile. After a few minutes the gnome takes the mask off — we're done."
+        "We can watch a video or ask for virtual reality glasses. When the liquid in the little cup runs out, the gnome takes the mask off, and we're done."
       ],
       "stitches": [
-        "There's no need to make the spot sleepy — the gnome starts right away.",
-        "The gnome holds the spot and puts glue on it (like kindergarten glue, only clean) — it doesn't hurt.",
-        "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-        "If the glue gets a little warm, someone blows cool air on the face, and the gnome puts a clean bandage on top."
+        "First the gnome puts something cool on the spot to make it sleepy, and covers it with a clear sticker.",
+        "We wait a little until the spot “goes to sleep”, like a flower that closes at night. Sometimes no numbing is needed, and then we start right away.",
+        "The gnome closes the cut with glue (like kindergarten glue, only clean) or with tiny stitches. It doesn't hurt.",
+        "Meanwhile we can watch something on the phone, talk with mum and dad, or listen to a story.",
+        "If the glue gets a little warm, someone blows cool air on our face. At the end the gnome puts a clean bandage on top."
       ],
       "cast": [
-        "We choose whether to sit or lie down, and whether mom or dad stays close.",
+        "We choose whether to sit or lie down, and whether mum or dad stays close.",
         "The gnome wraps the arm or leg in soft layers.",
-        "Now we wait patiently for a moment without moving, like a butterfly in its cocoon — we can't stop in the middle, so the cast fits just right.",
-        "The cast slowly hardens, like a cocoon, and keeps the bone safe — and lets it heal."
+        "Now we wait without moving, like a butterfly in its cocoon. We don't stop in the middle, so the cast fits just right.",
+        "The cast slowly hardens and keeps the bone safe, and that's how it heals."
       ],
       "bandage": [
-        "The gnome wraps a soft bandage around the spot.",
+        "The gnome wraps the spot in a soft bandage.",
         "Gently, layer after layer, like a leaf around a branch.",
-        "At the end the gnome sticks it down — cosy and protected, ready for the garden path."
+        "At the end the gnome sticks it down, and we can go on along the garden path."
       ],
       "waiting-results": [
-        "We finished all the checks — well done!",
-        "Now we wait for the answers in the garden. We can play, rest or watch a video.",
-        "The magic crystal in the lab is studying our samples, and the elf and the gnome haven't forgotten us.",
-        "When the answers are ready, the fairy will come and tell us."
+        "We've finished all the checks. Well done!",
+        "Now we wait for the answers in the garden. We can play, rest, watch a video or ask for virtual reality glasses.",
+        "The magic crystal is checking our samples. The elf and the gnome haven't forgotten us.",
+        "When the answers are ready, the healing fairy will come and tell us."
       ]
     },
     "calmLines": [
@@ -474,7 +448,7 @@
     "ui": {
       "decision": "Fairy decides →",
       "decisionTitle": "The healing fairy's decision",
-      "intro": "A visit to the children's ER is like a journey through the magic garden. Ready to step inside?"
+      "intro": "A visit to the children's ER is like a walk in the magic garden. Ready to step inside?"
     },
     "shop": {
       "wings": "Wings",
@@ -492,8 +466,8 @@
     "stages": {
       "reception": {
         "label": "Ворота сада",
-        "hint": "Регистрируемся в волшебном саду и получаем волшебный браслет",
-        "story": "Когда подходим к воротам волшебного сада, мы регистрируемся у входа и получаем волшебный браслет, с которым можно гулять по всему саду. В регистратуре приёмного отделения нам тоже дадут номер, который будет с нами на всех остановках.",
+        "hint": "Регистрируемся у ворот и получаем волшебный браслет",
+        "story": "У ворот волшебного сада мы регистрируемся и получаем волшебный браслет. С ним можно гулять по всему саду. В приёмном покое мы тоже сначала регистрируемся и получаем номер, который будет с нами на всех остановках.",
         "done": "Браслет у нас!"
       },
       "wait-before-triage": {
@@ -504,20 +478,20 @@
       },
       "triage": {
         "label": "Проверка волшебства",
-        "hint": "Эльф-помощник проверяет наше волшебство",
-        "story": "Прежде чем идти дальше по дорожке сада, эльф-помощник проверяет наше волшебство. В приёмном покое тоже медсестра проверяет, как мы себя чувствуем: измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку.",
+        "hint": "Эльф-помощник проверяет, готовы ли мы идти дальше",
+        "story": "Прежде чем идти дальше по дорожке сада, эльф-помощник нас проверяет. В приёмном покое тоже медсестра проверяет, как мы себя чувствуем: взвешивает нас, измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку.",
         "done": "Всё измерено!"
       },
       "wait-doctor": {
         "label": "Цветочный уголок",
         "hint": "Сидим среди цветов и ждём",
-        "story": "Фея-целительница помогает всем гостям сада, поэтому иногда её приходится ждать в цветочном уголке. В приёмном покое тоже мы ждём врача. Ждать бывает долго, но про нас не забыли.",
+        "story": "Фея-целительница помогает всем, кто приходит в сад, поэтому иногда её приходится ждать в цветочном уголке. В приёмном покое тоже мы ждём врача. Иногда ждать приходится долго, но про нас не забыли.",
         "done": "Фея пришла!"
       },
       "doctor": {
         "label": "Встреча с феей-целительницей",
-        "hint": "Фея решает, какое волшебство исцелит",
-        "story": "Фея-целительница слушает и осматривает, а потом решает, какое волшебство поможет. В приёмном покое тоже врач разговаривает с нами и осматривает тело, а в конце осмотра знает, что лучше сделать."
+        "hint": "Фея-целительница решает, как помочь",
+        "story": "Фея-целительница слушает нас и осматривает, а потом решает, как помочь. В приёмном покое тоже врач разговаривает с нами и осматривает нас, а в конце осмотра знает, что лучше сделать."
       },
       "decision": {
         "label": "Выходим из прекрасного сада",
@@ -539,33 +513,34 @@
       "consult": {
         "label": "Совет фей",
         "hint": "Мудрая фея приходит помочь",
-        "story": "Иногда фея-целительница зовёт мудрую фею из совета фей. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо, — просто хотят узнать больше.",
+        "story": "Иногда фея-целительница зовёт мудрую фею из совета фей. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо. Просто хотят узнать больше.",
         "done": "Познакомились!"
       },
       "wait-results": {
-        "label": "Ждём волшебства",
-        "hint": "Волшебство готовится",
-        "story": "Волшебный кристалл изучает образцы, и мы ждём, что он покажет. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут готовы, врач придёт и расскажет нам.",
+        "label": "Ждём кристалл",
+        "hint": "Кристалл проверяет образцы",
+        "story": "Волшебный кристалл проверяет образцы, и мы ждём, чтобы узнать, что он нашёл. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут готовы, врач придёт и расскажет нам.",
         "done": "Ответы готовы!"
       }
     },
     "procedureNarratives": {
-      "temperature": "Эльф-помощник проверяет внутренний огонь гостя — чтобы узнать, какое волшебство поможет.",
-      "saturation": "Розовое волшебное кольцо на пальце проверяет, что волшебный воздух течёт в крови как надо.",
-      "blood-pressure": "Рукав фей мягко сжимается и проверяет силу волшебного сердца гостя.",
-      "doctor-exam": "Фея-целительница мягко изучает силы гостя — от них придёт подходящее волшебство.",
-      "blood-test": "Фее нужна одна маленькая волшебная капля, чтобы сварить нужное целебное волшебство.",
-      "urine": "Маленький стаканчик раскроет фее-целительнице тайны тела.",
-      "xray": "Садовое зеркало заглядывает глубоко в тело и видит всё — мы при этом ничего не чувствуем.",
-      "ultrasound": "Садовый гель на коже позволяет палочке бродить внутри и найти то, что нужно вылечить.",
-      "ct": "Волшебное кольцо медленно сканирует и делает снимок всего, что внутри.",
-      "iv": "Тонкая трубка гнома-садовника посылает целебное волшебство прямо в кровь гостя.",
-      "medication": "Гном-садовник приготовил особое волшебство — сироп или смесь, которая укрепит гостя.",
-      "inhalation": "Волшебные пары приходят через маску и помогают дышать легко и радостно.",
-      "stitches": "Гном-садовник аккуратно закрывает рану волшебным клеем или золотой целебной нитью.",
-      "cast": "Гипсовый кокон, как у бабочки, обхватывает кость и держит её, пока она полностью не заживёт.",
-      "bandage": "Садовая повязка обхватывает рану и защищает её, пока волшебство делает своё дело.",
-      "waiting-results": "Волшебный кристалл обрабатывает анализы — скоро придёт волшебный ответ."
+      "weight": "Эльф-помощник взвешивает нас.",
+      "temperature": "Эльф-помощник измеряет нам температуру, чтобы фея-целительница знала, как помочь.",
+      "saturation": "Маленькая прищепка с розовым огоньком на пальце проверяет, что в крови достаточно воздуха.",
+      "blood-pressure": "Мягкая манжета на руке надувается, немного сжимает руку и проверяет, как работает сердце.",
+      "doctor-exam": "Фея-целительница бережно нас осматривает, а потом решает, как помочь.",
+      "blood-test": "Фее нужна маленькая капелька крови, чтобы узнать, что происходит в теле.",
+      "urine": "Немного мочи в маленьком стаканчике расскажет фее-целительнице, что происходит в теле.",
+      "xray": "Садовое зеркало делает снимок того, что внутри тела, и мы ничего не чувствуем.",
+      "ultrasound": "На кожу мажут гель, а маленький прибор скользит по ней и показывает, что внутри.",
+      "ct": "Волшебное кольцо медленно снимает всё, что есть внутри тела.",
+      "iv": "Через мягкую трубочку в руке гном-садовник даёт телу жидкость, которая ему помогает.",
+      "medication": "Гном-садовник приносит лекарство, которое помогает телу. Мы его пьём, или оно идёт через мягкую трубочку.",
+      "inhalation": "Через мягкую маску мы дышим паром лекарства, и он помогает дышать легче.",
+      "stitches": "Гном-садовник аккуратно закрывает рану особым клеем или маленькими стежками.",
+      "cast": "Гипс обхватывает руку или ногу, как кокон бабочки, и бережёт кость, пока она не заживёт.",
+      "bandage": "Мягкий бинт обхватывает рану и бережёт её, пока она не заживёт.",
+      "waiting-results": "Волшебный кристалл проверяет наши образцы, и мы ждём ответа."
     },
     "distractTitle": "Волшебная палочка ✨",
     "procedureVariants": {
@@ -573,141 +548,127 @@
         {
           "label": "Во рту",
           "steps": [
-            "Эльф-помощник даёт нам маленький градусник — кладём его в рот.",
-            "Крепко-крепко закрываем рот, как будто там волшебная ягодка.",
-            "Тихонько ждём, пока градусник закончит, — можно посчитать цветы в саду.",
-            "Слышим тихое «бип» — эльф записывает в волшебный журнал, и всё, готово."
+            "Эльф-помощник даёт нам маленький градусник, и мы кладём его в рот.",
+            "Закрываем рот, как будто во рту конфета.",
+            "Тихонько ждём, пока градусник закончит. Можно посчитать цветы в саду.",
+            "Слышим тихое «бип», эльф записывает в волшебный журнал, и всё, готово."
           ]
         },
         {
           "label": "Под мышкой",
           "steps": [
             "Эльф-помощник кладёт маленький градусник под мышку.",
-            "Прижимаем руку к телу, как будто прячем крылышко.",
-            "Тихонько ждём, пока градусник закончит, — можно посчитать цветы в саду.",
-            "Слышим тихое «бип» — эльф записывает в волшебный журнал, и всё, готово."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "С обезболиванием",
-          "steps": [
-            "Сначала гном мажет прохладное средство, от которого место засыпает, и закрывает его прозрачной паутинкой.",
-            "Немного ждём, пока место пореза «уснёт», как цветок в бутоне.",
-            "Гном держит это место и закрывает его клеем (как клей из садика, только чистый) или маленькими стежками — не больно.",
-            "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-            "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху гном накладывает чистую повязку."
-          ]
-        },
-        {
-          "label": "Без обезболивания",
-          "steps": [
-            "Обезболивать не нужно — гном начинает сразу.",
-            "Гном держит это место и наносит на него клей (как клей из садика, только чистый) — не больно.",
-            "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-            "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху гном накладывает чистую повязку."
+            "Прижимаем руку к телу, как фея, которая складывает крылышко.",
+            "Тихонько ждём, пока градусник закончит. Можно посчитать цветы в саду.",
+            "Слышим тихое «бип», эльф записывает в волшебный журнал, и всё, готово."
           ]
         }
       ]
     },
     "procedureSteps": {
+      "weight": [
+        "Эльф-помощник показывает нам маленькие весы.",
+        "Встаём на них и стоим минутку не двигаясь, как цветок, который стоит тихо.",
+        "Весы показывают, сколько мы весим.",
+        "Сходим с весов — и всё, готово."
+      ],
       "temperature": [
-        "Эльф-помощник даёт нам маленький градусник — кладём его в рот.",
-        "Крепко-крепко закрываем рот, как будто там волшебная ягодка.",
-        "Тихонько ждём, пока градусник закончит, — можно посчитать цветы в саду.",
-        "Слышим тихое «бип» — эльф записывает в волшебный журнал, и всё, готово."
+        "Эльф-помощник даёт нам маленький градусник, и мы кладём его в рот.",
+        "Закрываем рот, как будто во рту конфета.",
+        "Тихонько ждём, пока градусник закончит. Можно посчитать цветы в саду.",
+        "Слышим тихое «бип», эльф записывает в волшебный журнал, и всё, готово."
       ],
       "saturation": [
         "Эльф-помощник надевает на палец маленькую мягкую прищепку.",
-        "В ней загорается розовый огонёк — как светлячок в траве.",
-        "Она только смотрит — ничего не делает.",
+        "В ней загорается розовый огонёк, как светлячок в траве.",
+        "Прищепка только смотрит и ничего не делает.",
         "Через минутку эльф её снимает."
       ],
       "blood-pressure": [
         "Эльф-помощник надевает на руку мягкую манжету.",
-        "Она надувается и обнимает руку, как листик обнимает ветку.",
+        "Она надувается и немного сжимает руку, как нарукавники в бассейне.",
         "Мы считаем вместе с эльфом, и манжета сама отпускает.",
-        "Потом манжету снимают — и всё, готово."
+        "Потом манжету снимают, и всё, готово."
       ],
       "doctor-exam": [
         "Встречаем фею-целительницу, которая хочет нам помочь.",
-        "Фея слушает тело волшебной трубочкой — немного прохладно, но не больно.",
-        "Может быть, фея посмотрит горло и уши маленьким волшебным фонариком.",
-        "В конце фея будет знать, какое волшебство нам поможет."
+        "Фея слушает тело стетоскопом. Он немного холодный, но это не больно.",
+        "Может быть, фея посмотрит горло и уши маленьким фонариком.",
+        "В конце фея будет знать, как нам помочь."
       ],
       "blood-test": [
         "Эльф-помощник мажет на кожу крем, от которого она становится менее чувствительной.",
-        "Мягкая ленточка обнимает руку, как лепесток.",
-        "Маленький быстрый укол — а мы смотрим на цветы в саду.",
-        "Капелька крови отправляется в волшебную лабораторию, а эльф клеит пластырь с цветочком — молодцы!"
+        "Мягкая резинка обнимает руку, как лепесток.",
+        "Маленький быстрый укол. Можно смотреть на цветы в саду или попросить очки виртуальной реальности.",
+        "Капелька крови отправляется в волшебную лабораторию, а эльф клеит пластырь с цветочком. Молодцы!"
       ],
       "urine": [
         "Идём в туалет, как всегда.",
         "Немного писаем в маленький стаканчик.",
-        "Отдаём стаканчик эльфу — он отнесёт образец в волшебную лабораторию.",
+        "Отдаём стаканчик эльфу, и он относит его в волшебную лабораторию.",
         "Всё!"
       ],
       "xray": [
         "Заходим в комнату с садовым зеркалом.",
-        "Может быть, наденут тяжёлую накидку, которая защищает тело.",
-        "Спокойно стоим или лежим, как цветок в саду.",
-        "Зеркало делает снимок — мы ничего не чувствуем.",
-        "Готово, можно снова двигаться."
+        "Иногда на нас надевают тяжёлую накидку, которая защищает тело.",
+        "Стоим или лежим не двигаясь, как цветок в саду.",
+        "Зеркало делает снимок, и мы ничего не чувствуем.",
+        "Готово, можно двигаться."
       ],
       "ultrasound": [
-        "Спокойно ложимся на мягкую кровать, как на лепесток.",
+        "Удобно ложимся на мягкую кровать, как на лепесток.",
         "На живот мажут немного холодный гель.",
-        "Гладкая палочка скользит и рисует на экране картинку — иногда немного надавливают, и это нормально.",
+        "Гладкий прибор скользит по животу и показывает картинку на экране. Иногда он немного надавливает, и это нормально.",
         "Если мешает, можно попросить маленький перерыв.",
-        "Гель вытирают — и готово."
+        "Гель вытирают, и готово."
       ],
       "ct": [
         "Ложимся на удобную кровать.",
         "Кровать медленно въезжает в большое волшебное кольцо.",
-        "Слышим тихий шум и лежим спокойно, как цветок.",
-        "Кровать выезжает обратно — готово."
+        "Слышим тихое жужжание и лежим не двигаясь, как цветок.",
+        "Кровать выезжает, и готово."
       ],
       "iv": [
-        "Гном-садовник мажет на кожу крем, который её успокаивает.",
-        "Короткий укол, а потом гном вводит мягкую тонкую трубочку.",
-        "Иглу вынимают, а мягкая трубочка остаётся, чтобы водичка понемногу капала — как из садовой лейки.",
+        "Мягкая трубочка уже стоит в руке. Её поставили в самом начале, поэтому нового укола не будет.",
+        "Гном-садовник подсоединяет к ней тонкую трубку, и жидкость понемногу поступает.",
+        "Сначала может быть немного холодно, а потом почти ничего не чувствуется.",
         "Гном приклеивает наклейку-листик, которая держит трубочку на месте."
       ],
       "medication": [
         "Гном-садовник приносит лекарство, которое помогает телу.",
-        "Иногда пьём немного ягодного сиропа из маленькой ложечки.",
-        "Иногда лекарство идёт через мягкую трубочку.",
-        "А потом можно попить воды из лейки, чтобы убрать вкус."
+        "Иногда пьём немного малинового сиропа из маленькой ложечки.",
+        "Иногда лекарство идёт через мягкую трубочку в руке.",
+        "Если разрешат, потом можно попить воды."
       ],
       "inhalation": [
-        "Гном надевает на лицо мягкую маску с прохладным воздухом.",
-        "Не нужно дышать сильно — просто дышим как обычно, как будто нюхаем цветы.",
+        "Гном-садовник надевает на лицо мягкую маску с прохладным воздухом.",
+        "Не нужно дышать сильно. Просто дышим как обычно, как будто нюхаем цветы.",
         "Иногда немного щекочет в носу, и можно попросить, чтобы воздух шёл медленнее.",
-        "В это время можно смотреть мультик. Через несколько минут гном снимает маску — готово."
+        "Можно посмотреть мультик или попросить очки виртуальной реальности. Когда жидкость в стаканчике закончится, гном снимает маску, и готово."
       ],
       "stitches": [
-        "Обезболивать не нужно — гном начинает сразу.",
-        "Гном держит это место и наносит на него клей (как клей из садика, только чистый) — не больно.",
+        "Сначала гном мажет прохладное средство, от которого место засыпает, и закрывает его прозрачной наклейкой.",
+        "Немного ждём, пока место «уснёт», как цветок, который закрывается на ночь. Иногда обезболивать не нужно, и тогда начинают сразу.",
+        "Гном закрывает порез клеем (как клей из садика, только чистый) или маленькими стежками. Это не больно.",
         "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-        "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху гном накладывает чистую повязку."
+        "Если клей немного нагревается, нам дуют на лицо прохладным воздухом. В конце гном накладывает сверху чистую повязку."
       ],
       "cast": [
         "Выбираем, сидеть или лежать, и будут ли мама или папа рядом.",
         "Гном обматывает руку или ногу мягкими слоями.",
-        "Теперь терпеливо ждём немного и не двигаемся, как бабочка в коконе, — останавливаться посередине нельзя, чтобы гипс подошёл точно.",
-        "Гипс медленно твердеет, как кокон, и бережёт кость — и она заживает."
+        "Теперь ждём не двигаясь, как бабочка в коконе. Посередине не останавливаемся, чтобы гипс подошёл точно.",
+        "Гипс медленно твердеет и бережёт кость, и так она заживает."
       ],
       "bandage": [
         "Гном обматывает это место мягким бинтом.",
         "Обматывает бережно, слой за слоем, как листик вокруг ветки.",
-        "В конце закрепляет — уютно и надёжно, можно идти дальше по дорожке сада."
+        "В конце гном закрепляет бинт, и можно идти дальше по дорожке сада."
       ],
       "waiting-results": [
-        "Мы закончили все проверки — молодцы!",
-        "Теперь ждём ответов в саду. Можно поиграть, отдохнуть или посмотреть мультик.",
-        "Волшебный кристалл в лаборатории изучает наши образцы, а эльф и гном помнят про нас.",
-        "Когда будут ответы, фея придёт и расскажет нам."
+        "Мы закончили все проверки. Молодцы!",
+        "Теперь ждём ответов в саду. Можно поиграть, отдохнуть, посмотреть мультик или попросить очки виртуальной реальности.",
+        "Волшебный кристалл проверяет наши образцы. Эльф и гном про нас не забыли.",
+        "Когда будут ответы, фея-целительница придёт и расскажет нам."
       ]
     },
     "calmLines": [
@@ -718,7 +679,7 @@
     "ui": {
       "decision": "Решение феи-целительницы →",
       "decisionTitle": "Решение феи-целительницы",
-      "intro": "Поход в детский приёмный покой похож на путешествие по волшебному саду. Готовы войти в сад?"
+      "intro": "Поход в детский приёмный покой похож на прогулку по волшебному саду. Готовы войти в сад?"
     },
     "shop": {
       "wings": "Крылья",

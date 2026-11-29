@@ -8,9 +8,8 @@ import { usePersistentState } from '../../../hooks/usePersistentState'
 import { useVisitReason } from '../../../hooks/useVisitReason'
 import { DAY_MS } from '../../../lib/storage'
 import { emptyCard, type CardArrayField, type CareCard } from '../../../data/careCard'
-import { resolveNode, talkText, topicChoices, type Action, type Choice, type Say } from '../script'
+import { resolveNode, talkText, type Action, type Choice, type Say } from '../script'
 import { useI18n } from '../../../hooks/useI18n'
-import i18nUi from '../../../data/i18n/ui.json'
 import talkJson from '../../../data/parent/talk.json'
 import { sendToTeam } from '../../../lib/mail'
 import styles from '../talk.module.css'
@@ -61,20 +60,12 @@ function readTrail(): Turn[] {
  * throw the family back to the beginning. It is rebuilt by re-resolving each
  * node, so no message text is ever persisted.
  */
-// the topic buttons use the same words as the home tiles (src/data/i18n/ui.json), in the chosen language
-const TOPIC_TILE: Record<string, string> = { reason: 'reason', prep: 'procedures', card: 'card', map: 'map', ask: 'requests', home: 'discharge' }
-
 export function TalkPage() {
   const { lang, t } = useI18n()
   const ui = talkText(lang).ui
-  const topicLabel = (choice: Choice): string => {
-    if (choice.go === 'topics') return talkText(lang).topics.back
-    if (!topicChoices(lang).some((tc) => tc.go === choice.go)) return choice.label
-    const tiles = keyed((i18nUi as unknown as Record<'he' | 'en' | 'ru', { tiles: Record<string, { title: string }> }>)[lang], 'i18n/ui')?.tiles
-    const tile = TOPIC_TILE[choice.go ?? ''] ?? ''
-    if (tile && tiles && tiles[tile]) return tiles[tile].title
-    return (talkText(lang).topicNames as Record<string, string>)[choice.go ?? ''] ?? choice.label
-  }
+  // every button is the family's answer to Roni, in its own words; the way back to the topics has one shared label
+  const topicLabel = (choice: Choice): string =>
+    choice.go === 'topics' && !choice.label ? talkText(lang).topics.back : choice.label
   const navigate = useNavigate()
   const path = useConceptPath()
 

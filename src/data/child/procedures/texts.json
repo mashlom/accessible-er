@@ -1,22 +1,30 @@
 {
   "he": {
+    "weight": {
+      "story": [
+        "עולים על משקל קטן.",
+        "עומדים רגע בלי לזוז, כמו פסל.",
+        "המשקל מראה כמה אנחנו שוקלים.",
+        "יורדים מהמשקל, וזהו, סיימנו."
+      ]
+    },
     "temperature": {
       "storyVariants": [
         {
           "label": "בפה",
           "steps": [
-            "מכניסים לפה חתיכת פלסטיק קטנה עם חוט.",
+            "שמים בפה מד חום קטן מפלסטיק, עם חוט.",
             "סוגרים את הפה חזק־חזק, כאילו יש סוכריה בפנים.",
-            "מחכים רגע קצר בשקט, עד שהמכשיר מסיים.",
+            "מחכים רגע בשקט, עד שהמכשיר מסיים.",
             "שומעים ביפ קטן — וזהו, סיימנו."
           ]
         },
         {
           "label": "מתחת לבית השחי",
           "steps": [
-            "שמים חתיכת פלסטיק קטנה עם חוט מתחת לבית השחי.",
-            "מצמידים את הזרוע לגוף ומחזיקים בעדינות.",
-            "מחכים רגע קצר בשקט, עד שהמכשיר מסיים.",
+            "שמים מד חום קטן מפלסטיק מתחת לבית השחי.",
+            "מצמידים את היד לגוף ומחזיקים בעדינות.",
+            "מחכים רגע בשקט, עד שהמכשיר מסיים.",
             "שומעים ביפ קטן — וזהו, סיימנו."
           ]
         }
@@ -26,37 +34,37 @@
       "story": [
         "שמים אטב קטן ורך על האצבע.",
         "נדלק בו אור אדום קטן.",
-        "הוא רק מסתכל — לא עושה כלום.",
+        "הוא רק מסתכל, לא עושה כלום.",
         "אחרי רגע מורידים אותו."
       ]
     },
     "blood-pressure": {
       "story": [
         "שמים שרוול רך על הזרוע.",
-        "הוא מתנפח ולוחץ כמו חיבוק חזק.",
-        "סופרים עד כמה, והוא משחרר לבד.",
-        "אחר כך מורידים את השרוול — וזהו, סיימנו."
+        "הוא מתנפח ולוחץ, כמו מצופים בבריכה.",
+        "סופרים יחד, והוא משתחרר לבד.",
+        "מורידים את השרוול — וזהו, סיימנו."
       ]
     },
     "doctor-exam": {
       "story": [
         "נפגוש רופא או רופאה שרוצים לעזור לנו.",
-        "הם מקשיבים לגוף עם סטטוסקופ — קצת קר, לא כואב.",
-        "אולי יסתכלו בגרון ובאוזניים עם אור קטן.",
-        "בסוף הבדיקה הצוות יידע מה כדאי לעשות כדי לעזור לנו."
+        "הם מקשיבים לגוף עם סטטוסקופ. קצת קר, לא כואב.",
+        "אולי יסתכלו בגרון ובאוזניים עם פנס קטן.",
+        "בסוף הבדיקה הם יידעו מה כדאי לעשות."
       ]
     },
     "blood-test": {
       "story": [
-        "שמים משחה שעושה את העור פחות רגיש.",
-        "גומייה רכה מתהדקת על הזרוע.",
-        "דקירה קטנה וקצרה — ואפשר להסתכל על משהו אחר.",
+        "שמים על העור משחה, כדי שפחות נרגיש.",
+        "גומייה רכה נלחצת על הזרוע.",
+        "דקירה קטנה וקצרה. אפשר להסתכל על משהו אחר, או לבקש משקפי מציאות מדומה.",
         "שמים פלסטר — כל הכבוד לנו!"
       ]
     },
     "urine": {
       "story": [
-        "הולכים לשירותים כמו תמיד.",
+        "הולכים לשירותים, כמו תמיד.",
         "עושים קצת פיפי לתוך כוס קטנה.",
         "נותנים את הכוס לאחות.",
         "זהו!"
@@ -65,108 +73,103 @@
     "xray": {
       "story": [
         "נכנסים לחדר עם מכונה גדולה.",
-        "לפעמים מלבישים לבוש כבד שמגן על הגוף, ולפעמים גם צווארון.",
-        "עומדים או שוכבים בנחת, כמו פסל.",
-        "המכונה מצלמת תמונה — לא מרגישים כלום.",
-        "סיימנו, אפשר לזוז שוב."
+        "לפעמים שמים עלינו סינר כבד שמגן על הגוף, ולפעמים גם צווארון.",
+        "עומדים או שוכבים בלי לזוז, כמו פסל.",
+        "המכונה מצלמת תמונה. לא מרגישים כלום.",
+        "סיימנו, אפשר לזוז."
       ]
     },
     "ultrasound": {
       "story": [
-        "שוכבים בנחת על מיטה.",
-        "מורחים ג׳ל קצת קר על הבטן.",
-        "מכשיר חלק מחליק ומצייר תמונה על מסך — לפעמים לוחצים קצת, וזה בסדר.",
-        "אם מפריע אפשר לבקש רגע הפסקה.",
+        "שוכבים על מיטה.",
+        "מורחים על הבטן ג׳ל קצת קר.",
+        "מכשיר חלק מחליק על הבטן, ועל המסך רואים תמונה. לפעמים לוחצים קצת, וזה בסדר.",
+        "אם זה מפריע, אפשר לבקש הפסקה קטנה.",
         "מנגבים את הג׳ל — וסיימנו."
       ]
     },
     "ct": {
       "story": [
         "שוכבים על מיטה נוחה.",
-        "המיטה זזה לאט לתוך טבעת גדולה.",
-        "שומעים רעש, ושוכבים בנחת כמו פסל.",
-        "המיטה חוזרת החוצה — סיימנו."
+        "המיטה נכנסת לאט לתוך טבעת גדולה.",
+        "המכונה עושה רעש, ואנחנו שוכבים בלי לזוז, כמו פסל.",
+        "המיטה יוצאת החוצה — סיימנו."
       ]
     },
     "iv": {
       "story": [
-        "שמים משחה שמרגיעה את העור.",
-        "דקירה קצרה, ואז מכניסים צינור רך ודק.",
-        "מוציאים את המחט, והצינור הרך נשאר לתת נוזלים.",
-        "מדביקים מדבקה שמחזיקה את הצינור הרך במקום."
+        "הצינורית הרכה כבר ביד. שמו אותה בהתחלה, אז אין עוד דקירה.",
+        "מחברים אליה צינור דק, ודרכו נכנסים נוזלים.",
+        "בהתחלה אולי קצת קר, ואחר כך כמעט לא מרגישים כלום.",
+        "מדבקה מחזיקה את הצינורית במקום."
       ]
     },
     "medication": {
       "story": [
         "מקבלים תרופה שעוזרת לגוף.",
-        "לפעמים שותים קצת סירופ.",
-        "ולפעמים דרך הצינור הרך.",
-        "ואפשר מים אחרי בשביל הטעם."
+        "לפעמים שותים קצת סירופ בטעם פטל.",
+        "ולפעמים התרופה נכנסת דרך הצינורית הרכה שביד.",
+        "אם מותר, אפשר לשתות מים אחרי."
       ]
     },
     "inhalation": {
       "story": [
-        "שמים על הפנים מסכה רכה עם אוויר קריר.",
-        "לא צריך לנשום בכוח — רק נושמים רגיל.",
-        "לפעמים טיפה מדגדג בעיניים, ואפשר לבקש שהאוויר ייצא לאט יותר.",
-        "אפשר לצפות בסרטון בזמן הזה. אחרי כמה דקות מסירים — סיימנו."
+        "שמים על הפנים מסכה רכה, ויוצא ממנה אוויר קריר.",
+        "לא צריך לנשום חזק, נושמים רגיל.",
+        "לפעמים זה קצת מדגדג בעיניים, ואפשר לבקש שהאוויר ייצא לאט יותר.",
+        "בינתיים אפשר לראות סרטון, או לבקש משקפי מציאות מדומה.",
+        "כשהנוזל בכוסית נגמר, מורידים את המסכה — סיימנו."
       ]
     },
     "stitches": {
-      "storyVariants": [
-        {
-          "label": "עם אלחוש",
-          "steps": [
-            "שמים קודם חומר קריר שמרדים את האזור, ומכסים במדבקה שקופה.",
-            "מחכים קצת עד שהקסם עובד והאזור של החתך \"הולך לישון\".",
-            "הרופא או הרופאה מחזיקים את האזור וסוגרים אותו בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים — לא כואב.",
-            "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, ושמים חבישה נקייה מלמעלה."
-          ]
-        },
-        {
-          "label": "בלי אלחוש",
-          "steps": [
-            "לא צריך להרדים את האזור — מתחילים ישר.",
-            "הרופא או הרופאה מחזיקים את האזור ושמים עליו דבק (כמו דבק מהגן, רק נקי) — לא כואב.",
-            "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, ושמים חבישה נקייה מלמעלה."
-          ]
-        }
+      "story": [
+        "שמים על המקום חומר קריר שמרדים אותו, ומכסים במדבקה שקופה.",
+        "מחכים קצת, עד שהמקום של החתך \"נרדם\". לפעמים לא צריך להרדים, ואז מתחילים ישר.",
+        "הרופא או הרופאה סוגרים את החתך בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים. זה לא כואב.",
+        "בזמן הזה אפשר לראות משהו בטלפון, לדבר עם אמא או אבא, או לשמוע סיפור.",
+        "אם הדבק קצת מתחמם, נושפים לנו אוויר קר על הפנים. בסוף שמים תחבושת נקייה."
       ]
     },
     "cast": {
       "story": [
         "בוחרים אם לשבת או לשכב, ואם אמא או אבא יהיו לידנו.",
         "עוטפים את היד או הרגל בשכבות רכות.",
-        "עכשיו מחכים רגע בסבלנות בלי לזוז — אי אפשר לעצור באמצע, כדי שהגבס יתאים בדיוק.",
-        "הגבס מתקשה לאט ושומר על העצם — וכך היא מחלימה."
+        "עכשיו מחכים בסבלנות בלי לזוז. אי אפשר לעצור באמצע, כי הגבס צריך להתאים בדיוק.",
+        "הגבס מתקשה לאט ושומר על העצם, כדי שתחלים."
       ]
     },
     "bandage": {
       "story": [
-        "עוטפים תחבושת רכה סביב האזור.",
-        "עוטפים בנחת, שכבה על שכבה.",
-        "מדביקים בסוף — נעים ומוגן."
+        "עוטפים תחבושת רכה סביב המקום.",
+        "עוטפים לאט, שכבה על שכבה.",
+        "בסוף מדביקים — נעים ומוגן."
       ]
     },
     "waiting-results": {
       "story": [
         "סיימנו את הבדיקות — כל הכבוד לנו!",
-        "עכשיו מחכים לתשובות. אפשר לשחק, לנוח או לראות סרטון.",
-        "הצוות עובד בשביל לעזור לנו. לא שכחו אותנו.",
-        "כשיהיו תשובות — הרופא או הרופאה יבואו לספר לנו."
+        "עכשיו מחכים לתשובות. אפשר לשחק, לנוח, לראות סרטון או לבקש משקפי מציאות מדומה.",
+        "הצוות עובד כדי לעזור לנו. לא שכחו אותנו.",
+        "כשיהיו תשובות, הרופא או הרופאה יבואו לספר לנו."
       ]
     }
   },
   "en": {
+    "weight": {
+      "story": [
+        "We step onto a small scale.",
+        "We stand still for a moment, like a statue.",
+        "The scale shows how much we weigh.",
+        "We step off the scale, and that's it, done."
+      ]
+    },
     "temperature": {
       "storyVariants": [
         {
           "label": "In the mouth",
           "steps": [
-            "We put a small plastic tip with a wire in the mouth.",
-            "We close the mouth tight-tight, like there's a candy inside.",
+            "We put a small plastic thermometer with a wire in the mouth.",
+            "We close the mouth tight-tight, as if there is a sweet inside.",
             "We wait quietly for a short moment, until the device is done.",
             "We hear a little beep — and that's it, we're done."
           ]
@@ -174,7 +177,7 @@
         {
           "label": "Under the armpit",
           "steps": [
-            "We put a small plastic tip with a wire under the arm.",
+            "We put a small plastic thermometer under the arm.",
             "We press the arm to the body and hold it gently.",
             "We wait quietly for a short moment, until the device is done.",
             "We hear a little beep — and that's it, we're done."
@@ -193,7 +196,7 @@
     "blood-pressure": {
       "story": [
         "We put a soft cuff on the arm.",
-        "It fills with air and squeezes like a big hug.",
+        "It fills with air and squeezes, like armbands in a swimming pool.",
         "We count together, and it lets go by itself.",
         "Then they take the cuff off — and that's it, all done."
       ]
@@ -203,15 +206,15 @@
         "We meet a doctor who wants to help us.",
         "The doctor listens to the body with a stethoscope — a little cold, but it doesn't hurt.",
         "Maybe the doctor will look in the throat and ears with a small light.",
-        "At the end, the doctor will know what to do to help us."
+        "At the end of the check, the doctor will know what is best to do."
       ]
     },
     "blood-test": {
       "story": [
-        "They put a cream on the skin that makes it less sensitive.",
-        "A soft band gets snug around the arm.",
-        "A tiny, quick prick — and we can look at something else.",
-        "They put a small bandage on — well done!"
+        "They put a cream on the skin, so we feel it less.",
+        "A soft band presses on the arm.",
+        "A tiny, quick prick. We can look at something else, or ask for virtual reality glasses.",
+        "A plaster goes on. Well done!"
       ]
     },
     "urine": {
@@ -225,17 +228,17 @@
     "xray": {
       "story": [
         "We go into a room with a big machine.",
-        "Sometimes they put a heavy cover on that protects the body, and sometimes a collar too.",
-        "We stand or lie calmly, like a statue.",
-        "The machine takes a picture — we don't feel anything.",
-        "We're done, we can move again."
+        "Sometimes they put a heavy apron on us that protects the body, and sometimes a collar too.",
+        "We stand or lie without moving, like a statue.",
+        "The machine takes a picture. We don't feel anything.",
+        "We're done, we can move."
       ]
     },
     "ultrasound": {
       "story": [
-        "We lie calmly on a bed.",
+        "We lie on a bed.",
         "They spread a slightly cold gel on the tummy.",
-        "A smooth device glides and draws a picture on a screen — sometimes it presses a little, and that's okay.",
+        "A smooth device glides over the tummy, and we see a picture on the screen. Sometimes they press a little, and that's okay.",
         "If it bothers us, we can ask for a little break.",
         "They wipe off the gel — and we're done."
       ]
@@ -244,24 +247,24 @@
       "story": [
         "We lie on a comfy bed.",
         "The bed slowly moves into a big ring.",
-        "We hear a noise, and we lie calmly like a statue.",
+        "The machine makes a noise, and we lie without moving, like a statue.",
         "The bed comes back out — we're done."
       ]
     },
     "iv": {
       "story": [
-        "They put a cream on the skin that calms it.",
-        "A short prick, and then a soft, thin tube goes in.",
-        "They take the needle out, and the soft tube stays to give fluids.",
-        "They put a sticker on that holds the soft tube in place."
+        "The soft tube is already in the arm. It was put in at the start, so there is no new prick.",
+        "They connect a thin line to it, and fluids go in through it.",
+        "At first it may feel a little cold, and then we hardly feel anything.",
+        "A sticker holds the soft tube in place."
       ]
     },
     "medication": {
       "story": [
         "We get medicine that helps the body.",
-        "Sometimes we drink a little syrup.",
-        "Sometimes it goes in through the soft tube.",
-        "And we can have some water afterwards for the taste."
+        "Sometimes we drink a little raspberry syrup.",
+        "Sometimes it goes in through the soft tube in the arm.",
+        "If it’s allowed, we can have some water afterwards."
       ]
     },
     "inhalation": {
@@ -269,63 +272,58 @@
         "We put a soft mask with cool air on the face.",
         "We don't need to breathe hard — we just breathe normally.",
         "Sometimes it tickles the eyes a little, and we can ask for the air to come out slower.",
-        "We can watch a video meanwhile. After a few minutes they take it off — we're done."
+        "Meanwhile we can watch a video, or ask for virtual reality glasses.",
+        "When the liquid in the little cup is used up, they take the mask off — we’re done."
       ]
     },
     "stitches": {
-      "storyVariants": [
-        {
-          "label": "With numbing",
-          "steps": [
-            "First they put something cool on the spot to make it sleepy, and cover it with a clear sticker.",
-            "We wait a little until the magic works and the spot around the cut “goes to sleep”.",
-            "The doctor holds the spot and closes it with glue (like kindergarten glue, only clean) or with tiny stitches — it doesn't hurt.",
-            "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-            "If the glue gets a little warm, someone blows cool air on the face, and they put a clean bandage on top."
-          ]
-        },
-        {
-          "label": "Without numbing",
-          "steps": [
-            "There's no need to make the spot sleepy — we start right away.",
-            "The doctor holds the spot and puts glue on it (like kindergarten glue, only clean) — it doesn't hurt.",
-            "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-            "If the glue gets a little warm, someone blows cool air on the face, and they put a clean bandage on top."
-          ]
-        }
+      "story": [
+        "First they put something cool on the spot to make it sleepy, and cover it with a clear sticker.",
+        "We wait a little until the spot around the cut “goes to sleep”. Sometimes no numbing is needed, and they start right away.",
+        "The doctor closes the cut with glue (like kindergarten glue, only clean) or with tiny stitches. It doesn't hurt.",
+        "Meanwhile we can watch something on the phone, talk with mum or dad, or listen to a story.",
+        "If the glue gets a little warm, someone blows cool air on our face. At the end they put on a clean bandage."
       ]
     },
     "cast": {
       "story": [
-        "We choose whether to sit or lie down, and whether mom or dad stays close.",
+        "We choose whether to sit or lie down, and whether mum or dad stays close.",
         "They wrap the arm or leg in soft layers.",
-        "Now we wait patiently for a moment without moving — we can't stop in the middle, so the cast fits just right.",
-        "The cast slowly gets hard and keeps the bone safe — and lets it heal."
+        "Now we wait patiently without moving. We can't stop in the middle, because the cast has to fit just right.",
+        "The cast slowly hardens and keeps the bone safe, so it can heal."
       ]
     },
     "bandage": {
       "story": [
         "They wrap a soft bandage around the spot.",
-        "They wrap it gently, layer after layer.",
+        "They wrap it slowly, layer after layer.",
         "At the end they stick it down — cosy and protected."
       ]
     },
     "waiting-results": {
       "story": [
         "We finished the tests — well done!",
-        "Now we wait for the answers. We can play, rest or watch a video.",
+        "Now we wait for the answers. We can play, rest, watch a video or ask for virtual reality glasses.",
         "The team is working to help us. They haven't forgotten us.",
         "When the answers are ready, the doctor will come and tell us."
       ]
     }
   },
   "ru": {
+    "weight": {
+      "story": [
+        "Встаём на маленькие весы.",
+        "Стоим минутку не двигаясь, как статуя.",
+        "Весы показывают, сколько мы весим.",
+        "Сходим с весов — и всё, готово."
+      ]
+    },
     "temperature": {
       "storyVariants": [
         {
           "label": "Во рту",
           "steps": [
-            "В рот кладём маленький пластиковый наконечник с проводком.",
+            "Кладём в рот маленький пластиковый градусник с проводком.",
             "Крепко-крепко закрываем рот, как будто там конфета.",
             "Тихонько ждём чуть-чуть, пока прибор закончит.",
             "Слышим тихое «бип» — и всё, готово."
@@ -334,7 +332,7 @@
         {
           "label": "Под мышкой",
           "steps": [
-            "Под мышку кладём маленький пластиковый наконечник с проводком.",
+            "Под мышку кладём маленький пластиковый градусник.",
             "Прижимаем руку к телу и мягко держим.",
             "Тихонько ждём чуть-чуть, пока прибор закончит.",
             "Слышим тихое «бип» — и всё, готово."
@@ -353,8 +351,8 @@
     "blood-pressure": {
       "story": [
         "На руку надеваем мягкую манжету.",
-        "Она надувается и сжимает, как крепкие объятия.",
-        "Мы считаем, и она сама отпускает.",
+        "Она надувается и сжимает руку, как нарукавники в бассейне.",
+        "Считаем вместе, и она сама отпускает.",
         "Потом манжету снимают — и всё, готово."
       ]
     },
@@ -363,15 +361,15 @@
         "Встречаем врача, который хочет нам помочь.",
         "Врач слушает тело стетоскопом — немного холодно, но не больно.",
         "Может быть, врач посмотрит горло и уши маленьким фонариком.",
-        "В конце врач будет знать, как нам помочь."
+        "В конце осмотра врач будет знать, что лучше сделать."
       ]
     },
     "blood-test": {
       "story": [
-        "На кожу мажут крем, от которого она становится менее чувствительной.",
-        "Мягкая резинка плотно обхватывает руку.",
-        "Маленький быстрый укол — а мы можем смотреть на что-то другое.",
-        "Клеим пластырь — молодцы!"
+        "На кожу мажут крем, чтобы мы меньше чувствовали.",
+        "Мягкая резинка сжимает руку.",
+        "Маленький быстрый укол. Можно смотреть на что-то другое или попросить очки виртуальной реальности.",
+        "Клеят пластырь. Молодцы!"
       ]
     },
     "urine": {
@@ -385,17 +383,17 @@
     "xray": {
       "story": [
         "Мы заходим в комнату с большим аппаратом.",
-        "Может быть, наденут тяжёлую накидку, которая защищает тело, а может быть ещё и воротник.",
-        "Спокойно стоим или лежим, как статуя.",
-        "Аппарат делает снимок — мы ничего не чувствуем.",
-        "Готово, можно снова двигаться."
+        "Иногда на нас надевают тяжёлый фартук, который защищает тело, а иногда ещё и воротник.",
+        "Стоим или лежим не двигаясь, как статуя.",
+        "Аппарат делает снимок. Мы ничего не чувствуем.",
+        "Готово, можно двигаться."
       ]
     },
     "ultrasound": {
       "story": [
-        "Спокойно ложимся на кровать.",
+        "Ложимся на кровать.",
         "На живот мажут немного холодный гель.",
-        "Гладкий датчик скользит и рисует картинку на экране — иногда немного надавливают, и это нормально.",
+        "Гладкий датчик скользит по животу, и на экране видна картинка. Иногда немного надавливают, и это нормально.",
         "Если мешает, можно попросить маленький перерыв.",
         "Гель вытирают — и готово."
       ]
@@ -404,24 +402,24 @@
       "story": [
         "Ложимся на удобную кровать.",
         "Кровать медленно заезжает в большое кольцо.",
-        "Слышим шум и лежим спокойно, как статуя.",
+        "Аппарат шумит, а мы лежим не двигаясь, как статуя.",
         "Кровать выезжает обратно — готово."
       ]
     },
     "iv": {
       "story": [
-        "На кожу мажут крем, который её успокаивает.",
-        "Короткий укол, а потом вводят мягкую тонкую трубочку.",
-        "Иглу вынимают, а мягкая трубочка остаётся, чтобы давать жидкость.",
-        "Приклеивают наклейку, которая держит мягкую трубочку на месте."
+        "Мягкая трубочка уже в руке. Её поставили в начале, поэтому нового укола нет.",
+        "К ней подключают тонкую трубку, и через неё идёт жидкость.",
+        "Сначала может быть немного холодно, а потом почти ничего не чувствуется.",
+        "Наклейка держит мягкую трубочку на месте."
       ]
     },
     "medication": {
       "story": [
         "Получаем лекарство, которое помогает телу.",
-        "Иногда пьём немного сиропа.",
-        "Иногда оно идёт через мягкую трубочку.",
-        "А потом можно попить воды, чтобы убрать вкус."
+        "Иногда пьём немного малинового сиропа.",
+        "Иногда оно идёт через мягкую трубочку в руке.",
+        "Если разрешат, потом можно попить воды."
       ]
     },
     "inhalation": {
@@ -429,51 +427,38 @@
         "На лицо надеваем мягкую маску с прохладным воздухом.",
         "Не нужно дышать сильно — просто дышим как обычно.",
         "Иногда немного щекочет глаза, и можно попросить, чтобы воздух шёл медленнее.",
-        "В это время можно смотреть мультик. Через несколько минут маску снимают — готово."
+        "В это время можно смотреть мультик или попросить очки виртуальной реальности.",
+        "Когда жидкость в стаканчике закончится, маску снимают — готово."
       ]
     },
     "stitches": {
-      "storyVariants": [
-        {
-          "label": "С обезболиванием",
-          "steps": [
-            "Сначала мажут прохладное средство, от которого место засыпает, и закрывают его прозрачной наклейкой.",
-            "Немного ждём, пока волшебство подействует и место пореза «уснёт».",
-            "Врач держит это место и закрывает его клеем (как клей из садика, только чистый) или маленькими швами — не больно.",
-            "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-            "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху накладывают чистую повязку."
-          ]
-        },
-        {
-          "label": "Без обезболивания",
-          "steps": [
-            "Обезболивать не нужно — начинают сразу.",
-            "Врач держит это место и наносит на него клей (как клей из садика, только чистый) — не больно.",
-            "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-            "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху накладывают чистую повязку."
-          ]
-        }
+      "story": [
+        "Сначала мажут прохладное средство, от которого место засыпает, и закрывают его прозрачной наклейкой.",
+        "Немного ждём, пока место пореза «уснёт». Иногда обезболивать не нужно, и начинают сразу.",
+        "Врач закрывает порез клеем (как клей из садика, только чистый) или маленькими швами. Это не больно.",
+        "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой или папой или слушать сказку.",
+        "Если клей немного нагревается, нам дуют на лицо прохладным воздухом. В конце накладывают чистую повязку."
       ]
     },
     "cast": {
       "story": [
         "Выбираем, сидеть или лежать, и будут ли мама или папа рядом.",
         "Руку или ногу обматывают мягкими слоями.",
-        "Теперь терпеливо ждём немного и не двигаемся — останавливаться посередине нельзя, чтобы гипс подошёл точно.",
-        "Гипс медленно твердеет и бережёт кость — и она заживает."
+        "Теперь терпеливо ждём не двигаясь. Останавливаться посередине нельзя, потому что гипс должен подойти точно.",
+        "Гипс медленно твердеет и бережёт кость, чтобы она зажила."
       ]
     },
     "bandage": {
       "story": [
         "Это место обматывают мягким бинтом.",
-        "Обматывают бережно, слой за слоем.",
+        "Обматывают медленно, слой за слоем.",
         "В конце закрепляют — уютно и надёжно."
       ]
     },
     "waiting-results": {
       "story": [
         "Мы закончили все проверки — молодцы!",
-        "Теперь ждём ответов. Можно поиграть, отдохнуть или посмотреть мультик.",
+        "Теперь ждём ответов. Можно поиграть, отдохнуть, посмотреть мультик или попросить очки виртуальной реальности.",
         "Врачи и медсёстры работают, чтобы нам помочь. Про нас не забыли.",
         "Когда будут ответы, врач придёт и расскажет нам."
       ]

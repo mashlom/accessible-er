@@ -9,6 +9,7 @@
  */
 export const animatedEmoji: Record<string, string> = {
   '⏳': '23f3',
+  '⚖️': '2696_fe0f',
   '⚠️': '26a0_fe0f',
   '⚡': '26a1',
   '✏️': '270f_fe0f',
@@ -36,6 +37,7 @@ export const animatedEmoji: Record<string, string> = {
   '😊': '1f60a',
   '😌': '1f60c',
   '😕': '1f615',
+  '😣': '1f623',
   '😮‍💨': '1f62e_200d_1f4a8',
   '😵‍💫': '1f635_200d_1f4ab',
   '🙂': '1f642',

@@ -9,6 +9,7 @@ export type ProcedureBase = Pick<Procedure, 'id' | 'emoji'>
  * parentProcedure (src/data/parent) puts the words of the chosen language on top.
  */
 export const procedures: ProcedureBase[] = [
+  { id: 'weight', emoji: '⚖️' },
   { id: 'temperature', emoji: '🌡️' },
   { id: 'saturation', emoji: '🔴' },
   { id: 'blood-pressure', emoji: '💪' },

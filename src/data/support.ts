@@ -45,5 +45,6 @@ const requestIcons: Pick<StaffRequest, 'emoji'>[] = [
   { emoji: '💉' },
   { emoji: '🔇' },
   { emoji: '🖼️' },
+  { emoji: '🥽' },
 ]
 export const staffRequests: StaffRequest[] = requestIcons.map((request, i) => ({ ...request, ...he.staffRequests[i] }))

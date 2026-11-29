@@ -2,7 +2,7 @@
   "he": {
     "fever": {
       "label": "חום / מחלה",
-      "blurb": "בדרך כלל: קבלה, הערכה של מצב בריאות, בדיקת רופא, ולפי הצורך בדיקת דם או צילום.",
+      "blurb": "בדרך כלל: קבלה, בדיקה אצל האחות, בדיקה אצל רופא, ולפי הצורך בדיקת דם או צילום.",
       "route": [
         "בדיקת דם",
         "צילום חזה",
@@ -11,7 +11,7 @@
     },
     "abdominal": {
       "label": "כאבי בטן",
-      "blurb": "בדרך כלל: קבלה, הערכה של מצב בריאות, בדיקת רופא, ולפי הצורך בדיקות דם, אולטרסאונד או ייעוץ.",
+      "blurb": "בדרך כלל: קבלה, בדיקה אצל האחות, בדיקה אצל רופא, ולפי הצורך בדיקות דם, אולטרסאונד או רופא מומחה.",
       "route": [
         "בדיקת דם",
         "בדיקת שתן",
@@ -23,7 +23,7 @@
     },
     "limb-injury": {
       "label": "חבלה ביד או ברגל",
-      "blurb": "בדרך כלל: קבלה, הערכה של מצב בריאות, בדיקת רופא, צילום, ולפי הצורך גבס או חבישה.",
+      "blurb": "בדרך כלל: קבלה, בדיקה אצל האחות, בדיקה אצל רופא, צילום, ולפי הצורך גבס או חבישה.",
       "route": [
         "צילום רנטגן",
         "ייעוץ אורתופדי",
@@ -33,7 +33,7 @@
     },
     "cut": {
       "label": "חתך או פציעה בעור",
-      "blurb": "בדרך כלל: קבלה, הערכה של מצב בריאות, בדיקת רופא, אלחוש, סגירת הפצע וחבישה.",
+      "blurb": "בדרך כלל: קבלה, בדיקה אצל האחות, בדיקה אצל רופא, אלחוש, סגירת הפצע וחבישה.",
       "route": [
         "אלחוש מקומי",
         "צילום",
@@ -43,18 +43,18 @@
       ]
     },
     "other": {
-      "label": "סיבה אחרת / עדיין לא בטוחים",
-      "blurb": "כל ביקור מתחיל אותו דבר: קבלה, הערכה של מצב בריאות ובדיקת רופא. משם הצוות מתאים את ההמשך.",
+      "label": "סיבה אחרת, או שעוד לא ידוע",
+      "blurb": "כל ביקור מתחיל באותה דרך: קבלה, בדיקה אצל האחות ובדיקה אצל רופא. משם הצוות מחליט מה הלאה.",
       "route": [
         "בדיקות לפי הצורך",
-        "טיפול והחלטה על ההמשך"
+        "טיפול, והחלטה על ההמשך"
       ]
     }
   },
   "en": {
     "fever": {
       "label": "Fever",
-      "blurb": "Usually: check-in, initial assessment, a doctor's exam, and if needed a blood test or an X-ray.",
+      "blurb": "Usually: check-in, a check with the nurse, a doctor's exam, and if needed a blood test or an X-ray.",
       "route": [
         "Blood test",
         "Chest X-ray",
@@ -63,7 +63,7 @@
     },
     "abdominal": {
       "label": "Belly pain",
-      "blurb": "Usually: check-in, initial assessment, a doctor's exam, and if needed blood tests, an ultrasound or a specialist.",
+      "blurb": "Usually: check-in, a check with the nurse, a doctor's exam, and if needed blood tests, an ultrasound or a specialist doctor.",
       "route": [
         "Blood test",
         "Urine test",
@@ -75,7 +75,7 @@
     },
     "limb-injury": {
       "label": "Arm or leg injury",
-      "blurb": "Usually: check-in, initial assessment, a doctor's exam, an X-ray, and if needed a cast or a bandage.",
+      "blurb": "Usually: check-in, a check with the nurse, a doctor's exam, an X-ray, and if needed a cast or a bandage.",
       "route": [
         "X-ray",
         "Orthopedic consultation",
@@ -85,7 +85,7 @@
     },
     "cut": {
       "label": "Cut or skin wound",
-      "blurb": "Usually: check-in, initial assessment, a doctor's exam, numbing, closing the wound and a bandage.",
+      "blurb": "Usually: check-in, a check with the nurse, a doctor's exam, numbing, closing the wound and a bandage.",
       "route": [
         "Local numbing",
         "X-ray",
@@ -95,8 +95,8 @@
       ]
     },
     "other": {
-      "label": "Another reason / not sure yet",
-      "blurb": "Every visit starts the same way: check-in, initial assessment and a doctor's exam. From there, the team plans the next steps.",
+      "label": "Another reason, or we don't know yet",
+      "blurb": "Every visit starts the same way: check-in, a check with the nurse and a doctor's exam. From there, the team decides what's next.",
       "route": [
         "Tests if needed",
         "Treatment and a decision on next steps"
@@ -106,7 +106,7 @@
   "ru": {
     "fever": {
       "label": "Высокая температура",
-      "blurb": "Обычно нужны: регистратура, оценка состояния и измерения, осмотр врача и при необходимости анализ крови или рентген.",
+      "blurb": "Обычно: регистратура, осмотр у медсестры, осмотр врача и при необходимости анализ крови или рентген.",
       "route": [
         "Анализ крови",
         "Рентген грудной клетки",
@@ -115,7 +115,7 @@
     },
     "abdominal": {
       "label": "Боль в животе",
-      "blurb": "Обычно: регистратура, оценка состояния и измерения, осмотр врача и при необходимости анализы крови, УЗИ или консультация специалиста.",
+      "blurb": "Обычно: регистратура, осмотр у медсестры, осмотр врача и при необходимости анализы крови, УЗИ или врач-специалист.",
       "route": [
         "Анализ крови",
         "Анализ мочи",
@@ -127,7 +127,7 @@
     },
     "limb-injury": {
       "label": "Травма руки или ноги",
-      "blurb": "Обычно: регистратура, оценка состояния и измерения, осмотр врача, рентген и при необходимости гипс или повязка.",
+      "blurb": "Обычно: регистратура, осмотр у медсестры, осмотр врача, рентген и при необходимости гипс или повязка.",
       "route": [
         "Рентген",
         "Консультация ортопеда",
@@ -137,7 +137,7 @@
     },
     "cut": {
       "label": "Порез или рана на коже",
-      "blurb": "Обычно: регистратура, оценка состояния и измерения, осмотр врача, обезболивание, закрытие раны и повязка.",
+      "blurb": "Обычно: регистратура, осмотр у медсестры, осмотр врача, обезболивание, закрытие раны и повязка.",
       "route": [
         "Местное обезболивание",
         "Рентген",
@@ -147,8 +147,8 @@
       ]
     },
     "other": {
-      "label": "Другая причина / пока не знаем",
-      "blurb": "Каждый визит начинается одинаково: регистратура, оценка состояния и измерения, и осмотр врача. Дальше команда решает, что делать.",
+      "label": "Другая причина, или пока не знаем",
+      "blurb": "Каждый визит начинается одинаково: регистратура, осмотр у медсестры и осмотр врача. Дальше команда решает, что делать.",
       "route": [
         "Обследования при необходимости",
         "Лечение и решение о дальнейших шагах"

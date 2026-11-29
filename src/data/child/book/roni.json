@@ -2,11 +2,11 @@
   "he": {
     "intro": {
       "text": "שלום, אני רוני 👋",
-      "sub": "אני אהיה איתך במיון. נעבור את כל השלבים יחד, שלב אחרי שלב. בלי למהר לשום מקום. אראה לך סרטון־סיפור על כל מקום שאליו נגיע. זו הכנה טובה, נכון?"
+      "sub": "אני אהיה איתך במיון. נעבור יחד שלב אחרי שלב, בלי למהר. על כל מקום שנגיע אליו אראה לך סרטון קצר. ככה נדע מה מחכה לנו."
     },
     "reception": {
       "text": "הגענו. קודם ניגשים לשולחן.",
-      "sub": "ליד השולחן רושמים את השם שלך. אפשר לענות בעצמך, ואפשר לבקש מההורים לענות."
+      "sub": "ליד השולחן רושמים את השם שלך. אפשר לענות לבד, ואפשר לבקש מההורים לענות."
     },
     "wait-before-triage": {
       "text": "עכשיו מחכים יחד.",
@@ -14,7 +14,7 @@
     },
     "triage": {
       "text": "אחות באה לבדוק אותנו.",
-      "sub": "היא תמדוד חום ודופק. זה מהיר ולא כואב. אני איתך."
+      "sub": "היא תמדוד חום ודופק, ונעלה על משקל. זה מהיר ולא כואב. אני איתך."
     },
     "wait-doctor": {
       "text": "מחכים לבדיקה.",
@@ -22,7 +22,7 @@
     },
     "doctor": {
       "text": "בודקים אותנו בעדינות.",
-      "sub": "שואלים ומקשיבים. אפשר לשאול כל מה שרוצים."
+      "sub": "הרופא שואל ומקשיב. גם אנחנו יכולים לשאול כל מה שרוצים."
     },
     "tests": {
       "text": "הולכים לבדיקות.",
@@ -34,11 +34,11 @@
     },
     "consult": {
       "text": "מגיע עוד מישהו מהצוות.",
-      "sub": "מומחה שיודע הרבה. עוד זוג עיניים שעוזר לנו."
+      "sub": "רופא מומחה שיודע הרבה, ובא לעזור לנו."
     },
     "wait-results": {
       "text": "מחכים לתוצאות.",
-      "sub": "הבדיקות לוקחות זמן. אפשר לשחק או לנוח בינתיים."
+      "sub": "הבדיקות לוקחות זמן. בינתיים אפשר לשחק, לנוח או לבקש משקפי מציאות מדומה."
     },
     "decision": {
       "text": "מספרים לנו מה עכשיו.",
@@ -46,7 +46,7 @@
     },
     "disposition": {
       "text": "הולכים הביתה או נשארים?",
-      "sub": "מחליטים יחד איתך. כך נדע מה יהיה הלאה."
+      "sub": "מחליטים יחד איתכם, ואז יודעים מה הלאה."
     },
     "home": {
       "text": "חוזרים הביתה.",
@@ -54,17 +54,17 @@
     },
     "hospital": {
       "text": "נשארים בבית החולים.",
-      "sub": "כאן שומרים עלינו מקרוב, ותמיד יש מי שיהיה לידנו. אפשר לשאול כמה לילות."
+      "sub": "כאן שומרים עלינו מקרוב, ותמיד יש מישהו לידנו. אפשר לשאול כמה לילות נישאר."
     }
   },
   "en": {
     "intro": {
       "text": "Hello, I'm Roni 👋",
-      "sub": "I'll be with you in the emergency room. We'll go through all the steps together, one step at a time. No need to hurry. I'll show you a video story about every place we go to. That's good preparation, isn't it?"
+      "sub": "I'll be with you in the emergency room. We'll go step by step together, without rushing. For every place we get to, I'll show you a short video. That way we'll know what is waiting for us."
     },
     "reception": {
       "text": "We've arrived. First we go to the desk.",
-      "sub": "The person at the desk writes down your name. You can answer yourself, or ask your mum or dad to answer."
+      "sub": "At the desk they write down your name. You can answer by yourself, or ask your parents to answer."
     },
     "wait-before-triage": {
       "text": "Now we wait together.",
@@ -72,7 +72,7 @@
     },
     "triage": {
       "text": "A nurse comes to check us.",
-      "sub": "She'll measure your temperature and pulse. It's quick and doesn't hurt. I'm with you."
+      "sub": "She'll measure your temperature and pulse, and we'll step on the scale. It's quick and doesn't hurt. I'm with you."
     },
     "wait-doctor": {
       "text": "We wait for the doctor.",
@@ -80,7 +80,7 @@
     },
     "doctor": {
       "text": "The doctor checks us gently.",
-      "sub": "They ask and listen. You can ask anything you want."
+      "sub": "The doctor asks and listens. We can ask anything we want too."
     },
     "tests": {
       "text": "We go to do some tests.",
@@ -92,11 +92,11 @@
     },
     "consult": {
       "text": "Another doctor comes.",
-      "sub": "An expert who knows a lot. One more pair of eyes to help us."
+      "sub": "A specialist doctor who knows a lot, and comes to help us."
     },
     "wait-results": {
       "text": "We wait for the results.",
-      "sub": "The tests take time. We can play or rest meanwhile."
+      "sub": "The tests take time. Meanwhile we can play, rest or ask for virtual reality glasses."
     },
     "decision": {
       "text": "The doctor tells us what comes next.",
@@ -104,7 +104,7 @@
     },
     "disposition": {
       "text": "Do we go home or stay?",
-      "sub": "The doctor decides together with you. That's how we'll find out what comes next."
+      "sub": "They decide together with your family, and then we know what comes next."
     },
     "home": {
       "text": "We go home.",
@@ -112,17 +112,17 @@
     },
     "hospital": {
       "text": "We stay in the hospital.",
-      "sub": "Here they keep a close watch on us, and someone is always nearby. You can ask how many nights."
+      "sub": "Here they keep a close watch on us, and there is always someone with us. You can ask how many nights we will stay."
     }
   },
   "ru": {
     "intro": {
       "text": "Привет, я Рони! 👋",
-      "sub": "Я буду с тобой в приёмном покое. Мы пройдём все шаги вместе, шаг за шагом. Никуда не будем торопиться. Я покажу тебе видео-историю про каждое место, куда мы направимся. Это хорошая подготовка, правда?"
+      "sub": "Я буду с тобой в приёмном покое. Мы пройдём всё вместе, шаг за шагом, без спешки. Про каждое место, куда мы придём, я покажу тебе короткое видео. Так мы будем знать, что нас ждёт."
     },
     "reception": {
       "text": "Мы пришли. Сначала подходим к столу.",
-      "sub": "Тот, кто сидит за столом, запишет твоё имя. Можно ответить самому, а можно попросить маму или папу."
+      "sub": "За столом записывают твоё имя. Можно ответить самостоятельно, а можно попросить ответить родителей."
     },
     "wait-before-triage": {
       "text": "Теперь мы ждём вместе.",
@@ -130,7 +130,7 @@
     },
     "triage": {
       "text": "К нам пришла медсестра.",
-      "sub": "Она измерит температуру и пульс. Это быстро и не больно. Я с тобой."
+      "sub": "Она измерит температуру и пульс, и мы встанем на весы. Это быстро и не больно. Я с тобой."
     },
     "wait-doctor": {
       "text": "Мы ждём врача.",
@@ -138,7 +138,7 @@
     },
     "doctor": {
       "text": "Врач осторожно осматривает.",
-      "sub": "Врач задаёт вопросы и слушает. Ты можешь спросить всё, что хочешь."
+      "sub": "Врач спрашивает и слушает. Мы тоже можем спросить всё, что хотим."
     },
     "tests": {
       "text": "Мы идём на обследования.",
@@ -150,11 +150,11 @@
     },
     "consult": {
       "text": "К нам приходит ещё один врач.",
-      "sub": "Он специалист и поможет нам вместе с первым врачом."
+      "sub": "Это врач-специалист. Он много знает и приходит нам помочь."
     },
     "wait-results": {
       "text": "Мы ждём результаты.",
-      "sub": "Анализы занимают время. Пока можно поиграть или отдохнуть."
+      "sub": "Анализы занимают время. Пока можно поиграть, отдохнуть или попросить очки виртуальной реальности."
     },
     "decision": {
       "text": "Врач расскажет, что будет дальше.",
@@ -162,7 +162,7 @@
     },
     "disposition": {
       "text": "Домой или остаёмся?",
-      "sub": "Врач решает вместе с тобой. Так мы узнаем, что будет дальше."
+      "sub": "Решают вместе с вами, и тогда понятно, что дальше."
     },
     "home": {
       "text": "Едем домой.",
@@ -170,7 +170,7 @@
     },
     "hospital": {
       "text": "Остаёмся в больнице.",
-      "sub": "Здесь за нами внимательно следят, и рядом всегда кто-то есть. Можно спросить, сколько ночей."
+      "sub": "Здесь за нами внимательно следят, и рядом всегда кто-то есть. Можно спросить, сколько ночей мы здесь пробудем."
     }
   }
 }

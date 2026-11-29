@@ -5,95 +5,102 @@
       "reception": {
         "label": "על הרציף",
         "hint": "נרשמים בבסיס ומקבלים צמיד צוללן",
-        "story": "לפני שיוצאים לצלילה, נרשמים בבסיס שעל הרציף ומקבלים צמיד צוללן, שמלווה אותנו לאורך כל ההרפתקה. גם בקבלה של המיון נקבל מספר שילווה אותנו בין התחנות.",
+        "story": "לפני שיוצאים לצלול, נרשמים בבסיס שעל הרציף ומקבלים צמיד צוללן, שנשאר איתנו כל ההרפתקה. גם בקבלה במיון מקבלים מספר, והוא נשאר איתנו בכל התחנות.",
         "done": "קיבלנו צמיד!"
       },
       "wait-before-triage": {
         "label": "כניסה לצוללת",
         "hint": "עולים לצוללת ומחכים שהבוסמן יקרא לנו",
-        "story": "עולים לצוללת ומחכים עד שהבוסמן קורא לנו. גם במיון, מחכים בחדר ההמתנה עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש.",
+        "story": "עולים לצוללת ומחכים שהבוסמן יקרא לנו. גם במיון מחכים בחדר ההמתנה, עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש.",
         "done": "חיכינו!"
       },
       "triage": {
         "label": "בדיקות לצלילה",
         "hint": "הבוסמן בודק שהכול מוכן לצלילה",
-        "story": "לפני הצלילה, הבוסמן בודק שהכול מוכן לרדת למים. גם במיון, האחות בודקת איך אנחנו מרגישים: מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע.",
+        "story": "לפני הצלילה, הבוסמן בודק שהכול מוכן. גם במיון, האחות בודקת איך אנחנו מרגישים: שוקלת אותנו, מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע.",
         "done": "הכול נמדד!"
       },
       "wait-doctor": {
         "label": "ממתינים בתא",
-        "hint": "דגים עוברים בחוץ, ממתינים לקברניט",
-        "story": "הקברניט עוזר לכל הצוללנים בצוללת, ולכן לפעמים מחכים לו בתא ומסתכלים על הדגים שבחוץ. גם במיון, מחכים לרופא או לרופאה. ההמתנה יכולה להיות ארוכה, אבל לא שכחו אותנו.",
+        "hint": "מסתכלים על הדגים ומחכים לקברניט",
+        "story": "הקברניט עוזר לכל הצוללנים, אז לפעמים מחכים לו בתא ומסתכלים על הדגים בחוץ. גם במיון מחכים לרופא או לרופאה. לפעמים זה לוקח זמן, אבל לא שכחו אותנו.",
         "done": "הקברניט הגיע!"
       },
       "doctor": {
         "label": "פגישה עם קברניט הצוללת",
-        "hint": "הקברניט מחליט מה לעשות",
-        "story": "הקברניט מקשיב ובודק, ואז מחליט לאן הצוללת ממשיכה. גם במיון, הרופא או הרופאה מדברים איתנו ובודקים את הגוף, ובסוף הבדיקה הם יודעים מה כדאי לעשות."
+        "hint": "הקברניט מחליט מה עושים",
+        "story": "הקברניט מקשיב ובודק, ואז מחליט לאן הצוללת ממשיכה. גם במיון, הרופא או הרופאה מדברים איתנו ובודקים אותנו, ובסוף הבדיקה הם יודעים מה כדאי לעשות."
       },
       "decision": {
         "label": "עלייה לפני השטח!",
-        "hint": "צפנו בעולם התת-ימי — חוזרים!",
-        "story": "בסוף הצלילה עולים בחזרה אל פני השטח. גם במיון, בסוף הצוות מסכם איתנו מה הלאה: לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים כדי להמשיך לטפל בנו."
+        "hint": "ראינו את העולם שמתחת למים, ועכשיו חוזרים!",
+        "story": "בסוף הצלילה עולים בחזרה למעלה. גם במיון, בסוף הצוות מספר לנו מה הלאה: לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים, כדי להמשיך לטפל בנו."
       },
       "tests": {
         "label": "סונאר הצוללת",
         "hint": "הסונאר רואה דרך המים",
-        "story": "הסונאר של הצוללת רואה דרך המים דברים שלא רואים בעיניים. גם במיון, לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת שתן או צילום. עושים רק את הבדיקות שהרופא החליט עליהן.",
+        "story": "הסונאר של הצוללת רואה דרך המים דברים שהעיניים לא רואות. גם במיון, לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת שתן או צילום. עושים רק את הבדיקות שהרופא ביקש.",
         "done": "הכול נבדק!"
       },
       "treatment": {
         "label": "תיקון הצוללת",
         "hint": "המהנדס מתקן את מה שצריך",
-        "story": "המהנדס של הצוללת מתקן את מה שצריך. גם במיון, אם צריך, נותנים לנו את הטיפול שהרופא החליט עליו, כמו תרופה, אינהלציה או תחבושת.",
+        "story": "המהנדס של הצוללת מתקן את מה שצריך. גם במיון, אם צריך, מקבלים את הטיפול שהרופא החליט עליו, כמו תרופה, אינהלציה או תחבושת.",
         "done": "הטיפול הסתיים!"
       },
       "consult": {
         "label": "קשר עם הבסיס",
-        "hint": "מומחה מהבסיס מתחבר",
-        "story": "לפעמים הקברניט יוצר קשר עם מומחה מהבסיס שמכיר היטב חלק אחד של הים. גם במיון, לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא סימן שמשהו רע — רק שרוצים לדעת עוד.",
+        "hint": "מדברים עם מומחה בבסיס",
+        "story": "לפעמים הקברניט מתקשר למומחה בבסיס, שמכיר טוב במיוחד חלק אחד של הים. גם במיון, לפעמים בא לבדוק אותנו עוד רופא, מומחה. זה לא אומר שמשהו רע, רק שרוצים לדעת עוד.",
         "done": "הכרנו!"
       },
       "wait-results": {
-        "label": "עיבוד נתוני הסונאר",
-        "hint": "הסונאר מעבד נתונים",
-        "story": "הסונאר מעבד את הנתונים, ומחכים לשמוע מה הוא גילה. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
+        "label": "מחכים לסונאר",
+        "hint": "הסונאר בודק מה הוא מצא",
+        "story": "מחכים לשמוע מה הסונאר מצא. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
         "done": "התשובות מוכנות!"
       }
     },
     "procedureNarratives": {
-      "temperature": "ציוד הצוללת מודד את חום הגוף — כדי לוודא שהכל תקין לפני הצלילה.",
-      "saturation": "חיישן החמצן בודק שמספיק אוויר זורם בדם — בדיוק כמו מיכלי החמצן בצלילה עמוקה.",
-      "blood-pressure": "הבוסמן מודד את לחץ הדם — כדי לוודא שהגוף מוכן ללחצי העומק.",
-      "doctor-exam": "הקברניט בודק אותנו ומחליט מהו הטיפול הנכון.",
-      "blood-test": "מעבדת הצוללת צריכה טיפת דם אחת כדי לנתח את מצב הגוף.",
-      "urine": "כוסית הדגימה תגלה לקברניט מה מתרחש בגוף.",
-      "xray": "סונאר הצוללת מצלם את פנים הגוף — רואים הכל כמו דרך מים שקופים.",
-      "ultrasound": "ג׳ל הסונאר מאפשר לציוד לגלות מה מסתתר בעומקי הגוף.",
-      "ct": "הטבעת הסורקת עוברת לאט ומצלמת תמונה תלת-ממדית של כל מה שבפנים.",
-      "iv": "הצינור הדק מזרים נוזלי ריפוי ישירות לדם — כמו מערכת החמצן של הצוללת.",
-      "medication": "המהנדס הכין את תרופת הים — סירופ מיוחד שיחזיר לנו את הכוח.",
-      "inhalation": "אדי הריפוי דרך המסכה — כמו שנושמים אוויר מהמיכל עמוק מתחת למים.",
-      "stitches": "מהנדס הצוללת מתקן את הפצע — דבק ימי מיוחד שיאחה את הפגיעה.",
-      "cast": "מגן הגבס עוטף את העצם כמו מעטפת הצוללת — ומחזיק הכל יציב עד להחלמה.",
-      "bandage": "חיפוי ההגנה עוטף את הפצע ומגן עליו כמו דופן הצוללת.",
-      "waiting-results": "הסונאר מעבד את הנתונים — עוד מעט נדע מה גילתה הצלילה."
+      "weight": "הבוסמן שוקל אותנו לפני הצלילה.",
+      "temperature": "הבוסמן מודד חום, כדי לדעת שהכול בסדר לפני הצלילה.",
+      "saturation": "אטב קטן על האצבע בודק כמה חמצן יש לנו בדם, כמו שבודקים את מיכל החמצן לפני צלילה.",
+      "blood-pressure": "הבוסמן מודד לחץ דם. השרוול מתנפח כמו מצופים בבריכה.",
+      "doctor-exam": "הקברניט בודק אותנו ומחליט מה עושים הלאה.",
+      "blood-test": "המעבדה של הצוללת צריכה קצת דם, כדי לבדוק מה קורה בגוף.",
+      "urine": "בכוס הקטנה הקברניט יוכל לראות מה קורה בגוף.",
+      "xray": "מצלמה מיוחדת מצלמת את העצמות מבפנים, כאילו מסתכלים דרך מים שקופים.",
+      "ultrasound": "עם קצת ג׳ל ומכשיר חלק, רואים על המסך מה יש בתוך הבטן.",
+      "ct": "הטבעת הגדולה מצלמת לאט את כל מה שבפנים.",
+      "iv": "דרך הצינורית הרכה שכבר ביד, נכנסים נוזלים שעוזרים לגוף.",
+      "medication": "המהנדס הכין תרופה שתעזור לנו להרגיש טוב יותר.",
+      "inhalation": "נושמים אוויר עם תרופה דרך מסכה, כמו צוללן שנושם מהמיכל.",
+      "stitches": "המהנדס סוגר את החתך בדבק מיוחד או בתפרים קטנים.",
+      "cast": "הגבס עוטף את העצם כמו הדופן החזקה של הצוללת, ושומר עליה עד שתחלים.",
+      "bandage": "התחבושת עוטפת את הפצע ושומרת עליו, כמו הדופן של הצוללת.",
+      "waiting-results": "הסונאר עוד עובד. עוד מעט נדע מה הוא מצא."
     },
     "procedureSteps": {
+      "weight": [
+        "הבוסמן מראה לנו משקל קטן.",
+        "עולים עליו ועומדים רגע בלי לזוז, כמו דג שמחכה בשקט.",
+        "המשקל מראה כמה אנחנו שוקלים.",
+        "יורדים מהמשקל, וזהו, סיימנו."
+      ],
       "medication": [
         "מקבלים תרופת ים שעוזרת לגוף.",
-        "לפעמים צריך לשתות אותה.",
-        "ולפעמים מכניסים אותה ליד דרך צינורית רכה.",
-        "אם שתינו אותה, אפשר לשתות מים אחרי, כדי להעביר את הטעם."
+        "לפעמים שותים אותה: זה סירופ בטעם פטל.",
+        "ולפעמים היא נכנסת דרך הצינורית הרכה שביד.",
+        "אם מותר, אפשר לשתות מים אחרי."
       ],
       "blood-pressure": [
         "שמים לי שרוול רך על הזרוע.",
-        "השרוול מתנפח ולוחץ, כמו לחץ המים בעומק.",
+        "השרוול מתנפח ולוחץ, כמו מצופים בבריכה.",
         "סופרים: אחת, שתיים, שלוש...",
-        "אחר כך האוויר יוצא מהשרוול. אפשר להוריד אותו."
+        "האוויר יוצא מהשרוול, ומורידים אותו."
       ],
       "doctor-exam": [
-        "הקברניט מקשיב בסטטוסקופ לנשימה ולדופק הלב.",
+        "הקברניט מקשיב בסטטוסקופ לנשימה וללב.",
         "קצת קר, אבל לא כואב.",
         "אולי הוא יסתכל בגרון ובאוזניים עם פנס קטן.",
         "בסוף הוא יגיד מה עושים הלאה."
@@ -101,81 +108,83 @@
       "bandage": [
         "המהנדס עוטף את המקום בתחבושת רכה.",
         "עוטף בעדינות, שכבה אחרי שכבה.",
-        "בסוף מהדק — נעים ובטוח."
+        "בסוף מדביק — נעים ובטוח."
       ],
       "blood-test": [
-        "הבוסמן מורח על העור קרם שהופך אותו לפחות רגיש.",
-        "גומייה רכה נכרכת סביב זרועו של הצוללן.",
-        "דקירה קטנה ומהירה — אפשר להסתכל על משהו אחר.",
-        "הבוסמן מדביק פלסטר על הפצע הקטן — כל הכבוד, צוללן!"
+        "הבוסמן מורח על העור משחה, כדי שפחות נרגיש.",
+        "גומייה רכה נלחצת על הזרוע.",
+        "דקירה קטנה ומהירה. אפשר להסתכל על משהו אחר, או לבקש משקפי מציאות מדומה.",
+        "הבוסמן מדביק פלסטר — כל הכבוד, צוללן!"
       ],
       "cast": [
-        "הצוללן בוחר אם לשבת או לשכב, ואם אמא או אבא יהיו לידו.",
-        "היד או הרגל עטופות בשכבות רכות.",
-        "עכשיו צריך לחכות בסבלנות ולא לזוז — הגבס צריך להתאים בדיוק לצורה.",
-        "הגבס מתקשה לאט ושומר על העצם — והיא מתרפאת."
+        "בוחרים אם לשבת או לשכב, ואם אמא או אבא יהיו לידנו.",
+        "עוטפים את היד או הרגל בשכבות רכות.",
+        "עכשיו מחכים בסבלנות בלי לזוז, כדי שהגבס יתאים בדיוק.",
+        "הגבס מתקשה לאט ושומר על העצם, כדי שתחלים."
       ],
       "ct": [
-        "הצוללן שוכב על ספה נוחה.",
-        "הספה נכנסת לאט לתוך טבעת גדולה, כמו פתח של צוללת.",
-        "נשמע זמזום, והצוללן שוכב בשקט, כאילו מתחבא במעמקים.",
-        "הספה יוצאת חזרה — סיימנו."
+        "שוכבים על מיטה נוחה.",
+        "המיטה נכנסת לאט לתוך טבעת גדולה, כמו פתח של צוללת.",
+        "המכונה מזמזמת, ואנחנו שוכבים בלי לזוז, כמו דג שמתחבא במעמקים.",
+        "המיטה יוצאת החוצה — סיימנו."
       ],
       "inhalation": [
-        "המהנדס מניח על פני הצוללן מסיכה רכה עם אוויר קריר — כמעט כמו מסיכת צלילה.",
-        "לא צריך לנשום חזק — הצוללן פשוט נושם כרגיל.",
-        "לפעמים זה מדגדג בעיניים, ואפשר לבקש שהאוויר יזרום לאט יותר.",
-        "בזמן הזה אפשר לצפות בסרט מצויר. אחרי כמה דקות מורידים את המסיכה — סיימנו."
+        "המהנדס שם לנו על הפנים מסכה רכה עם אוויר קריר, כמעט כמו מסכת צלילה.",
+        "לא צריך לנשום חזק, נושמים רגיל.",
+        "לפעמים זה מדגדג בעיניים, ואפשר לבקש שהאוויר ייצא לאט יותר.",
+        "בינתיים אפשר לראות סרט מצויר, או לבקש משקפי מציאות מדומה.",
+        "כשהנוזל בכוסית נגמר, המהנדס מוריד את המסכה — סיימנו."
       ],
       "iv": [
-        "המהנדס מורח קרם שמרגיע את העור.",
-        "דקירה קצרה, ואז מכניסים צינורית רכה ודקה.",
-        "המחט יוצאת, אבל הצינורית הרכה נשארת כדי לתת לצוללן מים מרפאים.",
-        "המהנדס מדביק מדבקה שמחזיקה את הצינורית במקומה."
+        "הצינורית הרכה כבר ביד. שמו אותה בהתחלה, אז אין עוד דקירה.",
+        "המהנדס מחבר אליה צינור דק, ודרכו נכנסים נוזלים שעוזרים לגוף.",
+        "בהתחלה אולי קצת קר, ואחר כך כמעט לא מרגישים כלום.",
+        "מדבקה מחזיקה את הצינורית במקום."
       ],
       "ultrasound": [
-        "הצוללן שוכב בשקט על הספה.",
-        "מורחים על הבטן ג'ל קר מעט.",
-        "מכשיר חלק מחליק ומצייר תמונה על המסך — לפעמים הוא לוחץ קצת, וזה נורמלי.",
-        "אם מפריע, אפשר לבקש הפסקה קצרה.",
-        "מנגבים את הג'ל — סיימנו."
+        "שוכבים בשקט על המיטה.",
+        "מורחים על הבטן ג׳ל קצת קר.",
+        "מכשיר חלק מחליק על הבטן, ועל המסך רואים תמונה. לפעמים הוא לוחץ קצת, וזה בסדר.",
+        "אם זה מפריע, אפשר לבקש הפסקה קטנה.",
+        "מנגבים את הג׳ל — סיימנו."
       ],
       "urine": [
-        "הצוללן נכנס לשירותים של הצוללת.",
-        "הוא משתין מעט לכוס קטנה.",
-        "הכוס מוסרת לבוסמן.",
-        "והכול מוכן!"
+        "נכנסים לשירותים של הצוללת.",
+        "עושים קצת פיפי לתוך כוס קטנה.",
+        "נותנים את הכוס לבוסמן.",
+        "זהו, סיימנו!"
       ],
       "waiting-results": [
-        "כל הבדיקות הסתיימו — כל הכבוד, צוללן!",
-        "עכשיו מחכים לתשובות. אפשר לשחק, לנוח או לצפות בסרט מצויר.",
-        "הקברניט והבוסמן עובדים כדי לעזור לצוללן. לא שכחו ממנו.",
-        "כשהתשובות יהיו מוכנות, הקברניט יבוא ויספר."
+        "כל הבדיקות נגמרו — כל הכבוד, צוללן!",
+        "עכשיו מחכים לתשובות. אפשר לשחק, לנוח, לראות סרט מצויר או לבקש משקפי מציאות מדומה.",
+        "הקברניט והבוסמן עובדים כדי לעזור לנו. לא שכחו אותנו.",
+        "כשהתשובות יהיו מוכנות, הקברניט יבוא לספר."
       ],
       "xray": [
-        "אנחנו נכנסים לחדר עם המכשיר הגדול.",
-        "אולי ישימו עליי שכבה כבדה שמגינה על הגוף, ואולי גם צווארון.",
-        "אני עומד או שוכב בשקט, כאילו מתחבא במעמקים.",
-        "המכשיר מצלם — אני לא מרגיש כלום.",
-        "סיימנו, אפשר לזוז שוב."
+        "נכנסים לחדר עם המכשיר הגדול.",
+        "אולי ישימו עלינו סינר כבד שמגן על הגוף, ואולי גם צווארון.",
+        "עומדים או שוכבים בלי לזוז, כמו דג שמתחבא במעמקים.",
+        "המכשיר מצלם, ולא מרגישים כלום.",
+        "סיימנו, אפשר לזוז."
       ],
       "saturation": [
         "שמים לי אטב קטן ורך על האצבע.",
         "נדלק בו אור אדום קטן.",
-        "הוא רק מסתכל — לא עושה כלום.",
-        "אחרי רגע מורידים לי אותו."
+        "הוא רק מסתכל, לא עושה כלום.",
+        "אחרי רגע מורידים אותו."
       ],
       "temperature": [
-        "מכניסים לפה חתיכת פלסטיק קטנה עם חוט.",
-        "סוגרים את הפה חזק־חזק, כאילו יש לי סוכריה בפנים.",
-        "מחכים רגע קצר בשקט, עד שהמכשיר מסיים.",
+        "שמים בפה מד חום קטן מפלסטיק, עם חוט.",
+        "סוגרים את הפה חזק־חזק, כאילו יש סוכריה בפנים.",
+        "מחכים רגע בשקט, עד שהמכשיר מסיים.",
         "שומעים ביפ קטן — וזהו, סיימנו."
       ],
       "stitches": [
-        "לא צריך להרדים את האזור — מתחילים ישר.",
-        "המהנדס מחזיק את האזור ושם עליו דבק (כמו דבק מהגן, רק נקי) — לא כואב.",
-        "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-        "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, ושמים לי חבישה נקייה מלמעלה."
+        "שמים על המקום חומר קריר שמרדים אותו, ומכסים במדבקה שקופה.",
+        "מחכים קצת, עד שהמקום של החתך \"נרדם\". לפעמים לא צריך להרדים, ואז מתחילים ישר.",
+        "המהנדס סוגר את החתך בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים. זה לא כואב.",
+        "בזמן הזה אפשר לראות משהו בטלפון, לדבר עם אמא או אבא, או לשמוע סיפור.",
+        "אם הדבק קצת מתחמם, נושפים לנו אוויר קר על הפנים. בסוף שמים תחבושת נקייה."
       ]
     },
     "procedureVariants": {
@@ -183,54 +192,33 @@
         {
           "label": "בפה",
           "steps": [
-            "מכניסים לפה חתיכת פלסטיק קטנה עם חוט.",
-            "סוגרים את הפה חזק־חזק, כאילו יש לי סוכריה בפנים.",
-            "מחכים רגע קצר בשקט, עד שהמכשיר מסיים.",
+            "שמים בפה מד חום קטן מפלסטיק, עם חוט.",
+            "סוגרים את הפה חזק־חזק, כאילו יש סוכריה בפנים.",
+            "מחכים רגע בשקט, עד שהמכשיר מסיים.",
             "שומעים ביפ קטן — וזהו, סיימנו."
           ]
         },
         {
           "label": "מתחת לבית השחי",
           "steps": [
-            "שמים חתיכת פלסטיק קטנה עם חוט מתחת לבית השחי.",
-            "מצמידים את הזרוע לגוף ומחזיקים בעדינות.",
-            "מחכים רגע קצר בשקט, עד שהמכשיר מסיים.",
+            "שמים מד חום קטן מפלסטיק מתחת לבית השחי.",
+            "מצמידים את היד לגוף ומחזיקים בעדינות.",
+            "מחכים רגע בשקט, עד שהמכשיר מסיים.",
             "שומעים ביפ קטן — וזהו, סיימנו."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "עם אלחוש",
-          "steps": [
-            "שמים קודם חומר קריר שמרדים את האזור, ומכסים במדבקה שקופה.",
-            "מחכים קצת עד שהקסם עובד והאזור של החתך \"הולך לישון\".",
-            "המהנדס מחזיק את האזור וסוגר אותו בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים — לא כואב.",
-            "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, ושמים לי חבישה נקייה מלמעלה."
-          ]
-        },
-        {
-          "label": "בלי אלחוש",
-          "steps": [
-            "לא צריך להרדים את האזור — מתחילים ישר.",
-            "המהנדס מחזיק את האזור ושם עליו דבק (כמו דבק מהגן, רק נקי) — לא כואב.",
-            "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, ושמים לי חבישה נקייה מלמעלה."
           ]
         }
       ]
     },
     "calmLines": [
       "גם לצוללנים קשה לפעמים 🤿",
-      "כשקשה לצוללן, הוא נושם עמוק מאוד",
-      "נשום איתי — שאיפה… נשיפה…"
+      "כשקשה לצוללן, הוא נושם עמוק",
+      "נושמים יחד: פנימה… והחוצה…"
     ],
-    "distractTitle": "חדר ההידרופונים 🎧",
+    "distractTitle": "רגע של שקט בצוללת 🎧",
     "ui": {
-      "decision": "החלטת הקפטן ←",
-      "decisionTitle": "החלטת הקפטן",
-      "intro": "המסע במיון הילדים דומה להרפתקה תת-ימית. מוכנים לצלול?"
+      "decision": "ההחלטה של הקברניט ←",
+      "decisionTitle": "ההחלטה של הקברניט",
+      "intro": "הביקור במיון הוא כמו הרפתקה מתחת למים. מוכנים לצלול?"
     },
     "shop": {
       "diving-mask": "מסכת צלילה",
@@ -261,92 +249,99 @@
       "triage": {
         "label": "Pre-dive Checkup",
         "hint": "The bosun checks that we're ready to dive",
-        "story": "Before the dive, the bosun checks that everything is ready to go into the water. In the ER too, the nurse checks how we feel: takes our temperature, puts a little clip on a finger and a soft cuff on the arm.",
+        "story": "Before the dive, the bosun checks that everything is ready. In the ER too, the nurse checks how we feel: weighs us, takes our temperature, puts a little clip on a finger and a soft cuff on the arm.",
         "done": "All measured!"
       },
       "wait-doctor": {
         "label": "Waiting in the Cabin",
-        "hint": "Fish swim past the porthole while we wait for the captain",
-        "story": "The captain helps every diver on the submarine, so sometimes we wait for him in the cabin and watch the fish outside. In the ER too, we wait for the doctor. The wait can be long, but nobody has forgotten us.",
+        "hint": "We watch the fish and wait for the captain",
+        "story": "The captain helps all the divers, so sometimes we wait for him in the cabin and watch the fish outside. In the ER too, we wait for the doctor. Sometimes it takes a while, but nobody has forgotten us.",
         "done": "The captain is here!"
       },
       "doctor": {
         "label": "Meeting the Captain",
         "hint": "The captain decides what to do",
-        "story": "The captain listens and checks, and then decides where the submarine goes next. In the ER too, the doctor talks with us and checks the body, and at the end of the check the doctor knows what is best to do."
+        "story": "The captain listens and checks, and then decides where the submarine goes next. In the ER too, the doctor talks with us and checks us, and at the end of the check the doctor knows what is best to do."
       },
       "decision": {
         "label": "Back to the Surface!",
-        "hint": "We explored the deep — time to go home!",
+        "hint": "We saw the world under the water, and now we're going back!",
         "story": "At the end of the dive we rise back up to the surface. In the ER too, at the end the team tells us what comes next: most often we go home, and sometimes we stay the night in the hospital so they can keep looking after us."
       },
       "tests": {
         "label": "Submarine Sonar",
         "hint": "The sonar sees through the water",
-        "story": "The submarine's sonar sees through the water and finds things we can't see with our eyes. In the ER too, sometimes we need tests, like a blood test, a urine test or an X-ray. We only do the tests the doctor decided on.",
+        "story": "The submarine's sonar sees through the water and finds things our eyes can't see. In the ER too, sometimes we need tests, like a blood test, a urine test or an X-ray. We only do the tests the doctor asked for.",
         "done": "All checked!"
       },
       "treatment": {
         "label": "Submarine Repairs",
         "hint": "The engineer fixes what needs fixing",
-        "story": "The submarine's engineer fixes what needs fixing. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhaler mask or a bandage.",
+        "story": "The submarine's engineer fixes what needs fixing. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhalation or a bandage.",
         "done": "Treatment done!"
       },
       "consult": {
         "label": "Link with the Base",
-        "hint": "An expert from the base connects",
+        "hint": "We talk to an expert at the base",
         "story": "Sometimes the captain contacts an expert at the base who knows one part of the sea very well. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong — they just want to know more.",
         "done": "We met!"
       },
       "wait-results": {
-        "label": "Sonar Data Processing",
-        "hint": "The sonar is processing the data",
-        "story": "The sonar is processing the data, and we wait to hear what it found. In the ER too, after the tests we wait for the answers, and sometimes it takes a while. When the answers are ready, the doctor will come and tell us.",
+        "label": "Waiting for the Sonar",
+        "hint": "The sonar is checking what it found",
+        "story": "We wait to hear what the sonar found. In the ER too, after the tests we wait for the answers, and sometimes it takes a while. When there are answers, the doctor will come and tell us.",
         "done": "The answers are ready!"
       }
     },
     "procedureNarratives": {
-      "temperature": "The submarine equipment measures the diver's body temperature — to make sure everything is ready before diving.",
-      "saturation": "The oxygen sensor checks that enough air flows through the blood — just like the oxygen tanks in deep diving.",
-      "blood-pressure": "The bosun measures blood pressure — to make sure your body is ready for the pressure of the deep.",
-      "doctor-exam": "The wise octopus examines the diver and decides what treatment is right.",
-      "blood-test": "The submarine lab needs just one drop of blood to check how the diver's body is doing.",
-      "urine": "The sample cup will reveal to the wise octopus what's happening in the diver's body.",
-      "xray": "The sonar takes a picture of the inside of the body — you can see everything, like looking through clear water.",
-      "ultrasound": "The sonar gel helps the machine see what's hidden inside your body.",
-      "ct": "The scanning ring slowly passes and takes a 3D picture of everything inside.",
-      "iv": "The thin tube sends healing fluids directly into the blood — like the submarine's oxygen system.",
-      "medication": "The wise octopus prepared a sea medicine — a special syrup to restore the diver's strength.",
-      "inhalation": "Healing mist comes through the mask — like breathing air from a tank deep underwater.",
-      "stitches": "The submarine engineer closes the cut with special sea glue.",
-      "cast": "The cast holds the sore spot tight, like a submarine hull keeps everything safe inside — until it heals.",
+      "weight": "The bosun weighs us before the dive.",
+      "temperature": "The bosun takes our temperature, to know that everything is fine before the dive.",
+      "saturation": "A little clip on the finger checks how much oxygen is in our blood, like checking the oxygen tank before a dive.",
+      "blood-pressure": "The bosun measures blood pressure. The cuff puffs up like armbands in a swimming pool.",
+      "doctor-exam": "The captain checks us and decides what to do next.",
+      "blood-test": "The submarine's lab needs a little blood, to check what is going on in the body.",
+      "urine": "With the little cup, the captain can see what is going on in the body.",
+      "xray": "A special camera takes a picture of the bones from the inside, as if we were looking through clear water.",
+      "ultrasound": "With a little gel and a smooth device, we can see on the screen what is inside the tummy.",
+      "ct": "The big ring slowly takes pictures of everything inside.",
+      "iv": "Through the soft tube that is already in the arm, fluids go in that help the body.",
+      "medication": "The engineer has prepared a medicine that will help us feel better.",
+      "inhalation": "We breathe air with medicine through a mask, like a diver breathing from the tank.",
+      "stitches": "The engineer closes the cut with special glue or tiny stitches.",
+      "cast": "The cast wraps around the bone like the submarine's strong hull, and protects it until it heals.",
       "bandage": "The bandage covers the cut and keeps it safe, like the submarine's hull.",
-      "waiting-results": "The sonar processes the data — soon we'll know what the dive found."
+      "waiting-results": "The sonar is still working. Soon we'll know what it found."
     },
     "procedureSteps": {
+      "weight": [
+        "The bosun shows us a small scale.",
+        "We step on and stand still for a moment, like a fish waiting quietly.",
+        "The scale shows how much we weigh.",
+        "We step off the scale, and that's it, done."
+      ],
       "medication": [
-        "The diver gets sea medicine that helps the body.",
-        "Sometimes it is drunk.",
-        "And sometimes it goes into the arm through a soft tube.",
-        "If it was drunk, there can be some water afterwards to wash the taste away."
+        "We get sea medicine that helps the body.",
+        "Sometimes we drink it: it's a raspberry syrup.",
+        "And sometimes it goes in through the soft tube in the arm.",
+        "If it's allowed, we can drink some water afterwards."
       ],
       "saturation": [
-        "The diver puts a small, soft clip on their finger.",
-        "A little red light turns on inside it.",
-        "It only looks — it doesn't do anything.",
-        "Once the bosun says it's okay, it comes off."
+        "They put a small, soft clip on my finger.",
+        "A tiny red light comes on in it.",
+        "It only looks, it doesn't do anything.",
+        "After a moment they take it off."
       ],
       "blood-pressure": [
-        "The bosun puts a soft cuff on the diver's arm.",
-        "The cuff fills with air and squeezes, like the water pressure down deep.",
-        "The diver counts: one, two, three...",
-        "Then the air goes out of the cuff. It can come off."
+        "They put a soft cuff on my arm.",
+        "The cuff puffs up and squeezes, like armbands in a swimming pool.",
+        "We count: one, two, three...",
+        "The air comes out of the cuff, and they take it off."
       ],
       "doctor-exam": [
-        "The captain listens to my body with a stethoscope.",
-        "It's a little cold, but it doesn't hurt.",
-        "Maybe he'll look in my throat and ears with a small flashlight.",
-        "At the end, he'll know what to do next."
+        "The captain listens to our breathing and heart with a stethoscope.",
+        "It's a bit cold, but it doesn't hurt.",
+        "Maybe he'll look in the throat and ears with a little torch.",
+        "At the end he'll say what we do next."
       ],
       "bandage": [
         "The engineer wraps this place in a soft bandage.",
@@ -354,72 +349,74 @@
         "At the end he fastens it — cosy and secure."
       ],
       "blood-test": [
-        "The bosun puts on a cream that makes the skin less sensitive.",
-        "A soft band wraps around the diver's arm.",
-        "A tiny quick poke — you can look at something else.",
-        "The bosun covers the little wound with a plaster — well done, diver!"
+        "The bosun puts a cream on the skin, so we feel it less.",
+        "A soft band presses on the arm.",
+        "A tiny, quick poke. You can look at something else, or ask for virtual reality glasses.",
+        "The bosun puts on a plaster — well done, diver!"
       ],
       "cast": [
-        "The diver chooses whether to sit or lie down, and whether mum or dad will be nearby.",
+        "We choose whether to sit or lie down, and whether mum or dad will be next to us.",
         "The arm or leg is wrapped in soft layers.",
-        "Now you need to wait patiently and keep still — the cast must fit the shape exactly.",
-        "The cast slowly hardens and protects the bone — and it heals."
+        "Now we wait patiently without moving, so the cast fits just right.",
+        "The cast slowly hardens and protects the bone, so it can heal."
       ],
       "ct": [
-        "The diver lies down on a comfortable couch.",
-        "The couch slowly slides into a big ring, like the hatch of a submarine.",
-        "A hum is heard, and the diver lies calmly, as if hiding in the depths.",
-        "The couch slides back out — done."
+        "We lie down on a comfortable bed.",
+        "The bed slowly slides into a big ring, like a submarine hatch.",
+        "The machine hums, and we lie still, like a fish hiding in the deep.",
+        "The bed slides back out — done."
       ],
       "inhalation": [
-        "The engineer puts a soft mask with cool air on the diver's face — almost like a diving mask.",
-        "You don't need to breathe hard — the diver just breathes as usual.",
-        "Sometimes it tickles the eyes, and you can ask for the air to flow more slowly.",
-        "Meanwhile you can watch a cartoon. After a few minutes the mask is taken off — done."
+        "The engineer puts a soft mask with cool air on our face — almost like a diving mask.",
+        "You don't need to breathe hard — we just breathe as usual.",
+        "Sometimes it tickles the eyes, and you can ask for the air to come out more slowly.",
+        "Meanwhile you can watch a cartoon, or ask for virtual reality glasses.",
+        "When the liquid in the little cup is used up, the engineer takes the mask off — done."
       ],
       "iv": [
-        "The engineer applies a cream that soothes the skin.",
-        "A short prick, and then a soft thin tube is put in.",
-        "The needle is taken out, but the soft tube stays to give the diver healing water.",
-        "The engineer sticks a sticker that holds the tube in place."
+        "The soft tube is already in the arm. It was put in at the start, so there is no new prick.",
+        "The engineer connects a thin line to it, and fluids that help the body go in.",
+        "At first it may feel a little cold, and then you hardly feel anything.",
+        "A sticker holds the tube in place."
       ],
       "ultrasound": [
-        "The diver lies calmly on the couch.",
-        "A little cold gel is put on the tummy.",
-        "A smooth scanner glides and draws a picture on the screen — sometimes it presses a little, and that is normal.",
-        "If it bothers you, you can ask for a short break.",
+        "We lie quietly on the bed.",
+        "A slightly cold gel goes on the tummy.",
+        "A smooth device glides over the tummy, and we see a picture on the screen. Sometimes it presses a little, and that's okay.",
+        "If it bothers you, you can ask for a little break.",
         "The gel is wiped off — done."
       ],
       "urine": [
-        "The diver goes into the submarine's toilet.",
-        "He pees a little into a small cup.",
-        "The cup is handed to the bosun.",
-        "And everything is done!"
+        "We go into the submarine's toilet.",
+        "We do a little wee into a small cup.",
+        "We give the cup to the bosun.",
+        "That's it, all done!"
       ],
       "waiting-results": [
-        "All the checks are finished — well done, diver!",
-        "Now we wait for the answers. You can play, rest or watch a cartoon.",
-        "The captain and the bosun are working to help the diver. He has not been forgotten.",
-        "When the answers are ready, the captain will come and tell you."
+        "All the tests are done — well done, diver!",
+        "Now we wait for the answers. You can play, rest, watch a cartoon or ask for virtual reality glasses.",
+        "The captain and the bosun are working to help us. Nobody has forgotten us.",
+        "When the answers are ready, the captain will come and tell us."
       ],
       "xray": [
         "We go into the room with the big machine.",
-        "A heavy cover may be put on me to protect my body, and maybe a collar too.",
-        "I stand or lie calmly, as if hiding in the depths.",
-        "The machine takes a picture — I don't feel anything.",
-        "Done, I can move again."
+        "They might put a heavy apron on us to protect the body, and maybe a collar too.",
+        "We stand or lie without moving, like a fish hiding in the deep.",
+        "The machine takes a picture, and we don't feel anything.",
+        "Done, we can move."
       ],
       "temperature": [
-        "A small plastic tip with a wire goes into my mouth.",
-        "I close my mouth tight-tight, like I have a candy inside.",
-        "I wait quietly for a short moment, until the device is done.",
-        "I hear a little beep — and that's it, we're done."
+        "A small plastic thermometer with a wire goes in the mouth.",
+        "We close our mouth tight, tight, as if there's a sweet inside.",
+        "We wait quietly for a moment, until the device is done.",
+        "We hear a little beep — and that's it, done."
       ],
       "stitches": [
-        "There's no need to make the spot sleepy — we start right away.",
-        "The engineer holds the spot and puts glue on it (like kindergarten glue, only clean) — it doesn't hurt.",
-        "Meanwhile I can watch something on the phone, talk with mom and dad, or listen to a story.",
-        "If the glue gets a little warm, someone blows cool air on my face, and they put a clean bandage on top."
+        "They put something cool on the spot that makes it numb, and cover it with a clear sticker.",
+        "We wait a little until the spot of the cut “falls asleep”. Sometimes no numbing is needed, and then they start straight away.",
+        "The engineer closes the cut with glue (like kindergarten glue, only clean) or with tiny stitches. It doesn't hurt.",
+        "Meanwhile you can watch something on the phone, talk with mum or dad, or listen to a story.",
+        "If the glue gets a bit warm, someone blows cool air on our face. At the end they put on a clean bandage."
       ]
     },
     "procedureVariants": {
@@ -427,54 +424,33 @@
         {
           "label": "In the mouth",
           "steps": [
-            "The diver takes a small plastic thermometer with a wire into their mouth.",
-            "They close their mouth very tight, like they have candy inside.",
-            "We need to wait until the device is done.",
-            "A soft beep — and that's it, all done."
+            "A small plastic thermometer with a wire goes in the mouth.",
+            "We close our mouth tight, tight, as if there's a sweet inside.",
+            "We wait quietly for a moment, until the device is done.",
+            "We hear a little beep — and that's it, done."
           ]
         },
         {
           "label": "Under the armpit",
           "steps": [
-            "The diver puts a small plastic thermometer with a wire under their armpit.",
-            "They press their arm to their body and hold it gently.",
-            "We need to wait until the device is done.",
-            "A soft beep — and that's it, all done."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "With numbing",
-          "steps": [
-            "First they put something cool on the spot to make it sleepy, and cover it with a clear sticker.",
-            "We wait a little until the magic works and the spot around the cut “goes to sleep”.",
-            "The engineer holds the spot and closes it with glue (like kindergarten glue, only clean) or with tiny stitches — it doesn't hurt.",
-            "Meanwhile I can watch something on the phone, talk with mom and dad, or listen to a story.",
-            "If the glue gets a little warm, someone blows cool air on my face, and they put a clean bandage on top."
-          ]
-        },
-        {
-          "label": "Without numbing",
-          "steps": [
-            "There's no need to make the spot sleepy — we start right away.",
-            "The engineer holds the spot and puts glue on it (like kindergarten glue, only clean) — it doesn't hurt.",
-            "Meanwhile I can watch something on the phone, talk with mom and dad, or listen to a story.",
-            "If the glue gets a little warm, someone blows cool air on my face, and they put a clean bandage on top."
+            "A small plastic thermometer goes under the armpit.",
+            "We press the arm against the body and hold it gently.",
+            "We wait quietly for a moment, until the device is done.",
+            "We hear a little beep — and that's it, done."
           ]
         }
       ]
     },
     "calmLines": [
-      "Even divers find it hard sometimes 🤿",
-      "When a diver finds it hard, they breathe very deeply",
-      "Breathe with me — in… and out…"
+      "Divers find it hard sometimes too 🤿",
+      "When a diver finds it hard, they take a deep breath",
+      "Let's breathe together: in… and out…"
     ],
-    "distractTitle": "Sonar Sounds 📡",
+    "distractTitle": "A quiet moment in the submarine 🎧",
     "ui": {
-      "decision": "Captain decides →",
-      "decisionTitle": "Captain's decision",
-      "intro": "A visit to the children's ER is like an underwater adventure. Ready to dive in?"
+      "decision": "The captain's decision →",
+      "decisionTitle": "The captain's decision",
+      "intro": "A visit to the ER is like an adventure under the water. Ready to dive?"
     },
     "shop": {
       "diving-mask": "Diving mask",
@@ -505,29 +481,29 @@
       "triage": {
         "label": "Проверка перед погружением",
         "hint": "Боцман проверяет, готов ли водолаз к погружению",
-        "story": "Перед погружением боцман проверяет, что всё готово, чтобы спуститься под воду. В приёмном покое тоже медсестра проверяет, как мы себя чувствуем: измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку.",
+        "story": "Перед погружением боцман проверяет, что всё готово. В приёмном покое тоже медсестра проверяет, как мы себя чувствуем: взвешивает нас, измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку.",
         "done": "Всё измерено!"
       },
       "wait-doctor": {
         "label": "Ожидание в каюте",
-        "hint": "За иллюминатором плавают рыбы, ждём капитана",
-        "story": "Капитан помогает всем водолазам на подводной лодке, поэтому иногда мы ждём его в каюте и смотрим на рыб за иллюминатором. В приёмном покое тоже мы ждём врача. Ждать бывает долго, но про нас не забыли.",
+        "hint": "Смотрим на рыб и ждём капитана",
+        "story": "Капитан помогает всем водолазам, поэтому иногда мы ждём его в каюте и смотрим на рыб снаружи. В приёмном покое тоже мы ждём врача. Иногда это долго, но про нас не забыли.",
         "done": "Капитан пришёл!"
       },
       "doctor": {
         "label": "Встреча с капитаном подводной лодки",
         "hint": "Капитан решает, что делать",
-        "story": "Капитан слушает и осматривает, а потом решает, куда плыть подводной лодке. В приёмном покое тоже врач разговаривает с нами и осматривает тело, а в конце осмотра знает, что лучше сделать."
+        "story": "Капитан слушает и осматривает, а потом решает, куда плыть подводной лодке. В приёмном покое тоже врач разговаривает с нами и осматривает нас, а в конце осмотра знает, что лучше сделать."
       },
       "decision": {
         "label": "Всплываем!",
-        "hint": "Мы исследовали подводный мир — пора возвращаться!",
+        "hint": "Мы увидели подводный мир, а теперь возвращаемся!",
         "story": "В конце погружения мы всплываем обратно на поверхность. В приёмном покое тоже в конце команда рассказывает нам, что дальше: чаще всего мы едем домой, а иногда остаёмся ночевать в больнице, чтобы о нас продолжали заботиться."
       },
       "tests": {
         "label": "Локатор подводной лодки",
         "hint": "Локатор видит сквозь воду",
-        "story": "Локатор подводной лодки видит сквозь воду то, чего не видно глазами. В приёмном покое тоже иногда нужны анализы — например, анализ крови, анализ мочи или рентген. Делают только те анализы, которые решил врач.",
+        "story": "Локатор подводной лодки видит сквозь воду то, чего не видно глазами. В приёмном покое тоже иногда нужны анализы — например, анализ крови, анализ мочи или рентген. Делают только те анализы, которые попросил врач.",
         "done": "Всё проверено!"
       },
       "treatment": {
@@ -538,91 +514,99 @@
       },
       "consult": {
         "label": "Связь с базой",
-        "hint": "Специалист с базы выходит на связь",
+        "hint": "Говорим со специалистом на базе",
         "story": "Иногда капитан выходит на связь со специалистом с базы, который хорошо знает одну часть моря. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо, — просто хотят узнать больше.",
         "done": "Познакомились!"
       },
       "wait-results": {
-        "label": "Обработка данных локатора",
-        "hint": "Локатор обрабатывает данные",
-        "story": "Локатор обрабатывает данные, и мы ждём, что он покажет. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут готовы, врач придёт и расскажет нам.",
+        "label": "Ждём локатор",
+        "hint": "Локатор проверяет, что он нашёл",
+        "story": "Ждём, что покажет локатор. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут, врач придёт и расскажет нам.",
         "done": "Ответы готовы!"
       }
     },
     "procedureNarratives": {
-      "temperature": "Оборудование подводной лодки измеряет температуру тела водолаза — чтобы убедиться, что всё готово к погружению.",
-      "saturation": "Кислородный датчик проверяет, достаточно ли воздуха в крови — как в кислородных баллонах при глубоком погружении.",
-      "blood-pressure": "Боцман измеряет давление — чтобы убедиться, что тело водолаза готово к давлению глубины.",
-      "doctor-exam": "Капитан осматривает водолаза и решает, какое лечение нужно.",
-      "blood-test": "Подводной лаборатории нужна капля крови, чтобы узнать, как себя чувствует моё тело.",
-      "urine": "Пробирка покажет капитану, что происходит в теле водолаза.",
-      "xray": "Локатор делает снимок того, что внутри тела, — видно всё, как сквозь прозрачную воду.",
-      "ultrasound": "Локатор подводной лодки «видит» звуком, как дельфин.",
-      "ct": "Сканирующее кольцо медленно проходит и делает 3D-снимок всего внутри.",
-      "iv": "Тонкая трубка отправляет целебные жидкости прямо в кровь — как система кислорода подводной лодки.",
-      "medication": "Инженер подготовил морское лекарство — специальный сироп, чтобы вернуть силы водолазу.",
-      "inhalation": "Целебный пар идёт через маску — как будто водолаз дышит воздухом из баллона глубоко под водой.",
-      "stitches": "Инженер подводной лодки заклеивает ранку особым морским клеем.",
-      "cast": "Гипс крепко держит больное место, как корпус лодки держит всё внутри, — пока всё не заживёт.",
+      "weight": "Боцман взвешивает нас перед погружением.",
+      "temperature": "Боцман измеряет температуру, чтобы знать, что всё в порядке перед погружением.",
+      "saturation": "Маленькая прищепка на пальце проверяет, сколько кислорода у нас в крови, — как проверяют кислородный баллон перед погружением.",
+      "blood-pressure": "Боцман измеряет давление. Манжета надувается, как нарукавники в бассейне.",
+      "doctor-exam": "Капитан осматривает нас и решает, что делать дальше.",
+      "blood-test": "Лаборатории подводной лодки нужно немного крови, чтобы проверить, что происходит в теле.",
+      "urine": "По маленькому стаканчику капитан сможет увидеть, что происходит в теле.",
+      "xray": "Особая камера фотографирует кости изнутри, как будто мы смотрим сквозь прозрачную воду.",
+      "ultrasound": "С капелькой геля и гладким прибором на экране видно, что внутри живота.",
+      "ct": "Большое кольцо медленно фотографирует всё, что внутри.",
+      "iv": "Через мягкую трубочку, которая уже стоит в руке, поступает жидкость, которая помогает телу.",
+      "medication": "Инженер приготовил лекарство, которое поможет нам почувствовать себя лучше.",
+      "inhalation": "Мы дышим воздухом с лекарством через маску, как водолаз дышит из баллона.",
+      "stitches": "Инженер закрывает порез особым клеем или маленькими швами.",
+      "cast": "Гипс обнимает кость, как прочный корпус подводной лодки, и бережёт её, пока она не заживёт.",
       "bandage": "Защитная повязка укрывает ранку и бережёт её, как корпус подводной лодки.",
-      "waiting-results": "Локатор разбирает данные — скоро узнаем, что нашло погружение."
+      "waiting-results": "Локатор ещё работает. Скоро узнаем, что он нашёл."
     },
     "procedureSteps": {
+      "weight": [
+        "Боцман показывает нам маленькие весы.",
+        "Встаём на них и стоим минутку не двигаясь, как рыбка, которая тихо ждёт.",
+        "Весы показывают, сколько мы весим.",
+        "Сходим с весов — и всё, готово."
+      ],
       "xray": [
-        "Мы заходим в комнату с большим аппаратом.",
-        "Может быть на меня наденут тяжёлую накидку, которая защищает тело, а может быть ещё и воротник.",
-        "Я спокойно стою или лежу, как будто затаившись в глубине.",
-        "Аппарат делает снимок — я ничего не чувствую.",
-        "Готово, можно снова двигаться."
+        "Заходим в комнату с большим аппаратом.",
+        "Может быть, на нас наденут тяжёлый фартук, который защищает тело, а может, и воротник.",
+        "Стоим или лежим не двигаясь, как рыбка, которая прячется в глубине.",
+        "Аппарат делает снимок, и мы ничего не чувствуем.",
+        "Готово, можно двигаться."
       ],
       "blood-test": [
-        "Боцман наносит на кожу крем, от которого она становится менее чувствительной.",
-        "Мягкий жгут обхватывает руку водолаза.",
-        "Маленький быстрый укол — можно смотреть на что-то другое.",
-        "Боцман заклеивает ранку пластырем — водолаз молодец!"
+        "Боцман мажет кожу кремом, чтобы мы меньше чувствовали.",
+        "Мягкий жгут прижимается к руке.",
+        "Маленький быстрый укол. Можно смотреть на что-то другое или попросить очки виртуальной реальности.",
+        "Боцман наклеивает пластырь — молодец, водолаз!"
       ],
       "urine": [
-        "Водолаз заходит в гальюн подводной лодки.",
-        "Он писает немного в маленький стаканчик.",
-        "Стаканчик отдают боцману.",
-        "И всё готово!"
+        "Заходим в гальюн подводной лодки.",
+        "Писаем немного в маленький стаканчик.",
+        "Отдаём стаканчик боцману.",
+        "Вот и всё, готово!"
       ],
       "ultrasound": [
-        "Водолаз спокойно лежит на кушетке.",
+        "Тихо лежим на кровати.",
         "На живот наносят немного холодный гель.",
-        "Гладкий локатор скользит и рисует картинку на экране — иногда немного надавливает, и это нормально.",
+        "Гладкий прибор скользит по животу, а на экране видна картинка. Иногда он немного надавливает, и это нормально.",
         "Если мешает, можно попросить маленький перерыв.",
-        "Гель вытирают — и готово."
+        "Гель вытирают — готово."
       ],
       "ct": [
-        "Водолаз ложится на удобную кушетку.",
-        "Кушетка медленно заезжает в большое кольцо, похожее на люк подводной лодки.",
-        "Слышен гул, и водолаз лежит спокойно, как будто затаившись в глубине.",
-        "Кушетка выезжает обратно — готово."
+        "Ложимся на удобную кровать.",
+        "Кровать медленно заезжает в большое кольцо, как в люк подводной лодки.",
+        "Аппарат гудит, а мы лежим не двигаясь, как рыбка, которая прячется в глубине.",
+        "Кровать выезжает обратно — готово."
       ],
       "iv": [
-        "Инженер наносит крем, который успокаивает кожу.",
-        "Короткий укол, а потом вводят мягкую тонкую трубочку.",
-        "Иглу вынимают, а мягкая трубочка остаётся, чтобы давать водолазу целебную воду.",
-        "Инженер приклеивает наклейку, которая держит трубочку на месте."
+        "Мягкая трубочка уже в руке. Её поставили в начале, поэтому нового укола нет.",
+        "Инженер подключает к ней тонкую трубку, и через неё идёт жидкость, которая помогает телу.",
+        "Сначала может быть немного холодно, а потом почти ничего не чувствуется.",
+        "Наклейка держит трубочку на месте."
       ],
       "medication": [
-        "Водолаз получает морское лекарство, которое помогает его телу.",
-        "Иногда его нужно выпить.",
-        "А иногда его вводят в руку через мягкую трубочку.",
-        "Если лекарство пили, потом можно попить воды, чтобы убрать вкус."
+        "Мы получаем морское лекарство, которое помогает телу.",
+        "Иногда мы его пьём: это сироп со вкусом малины.",
+        "А иногда оно поступает через мягкую трубочку в руке.",
+        "Если разрешат, потом можно попить воды."
       ],
       "inhalation": [
-        "Инженер надевает на лицо водолаза мягкую маску с прохладным воздухом — почти как маска для дайвинга.",
-        "Не нужно дышать сильно — водолаз просто дышит как обычно.",
+        "Инженер надевает нам на лицо мягкую маску с прохладным воздухом — почти как маска для дайвинга.",
+        "Не нужно дышать сильно — дышим как обычно.",
         "Иногда немного щекочет глаза, и можно попросить, чтобы воздух шёл медленнее.",
-        "В это время можно смотреть мультик. Через несколько минут маску снимают — готово."
+        "В это время можно смотреть мультик или попросить очки виртуальной реальности.",
+        "Когда жидкость в стаканчике закончится, инженер снимает маску — готово."
       ],
       "cast": [
-        "Водолаз выбирает, сидеть или лежать, и будет ли рядом мама или папа.",
+        "Выбираем, сидеть или лежать и будет ли рядом мама или папа.",
         "Руку или ногу обматывают мягкими слоями.",
-        "Теперь нужно терпеливо подождать и не двигаться — гипс должен точно подойти по форме.",
-        "Гипс медленно твердеет и бережёт кость — и она заживает."
+        "Теперь терпеливо ждём и не двигаемся, чтобы гипс подошёл точно.",
+        "Гипс медленно твердеет и бережёт кость, чтобы она зажила."
       ],
       "bandage": [
         "Инженер обматывает это место мягким бинтом.",
@@ -630,40 +614,41 @@
         "В конце закрепляет — уютно и надёжно."
       ],
       "waiting-results": [
-        "Все проверки закончены — водолаз молодец!",
-        "Теперь ждём ответов. Можно поиграть, отдохнуть или посмотреть мультик.",
-        "Капитан и боцман работают, чтобы помочь водолазу. Про него не забыли.",
-        "Когда будут ответы, капитан придёт и расскажет."
+        "Все проверки закончены — молодец, водолаз!",
+        "Теперь ждём ответов. Можно поиграть, отдохнуть, посмотреть мультик или попросить очки виртуальной реальности.",
+        "Капитан и боцман работают, чтобы нам помочь. Про нас не забыли.",
+        "Когда ответы будут готовы, капитан придёт и расскажет."
       ],
       "saturation": [
-        "Водолаз надевает на палец маленькую мягкую прищепку.",
+        "Мне надевают на палец маленькую мягкую прищепку.",
         "В ней загорается маленький красный огонёк.",
-        "Она только смотрит — ничего не делает.",
-        "Когда боцман разрешит, её можно снять."
+        "Она только смотрит, ничего не делает.",
+        "Через минутку её снимают."
       ],
       "blood-pressure": [
-        "Боцман надевает на руку мягкую манжету.",
-        "Манжета надувается и сжимает, как вода на глубине.",
-        "Водолаз считает: раз, два, три, ...",
-        "Потом воздух выходит из манжеты. Её можно снять."
+        "Мне надевают на руку мягкую манжету.",
+        "Манжета надувается и сжимает руку, как нарукавники в бассейне.",
+        "Считаем: раз, два, три...",
+        "Воздух выходит из манжеты, и её снимают."
       ],
       "doctor-exam": [
-        "Капитан слушает стетоскопом, как дышит водолаз, и как бьется его сердце.",
-        "Это немного холодно, но не больно.",
-        "Может быть, он посмотрит в горло и уши с помощью маленького фонарика.",
+        "Капитан слушает стетоскопом, как мы дышим и как бьётся сердце.",
+        "Немного холодно, но не больно.",
+        "Может быть, он посмотрит горло и уши маленьким фонариком.",
         "В конце он скажет, что делать дальше."
       ],
       "temperature": [
-        "Мне кладут в рот маленький пластиковый наконечник с проводком.",
-        "Я крепко-крепко закрываю рот, как будто там конфета.",
-        "Я тихонько жду чуть-чуть, пока прибор закончит.",
-        "Я слышу тихое «бип» — и всё, готово."
+        "В рот кладут маленький пластиковый градусник с проводком.",
+        "Крепко-крепко закрываем рот, как будто там конфета.",
+        "Тихонько ждём минутку, пока прибор не закончит.",
+        "Слышим тихое «бип» — и всё, готово."
       ],
       "stitches": [
-        "Обезболивать не нужно — начинают сразу.",
-        "Инженер держит это место и наносит на него клей (как клей из садика, только чистый) — не больно.",
-        "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-        "Если клей немного нагревается — мне дуют на лицо прохладным воздухом, а сверху накладывают чистую повязку."
+        "На это место наносят прохладное средство, от которого оно засыпает, и закрывают прозрачной наклейкой.",
+        "Немного ждём, пока место пореза «уснёт». Иногда обезболивать не нужно, и тогда начинают сразу.",
+        "Инженер закрывает порез клеем (как клей из садика, только чистый) или маленькими швами. Это не больно.",
+        "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой или папой или слушать сказку.",
+        "Если клей немного нагревается, нам дуют на лицо прохладным воздухом. В конце накладывают чистую повязку."
       ]
     },
     "procedureVariants": {
@@ -671,54 +656,33 @@
         {
           "label": "Во рту",
           "steps": [
-            "Водолаз берет в рот пластиковый градусник с проводком.",
-            "Он крепко-крепко закрывает рот, как будто там конфета.",
-            "Нужно подождать, пока прибор закончит.",
-            "Тихое «бип» — и всё, готово."
+            "В рот кладут маленький пластиковый градусник с проводком.",
+            "Крепко-крепко закрываем рот, как будто там конфета.",
+            "Тихонько ждём минутку, пока прибор не закончит.",
+            "Слышим тихое «бип» — и всё, готово."
           ]
         },
         {
           "label": "Под мышкой",
           "steps": [
-            "Водолаз кладёт под мышку пластиковый градусник с проводком.",
-            "Он прижимает руку к телу и мягко держит.",
-            "Нужно подождать, пока прибор закончит.",
-            "Тихое «бип» — и всё, готово."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "С обезболиванием",
-          "steps": [
-            "Сначала инженер наносит прохладное средство, от которого место засыпает, и закрывает его прозрачной наклейкой.",
-            "Немного ждём, пока волшебство подействует и место пореза «уснёт».",
-            "Инженер держит это место и закрывает его морским клеем (как клей из садика, только чистый) или маленькими швами — не больно.",
-            "В это время можно смотреть что-нибудь в телефоне, разговаривать с родителями или слушать сказку.",
-            "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху накладывают чистую повязку."
-          ]
-        },
-        {
-          "label": "Без обезболивания",
-          "steps": [
-            "Обезболивать не нужно — начинают сразу.",
-            "Инженер держит это место и наносит на него морской клей (как клей из садика, только чистый) — не больно.",
-            "В это время можно смотреть что-нибудь в телефоне, разговаривать с родителями или слушать сказку.",
-            "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху накладывают чистую повязку."
+            "Маленький пластиковый градусник кладут под мышку.",
+            "Прижимаем руку к телу и мягко держим.",
+            "Тихонько ждём минутку, пока прибор не закончит.",
+            "Слышим тихое «бип» — и всё, готово."
           ]
         }
       ]
     },
     "calmLines": [
-      "Даже водолазам бывает трудно 🤿",
-      "Когда водолазу трудно, он дышит очень глубоко",
-      "Дыши со мной — вдох… выдох…"
+      "Водолазам тоже иногда бывает трудно 🤿",
+      "Когда водолазу трудно, он глубоко дышит",
+      "Дышим вместе: вдох… и выдох…"
     ],
-    "distractTitle": "Звуки локатора 📡",
+    "distractTitle": "Минутка тишины в подводной лодке 🎧",
     "ui": {
-      "decision": "Что решили →",
+      "decision": "Решение капитана →",
       "decisionTitle": "Решение капитана",
-      "intro": "Поход в детский приёмный покой похож на подводное приключение. Готовы к погружению?"
+      "intro": "Поход в приёмный покой — как приключение под водой. Готовы нырнуть?"
     },
     "shop": {
       "diving-mask": "Маска для ныряния",

@@ -9,6 +9,15 @@ import { WorldMapPage, stationPicture } from '../pages/WorldMapPage'
 import { useMoreBelow } from '../useMoreBelow'
 import css from '../quest.module.css'
 
+/**
+ * The plain words under a station on the doctor's decision sheet, so the parent knows what to press
+ * ("another doctor comes to check"): the shared ones (ui.labels.adult.choiceHints), unless the world's texts
+ * give their own; an empty one means the station's name already says it, and nothing is shown.
+ */
+export function choiceHint(stage: { choiceHint?: string } | undefined, id: string, t: (key: string) => string): string {
+  return stage?.choiceHint ?? t(`ui.labels.adult.choiceHints.${id}`)
+}
+
 interface Props {
   selected: Set<StageId>
   onToggle: (id: StageId) => void
@@ -84,6 +93,7 @@ export function WorldProcedureSheet({ selected, onToggle, onContinue, onSkip }: 
                     )}
                   </span>
                   <span className={css.pickLabel}>{skin?.label ?? id}</span>
+                  {choiceHint(skin, id, t) && <span className={css.pickHint}>{choiceHint(skin, id, t)}</span>}
                 </button>
               )
             })}
