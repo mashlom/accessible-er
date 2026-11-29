@@ -15,6 +15,8 @@ export interface StageTheme {
   story?: string
   /** The station's own wording of the "I did it" button on the designed sheet */
   done?: string
+  /** The plain subtitle under this station on the doctor's decision sheet; empty hides it (the world's name already says it) */
+  choiceHint?: string
   /** Optional image shown on the map strip (path relative to /public) */
   image?: string
   /** If set, shown as hero on the stage detail page instead of image */

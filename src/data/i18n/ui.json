@@ -18,7 +18,6 @@
       "clear": "Clear",
       "savePrint": "📄 Save / Print",
       "edit": "✏️ Edit",
-      "whatAwaits": "🗺️ What's ahead of us today?",
       "cardForStaff": "🪪 Accommodations card for staff",
       "hardNow": "It's hard for us right now",
       "oceanHardNow": "💙 It's hard for us",
@@ -41,7 +40,7 @@
     "text": {
       "starsEarned": "Stars earned",
       "weDidIt": "We did it! 🎉",
-      "procedureButtonsHint": "Tap a button to learn about it",
+      "procedureButtonsHint": "You can tap any button and read about it",
       "worldHeadline": "Your journey starts here",
       "towardsDischarge": "Getting ready to go home",
       "towardsAdmission": "Getting ready for continued hospitalization",
@@ -50,7 +49,7 @@
         "Drop",
         "Star",
         "Heart",
-        "Dizzy",
+        "Spiral",
         "Big star"
       ],
       "sensoryLabels": {
@@ -59,11 +58,11 @@
         "people": "People"
       },
       "coins": {
-        "one": "You collected {n} coin — welcome to the shop!",
-        "two": "You collected {n} coins — welcome to the shop!",
-        "few": "You collected {n} coins — welcome to the shop!",
-        "many": "You collected {n} coins — welcome to the shop!",
-        "other": "You collected {n} coins — welcome to the shop!"
+        "one": "You have {n} coin. Welcome to the shop!",
+        "two": "You have {n} coins. Welcome to the shop!",
+        "few": "You have {n} coins. Welcome to the shop!",
+        "many": "You have {n} coins. Welcome to the shop!",
+        "other": "You have {n} coins. Welcome to the shop!"
       },
       "draft": "draft — awaiting review"
     },
@@ -76,6 +75,7 @@
       "ru": "Русский"
     },
     "circles": {
+      "triage-weight": "Weight",
       "triage-temperature": "Temperature",
       "triage-oxygen": "Saturation",
       "triage-pressure": "Blood pressure",
@@ -109,13 +109,13 @@
         "anythingElse": "✏️ Anything else that helps? (optional)",
         "askStaff": "What to ask the staff",
         "calmDefault": "A moment — let's breathe together 💙",
-        "cardHint": "Tap the button to make a short card for the staff describing your child's particular needs.",
+        "cardHint": "You can make a short card for the staff and tell them what's important to know about your child.",
         "cardSubtitle": "Tick what fits — less than two minutes. At the end you get a short, large card, which you can show the staff on the screen.",
         "childMayFeel": "What your child may feel",
         "distractAria": "What would you like to see",
-        "distractHint": "Choose what you'd like to see ↓",
-        "distractP1": "You can look here together instead of at the hand or the device. Choose together what interests your child most — the act of choosing already gives a sense of control.",
-        "distractP2": "If the device is set to \"reduce motion\", the animations won't play. You can also simply count to ten together — that's a good distraction too.",
+        "distractHint": "What would you like to see? ↓",
+        "distractP1": "You can look here together, instead of at the hand or the device. Choose together what's most interesting: making the choice itself helps your child feel in control.",
+        "distractP2": "If \"reduce motion\" is turned on on the device, the animations won't move. You can also simply count to ten together, and that helps take the mind off things too.",
         "distractWhy": "Distraction — why it helps",
         "done": "Done",
         "estimated": "⏱ Estimated time:",
@@ -133,20 +133,25 @@
         "privacyA": "🔒 Everything is saved",
         "privacyB": "on this device only",
         "privacyC": ", deleted after 24 hours, and never sent anywhere.",
-        "procedurePrompt": "Choose the procedures that were ordered",
+        "procedurePrompt": "Choose the tests and treatments the doctor asked for",
         "readySentences": "What can you ask the staff for?",
-        "reasonHint": "Tap the button to choose the reason for your visit and see your expected visit plan.",
-        "reasonHintTop": "Your choice helps show your expected route",
+        "reasonHintTop": "This way you can see what to expect today",
         "reasonTitle": "What brought you here today?",
-        "routeNote": "This is only an example route. The exact route is decided by the medical staff.",
+        "routeNote": "This is just an example. The medical staff decide exactly what will happen.",
         "sensoryTitle": "Sensory load",
-        "staffNote": "Nurse or doctor: choose the tests or treatments the doctor ordered",
-        "stageProcedures": "Procedures at this stage",
+        "staffNote": "Nurse or doctor: choose the tests and treatments the doctor ordered",
+        "stageProcedures": "Tests and treatments at this stage",
         "whatActuallyHappens": "What actually happens",
         "whenHard": "When it's hard — what helps",
         "whoNurse": "A nurse",
         "durationMinute": "about a minute",
-        "minutes": "minutes"
+        "minutes": "minutes",
+        "choiceHints": {
+          "tests": "Blood or urine tests, or an X-ray",
+          "consult": "Another doctor comes to check",
+          "wait-results": "Waiting for the test results",
+          "treatment": "Medicine, a drip, a cast and more"
+        }
       }
     },
     "celebrate": {
@@ -161,36 +166,36 @@
         },
         {
           "title": "At home",
-          "body": "At home your child may need time, quiet and a gradual return to routine. Sometimes the reaction to what we went through comes only later — and that's natural too."
+          "body": "At home your child may need time, quiet and a slow return to routine. Sometimes the reaction to what you went through only comes later, and that's natural too."
         },
         {
           "title": "Equipment or accessories for home",
-          "body": "Sometimes you need a small item at home — for example, a waterproof cast cover to shower without getting it wet. The staff will explain what you need and where to get it."
+          "body": "Sometimes you need a small item at home. For example, to shower without getting the cast wet, you can wrap it in a plastic bag. You can also ask the doctor whether there are accessories worth buying that would make things easier for your child."
         },
         {
           "title": "Follow-up with your pediatrician",
-          "body": "It is important to keep following up with your community pediatrician as recommended — they know your child and will support you after the visit too."
+          "body": "It's important to keep up follow-up with your child's paediatrician, as recommended. They know your child there and will keep supporting you after the visit too."
         }
       ],
       "admission": [
         {
-          "body": "The team has decided to continue care in the hospital. Your child will be transferred to an inpatient unit where they will receive close monitoring and care tailored to their needs."
+          "body": "The team decided that care needs to continue in the hospital. Your child will move to a ward, where they will keep treating your child and watching closely."
         },
         {
           "title": "The transition to the ward",
-          "body": "After a long visit, moving to a new place can be an additional challenge. It's important to give your child time, clear explanations, and to continue using the adaptations that helped during the visit."
+          "body": "After a long visit, the move itself can be hard too. Give your child time and explanations, and keep doing what has helped so far."
         },
         {
           "title": "In the hospital room",
-          "body": "A new room, new staff, and unfamiliar surroundings can feel overwhelming. You can ask to bring things your child loves, and tell the ward staff what helped during the exam."
+          "body": "On the ward there's a new room, new staff and an unfamiliar place. You can bring favourite things from home and tell the ward staff what has helped so far."
         },
         {
           "title": "Family support",
-          "body": "Parents can stay close by, share what's important about your child, and continue with the adaptations that have proven helpful. This is teamwork."
+          "body": "An adult from the family always stays with the child. Every child has a bed and a bedside cabinet, and the parent has an armchair. The ward has a classroom where children can play, learn and do crafts, and there is also a playroom."
         },
         {
           "title": "Connecting with the ward team",
-          "body": "We're preparing a brief report for the ward staff with all the adaptations that helped. This will help them continue the best possible care for your child."
+          "body": "We're preparing a short summary of everything that helped for the ward staff, so they can keep caring for your child in a way that suits them."
         }
       ]
     },
@@ -227,7 +232,7 @@
       },
       "procedures": {
         "title": "What is going to happen?",
-        "desc": "Preparing for the tests and procedures, step by step"
+        "desc": "Getting ready for tests and treatments, step by step"
       },
       "map": {
         "title": "Where are we?",
@@ -235,7 +240,7 @@
       },
       "calm": {
         "title": "When it is hard",
-        "desc": "Short guidance for the parent in moments of distress"
+        "desc": "Short tips for the parent, for hard moments"
       },
       "requests": {
         "title": "What can I ask for?",
@@ -281,13 +286,13 @@
       "subtitle": "Something calm to look at during a test, a needle or a long wait. The child chooses what to watch.",
       "bubble": "You can look here instead of at your hand. I stay with you until it is over.",
       "aria": "What to watch",
-      "note": "If the device is set to reduce motion, the animations will not run — the bubbles and the picture stay still. You can also simply count together to ten; that is a good distraction too.",
+      "note": "If \"reduce motion\" is turned on on the device, the animations won't move, and the bubbles and the picture stay still. You can also simply count to ten together, and that helps take the mind off things too.",
       "cross": "💗 More things that help when it is hard"
     },
     "storyRequests": {
-      "subtitle": "These are completely legitimate requests. The staff is used to them, and it is fine to ask.",
+      "subtitle": "It's fine to ask for all of these. The staff are used to requests like these.",
       "bubble": "You are the experts on your child. If something would help, you can simply ask — even in the middle.",
-      "note": "Whether each adaptation is available depends on the medical situation, the equipment and how busy it is at that moment. Even when it is not possible — it is worth asking."
+      "note": "Not everything is possible at every moment: it depends on the medical situation, the equipment and how busy it is. But it's always worth asking."
     },
     "storyFeedback": {
       "subtitle": "A few short questions — so we can improve the tool. No name or identifying details are needed.",
@@ -313,7 +318,7 @@
         "No",
         "Prefer not to answer"
       ],
-      "diagNote": "It helps us understand who uses the tool and how well it helps different groups. Answering is optional, and the answer is anonymous.",
+      "diagNote": "It helps us understand who uses the tool, and who it helps. Answering is optional, and the answer is anonymous.",
       "notesTitle": "Anything else you would like to tell us? (optional)",
       "notePh": "What helped, what is missing, what we could improve…",
       "submit": "Send feedback",
@@ -422,7 +427,6 @@
       "clear": "Очистить",
       "savePrint": "📄 Сохранить / Распечатать",
       "edit": "✏️ Редактировать",
-      "whatAwaits": "🗺️ Что нас ждёт сегодня?",
       "cardForStaff": "🪪 Карточка адаптаций для персонала",
       "hardNow": "Нам сейчас тяжело",
       "oceanHardNow": "💙 Нам тяжело",
@@ -445,7 +449,7 @@
     "text": {
       "starsEarned": "Заработанные звёзды",
       "weDidIt": "Мы справились! 🎉",
-      "procedureButtonsHint": "Нажми на кнопку, чтобы узнать, как это бывает",
+      "procedureButtonsHint": "Можно нажать на любую кнопку и прочитать о ней",
       "worldHeadline": "Твоё путешествие начинается здесь",
       "towardsDischarge": "Готовимся к выписке домой",
       "towardsAdmission": "Готовимся к госпитализации",
@@ -454,7 +458,7 @@
         "Капля",
         "Звезда",
         "Сердце",
-        "Водоворот",
+        "Спираль",
         "Большая звезда"
       ],
       "sensoryLabels": {
@@ -463,11 +467,11 @@
         "people": "Люди"
       },
       "coins": {
-        "one": "У тебя есть {n} монета — добро пожаловать в магазин!",
-        "few": "У тебя есть {n} монеты — добро пожаловать в магазин!",
-        "many": "У тебя есть {n} монет — добро пожаловать в магазин!",
-        "other": "У тебя есть {n} монет — добро пожаловать в магазин!",
-        "two": "У тебя есть {n} монет — добро пожаловать в магазин!"
+        "one": "У тебя есть {n} монета. Добро пожаловать в магазин!",
+        "few": "У тебя есть {n} монеты. Добро пожаловать в магазин!",
+        "many": "У тебя есть {n} монет. Добро пожаловать в магазин!",
+        "other": "У тебя есть {n} монет. Добро пожаловать в магазин!",
+        "two": "У тебя есть {n} монет. Добро пожаловать в магазин!"
       },
       "draft": "черновик — ждёт проверки"
     },
@@ -480,6 +484,7 @@
       "ru": "Русский"
     },
     "circles": {
+      "triage-weight": "Вес",
       "triage-temperature": "Температура",
       "triage-oxygen": "Сатурация",
       "triage-pressure": "Давление",
@@ -501,7 +506,7 @@
       "book": {
         "what": "Что здесь будет",
         "feel": "Что может быть трудно",
-        "canAsk": "О чём ты можешь попросить"
+        "canAsk": "Что можно попросить?"
       },
       "adult": {
         "weAreHere": "Мы здесь",
@@ -513,13 +518,13 @@
         "anythingElse": "✏️ Что-то ещё, что помогает? (необязательно)",
         "askStaff": "О чём попросить персонал",
         "calmDefault": "Минутку — дышим вместе 💙",
-        "cardHint": "Нажмите на кнопку, чтобы подготовить для персонала короткую карточку об особенностях вашего ребёнка.",
+        "cardHint": "Можно подготовить для персонала короткую карточку и рассказать в ней, что важно знать о вашем ребёнке.",
         "cardSubtitle": "Отметьте подходящее — это займёт меньше двух минут. В конце получится короткая крупная карточка, которую можно показать персоналу с экрана.",
         "childMayFeel": "Что может почувствовать ребёнок",
         "distractAria": "Что хочешь посмотреть",
-        "distractHint": "Выбери, что хочешь посмотреть ↓",
-        "distractP1": "Можно смотреть сюда вместе, а не на руку или прибор. Выберите вместе, что больше всего интересно ребёнку, — сам выбор уже даёт ощущение контроля.",
-        "distractP2": "Если на устройстве включено «уменьшение движения», анимации не запустятся. Можно просто вместе посчитать до десяти — это тоже хорошее отвлечение.",
+        "distractHint": "Что хочется посмотреть? ↓",
+        "distractP1": "Можно смотреть сюда вместе, а не на руку или прибор. Выберите вместе, что интереснее всего: сам выбор помогает почувствовать контроль.",
+        "distractP2": "Если на устройстве включено «уменьшение движения», анимации не будут двигаться. Можно и просто вместе посчитать до десяти — это тоже помогает отвлечься.",
         "distractWhy": "Отвлечение — почему это помогает",
         "done": "Выполнено",
         "estimated": "⏱ Примерное время:",
@@ -532,25 +537,30 @@
         "optional": "Необязательно",
         "other": "Другое",
         "otherPlaceholder": "Другое… (можно своими словами)",
-        "outcomeLabel": "Что происходит дальше?",
+        "outcomeLabel": "Что происходит сейчас?",
         "prepareMeasurements": "Как подготовить ребёнка к предстоящим измерениям",
         "privacyA": "🔒 Всё хранится",
         "privacyB": "только на этом устройстве",
         "privacyC": ", удаляется через 24 часа и никуда не отправляется.",
-        "procedurePrompt": "Выберите назначенные процедуры",
-        "readySentences": "О чём можно попросить персонал?",
-        "reasonHint": "Нажмите на кнопку, чтобы выбрать причину визита и увидеть ожидаемый план визита.",
-        "reasonHintTop": "Выбор поможет увидеть ваш ожидаемый маршрут",
+        "procedurePrompt": "Выберите обследования и процедуры, которые назначил врач",
+        "readySentences": "Что можно попросить у персонала?",
+        "reasonHintTop": "Так вы увидите, чего ожидать сегодня",
         "reasonTitle": "Что привело вас сегодня?",
-        "routeNote": "Это лишь примерный маршрут. Точный маршрут определяет медицинский персонал.",
+        "routeNote": "Это только пример. Что именно будет, решает медицинский персонал.",
         "sensoryTitle": "Уровень нагрузки",
-        "staffNote": "Медсестра или врач: выберите обследования или процедуры, которые назначил врач",
-        "stageProcedures": "Процедуры на этом этапе",
+        "staffNote": "Медсестра или врач: выберите обследования и процедуры, которые назначил врач",
+        "stageProcedures": "Обследования и процедуры на этом этапе",
         "whatActuallyHappens": "Что происходит на самом деле",
         "whenHard": "Когда трудно — что помогает",
         "whoNurse": "Медсестра или медбрат",
         "durationMinute": "около минуты",
-        "minutes": "минут"
+        "minutes": "минут",
+        "choiceHints": {
+          "tests": "Анализы крови или мочи, снимок",
+          "consult": "Приходит ещё один врач",
+          "wait-results": "Ожидание результатов анализов",
+          "treatment": "Лекарство, капельница, гипс и другое"
+        }
       }
     },
     "celebrate": {
@@ -565,36 +575,36 @@
         },
         {
           "title": "Дома",
-          "body": "Дома ребёнку может понадобиться время, тишина и постепенное возвращение к привычному распорядку. Иногда реакция на пережитое приходит позже — и это тоже естественно."
+          "body": "Дома ребёнку может понадобиться время, тишина и неспешное возвращение к привычной жизни. Иногда реакция на пережитое приходит позже, и это тоже естественно."
         },
         {
           "title": "Вещи и приспособления для дома",
-          "body": "Иногда дома нужна небольшая вещь — например, водонепроницаемый чехол для гипса, чтобы мыться, не намочив его. Персонал объяснит, что нужно и где это достать."
+          "body": "Иногда дома нужна небольшая вещь. Например, чтобы мыться, не намочив гипс, его можно обернуть полиэтиленовым пакетом. Можно также спросить врача, какие приспособления стоит купить, чтобы ребёнку было легче."
         },
         {
           "title": "Наблюдение у педиатра",
-          "body": "Важно продолжать наблюдение у участкового педиатра по рекомендациям — он знает вашего ребёнка и будет сопровождать вас и после визита."
+          "body": "Важно продолжать наблюдение у педиатра, как рекомендовано. Там знают вашего ребёнка и будут помогать вам и после визита."
         }
       ],
       "admission": [
         {
-          "body": "Команда решила продолжить лечение в больнице. Ребёнка переведут в отделение интенсивной терапии, где будет постоянный мониторинг и помощь, подобранная под его нужды."
+          "body": "Команда решила, что лечение нужно продолжить в больнице. Ребёнка переведут в отделение, где его продолжат лечить и внимательно наблюдать."
         },
         {
           "title": "Переход в отделение",
-          "body": "После долгого визита переезд в новое место — это дополнительная нагрузка. Важно дать ребёнку время, ясные объяснения и продолжить те адаптации, которые помогали во время обследования."
+          "body": "После долгого визита сам переход тоже может быть трудным. Дайте ребёнку время и объяснения и продолжайте то, что помогало до сих пор."
         },
         {
           "title": "В палате больницы",
-          "body": "Новая палата, новый персонал, незнакомая обстановка — это может быть перегруженно. Можно попросить принести любимые вещи ребёнка и рассказать команде отделения, что помогало во время приёма."
+          "body": "В отделении новая палата, новый персонал и незнакомая обстановка. Можно принести любимые вещи из дома и рассказать персоналу отделения, что помогало до сих пор."
         },
         {
           "title": "Поддержка семьи",
-          "body": "Родители могут оставаться рядом, делиться важной информацией о ребёнке и продолжать те адаптации, которые доказали свою помощь. Это командная работа."
+          "body": "Рядом с ребёнком всегда остаётся взрослый из семьи. У каждого ребёнка есть кровать и тумбочка, а у родителя — кресло. В отделении есть класс, где можно играть, учиться и заниматься творчеством, и есть игровая комната."
         },
         {
           "title": "Связь с командой отделения",
-          "body": "Мы готовим краткий отчёт для команды отделения со всеми адаптациями, которые помогали. Это поможет им обеспечить лучший уход для вашего ребёнка."
+          "body": "Мы готовим для персонала отделения короткую сводку обо всём, что помогало, чтобы они могли и дальше лечить ребёнка так, как ему подходит."
         }
       ]
     },
@@ -639,10 +649,10 @@
       },
       "calm": {
         "title": "Когда трудно",
-        "desc": "Короткие советы родителю в моменты тревоги"
+        "desc": "Короткие советы родителю для трудных моментов"
       },
       "requests": {
-        "title": "О чём можно попросить?",
+        "title": "Что можно попросить?",
         "desc": "Адаптации, о которых можно попросить персонал"
       },
       "discharge": {
@@ -685,13 +695,13 @@
       "subtitle": "Что-то спокойное, на что можно смотреть во время обследования, укола или долгого ожидания. Ребёнок выбирает, что смотреть.",
       "bubble": "Можно смотреть сюда, а не на руку. Я остаюсь с вами, пока всё не закончится.",
       "aria": "Что хотим посмотреть",
-      "note": "Если на устройстве включено «уменьшение движения», анимации не будут работать — пузыри и картинка останутся на месте. Можно просто посчитать вместе до десяти — это тоже хорошее отвлечение.",
+      "note": "Если на устройстве включено «уменьшение движения», анимации не будут двигаться, а пузыри и картинка останутся на месте. Можно и просто вместе посчитать до десяти — это тоже помогает отвлечься.",
       "cross": "💗 Ещё то, что помогает, когда трудно"
     },
     "storyRequests": {
-      "subtitle": "Это совершенно законные просьбы. Персонал к ним привык, и просить — совершенно нормально.",
+      "subtitle": "Обо всём этом можно просить. Персонал привык к таким просьбам.",
       "bubble": "Вы — эксперты в своём ребёнке. Если что-то поможет, можно просто попросить — даже в середине.",
-      "note": "Возможность каждой адаптации зависит от медицинской ситуации, оборудования и загруженности в этот момент. Даже если сейчас не получится — стоит спросить."
+      "note": "Не всё возможно в любой момент: это зависит от медицинской ситуации, оборудования и загруженности. Но спросить стоит всегда."
     },
     "storyFeedback": {
       "subtitle": "Несколько коротких вопросов — чтобы мы могли улучшить инструмент. Имя или личные данные не нужны.",
@@ -717,7 +727,7 @@
         "Нет",
         "Предпочитаю не отвечать"
       ],
-      "diagNote": "Это помогает понять, кто пользуется инструментом и насколько он помогает разным группам. Отвечать не обязательно, ответ анонимный.",
+      "diagNote": "Это помогает нам понять, кто пользуется инструментом и кому он помогает. Отвечать не обязательно, ответ анонимный.",
       "notesTitle": "Что ещё хотите рассказать? (необязательно)",
       "notePh": "Что помогло, чего не хватило, что можно улучшить…",
       "submit": "Отправить отзыв",
@@ -815,7 +825,7 @@
         "people": "אנשים"
       },
       "weDidIt": "עשינו את זה! 🎉",
-      "procedureButtonsHint": "אפשר ללחוץ על כפתור כדי ללמוד עליו",
+      "procedureButtonsHint": "אפשר ללחוץ על כל כפתור ולקרוא עליו",
       "towardsDischarge": "לקראת שחרור הביתה",
       "towardsAdmission": "לקראת המשך אשפוז",
       "starsEarned": "כוכבים שהרווחת",
@@ -825,22 +835,21 @@
         "טיפה",
         "כוכב",
         "לב",
-        "סחרחורת",
+        "ספירלה",
         "כוכבון"
       ],
       "coins": {
-        "one": "צברת {n} מטבע — ברוכים הבאים לחנות!",
-        "two": "צברת {n} מטבעות — ברוכים הבאים לחנות!",
-        "few": "צברת {n} מטבעות — ברוכים הבאים לחנות!",
-        "many": "צברת {n} מטבעות — ברוכים הבאים לחנות!",
-        "other": "צברת {n} מטבעות — ברוכים הבאים לחנות!"
+        "one": "יש לך {n} מטבע. ברוכים הבאים לחנות!",
+        "two": "יש לך {n} מטבעות. ברוכים הבאים לחנות!",
+        "few": "יש לך {n} מטבעות. ברוכים הבאים לחנות!",
+        "many": "יש לך {n} מטבעות. ברוכים הבאים לחנות!",
+        "other": "יש לך {n} מטבעות. ברוכים הבאים לחנות!"
       },
       "draft": "טיוטה — ממתינה לאישור"
     },
     "buttons": {
       "parentInfo": "מידע נוסף להורה",
       "close": "סגירה",
-      "whatAwaits": "🗺️ מה מחכה לנו היום?",
       "cardForStaff": "🪪 כרטיס התאמות לצוות",
       "hardNow": "קשה לנו כרגע",
       "oceanHardNow": "💙 קשה לנו כרגע",
@@ -864,7 +873,7 @@
       "feedback": "איך היה לכם? ספרו לנו →",
       "selectProcedures": "בחירת בדיקות",
       "happyEnd": "סוף טוב",
-      "chooseWorldAria": "בחר עולם:",
+      "chooseWorldAria": "בחירת עולם:",
       "playWorld": "למשחק בעולם הזה",
       "interesting": "מעניין"
     },
@@ -884,8 +893,9 @@
       "ru": "Русский"
     },
     "circles": {
+      "triage-weight": "משקל",
       "triage-temperature": "חום",
-      "triage-oxygen": "סאטורציה",
+      "triage-oxygen": "סטורציה",
       "triage-pressure": "לחץ דם",
       "tests-blood-test": "בדיקת דם",
       "tests-urine": "בדיקת שתן",
@@ -905,7 +915,7 @@
       "book": {
         "what": "מה קורה כאן",
         "feel": "מה עלול להיות קשה",
-        "canAsk": "על מה אפשר לבקש?"
+        "canAsk": "מה אפשר לבקש?"
       },
       "adult": {
         "weAreHere": "אנחנו כאן",
@@ -917,13 +927,13 @@
         "anythingElse": "✏️ עוד משהו שעוזר? (לא חובה)",
         "askStaff": "מה לבקש מהצוות",
         "calmDefault": "רגע, נושמים יחד 💙",
-        "cardHint": "בלחיצה על הכפתור תוכלו להכין כרטיס קצר לצוות המתאר את מה שחשוב לדעת על הצרכים במשפחה שלכם.",
+        "cardHint": "אפשר להכין כרטיס קצר לצוות, ולספר בו מה חשוב לדעת על הילד/ה שלכם.",
         "cardSubtitle": "סמנו את מה שמתאים — פחות משתי דקות. בסוף יוצא כרטיס קצר וגדול, שאפשר להראות לצוות מהמסך.",
         "childMayFeel": "איך זה עשוי להרגיש",
         "distractAria": "מה רוצים לראות",
-        "distractHint": "בחרי/בחר מה רוצים לראות ↓",
-        "distractP1": "אפשר להסתכל יחד לכאן במקום על היד או על המכשיר. בחרו ביחד מה הכי מעניין — עצם הבחירה כבר נותנת תחושת שליטה.",
-        "distractP2": "אם המכשיר מוגדר ל\"הפחתת תנועה\", האנימציות לא ירוצו. אפשר גם פשוט לספור יחד עד עשר — גם זו הסחת דעת טובה.",
+        "distractHint": "מה רוצים לראות? ↓",
+        "distractP1": "אפשר להסתכל יחד לכאן, במקום על היד או על המכשיר. בחרו יחד מה הכי מעניין: גם הבחירה עצמה עוזרת להרגיש שיש שליטה.",
+        "distractP2": "אם במכשיר מוגדרת \"הפחתת תנועה\", האנימציות לא יזוזו. אפשר גם פשוט לספור יחד עד עשר, וגם זה עוזר להסיח את הדעת.",
         "distractWhy": "הסחת דעת — למה זה עוזר",
         "done": "בוצע",
         "estimated": "⏱ זמן משוער:",
@@ -936,25 +946,30 @@
         "optional": "לא חובה",
         "other": "אחר",
         "otherPlaceholder": "אחר… (אפשר לכתוב בחופשי)",
-        "outcomeLabel": "מה קורה כעת?",
+        "outcomeLabel": "מה קורה עכשיו?",
         "prepareMeasurements": "איך להתכונן יחד למדידות שעומדות לקרות",
         "privacyA": "🔒 הכל נשמר",
         "privacyB": "במכשיר הזה בלבד",
         "privacyC": ", נמחק אחרי 24 שעות, ולא נשלח לשום מקום.",
-        "procedurePrompt": "בחרו את הפרוצדורות שנקבעו",
-        "readySentences": "מה ניתן לבקש מהצוות?",
-        "reasonHint": "בלחיצה על הכפתור תוכלו לבחור את סיבת הביקור ולראות את תכנית הביקור הצפויה שלכם.",
-        "reasonHintTop": "הבחירה עוזרת לראות את המסלול הצפוי שלכם",
-        "reasonTitle": "מה הביא אתכם היום?",
-        "routeNote": "זהו מסלול לדוגמה בלבד. המסלול המדויק נקבע על ידי הצוות הרפואי.",
+        "procedurePrompt": "בחרו את הבדיקות והטיפולים שהרופא/ה ביקש/ה",
+        "readySentences": "מה אפשר לבקש מהצוות?",
+        "reasonHintTop": "כך תוכלו לראות מה צפוי לכם היום",
+        "reasonTitle": "למה באתם היום?",
+        "routeNote": "זו רק דוגמה. הצוות הרפואי מחליט מה בדיוק יקרה.",
         "sensoryTitle": "מה לצפות כאן",
-        "staffNote": "אחות או רופא: בחרו את הבדיקות או הטיפולים שהרופא הנחה",
-        "stageProcedures": "פרוצדורות בשלב הזה",
+        "staffNote": "אחות או רופא: בחרו את הבדיקות והטיפולים שהרופא ביקש",
+        "stageProcedures": "בדיקות וטיפולים בשלב הזה",
         "whatActuallyHappens": "מה קורה בפועל",
         "whenHard": "כשקשה — מה עוזר",
         "whoNurse": "אח או אחות",
         "durationMinute": "כדקה",
-        "minutes": "דקות"
+        "minutes": "דקות",
+        "choiceHints": {
+          "tests": "בדיקות דם, שתן או צילום",
+          "consult": "רופא נוסף בא לבדוק",
+          "wait-results": "המתנה לתוצאות הבדיקות",
+          "treatment": "תרופה, עירוי, גבס ועוד"
+        }
       }
     },
     "celebrate": {
@@ -969,36 +984,36 @@
         },
         {
           "title": "בבית",
-          "body": "בבית אולי יהיה צורך בזמן, בשקט ובחזרה הדרגתית לשגרה. לפעמים התגובה למה שעברנו מגיעה רק אחר כך — וגם זה טבעי."
+          "body": "בבית אולי יהיה צורך בזמן, בשקט ובחזרה לאט לשגרה. לפעמים התגובה למה שעבר עליכם מגיעה רק אחר כך, וגם זה טבעי."
         },
         {
           "title": "ציוד או אביזרים לבית",
-          "body": "לפעמים צריך בבית ציוד או אביזר קטן — למשל כיסוי אטום לגבס כדי להתקלח בלי להרטיב אותו. הצוות יסביר מה צריך ואיפה להשיג."
+          "body": "לפעמים צריך בבית ציוד קטן. למשל, כדי להתקלח בלי להרטיב את הגבס, אפשר לעטוף אותו בניילון. אפשר גם לשאול את הרופא/ה אם יש אביזרים שכדאי לקנות, שיקלו על הילד/ה."
         },
         {
           "title": "מעקב אצל רופא/ת הילדים",
-          "body": "חשוב להמשיך מעקב במרפאה בקהילה לפי ההמלצות — שם מכירים את ההיסטוריה הרפואית וילוו אתכם גם אחרי הביקור."
+          "body": "חשוב להמשיך במעקב אצל רופא/ת הילדים, לפי ההמלצות. שם מכירים את הילד/ה, וימשיכו ללוות אתכם גם אחרי הביקור."
         }
       ],
       "admission": [
         {
-          "body": "הצוות החליט להמשיך עם טיפול בבית חולים. הילד/ה יעבור למחלקת אשפוז, שם יהיה מעקב מקרוב והתאמה בהתאם לצרכים."
+          "body": "הצוות החליט שצריך להמשיך את הטיפול בבית החולים. הילד/ה יעבור/תעבור למחלקה, ושם ימשיכו לטפל ולעקוב מקרוב."
         },
         {
           "title": "המעבר למחלקה",
-          "body": "המעבר עצמו יכול להיות עומס נוסף אחרי ביקור ארוך. חשוב לתת לילד/ה זמן והסברים, ולהמשיך את ההתאמות שעזרו בדרך."
+          "body": "אחרי ביקור ארוך, גם המעבר עצמו יכול להיות קשה. כדאי לתת לילד/ה זמן והסברים, ולהמשיך עם מה שעזר עד עכשיו."
         },
         {
           "title": "בחדר האשפוז",
-          "body": "במחלקה יהיו חדר חדש, צוות חדש וסביבה לא מוכרת. אפשר לבקש להביא דברים אהובים של הילד/ה, ולהסביר לצוות המחלקה מה עזר בבדיקות."
+          "body": "במחלקה יש חדר חדש, צוות חדש ומקום לא מוכר. אפשר להביא דברים אהובים מהבית, ולספר לצוות המחלקה מה עזר עד עכשיו."
         },
         {
           "title": "תמיכה משפחתית",
-          "body": "הורים יכולים להישאר קרוב, לספר לצוות על הילד/ה, ולהמשיך עם ההתאמות שהוכיחו שהן עוזרות. זו עבודת צוות."
+          "body": "מבוגר מהמשפחה נשאר תמיד ליד הילד/ה. לכל ילד/ה יש מיטה וארונית, ולהורה יש כורסה. במחלקה יש כיתה שאפשר לשחק בה, ללמוד וליצור, ויש גם משחקייה."
         },
         {
           "title": "חיבור עם צוות המחלקה",
-          "body": "אנחנו מכינים דוח קצר לצוות המחלקה עם כל ההתאמות שעזרו. זה יעזור להם להמשיך את הטיפול בצורה הטובה ביותר לילד/ה."
+          "body": "אנחנו מכינים לצוות המחלקה סיכום קצר של כל מה שעזר, כדי שיוכלו להמשיך לטפל בילד/ה בדרך שמתאימה לו/לה."
         }
       ]
     },
@@ -1035,7 +1050,7 @@
       },
       "procedures": {
         "title": "איך מתכוננים יחד?",
-        "desc": "הכנה לבדיקות ולפרוצדורות, שלב אחרי שלב"
+        "desc": "הכנה לבדיקות ולטיפולים, שלב אחרי שלב"
       },
       "map": {
         "title": "איפה אנחנו?",
@@ -1043,10 +1058,10 @@
       },
       "calm": {
         "title": "מה עושים כשקשה?",
-        "desc": "הנחיות קצרות להורה ברגעי מצוקה"
+        "desc": "טיפים קצרים להורה, לרגעים קשים"
       },
       "requests": {
-        "title": "על מה אפשר לבקש?",
+        "title": "מה אפשר לבקש?",
         "desc": "התאמות שאפשר לבקש מהצוות"
       },
       "discharge": {
@@ -1089,13 +1104,13 @@
       "subtitle": "משהו רגוע להסתכל עליו בזמן בדיקה, דקירה או המתנה ארוכה. הילד/ה בוחר/ת מה לראות.",
       "bubble": "אפשר להסתכל לכאן במקום על היד. אני נשאר איתכם עד שזה נגמר.",
       "aria": "מה רוצים לראות",
-      "note": "אם המכשיר מוגדר ל\"הפחתת תנועה\", האנימציות לא ירוצו — הבועות והציור יישארו במקום. אפשר גם פשוט לספור יחד עד עשר; גם זו הסחת דעת טובה.",
+      "note": "אם במכשיר מוגדרת \"הפחתת תנועה\", האנימציות לא יזוזו, והבועות והציור יישארו במקום. אפשר גם פשוט לספור יחד עד עשר, וגם זה עוזר להסיח את הדעת.",
       "cross": "💗 לעוד דברים שעוזרים כשקשה"
     },
     "storyRequests": {
-      "subtitle": "אלה בקשות לגיטימיות לגמרי. הצוות רגיל אליהן, וזה בסדר גמור לבקש.",
+      "subtitle": "מותר לבקש את כל אלה. הצוות רגיל לבקשות כאלה.",
       "bubble": "אתם המומחים לילד/ה שלכם. אם משהו יעזור — אפשר פשוט לבקש, גם באמצע.",
-      "note": "הזמינות של כל התאמה תלויה במצב הרפואי, בציוד ובעומס באותו רגע. גם כשלא מתאפשר — שווה לשאול."
+      "note": "לא כל דבר אפשרי בכל רגע: זה תלוי במצב הרפואי, בציוד ובעומס. אבל תמיד שווה לשאול."
     },
     "storyFeedback": {
       "subtitle": "כמה שאלות קצרות — כדי שנוכל לשפר את הכלי. אין צורך בשם או בפרטים מזהים.",
@@ -1121,7 +1136,7 @@
         "לא",
         "מעדיף/ה לא לענות"
       ],
-      "diagNote": "עוזר לנו להבין מי משתמש בכלי ועד כמה הוא מסייע לאוכלוסיות שונות. אין חובה לענות, והתשובה אנונימית.",
+      "diagNote": "זה עוזר לנו להבין מי משתמש בכלי, ולמי הוא עוזר. אין חובה לענות, והתשובה אנונימית.",
       "notesTitle": "עוד משהו שתרצו לספר? (לא חובה)",
       "notePh": "מה עזר, מה חסר, מה נשמח לשפר…",
       "submit": "שליחת משוב",

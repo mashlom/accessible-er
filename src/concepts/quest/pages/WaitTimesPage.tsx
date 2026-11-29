@@ -17,7 +17,7 @@ export function WaitTimesPage() {
   const isActive = active?.id === 'wait-before-triage'
 
   function handleDone() {
-    const procIds = ['temperature', 'saturation', 'blood-pressure']
+    const procIds = ['weight', 'temperature', 'saturation', 'blood-pressure']
     const anyProcDone = procIds.some((pid) => loadProcs().has(pid))
     if (!anyProcDone) completeProcedure('wait-before-triage')
     completeActive()

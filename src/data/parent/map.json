@@ -3,55 +3,55 @@
     "areas": {
       "entrance": {
         "name": "כניסה וקבלה",
-        "note": "הכניסה למלר״ד ודלפק המזכירות. כאן פותחים תיק ונרשמים.",
+        "note": "הכניסה למלר״ד ודלפק המזכירות. כאן נרשמים ופותחים תיק.",
         "next": "טריאז׳ — ממש בסמוך",
         "stage": "reception"
       },
       "triage": {
         "name": "חדר האחיות",
-        "note": "כאן אחות מודדת ובודקת מצב ראשוני. סמוך לכניסה.",
+        "note": "כאן האחות שוקלת, מודדת ובודקת איך הילד/ה מרגיש/ה. קרוב לכניסה.",
         "next": "חדר ההמתנה, עד שקוראים לרופא/ה",
         "stage": "triage"
       },
       "waiting": {
         "name": "חדר המתנה",
-        "note": "אזור ישיבה להמתנה. לרוב האזור הכי עמוס ורועש. אפשר לבקש פינה שקטה יותר.",
+        "note": "כאן יושבים ומחכים. לרוב זה המקום הכי עמוס ורועש. אפשר לבקש פינה שקטה יותר.",
         "next": "חדר בדיקה, כשמגיע התור",
         "stage": "wait-doctor"
       },
       "outside": {
         "name": "המתנה בחוץ / באזור סמוך",
-        "note": "אם המצב הרפואי מאפשר ובתיאום עם הצוות, אפשר לצאת לאזור סמוך או החוצה — טוב למי שצריך תנועה או שקט. יש שם מקום לשבת ולזוז מעט. הצוות יקרא לכם כשמגיע התור — אין התראה בטלפון או באפליקציה.",
+        "note": "אם המצב הרפואי מאפשר, ובתיאום עם הצוות, אפשר לצאת החוצה או לאזור קרוב. זה טוב למי שצריך לזוז או צריך שקט. יש שם איפה לשבת ומקום לזוז קצת. הצוות יקרא לכם כשיגיע התור — אין הודעה בטלפון או באפליקציה.",
         "next": "חוזרים פנימה כשקוראים לנו"
       },
       "quiet-room": {
         "name": "חדר מותאם",
-        "note": "חדר טיפולים מותאם ושקט יותר, סמוך לעמדת הקבלה, עם פאנלים חושיים וגירויים מופחתים — אפשר לבצע בו גם טיפולים כמו עירוי או ניטור בסביבה רגועה. הצוות מפנה לשם ילדים שמתאים להם, לפי הצורך והפניוּת. אפשר לספר לצוות על הצרכים המיוחדים.",
+        "note": "חדר טיפולים שקט יותר, ליד הקבלה, עם פאנלים חושיים ופחות גירויים. אפשר לקבל בו גם טיפולים, כמו עירוי או ניטור, במקום רגוע. הצוות מפנה לשם ילדים שזה מתאים להם, לפי הצורך ולפי מה שפנוי. אפשר לספר לצוות על הצרכים המיוחדים.",
         "next": "חוזרים לשלב שבו היינו — רגועים יותר"
       },
       "treatment": {
         "name": "חדרי בדיקה וטיפול",
-        "note": "כאן בודק הרופא/ה ומבצעים טיפולים. לרוב חדר סגור ושקט יחסית.",
+        "note": "כאן הרופא/ה בודק/ת ונותנים טיפולים. לרוב זה חדר סגור ושקט יחסית.",
         "next": "בדיקות נוספות, המתנה לתוצאות או שחרור",
         "stage": "treatment"
       },
       "imaging": {
         "name": "חדר רנטגן",
-        "note": "כאן מצלמים תמונה של העצמות. הילד עומד או שוכב בנחת לרגע.",
+        "note": "כאן מצלמים את העצמות. הילד/ה עומד/ת או שוכב/ת רגע בלי לזוז.",
         "next": "חוזרים להמתין לתוצאות",
         "stage": "tests"
       },
       "restroom": {
         "name": "שירותים",
-        "note": "שירותים לשימוש המשפחות, וגם מקום לבדיקת שתן. לחלק מהילדים זה מרחב מציף — יש ריח, ולפעמים רעש חזק של ההדחה. אפשר להיכנס לרגע קצר ולצאת."
+        "note": "שירותים למשפחות, וגם המקום לבדיקת שתן. לחלק מהילדים זה מקום מציף: יש ריח, ולפעמים ההדחה רועשת. אפשר להיכנס לרגע ולצאת."
       },
       "doctor": {
         "name": "חדר רופאים",
-        "note": "כאן בודקים את הילד ומחליטים איזה טיפול נדרש."
+        "note": "כאן בודקים את הילד/ה ומחליטים איזה טיפול צריך."
       },
       "ct": {
         "name": "חדר CT",
-        "note": "כאן מצלמים תמונה של הגוף. הילד שוכב על מיטה שנכנסת לטבעת גדולה ושומר על שכיבה שקטה."
+        "note": "כאן מצלמים את הגוף מבפנים. הילד/ה שוכב/ת על מיטה שנכנסת לטבעת גדולה, ושוכב/ת בלי לזוז."
       }
     },
     "load": {
@@ -64,47 +64,47 @@
     "areas": {
       "entrance": {
         "name": "Entrance and reception",
-        "note": "The entrance to the ER and the desk of the secretaries. This is where your file is opened and you register.",
+        "note": "The entrance to the ER and the reception desk. This is where you register and a file is opened.",
         "next": "Triage — right nearby",
         "stage": "reception"
       },
       "triage": {
         "name": "Nurses' room",
-        "note": "A nurse measures and checks the first condition here. Close to the entrance.",
+        "note": "Here a nurse weighs your child, takes measurements and checks how they feel. Close to the entrance.",
         "next": "The waiting room, until the doctor calls you",
         "stage": "triage"
       },
       "waiting": {
         "name": "Waiting room",
-        "note": "Seating for waiting. Usually the busiest and loudest area. You can ask for a quieter corner.",
+        "note": "This is where you sit and wait. It's usually the busiest and loudest place. You can ask for a quieter corner.",
         "next": "An examination room, when your turn comes",
         "stage": "wait-doctor"
       },
       "outside": {
         "name": "Waiting outside / in a nearby area",
-        "note": "If your child's condition allows and it is agreed with the staff, you can step out to a nearby area or outside. It is good for those who need movement or quiet. There is a place to sit and move a little. The staff will call you when your turn comes — there is no alert on the phone or the app.",
+        "note": "If your child's condition allows, and it's agreed with the staff, you can go outside or to a nearby area. It's good for those who need to move or need quiet. There's somewhere to sit and room to move a little. The staff will call you when your turn comes — there's no message on the phone or the app.",
         "next": "Back inside when we are called"
       },
       "quiet-room": {
         "name": "Adapted room",
-        "note": "An adapted, quieter treatment room near the reception desk, with sensory panels and fewer stimuli. Treatments such as an IV or monitoring can also be done here in a calm setting. The staff directs children here when it suits them, according to need and availability. You can tell the staff about your child's needs.",
+        "note": "A quieter treatment room near reception, with sensory panels and fewer stimuli. Treatments such as an IV or monitoring can also be given here, in a calm place. The staff send children here when it suits them, depending on need and on what's free. You can tell the staff about your child's special needs.",
         "next": "Back to the stage where we were — calmer now"
       },
       "treatment": {
         "name": "Examination and treatment rooms",
-        "note": "The doctor examines here and treatments are done. Usually a closed and relatively quiet room.",
+        "note": "Here the doctor examines your child and treatments are given. It's usually a closed, fairly quiet room.",
         "next": "Further tests, waiting for results, or discharge",
         "stage": "treatment"
       },
       "imaging": {
         "name": "X-ray room",
-        "note": "Here pictures of the bones are taken. The child stands or lies still for a moment.",
+        "note": "Here pictures of the bones are taken. The child stands or lies down for a moment without moving.",
         "next": "Back to waiting for the results",
         "stage": "tests"
       },
       "restroom": {
         "name": "Toilet",
-        "note": "Toilets for families, and also a place for a urine test. For some children this is an overwhelming space — there is a smell, and sometimes a loud flush. You can go in for a short moment and come out."
+        "note": "Toilets for families, and also the place for a urine test. For some children this place is overwhelming: there's a smell, and sometimes the flush is loud. You can go in for a moment and come out."
       },
       "doctor": {
         "name": "Doctor's room",
@@ -112,7 +112,7 @@
       },
       "ct": {
         "name": "CT room",
-        "note": "Here the body is scanned. The child lies on a bed that slides into a big ring and stays very still."
+        "note": "Here pictures are taken of the inside of the body. The child lies on a bed that slides into a big ring, and lies without moving."
       }
     },
     "load": {
@@ -125,47 +125,47 @@
     "areas": {
       "entrance": {
         "name": "Вход и регистратура",
-        "note": "Вход в приёмный покой и стойка регистратуры. Здесь открывают карту и регистрируют вас.",
+        "note": "Вход в приёмный покой и стойка регистратуры. Здесь вас регистрируют и открывают карту.",
         "next": "Триаж — совсем рядом",
         "stage": "reception"
       },
       "triage": {
         "name": "Кабинет медсестер",
-        "note": "Здесь медсестра измеряет показатели и оценивает первичное состояние. Рядом со входом.",
+        "note": "Здесь медсестра взвешивает ребёнка, проводит измерения и смотрит, как он себя чувствует. Рядом со входом.",
         "next": "Зал ожидания, пока не позовут к врачу",
         "stage": "triage"
       },
       "waiting": {
         "name": "Зал ожидания",
-        "note": "Зона для ожидания с сидячими местами. Обычно самая людная и шумная. Можно попросить более тихий уголок.",
+        "note": "Здесь сидят и ждут. Обычно это самое людное и шумное место. Можно попросить более тихий уголок.",
         "next": "Смотровая, когда подойдёт очередь",
         "stage": "wait-doctor"
       },
       "outside": {
         "name": "Ожидание снаружи / в соседней зоне",
-        "note": "Если состояние ребёнка позволяет и это согласовано с персоналом, можно выйти в соседнюю зону или на улицу. Это хорошо тем, кому нужны движение или тишина. Там есть место, где можно сесть и немного походить. Персонал позовёт вас, когда подойдёт очередь, — звонка или уведомления в телефоне или приложении не будет.",
+        "note": "Если состояние ребёнка позволяет и это согласовано с персоналом, можно выйти на улицу или в соседнюю зону. Это хорошо тем, кому нужно подвигаться или нужна тишина. Там есть где сесть и где немного подвигаться. Персонал позовёт вас, когда подойдёт очередь, — сообщения в телефоне или приложении не будет.",
         "next": "Возвращаемся внутрь, когда зовут"
       },
       "quiet-room": {
         "name": "Адаптированная комната",
-        "note": "Адаптированная, более тихая комната для процедур рядом со стойкой регистратуры, с сенсорными панелями и меньшим количеством раздражителей. Здесь можно провести и процедуры, например капельницу или наблюдение, в спокойной обстановке. Персонал направляет сюда детей, которым это подходит, — по необходимости и при наличии места. Вы можете рассказать персоналу о потребностях ребёнка.",
+        "note": "Более тихая процедурная рядом с регистратурой, с сенсорными панелями и меньшим количеством раздражителей. Здесь можно получить и процедуры, например капельницу или мониторинг, в спокойной обстановке. Персонал направляет сюда детей, которым это подходит, — по необходимости и если комната свободна. Можно рассказать персоналу об особых потребностях ребёнка.",
         "next": "Возвращаемся к тому этапу, где были, — теперь спокойнее"
       },
       "treatment": {
         "name": "Смотровые и процедурные",
-        "note": "Здесь врач осматривает и проводятся процедуры. Обычно закрытая и относительно тихая комната.",
+        "note": "Здесь врач осматривает ребёнка и проводят процедуры. Обычно это закрытая и относительно тихая комната.",
         "next": "Дополнительные анализы, ожидание результатов или выписка",
         "stage": "treatment"
       },
       "imaging": {
         "name": "Рентген кабинет",
-        "note": "Здесь делают снимки костей. Ребёнок стоит или лежит спокойно, не двигаясь.",
+        "note": "Здесь делают снимки костей. Ребёнок минутку стоит или лежит, не двигаясь.",
         "next": "Возвращаемся ждать результаты",
         "stage": "tests"
       },
       "restroom": {
         "name": "Туалет",
-        "note": "Туалеты для семей, а также место для анализа мочи. Для некоторых детей это переполняющее пространство: есть запах, а иногда громко работает смыв. Можно зайти ненадолго и выйти."
+        "note": "Туалеты для семей и место для анализа мочи. Для некоторых детей здесь слишком много всего: есть запах, а иногда смыв громкий. Можно зайти на минутку и выйти."
       },
       "doctor": {
         "name": "Кабинет врача",
@@ -173,7 +173,7 @@
       },
       "ct": {
         "name": "Кабинет КТ",
-        "note": "Здесь делают снимки тела. Ребёнок лежит на кровати, которая въезжает в большое кольцо, и не двигается."
+        "note": "Здесь делают снимки тела изнутри. Ребёнок лежит на кровати, которая въезжает в большое кольцо, и не двигается."
       }
     },
     "load": {

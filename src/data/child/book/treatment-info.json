@@ -3,48 +3,49 @@
     "iv": {
       "title": "Капельница",
       "world": "Тонкая мягкая трубочка помогает лекарству дойти прямо до крови — медленно и спокойно.",
-      "what": "В руку тебе введут тонкую мягкую трубочку. Сначала введут маленькую иглу, потом игла выйдет, а мягкая трубочка останется. Через трубочку медленно пойдёт жидкость или лекарство.",
-      "feel": "Сначала будет короткий укол. Потом ты почувствуешь только мягкую трубочку на руке. Когда жидкость начнёт идти, может быть немного холодно. Если подождать минутку, это пройдёт, и почти ничего не будет чувствоваться.",
-      "prepare": "Можно заранее попросить обезболивающий крем. Подумай, чем отвлечься, например книжкой или любимой песней. Помни: трубочка мягкая, это не игла.",
+      "what": "Мягкая трубочка уже стоит в руке. Её поставили в самом начале, поэтому нового укола не будет. К ней подключают тонкую трубку, и жидкость медленно идёт внутрь.",
+      "feel": "Сначала может быть немного холодно. Потом почти ничего не чувствуется. Наклейка держит трубочку на месте.",
+      "prepare": "Стоит подумать, что поможет скоротать время, например книжка или любимая песня. И важно помнить: укола не будет, трубочка уже в руке.",
       "canAsk": [
-        "Обезболивающий крем заранее",
-        "Отвлечься, и чтобы рядом был один человек, который всё объясняет",
+        "Чтобы сказали, перед тем как подключат трубку",
+        "Что-нибудь, чтобы скоротать время, и один человек, который всё объясняет",
         "Заклеить трубочку наклейкой, чтобы на неё не смотреть"
       ]
     },
     "medication": {
       "title": "Лекарство",
       "world": "Иногда лекарство — это сироп, а иногда оно приходит через трубочку. Оно помогает тебе почувствовать себя лучше.",
-      "what": "Тебе дадут лекарство. Иногда это сироп, который нужно выпить, а иногда оно идёт через капельницу. Лекарство поможет телу почувствовать себя лучше.",
-      "feel": "Сироп может быть сладким или с необычным вкусом. Через капельницу почти ничего не чувствуется.",
-      "prepare": "Можно спросить, какой у лекарства вкус и можно ли выбрать. Приготовь воду или что-нибудь, чтобы заесть вкус.",
+      "what": "Иногда лекарство — это сироп со вкусом малины, его пьют, а иногда оно идёт через трубочку. Лекарство помогает телу почувствовать себя лучше.",
+      "feel": "Сироп со вкусом малины. Через трубочку почти ничего не чувствуется.",
+      "prepare": "Сироп со вкусом малины, так что вкус известен заранее. Если разрешат, после него можно попить воды.",
       "canAsk": [
-        "Спросить про варианты вкуса",
-        "Попросить воду или перекус после",
-        "Самому подержать стаканчик"
+        "Чтобы сказали, перед тем как дать лекарство",
+        "Если разрешат, попить воды после",
+        "Подержать стаканчик самостоятельно"
       ],
       "videoName": "Приём лекарства"
     },
     "inhalation": {
       "title": "Ингаляция",
-      "world": "Лекарство попадает в дыхание прямо туда, где нужно. Ты дышишь как обычно, а туман делает свою работу.",
-      "what": "Дышать сильно не нужно. На лицо наденут мягкую маску. Из неё пойдёт прохладный воздух с лекарством, и ты просто дышишь как обычно. Это помогает дышать легче.",
+      "world": "Лекарство попадает внутрь с дыханием, прямо туда, где нужно. Дышим как обычно, а туман делает свою работу.",
+      "what": "Дышать сильно не нужно. На лицо наденут мягкую маску. Из неё пойдёт прохладный воздух с лекарством, и ты просто дышишь как обычно. Это помогает дышать легче. Когда жидкость в стаканчике закончится, маску снимают.",
       "feel": "На лице будет влажный прохладный воздух. Иногда немного щекочет глаза. Аппарат тихо шумит.",
-      "prepare": "Можно заранее посмотреть на маску и понюхать её. Помни: не нужно дышать с силой, только держать маску на лице и дышать как обычно.",
+      "prepare": "Можно заранее посмотреть на маску и понюхать её. И важно помнить: не нужно дышать сильно, только держать маску на лице и дышать как обычно.",
       "canAsk": [
         "Держать маску вместе с мамой или папой",
         "Попросить уменьшить поток воздуха, если щекочет глаза или лицо",
-        "Сидеть на коленях у мамы или папы"
+        "Сидеть на коленях у мамы или папы",
+        "Очки виртуальной реальности во время ингаляции"
       ]
     },
     "bandage": {
       "title": "Повязка",
       "world": "Повязка защищает больное место, как охранник у двери.",
-      "what": "Место на теле закроют чистым мягким бинтом, чтобы его защитить.",
-      "feel": "Бинт мягкий, как обёртывание. Обычно это приятно и не больно.",
-      "prepare": "Можно посмотреть на бинт и потрогать его. Можно выбрать, с какого места начать.",
+      "what": "Место обматывают чистым мягким бинтом, чтобы его защитить.",
+      "feel": "Это как мягкая обёртка. Обычно это не больно.",
+      "prepare": "Можно заранее посмотреть на бинт и потрогать его. Можно выбрать, с какого места начать.",
       "canAsk": [
-        "Выбрать цвет или вид бинта",
+        "Потрогать бинт до начала",
         "Попросить делать медленно",
         "Подержать конец бинта"
       ]
@@ -52,21 +53,21 @@
     "cast": {
       "title": "Гипс или лангета",
       "world": "Гипс — это твёрдый домик для твоей кости, пока она не срастётся.",
-      "what": "Руку или ногу обмотают мягким материалом. Он застывает и бережно держит кость, пока она срастается. Когда начинают обматывать, перерывов делать нельзя: гипс застывает и должен точно подойти к форме тела. Поэтому нужно немного подождать, пока врач его подгоняет.",
+      "what": "Руку или ногу обматывают мягким материалом. Он застывает и держит кость, пока она срастается. Когда начинают обматывать, останавливаться посередине нельзя, потому что гипс застывает и должен точно подойти по форме тела. Поэтому нужно немного подождать, пока врач подгоняет гипс.",
       "feel": "Когда гипс застывает, он может ненадолго стать тёплым. Потом он становится твёрдым и немного тяжёлым.",
-      "prepare": "Можно узнать, что гипс защищает кость и помогает ей зажить. Заранее подумай, хочешь ли ты сидеть или лежать. Ещё можно решить, будут ли рядом мама или папа, или ты побудешь без них. Важно знать: когда начинают накладывать гипс, посередине не останавливаются.",
+      "prepare": "Хорошо знать, что гипс бережёт кость и помогает ей срастись. Можно заранее подумать, хочется ли сидеть или лежать и будут ли рядом мама или папа. Важно знать: когда начинают накладывать гипс, посередине не останавливаются.",
       "canAsk": [
         "Выбрать, сидеть или лежать",
-        "Выбрать, будут ли рядом мама или папа, или ты побудешь без них",
+        "Выбрать, будут ли рядом мама или папа",
         "Чтобы тебе медленно объясняли каждый шаг перед началом"
       ]
     },
     "stitches": {
       "title": "Заклеивание раны или швы",
-      "world": "Врач закрывает рану клеем или швами, и она остаётся на месте, пока заживает.",
-      "what": "Рану закроют специальным клеем или маленькими швами. Иногда сначала наносят обезболивающее средство. Его кладут прохладным, закрывают прозрачной наклейкой и немного ждут, до 45 минут, пока место «уснёт». Иногда обезболивать не нужно, и рану просто заклеивают. Клей такой же, как тот, что ты знаешь по садику или школе, только чистый, и он держит кожу.",
-      "feel": "После обезболивающего место немеет, и боли не будет, может быть только прикосновение или давление. Когда клей застывает, может стать немного тепло. Тогда можно попросить подуть на лицо прохладным воздухом, чтобы не так чувствовалось.",
-      "prepare": "Можно попросить обезболивающее средство заранее, если нужно. Подумай, чем заняться, пока всё делают: посмотреть что-нибудь в телефоне, поговорить с мамой или папой или послушать сказку.",
+      "world": "Врач закрывает рану клеем или швами, и они держат её закрытой, пока она заживает.",
+      "what": "Рану закрывают специальным клеем или маленькими швами. Обычно сначала наносят крем, который «усыпляет» это место. Он прохладный. Его закрывают прозрачной наклейкой и немного ждут, до 45 минут, пока место не уснёт. Иногда обезболивать не нужно, и тогда начинают сразу. Клей похож на тот, что знаком по садику или школе, только чистый, и он держит кожу.",
+      "feel": "После крема место онемело, и не больно. Может быть, чувствуется только прикосновение или давление. Когда клей застывает, место может немного нагреться. Можно попросить подуть прохладным воздухом на лицо, и так это меньше чувствуется.",
+      "prepare": "Если нужно, можно заранее попросить обезболивающий крем. Стоит подумать, чем заняться в это время: посмотреть что-нибудь в телефоне, поговорить с мамой или папой или послушать сказку.",
       "canAsk": [
         "Обезболивающее средство для этого места и подождать, пока оно подействует",
         "Держать маму или папу за руку, смотреть что-нибудь в телефоне или слушать сказку",
@@ -79,48 +80,49 @@
     "iv": {
       "title": "Drip",
       "world": "A soft thin tube helps the medicine reach my blood, slowly and calmly.",
-      "what": "A soft thin tube is put into your arm. First a tiny needle goes in, then the needle comes out and the soft tube stays. Medicine or fluid slowly goes through the tube.",
-      "feel": "First there is a short poke. After that you only feel the soft tube on your arm. When the fluid starts to flow, it may feel a little cold. If you wait a minute, that goes away and you hardly feel anything.",
-      "prepare": "You can ask for a numbing cream beforehand. Think about what will distract you, for example a book or your favourite song. Remember: the tube is soft, and it is not a needle.",
+      "what": "The soft tube is already in your hand. It was put there at the start, so there is no new poke. A thin tube is connected to it, and the fluids slowly go in.",
+      "feel": "At first it may feel a little cold. Then you hardly feel anything. A sticker holds the tube in place.",
+      "prepare": "Think about what will help pass the time, for example a book or your favourite song. Remember: there is no poke, the tube is already in your hand.",
       "canAsk": [
-        "A numbing cream beforehand",
-        "Something to distract you, and one person who explains everything",
+        "Ask them to tell you before they connect the tube",
+        "Something to help pass the time, and one person who explains everything",
         "A sticker over the tube, so you do not have to look at it"
       ]
     },
     "medication": {
       "title": "Medicine",
       "world": "Sometimes the medicine is a syrup, and sometimes it comes through the tube. It helps me feel better.",
-      "what": "You will get some medicine. Sometimes it is a syrup to drink, and sometimes it goes through a drip. The medicine helps your body feel better.",
-      "feel": "The syrup can be sweet or taste strange. Through a drip you hardly feel anything.",
-      "prepare": "You can ask what the medicine tastes like and whether you can choose. Get some water or something to take the taste away.",
+      "what": "Sometimes the medicine is a raspberry syrup to drink, and sometimes it goes in through the soft tube. The medicine helps your body feel better.",
+      "feel": "The syrup tastes of raspberry. Through the tube you hardly feel anything.",
+      "prepare": "The syrup tastes of raspberry, so you know the taste beforehand. If it is allowed, you can drink some water afterwards.",
       "canAsk": [
-        "Ask about the flavour choices",
-        "Ask for water or a snack afterwards",
+        "Ask them to tell you before they give it",
+        "If it is allowed, drink some water afterwards",
         "Hold the cup yourself"
       ],
       "videoName": "Taking medicine"
     },
     "inhalation": {
       "title": "Inhalation",
-      "world": "The medicine goes into my breathing, right to where it is needed. I breathe as usual, and the mist does its job.",
-      "what": "You do not need to breathe hard. A soft mask goes on your face. Cool air with medicine comes out of it, and you just breathe as usual. This helps you breathe more easily.",
+      "world": "The medicine goes in with each breath, right to where it is needed. You breathe as usual, and the mist does the work.",
+      "what": "You do not need to breathe hard. A soft mask goes on your face. Cool air with medicine comes out of it, and you just breathe as usual. This helps you breathe more easily. When the liquid in the little cup is finished, the mask comes off.",
       "feel": "Your face feels moist, cool air. Sometimes it tickles your eyes. The machine makes a quiet hum.",
       "prepare": "You can look at the mask and smell it beforehand. Remember: you do not need to breathe hard, just hold the mask on your face and breathe as usual.",
       "canAsk": [
         "Hold the mask together with mum or dad",
         "Ask for less airflow if it tickles your eyes or face",
-        "Sit on mum's or dad's lap"
+        "Sit on mum's or dad's lap",
+        "Virtual reality glasses during the inhalation"
       ]
     },
     "bandage": {
       "title": "Bandage",
       "world": "The bandage protects the sore place, like a guard at the door.",
-      "what": "The place on your body is covered with a clean soft bandage, to keep it safe.",
-      "feel": "It feels like a soft wrap. It is usually nice and does not hurt.",
-      "prepare": "You can look at the bandage and touch it. You can choose where to start.",
+      "what": "The place is wrapped in a clean, soft bandage, to keep it safe.",
+      "feel": "It feels like a soft wrap. Usually it does not hurt.",
+      "prepare": "You can look at the bandage and touch it first. You can choose where to start.",
       "canAsk": [
-        "Choose the colour or kind of bandage",
+        "Touch the bandage before they start",
         "Ask them to go slowly",
         "Hold the end of the bandage"
       ]
@@ -128,21 +130,21 @@
     "cast": {
       "title": "Cast or splint",
       "world": "The cast is a hard house for your bone until it heals.",
-      "what": "Your arm or leg is wrapped in a soft material. It hardens and gently holds the bone while it heals. When the wrapping starts, there are no breaks: the cast hardens and has to fit your body exactly. So you wait a little while the doctor fits it.",
+      "what": "Your arm or leg is wrapped in a soft material. It hardens and holds the bone while it heals. Once the wrapping starts, they cannot stop halfway, because the cast hardens and has to fit the body exactly. So you wait a little while the doctor fits the cast.",
       "feel": "When the cast hardens, it may feel warm for a little while. Then it becomes hard and a little heavy.",
-      "prepare": "You can find out that the cast protects the bone and helps it heal. Think ahead about whether you want to sit or lie down. You can also decide whether mum or dad will be with you, or whether you will be without them. Good to know: once they start putting on the cast, they do not stop in the middle.",
+      "prepare": "It is good to know that the cast keeps the bone safe and helps it join. You can think ahead about whether you want to sit or lie down, and whether mum or dad will be with you. Good to know: once they start putting on the cast, they do not stop halfway.",
       "canAsk": [
         "Choose whether to sit or lie down",
-        "Choose whether mum or dad will be with you, or you stay without them",
+        "Choose whether mum or dad will be with you",
         "Ask for each step to be explained slowly before it starts"
       ]
     },
     "stitches": {
       "title": "Glue or stitches for the wound",
-      "world": "The doctor closes the wound with glue or stitches, and it stays in place while it heals.",
-      "what": "The wound is closed with special glue or with tiny stitches. Sometimes a numbing cream is put on first. It feels cool, it is covered with a clear sticker, and you wait a little, up to 45 minutes, until the place goes to sleep. Sometimes no numbing is needed, and the wound is just glued. The glue is like the one you know from kindergarten or school, only clean, and it holds the skin together.",
-      "feel": "After the numbing cream the place goes numb, and you do not feel pain, maybe only touch or pressure. When the glue hardens, it can become a little warm. Then you can ask for cool air to be blown on your face, so you notice it less.",
-      "prepare": "You can ask for the numbing cream beforehand if you need it. Think about what to do while it happens: look at something on a phone, talk to mum or dad, or listen to a story.",
+      "world": "The doctor closes the wound with glue or stitches, and they keep it closed until it heals.",
+      "what": "The wound is closed with special glue or with tiny stitches. Usually a numbing cream is put on first. It feels cool, it is covered with a clear sticker, and you wait a little, up to 45 minutes, until the place goes to sleep. Sometimes no numbing is needed, and then they start right away. The glue is like the one you know from kindergarten or school, only clean, and it holds the skin together.",
+      "feel": "After the cream the place is numb, and it does not hurt. Maybe you only feel touch or pressure. When the glue hardens, the place can get a little warm. You can ask for cool air to be blown on your face, so you feel it less.",
+      "prepare": "If needed, you can ask for a numbing cream beforehand. Think about what to do meanwhile: look at something on a phone, talk to mum or dad, or listen to a story.",
       "canAsk": [
         "Numbing cream for this place, and wait for it to work",
         "Hold mum's or dad's hand, look at something on a phone or listen to a story",
@@ -155,48 +157,49 @@
     "iv": {
       "title": "עירוי",
       "world": "לפעמים התרופה צריכה להיכנס ישר לדם. צינורית רכה עוזרת לה להגיע לשם, לאט ובשקט.",
-      "what": "מכניסים לזרוע צינורית דקה ורכה. קודם נכנסת מחט קטנה, ואחר כך המחט יוצאת והצינורית הרכה נשארת. דרכה זורם לאט נוזל או תרופה.",
-      "feel": "בהתחלה יש עקיצה קצרה. אחר כך מרגישים רק את הצינורית הרכה על היד. כשהנוזל מתחיל לזרום, אפשר להרגיש קצת קור. אם מחכים דקה, זה עובר, וכמעט לא מרגישים כלום.",
-      "prepare": "אפשר לבקש קרם משכך כאב מראש. כדאי לחשוב על מה שיסיח את הדעת, למשל ספר או שיר אהוב. זכור: הצינורית רכה, והיא לא מחט.",
+      "what": "הצינורית הרכה כבר נמצאת ביד. שמו אותה בהתחלה, ולכן אין דקירה חדשה. מחברים אליה צינור דק, והנוזלים נכנסים דרכו לאט.",
+      "feel": "בהתחלה זה יכול להרגיש קצת קר. אחר כך כמעט לא מרגישים כלום. מדבקה מחזיקה את הצינורית במקום.",
+      "prepare": "כדאי לחשוב מה יעזור להעביר את הזמן, למשל ספר או שיר אהוב. וחשוב לזכור: אין דקירה, הצינורית כבר ביד.",
       "canAsk": [
-        "קרם משכך כאב מראש",
-        "משהו שיסיח את הדעת, ואדם אחד שמסביר הכול",
+        "שיגידו לפני שמחברים את הצינור",
+        "משהו שיעזור להעביר את הזמן, ואדם אחד שמסביר הכול",
         "מדבקה על הצינורית, כדי לא להסתכל עליה"
       ]
     },
     "medication": {
       "title": "תרופה",
       "world": "לפעמים התרופה היא סירופ, ולפעמים היא מגיעה דרך הצינורית. היא עוזרת לי להרגיש טוב יותר.",
-      "what": "תקבל תרופה. לפעמים זה סירופ לשתות, ולפעמים זה עובר דרך עירוי. התרופה עוזרת לגוף להרגיש טוב יותר.",
-      "feel": "הסירופ יכול להיות מתוק או בטעם מוזר. דרך העירוי כמעט לא מרגישים כלום.",
-      "prepare": "אפשר לשאול איזה טעם יש לתרופה ואם אפשר לבחור. כדאי להכין מים או משהו שיעזור להסיר את הטעם.",
+      "what": "לפעמים התרופה היא סירופ בטעם פטל ששותים, ולפעמים היא נכנסת דרך הצינורית. התרופה עוזרת לגוף להרגיש טוב יותר.",
+      "feel": "לסירופ יש טעם של פטל. דרך הצינורית כמעט לא מרגישים כלום.",
+      "prepare": "הסירופ בטעם פטל, אז יודעים מראש מה הטעם. אם מותר, אפשר לשתות מים אחרי.",
       "canAsk": [
-        "לשאול על אפשרויות טעם",
-        "לבקש מים או נשנוש אחרי",
-        "להחזיק את הכוס בעצמך"
+        "שיגידו לפני שנותנים את התרופה",
+        "אם מותר, לשתות מים אחרי",
+        "להחזיק את הכוס לבד"
       ],
       "videoName": "נטילת תרופה"
     },
     "inhalation": {
       "title": "אינהלציה",
-      "world": "התרופה נכנסת לנשימה שלי, בדיוק לאן שהיא צריכה. אני נושם רגיל, והאדים עושים את העבודה.",
-      "what": "לא צריך לנשום חזק. שמים מסכה רכה על הפנים. יוצא ממנה אוויר קריר עם תרופה, ואתה פשוט נושם כרגיל. זה עוזר לנשום קצת יותר קל.",
-      "feel": "על הפנים מרגישים אוויר לח וקריר. לפעמים זה מדגדג בעיניים. המכשיר משמיע רחש שקט.",
-      "prepare": "אפשר להסתכל על המסכה ולהריח אותה מראש. זכור: לא צריך לנשום חזק, רק להחזיק את המסכה על הפנים ולנשום כרגיל.",
+      "world": "התרופה נכנסת עם הנשימה, בדיוק למקום שצריך. נושמים רגיל, והאדים עושים את העבודה.",
+      "what": "שמים על הפנים מסכה רכה. יוצא ממנה אוויר קריר עם תרופה, ופשוט נושמים רגיל. לא צריך לנשום חזק. זה עוזר לנשום יותר בקלות. כשהנוזל בכוסית נגמר, מורידים את המסכה.",
+      "feel": "על הפנים מרגישים אוויר לח וקריר. לפעמים זה מדגדג בעיניים. המכשיר עושה רעש שקט.",
+      "prepare": "אפשר להסתכל על המסכה ולהריח אותה לפני. וחשוב לזכור: לא צריך לנשום חזק, רק להחזיק את המסכה על הפנים ולנשום רגיל.",
       "canAsk": [
         "להחזיק את המסכה יחד עם אמא או אבא",
-        "לבקש להקטין את זרימת האוויר אם זה מדגדג בעיניים או בפנים",
-        "לשבת על הברכיים של אמא או אבא"
+        "להחליש את האוויר אם זה מדגדג בעיניים או בפנים",
+        "לשבת על הברכיים של אמא או אבא",
+        "משקפי מציאות מדומה בזמן האינהלציה"
       ]
     },
     "bandage": {
       "title": "תחבושת",
       "world": "התחבושת מגינה על המקום שנפגע, כמו שומר שעומד ליד הדלת.",
-      "what": "המקום בגוף מכוסה בתחבושת רכה ונקייה, כדי להגן עליו.",
-      "feel": "זה מרגיש כמו עטיפה רכה. בדרך כלל זה נעים ולא כואב.",
-      "prepare": "אפשר להסתכל על התחבושת ולגעת בה. אפשר לבחור מאיפה להתחיל.",
+      "what": "עוטפים את המקום בתחבושת רכה ונקייה, כדי לשמור עליו.",
+      "feel": "זה מרגיש כמו עטיפה רכה. בדרך כלל זה לא כואב.",
+      "prepare": "אפשר להסתכל על התחבושת ולגעת בה לפני. אפשר לבחור מאיפה להתחיל.",
       "canAsk": [
-        "לבחור צבע או סוג של תחבושת",
+        "לגעת בתחבושת לפני שמתחילים",
         "לבקש לעשות לאט",
         "להחזיק את קצה התחבושת"
       ]
@@ -204,21 +207,21 @@
     "cast": {
       "title": "גבס או סד",
       "world": "הגבס הוא בית קשיח לעצם שלך, עד שהיא מתחברת.",
-      "what": "את היד או הרגל עוטפים בחומר רך. הוא מתקשה ומחזיק בעדינות את העצם, בזמן שהיא מתחברת. כשמתחילים לעטוף, אי אפשר לעשות הפסקות: הגבס מתקשה וצריך להתאים בדיוק לגוף. לכן מחכים קצת, בזמן שהרופא מתאים את הגבס.",
-      "feel": "כשהגבס מתקשה, הוא יכול להיות חם לרגע. אחר כך הוא נעשה קשיח וקצת כבד.",
-      "prepare": "אפשר לדעת שהגבס מגן על העצם ועוזר לה להתחבר. כדאי לחשוב מראש אם רוצים לשבת או לשכב. אפשר גם להחליט אם אמא או אבא יהיו לידך, או שתהיה בלעדיהם. חשוב לדעת: כשמתחילים לשים את הגבס, לא עוצרים באמצע.",
+      "what": "עוטפים את היד או את הרגל בחומר רך. הוא מתקשה ומחזיק את העצם בזמן שהיא מתחברת. כשמתחילים לעטוף, אי אפשר לעצור באמצע, כי הגבס מתקשה וצריך להתאים בדיוק לגוף. לכן מחכים קצת, בזמן שהרופא מתאים את הגבס.",
+      "feel": "כשהגבס מתקשה, הוא יכול להיות חם לרגע. אחר כך הוא קשה וקצת כבד.",
+      "prepare": "טוב לדעת שהגבס שומר על העצם ועוזר לה להתחבר. אפשר לחשוב מראש אם רוצים לשבת או לשכב, ואם אמא או אבא יהיו לידך. חשוב לדעת: כשמתחילים לשים את הגבס, לא עוצרים באמצע.",
       "canAsk": [
         "לבחור אם לשבת או לשכב",
-        "לבחור אם אמא או אבא יהיו לידך, או שתהיה בלעדיהם",
+        "לבחור אם אמא או אבא יהיו לידך",
         "שיסבירו לאט כל שלב לפני שמתחילים"
       ]
     },
     "stitches": {
       "title": "הדבקת הפצע או תפרים",
-      "world": "הרופא סוגר את הפצע בדבק או בתפרים, והוא נשאר במקומו עד שהוא מתרפא.",
-      "what": "את הפצע סוגרים בדבק מיוחד או בתפרים קטנים. לפעמים קודם מורחים קרם משכך כאב. הוא קריר, מכסים אותו במדבקה שקופה, ומחכים קצת, עד 45 דקות, עד שהמקום נרדם. לפעמים לא צריך להרדים, והפצע רק נדבק. הדבק הוא כמו הדבק שאתה מכיר מהגן או מבית הספר, רק נקי, והוא מחזיק את העור.",
-      "feel": "אחרי הקרם המקום נעשה מקהה, ולא מרגישים כאב, אולי רק מגע או לחץ. כשהדבק מתקשה, המקום יכול להתחמם קצת. אז אפשר לבקש שיפיחו על הפנים אוויר קריר, כדי שזה יורגש פחות.",
-      "prepare": "אפשר לבקש קרם משכך כאב מראש, אם צריך. כדאי לחשוב מה לעשות בזמן שזה קורה: להסתכל על משהו בטלפון, לדבר עם אמא או אבא, או להקשיב לסיפור.",
+      "world": "הרופא סוגר את הפצע בדבק או בתפרים, והם מחזיקים אותו סגור עד שהוא מתרפא.",
+      "what": "סוגרים את הפצע בדבק מיוחד או בתפרים קטנים. בדרך כלל קודם מורחים קרם שמרדים את המקום. הוא קריר. מכסים אותו במדבקה שקופה ומחכים קצת, עד 45 דקות, עד שהמקום נרדם. לפעמים לא צריך להרדים, ואז מתחילים ישר. הדבק דומה לדבק שמכירים מהגן או מבית הספר, רק נקי, והוא מחזיק את העור.",
+      "feel": "אחרי הקרם המקום רדום, ולא כואב. אולי מרגישים רק מגע או לחץ. כשהדבק מתקשה, המקום יכול להתחמם קצת. אפשר לבקש שינשפו אוויר קריר על הפנים, וככה מרגישים את זה פחות.",
+      "prepare": "אם צריך, אפשר לבקש קרם משכך כאב מראש. כדאי לחשוב מה לעשות בזמן הזה: להסתכל על משהו בטלפון, לדבר עם אמא או אבא, או להקשיב לסיפור.",
       "canAsk": [
         "קרם משכך כאב למקום הזה, ולחכות שיפעל",
         "להחזיק את היד של אמא או אבא, להסתכל על משהו בטלפון או להקשיב לסיפור",

@@ -2,8 +2,18 @@
   "set": "procedures",
   "tool": "OpenAI GPT Image (high-quality image generation); commercial use permitted under OpenAI Services Agreement section 4.1: customer owns output to the extent permitted by law, no attribution requirement. Outputs may not be unique; no guarantee of copyright protection or third-party clearance. https://openai.com/policies/services-agreement/",
   "palette": "neutral: soft white, light grey, pale blue, mint, peach",
-  "notes": "Generated on a flat chroma-key background, keyed to real transparency (RGBA), each object cropped and centred to fit within the central ~80% (56-455 px of 512). Contact shadow not preserved by keying. Teddy bear in procedure-hospital has a simple stitched face as the brief requested a teddy. MLR review pending.",
+  "notes": "Generated on a flat chroma-key background, keyed to real transparency (RGBA), each object cropped and centred to fit within the central ~80% (56-455 px of 512). Contact shadow not preserved by keying. Teddy bear in procedure-hospital has a simple stitched face as the brief requested a teddy. MLR review pending. Weight (added 2026-11-29): delivered 512x512 RGBA; the faint green chroma spill in the soft shadow was neutralised before conversion to 256px WebP.",
   "files": [
+    {
+      "file": "procedure-weight.png",
+      "kind": "procedure",
+      "id": "weight",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "description": "Weighing - a small rounded bathroom scale with two felt footprints and a blank glowing display",
+      "url": "delivered in the chat on 2026-11-29 (not hosted)"
+    },
     {
       "file": "procedure-temperature.png",
       "kind": "procedure",

@@ -8,11 +8,11 @@
       "title": "משחקים במיון",
       "desc": "בוחרים עולם ומשחקים כדי להכיר את הביקור במיון.",
       "action": "לבחירת עולם",
-      "journey": "בוחרים עולם ומשחקים, כדי שהביקור במיון יהפוך למסע מרתק."
+      "journey": "בוחרים עולם ומשחקים, והביקור במיון הופך למסע."
     },
     "talk": {
-      "title": "בוא נדבר!",
-      "desc": "שיחה קצרה על מה הולך להיות היום"
+      "title": "בואו נדבר!",
+      "desc": "שיחה קצרה על מה שיקרה היום"
     },
     "read": {
       "title": "קוראים במיון",
@@ -21,16 +21,16 @@
     },
     "parentLabel": "מרכז ההורה",
     "parentDesc": "להורים: מידע והכוונה לקראת הביקור במיון ובמהלכו, צעד אחר צעד.",
-    "reasonAsk": "ספרו לי — מה הביא אתכם היום?",
+    "reasonAsk": "למה הגעתם היום?",
     "reasonLabel": "באנו היום בגלל",
     "reasonChange": "שינוי",
     "reason": {
       "title": "למה באנו היום?",
-      "subtitle": "הבחירה עוזרת לי להראות לכם את הדרך הצפויה. אפשר לשנות בכל רגע — וכל ביקור מתחיל אותו דבר.",
+      "subtitle": "כך אוכל להראות לכם מה צפוי היום. כל ביקור מתחיל באותה דרך, ואפשר לשנות את הבחירה בכל רגע.",
       "aria": "סיבת ההגעה",
       "routeHeading": "הדרך הצפויה שלנו",
       "optional": " · לפי הצורך",
-      "note": "זו דוגמה בלבד. הסדר והזמנים עשויים להשתנות לפי החלטת הצוות הרפואי ולפי העומס במיון.",
+      "note": "זו רק דוגמה. הסדר והזמנים יכולים להשתנות לפי החלטת הצוות הרפואי והעומס במיון.",
       "toTrail": "לשביל שלנו",
       "clear": "ניקוי הבחירה"
     },
@@ -39,7 +39,7 @@
       "subtitle": "כל עיגול הוא תחנה בביקור. לוחצים על תחנה כדי לראות מה קורה בה, מה עלול להיות קשה, ומה אפשר לבקש.",
       "hereSuffix": " — אנחנו כאן",
       "hereOn": "📍 אנחנו כאן — לביטול",
-      "note": "הזמנים הם טווחים להמחשה בלבד. הסדר והזמנים עשויים להשתנות לפי החלטת הצוות ולפי העומס במיון.",
+      "note": "הזמנים הם רק הערכה. הסדר והזמנים יכולים להשתנות לפי החלטת הצוות והעומס במיון.",
       "crossLink": "🏠 מה קורה בסוף הביקור, בדרך הביתה",
       "lead": "איפה אנחנו עכשיו ומה הלאה"
     },
@@ -48,7 +48,7 @@
       "all": "בדיקות נוספות"
     },
     "wait": {
-      "note": "הזמנים בעמוד הזה הם טווחים בלבד. הסדר והזמנים עשויים להשתנות לפי החלטת הצוות ולפי העומס במיון.",
+      "note": "הזמנים בעמוד הזה הם רק הערכה. הסדר והזמנים יכולים להשתנות לפי החלטת הצוות והעומס במיון.",
       "duration": "⏱️ משך זמן משוער",
       "wait": "⏳ זמן המתנה משוער"
     },
@@ -65,19 +65,19 @@
         ],
         [
           "גם היציאה היא מעבר",
-          "אחרי ביקור ארוך ומעייף, עצם היציאה יכולה להרגיש כמו שינוי גדול. אפשר לצאת לאט, ולהיפרד מהמרחב לפני שיוצאים."
+          "אחרי ביקור ארוך ומעייף, גם היציאה עצמה יכולה להרגיש כמו שינוי גדול. אפשר לצאת לאט, ולהיפרד מהמקום לפני שיוצאים."
         ],
         [
           "בבית",
-          "בבית אולי יהיה צורך בזמן, בשקט ובחזרה הדרגתית לשגרה. לפעמים התגובה למה שעברנו מגיעה רק אחר כך — וגם זה טבעי."
+          "בבית אולי יהיה צורך בזמן, בשקט ובחזרה לאט לשגרה. לפעמים התגובה למה שעבר עליכם מגיעה רק אחר כך, וגם זה טבעי."
         ],
         [
           "ציוד או אביזרים לבית",
-          "לפעמים צריך בבית ציוד קטן — למשל כיסוי אטום לגבס כדי להתקלח בלי להרטיב. הצוות יסביר מה צריך ואיפה להשיג."
+          "לפעמים צריך בבית ציוד קטן. למשל, כדי להתקלח בלי להרטיב את הגבס, אפשר לעטוף אותו בניילון. אפשר גם לשאול את הרופא/ה אם יש אביזרים שכדאי לקנות, שיקלו על הילד/ה."
         ],
         [
           "מעקב אצל רופא/ת הילדים",
-          "חשוב להמשיך מעקב במרפאה בקהילה לפי ההמלצות — שם מכירים את ההיסטוריה הרפואית וילוו אתכם גם אחרי הביקור."
+          "חשוב להמשיך במעקב אצל רופא/ת הילדים, לפי ההמלצות. שם מכירים את הילד/ה, וימשיכו ללוות אתכם גם אחרי הביקור."
         ]
       ],
       "closing": "כל הכבוד לכם. נתראה — ושיהיה לכם רק טוב 💛",
@@ -103,11 +103,11 @@
       "title": "Play in the ER",
       "desc": "Choose a world and play to get to know the ER visit.",
       "action": "Choose a world",
-      "journey": "Choose a world and play, so the ER visit becomes an exciting journey."
+      "journey": "Choose a world and play, and the ER visit becomes a journey."
     },
     "talk": {
       "title": "Let's talk!",
-      "desc": "A short chat about what is going to happen today"
+      "desc": "A short chat about what will happen today"
     },
     "read": {
       "title": "Read in the ER",
@@ -116,16 +116,16 @@
     },
     "parentLabel": "Parent centre",
     "parentDesc": "For parents: information and guidance before and during the ER visit, step by step.",
-    "reasonAsk": "Tell me — what brought you here today?",
+    "reasonAsk": "Why did you come today?",
     "reasonLabel": "Reason for the visit",
     "reasonChange": "Change",
     "reason": {
       "title": "Why did we come today?",
-      "subtitle": "Your choice helps me show you the expected route. You can change it at any time — every visit starts the same way.",
+      "subtitle": "This way I can show you what to expect today. Every visit starts the same way, and you can change your choice at any time.",
       "aria": "Reason for the visit",
       "routeHeading": "Our expected route",
       "optional": " · if needed",
-      "note": "This is only an example. The order and times may change depending on the medical team's decision and how busy the ER is.",
+      "note": "This is just an example. The order and times can change depending on the medical team's decision and how busy the ER is.",
       "toTrail": "To our trail",
       "clear": "Clear the choice"
     },
@@ -134,7 +134,7 @@
       "subtitle": "Each circle is a stop of the visit. Tap a stop to see what happens there, what may be hard, and what you can ask for.",
       "hereSuffix": " — we are here",
       "hereOn": "📍 We are here — tap to undo",
-      "note": "The times are ranges for illustration only. The order and times may change depending on the medical team's decision and how busy the ER is.",
+      "note": "The times are only an estimate. The order and times can change depending on the team's decision and how busy the ER is.",
       "crossLink": "🏠 What happens at the end of the visit, on the way home",
       "lead": "Where we are now and what comes next"
     },
@@ -143,7 +143,7 @@
       "all": "More tests"
     },
     "wait": {
-      "note": "The times on this page are ranges only. The order and times may change depending on the team's decision and how busy the ER is.",
+      "note": "The times on this page are only an estimate. The order and times can change depending on the team's decision and how busy the ER is.",
       "duration": "⏱️ Estimated duration",
       "wait": "⏳ Estimated waiting time"
     },
@@ -164,15 +164,15 @@
         ],
         [
           "At home",
-          "At home you may need time, quiet and a gradual return to routine. Sometimes the reaction to what we went through comes only later — that is natural too."
+          "At home you may need time, quiet and a slow return to routine. Sometimes the reaction to what you went through only comes later, and that's natural too."
         ],
         [
           "Equipment or aids for home",
-          "Sometimes a little equipment is needed at home — for example a waterproof cover for a cast, so you can shower without getting it wet. The team will explain what is needed and where to get it."
+          "Sometimes a little equipment is needed at home. For example, to shower without getting the cast wet, you can wrap it in a plastic bag. You can also ask the doctor whether there are accessories worth buying that would make things easier for your child."
         ],
         [
           "Follow-up with the paediatrician",
-          "It is important to continue follow-up with your child's paediatrician in the community, as recommended. They know your child and will support you after the visit too."
+          "It's important to keep up follow-up with your child's paediatrician, as recommended. They know your child there, and will keep supporting you after the visit too."
         ]
       ],
       "closing": "Well done, all of you. See you — and wishing you only good things 💛",
@@ -198,10 +198,10 @@
       "title": "Играем в приёмном покое",
       "desc": "Выбираем мир и играем, чтобы познакомиться с визитом в приёмный покой.",
       "action": "К выбору мира",
-      "journey": "Выбираем мир и играем, чтобы визит в приёмный покой стал увлекательным путешествием."
+      "journey": "Выбираем мир и играем, и визит в приёмный покой превращается в путешествие."
     },
     "talk": {
-      "title": "Давай поговорим!",
+      "title": "Давайте поговорим!",
       "desc": "Короткий разговор о том, что будет сегодня"
     },
     "read": {
@@ -211,16 +211,16 @@
     },
     "parentLabel": "Центр для родителей",
     "parentDesc": "Родителям: информация и подсказки перед визитом в приёмный покой и во время него, шаг за шагом.",
-    "reasonAsk": "Расскажите — что привело вас сегодня?",
+    "reasonAsk": "Почему вы пришли сегодня?",
     "reasonLabel": "Причина визита",
     "reasonChange": "Изменить",
     "reason": {
-      "title": "Почему вы пришли сегодня?",
-      "subtitle": "Выбор помогает показать вам ожидаемый путь. Его можно изменить в любой момент — любой визит начинается одинаково.",
+      "title": "Почему мы пришли сегодня?",
+      "subtitle": "Так я смогу показать вам, чего ожидать сегодня. Каждый визит начинается одинаково, а выбор можно изменить в любой момент.",
       "aria": "Причина визита",
       "routeHeading": "Наш ожидаемый путь",
       "optional": " · по необходимости",
-      "note": "Это только пример. Порядок и время могут меняться по решению медицинской команды и из-за загруженности приёмного покоя.",
+      "note": "Это только пример. Порядок и время могут меняться по решению медицинской команды и в зависимости от загруженности приёмного покоя.",
       "toTrail": "К нашему пути",
       "clear": "Сбросить выбор"
     },
@@ -229,7 +229,7 @@
       "subtitle": "Каждый кружок — это этап визита. Нажмите на этап, чтобы увидеть, что там происходит, что может быть трудно и что можно попросить.",
       "hereSuffix": " — мы здесь",
       "hereOn": "📍 Мы здесь — отменить",
-      "note": "Указано ориентировочное время. Порядок и время могут меняться по решению медицинской команды и из-за загруженности приёмного покоя.",
+      "note": "Время указано примерно. Порядок и время могут меняться по решению команды и в зависимости от загруженности приёмного покоя.",
       "crossLink": "🏠 Что происходит в конце визита, по дороге домой",
       "lead": "Где мы сейчас и что дальше"
     },
@@ -238,7 +238,7 @@
       "all": "Другие обследования"
     },
     "wait": {
-      "note": "Указано ориентировочное время. Порядок и время могут меняться по решению медицинской команды и из-за загруженности приёмного покоя.",
+      "note": "Время на этой странице указано примерно. Порядок и время могут меняться по решению команды и в зависимости от загруженности приёмного покоя.",
       "duration": "⏱️ Примерная длительность",
       "wait": "⏳ Примерное время ожидания"
     },
@@ -259,15 +259,15 @@
         ],
         [
           "Дома",
-          "Дома может понадобиться время, тишина и постепенное возвращение к привычному ритму. Иногда реакция на пережитое приходит только потом — и это тоже нормально."
+          "Дома может понадобиться время, тишина и неспешное возвращение к привычному ритму. Иногда реакция на пережитое приходит только потом, и это тоже нормально."
         ],
         [
           "Оборудование или принадлежности для дома",
-          "Иногда дома нужно небольшое оборудование, например водонепроницаемый чехол для гипса, чтобы мыться и не мочить его. Команда объяснит, что нужно и где это взять."
+          "Иногда дома нужно небольшое оборудование. Например, чтобы мыться, не намочив гипс, его можно обернуть полиэтиленовым пакетом. Можно также спросить врача, какие приспособления стоит купить, чтобы ребёнку было легче."
         ],
         [
           "Наблюдение у педиатра",
-          "Важно продолжить наблюдение у педиатра по месту жительства по рекомендациям. Он знает вашего ребёнка и будет сопровождать вас и после визита."
+          "Важно продолжать наблюдение у педиатра, как рекомендовано. Там знают вашего ребёнка и будут помогать вам и после визита."
         ]
       ],
       "closing": "Вы молодцы! До встречи — и пусть всё будет хорошо!",

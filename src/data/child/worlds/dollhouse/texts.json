@@ -3,92 +3,93 @@
     "name": "בית הבובות",
     "stages": {
       "reception": {
-        "label": "קבלה בדלפק הכניסה",
-        "hint": "רושמים את השם בפנקס הכניסה לבית",
-        "story": "כשנכנסים לבית הבובות, רושמים את השם בפנקס הכניסה ומקבלים תג שם קטן וצמיד יפה, שילוו אותנו בכל החדרים של הבית. גם בקבלה של המיון נקבל מספר שילווה אותנו בין התחנות.",
+        "label": "דלפק הכניסה",
+        "hint": "כותבים את השם בפנקס בכניסה",
+        "story": "כשנכנסים לבית הבובות, כותבים את השם בפנקס ומקבלים תג שם וצמיד. הם איתנו בכל החדרים בבית. גם בקבלה של המיון מקבלים מספר, והוא איתנו בכל התחנות.",
         "done": "קיבלנו תג וצמיד!"
       },
       "wait-before-triage": {
         "label": "הספסל במסדרון",
-        "hint": "יושבים על הספסל עד שהחייל קורא",
-        "story": "לפני שנכנסים לחדרים, יושבים על הספסל במסדרון עד שהחייל קורא לנו. גם במיון, מחכים בחדר ההמתנה עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש.",
+        "hint": "יושבים על הספסל עד שהחייל קורא לנו",
+        "story": "לפני שנכנסים לחדרים, יושבים על הספסל במסדרון עד שהחייל קורא לנו. גם במיון מחכים בחדר ההמתנה עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש.",
         "done": "חיכינו!"
       },
       "triage": {
         "label": "חדר המדידות",
-        "hint": "החייל עוזר למדוד ולבדוק",
-        "story": "בחדר המדידות החייל מודד ובודק שהבובות מוכנות לשחק. גם במיון, האחות בודקת איך אנחנו מרגישים: מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע.",
+        "hint": "החייל שוקל ומודד",
+        "story": "בחדר המדידות החייל שוקל ומודד את הבובות, ובודק שהן מוכנות לשחק. גם במיון האחות בודקת איך אנחנו מרגישים. היא שוקלת אותנו, מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע.",
         "done": "הכול נמדד!"
       },
       "wait-doctor": {
         "label": "חדר האורחים",
-        "hint": "ממתינים בנחת עד שקוראים בשם",
-        "story": "הדובי הרופא עוזר לכל הבובות בבית, ולכן לפעמים מחכים לו בחדר האורחים. גם במיון, מחכים לרופא או לרופאה. ההמתנה יכולה להיות ארוכה, אבל לא שכחו אותנו.",
+        "hint": "מחכים בנחת עד שקוראים לנו",
+        "story": "הדובי הרופא עוזר לכל הבובות בבית, אז לפעמים מחכים לו בחדר האורחים. גם במיון מחכים לרופא או לרופאה. לפעמים מחכים הרבה זמן, אבל לא שכחו אותנו.",
         "done": "הדובי הגיע!"
       },
       "doctor": {
         "label": "החדר של הדובי הרופא",
         "hint": "הדובי הרופא בודק בעדינות",
-        "story": "הדובי הרופא מקשיב ובודק בעדינות, ואז מחליט מה עושים עכשיו. גם במיון, הרופא או הרופאה מדברים איתנו ובודקים את הגוף, ובסוף הבדיקה הם יודעים מה כדאי לעשות."
+        "story": "הדובי הרופא מקשיב ובודק בעדינות, ואז מחליט מה עושים. גם במיון הרופא או הרופאה מדברים איתנו ובודקים אותנו. בסוף הבדיקה הם יודעים מה כדאי לעשות."
       },
       "decision": {
         "label": "חזרה הביתה",
-        "hint": "סיימנו, אפשר לחזור הביתה",
-        "story": "בסוף הביקור בבית הבובות יוצאים מהדלת הקדמית. גם במיון, בסוף הצוות מסכם איתנו מה הלאה: לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים כדי להמשיך לטפל בנו."
+        "hint": "סיימנו, ושומעים מה הלאה",
+        "story": "בסוף הביקור בבית הבובות יוצאים מהדלת הקדמית. גם במיון, בסוף הצוות אומר לנו מה הלאה. לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים כדי להמשיך לטפל בנו."
       },
       "tests": {
         "label": "החדר של המכונה הקסומה",
-        "hint": "בדיקות דם, רנטגן ועוד",
-        "story": "בחדר של המכונה הקסומה מציצים בחלון הקטן ורואים דברים שלא רואים בעיניים. גם במיון, לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת שתן או צילום. עושים רק את הבדיקות שהרופא החליט עליהן.",
+        "hint": "בדיקת דם, צילום ועוד",
+        "story": "בחדר של המכונה הקסומה מציצים בחלון קטן ורואים דברים שלא רואים בעיניים. גם במיון לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת שתן או צילום. עושים רק את הבדיקות שהרופא החליט עליהן.",
         "done": "הכול נבדק!"
       },
       "treatment": {
         "label": "פינת הטיפול",
         "hint": "הארנבון מטפל במה שצריך",
-        "story": "בפינת הטיפול הארנבון עוזר לבובות שצריכות טיפול. גם במיון, אם צריך, נותנים לנו את הטיפול שהרופא החליט עליו, כמו תרופה, אינהלציה או תחבושת.",
+        "story": "בפינת הטיפול הארנבון עוזר לבובות שצריכות טיפול. גם במיון, אם צריך, מקבלים את הטיפול שהרופא החליט עליו, כמו תרופה, אינהלציה או תחבושת.",
         "done": "הטיפול הסתיים!"
       },
       "consult": {
         "label": "הינשופה באה לבקר",
         "hint": "הינשופה החכמה באה לעזור",
-        "story": "לפעמים הדובי קורא לינשופה החכמה, שיודעת הרבה על דבר אחד. גם במיון, לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא סימן שמשהו רע — רק שרוצים לדעת עוד.",
+        "story": "לפעמים הדובי קורא לינשופה החכמה, שיודעת הרבה על דבר אחד. גם במיון לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא אומר שמשהו רע. פשוט רוצים לדעת עוד.",
         "done": "הכרנו!"
       },
       "wait-results": {
         "label": "חדר ההמתנה השקט",
         "hint": "ממתינים לתשובות",
-        "story": "בחדר ההמתנה השקט מחכים לשמוע מה הבדיקות גילו, ואפשר לשחק בצעצועים. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
+        "story": "בחדר ההמתנה השקט אפשר לשחק בצעצועים ולחכות לשמוע מה הבדיקות גילו. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
         "done": "התשובות מוכנות!"
       }
     },
     "distractTitle": "חדר המשחקים 🎪",
     "procedureNarratives": {
-      "temperature": "החייל בודק לבובה חום במהירות — כדי לוודא שהיא חמה ומוכנה לשחק.",
-      "saturation": "קליפס קטן על האצבע של הבובה מראה כמה אוויר נכנס לריאות הקטנות שלה.",
-      "blood-pressure": "הרצועה מחבקת בעדינות את היד של הבובה, מתהדקת ואז משתחררת — כמו חיבוק גדול.",
-      "doctor-exam": "הדובי הרופא מקשיב לחזה של הבובה ומסתכל באוזניים, כדי לבדוק הכול בבית.",
-      "blood-test": "דקירה קטנה בקצה האצבע של הבובה — טיפה אחת של דם לבדיקה.",
-      "urine": "הבובה משתמשת בכוס קטנה בשירותים של הבית כדי לתת דגימה לבדיקה.",
+      "weight": "החייל שוקל את הבובה.",
+      "temperature": "החייל מודד לבובה חום, כדי לדעת שהיא מוכנה לשחק.",
+      "saturation": "אטב קטן על האצבע של הבובה בודק שיש לה מספיק אוויר בגוף.",
+      "blood-pressure": "שרוול רך מחבק את היד של הבובה, לוחץ קצת ואז משתחרר.",
+      "doctor-exam": "הדובי הרופא מקשיב לחזה של הבובה ומסתכל לה באוזניים.",
+      "blood-test": "דקירה קטנה בקצה האצבע של הבובה, ולוקחים טיפת דם לבדיקה.",
+      "urine": "הבובה עושה קצת פיפי לכוס קטנה בשירותים, ושולחים אותה לבדיקה.",
       "xray": "הבובה שוכבת על כרית רכה, והמצלמה מצלמת את העצמות שלה.",
-      "ultrasound": "ג׳ל רך ומכשיר עדין מראים את הבטן של הבובה על מסך קטן.",
-      "ct": "הבובה נכנסת לאט לתוך מנהרה עגולה ושוכבת בשקט, והמצלמה מצלמת אותה מכל הצדדים.",
-      "iv": "צינור רך וקטן מונח ביד של הבובה, והמים נוזלים לאט כדי שייטב לה.",
-      "medication": "הבובה לוקחת מעט תרופה בכפית קטנה, כמו שעושים כשלא מרגישים טוב.",
-      "inhalation": "הבובה נושמת אדים חמים דרך מסכה רכה, כמו בועות באמבטיה.",
-      "stitches": "הארנבון סוגר את השריטה הקטנה של הבובה בתפרים זעירים או בדבק — זה לא כואב.",
-      "cast": "על היד או הרגל של הבובה מניחים עטיפה רכה שמחזיקה אותה במקום, עד שהכול מתרפא.",
-      "bandage": "הברך של הבובה מקבלת חבישה רכה, מסודרת כמו מתנה יפה.",
-      "waiting-results": "הבובה מחכה בפינה נעימה של הבית, עד שהתוצאות מוכנות, עם ספר ביד."
+      "ultrasound": "עם ג׳ל ומכשיר עדין רואים את הבטן של הבובה על מסך קטן.",
+      "ct": "הבובה נכנסת לאט למנהרה עגולה ושוכבת בשקט, והמצלמה מצלמת אותה מכל הצדדים.",
+      "iv": "לבובה יש צינורית רכה ביד, ודרכה נכנסים לאט נוזלים שעוזרים לה.",
+      "medication": "הבובה לוקחת קצת תרופה בכפית קטנה, כמו שעושים כשלא מרגישים טוב.",
+      "inhalation": "הבובה נושמת אדים דרך מסכה רכה, והם עוזרים לה לנשום.",
+      "stitches": "הארנבון סוגר את החתך הקטן של הבובה בתפרים קטנים או בדבק. זה לא כואב.",
+      "cast": "על היד או הרגל של הבובה שמים גבס, והוא שומר עליה עד שהיא מחלימה.",
+      "bandage": "עוטפים את הברך של הבובה בתחבושת רכה, יפה כמו מתנה.",
+      "waiting-results": "הבובה מחכה עם ספר בפינה נעימה בבית, עד שהתשובות מוכנות."
     },
     "procedureVariants": {
       "temperature": [
         {
           "label": "בפה",
           "steps": [
-            "החייל נותן לנו מדחום קטן — שמים אותו בפה.",
-            "סוגרים את הפה חזק־חזק, כאילו יש בפנים סוכרייה מהמזנון של הבובות.",
-            "מחכים בשקט עד שהמדחום מסיים — אפשר לספור את הצעצועים על המדף.",
-            "שומעים ביפ קטן — החייל מסתכל על המדחום, וסיימנו."
+            "החייל נותן לנו מדחום קטן, ושמים אותו בפה.",
+            "סוגרים את הפה חזק־חזק, כאילו יש סוכריה בפנים.",
+            "מחכים בשקט עד שהמדחום מסיים. בינתיים אפשר לספור את הצעצועים על המדף.",
+            "שומעים ביפ קטן, החייל מסתכל על המדחום, וסיימנו."
           ]
         },
         {
@@ -96,130 +97,116 @@
           "steps": [
             "החייל שם מדחום קטן מתחת לבית השחי.",
             "מצמידים את הזרוע לגוף, כאילו מחבקים צעצוע אהוב.",
-            "מחכים בשקט עד שהמדחום מסיים — אפשר לספור את הצעצועים על המדף.",
-            "שומעים ביפ קטן — החייל מסתכל על המדחום, וסיימנו."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "עם אלחוש",
-          "steps": [
-            "קודם הארנבון מורח חומר קריר שמרדים את האזור, ומכסה במדבקה שקופה.",
-            "מחכים קצת עד שהאזור של החתך \"הולך לישון\", כמו בובה בעריסה.",
-            "הארנבון מחזיק את האזור וסוגר אותו בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים — לא כואב.",
-            "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, והארנבון שם חבישה נקייה מלמעלה."
-          ]
-        },
-        {
-          "label": "בלי אלחוש",
-          "steps": [
-            "לא צריך להרדים את האזור — הארנבון מתחיל מיד.",
-            "הארנבון מחזיק את האזור ושם עליו דבק (כמו דבק מהגן, רק נקי) — לא כואב.",
-            "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, והארנבון שם חבישה נקייה מלמעלה."
+            "מחכים בשקט עד שהמדחום מסיים. בינתיים אפשר לספור את הצעצועים על המדף.",
+            "שומעים ביפ קטן, החייל מסתכל על המדחום, וסיימנו."
           ]
         }
       ]
     },
     "procedureSteps": {
+      "weight": [
+        "החייל מראה לנו משקל קטן.",
+        "עולים עליו ועומדים רגע בלי לזוז, כמו בובה על מדף.",
+        "המשקל מראה כמה אנחנו שוקלים.",
+        "יורדים מהמשקל, וזהו, סיימנו."
+      ],
       "temperature": [
-        "החייל נותן לנו מדחום קטן — שמים אותו בפה.",
-        "סוגרים את הפה חזק־חזק, כאילו יש בפנים סוכרייה מהמזנון של הבובות.",
-        "מחכים בשקט עד שהמדחום מסיים — אפשר לספור את הצעצועים על המדף.",
-        "שומעים ביפ קטן — החייל מסתכל על המדחום, וסיימנו."
+        "החייל נותן לנו מדחום קטן, ושמים אותו בפה.",
+        "סוגרים את הפה חזק־חזק, כאילו יש סוכריה בפנים.",
+        "מחכים בשקט עד שהמדחום מסיים. בינתיים אפשר לספור את הצעצועים על המדף.",
+        "שומעים ביפ קטן, החייל מסתכל על המדחום, וסיימנו."
       ],
       "saturation": [
         "החייל שם אטב קטן ורך על האצבע.",
-        "נדלק בו אור אדום — כמו מנורת לילה בחדר השינה של הבובות.",
-        "הוא רק מסתכל — לא עושה כלום.",
+        "נדלק בו אור אדום, כמו מנורת לילה בחדר של הבובות.",
+        "האטב לא כואב. הוא רק מסתכל.",
         "אחרי רגע החייל מוריד אותו."
       ],
       "blood-pressure": [
         "החייל שם שרוול רך על הזרוע.",
-        "הוא מתנפח ומחבק את הזרוע, כמו דובי.",
-        "סופרים יחד עם החייל, והשרוול משחרר לבד.",
-        "אחר כך מורידים את השרוול — וזהו, סיימנו."
+        "הוא מתנפח ולוחץ קצת על הזרוע, כמו מצופים בבריכה.",
+        "סופרים יחד עם החייל, והשרוול משתחרר לבד.",
+        "אחר כך מורידים את השרוול, וזהו, סיימנו."
       ],
       "doctor-exam": [
-        "נפגוש את הדובי הרופא שרוצה לעזור לנו.",
-        "הדובי מקשיב לגוף עם סטטוסקופ — קצת קר, לא כואב.",
-        "אולי הדובי יסתכל בגרון ובאוזניים עם אור קטן.",
-        "בסוף הדובי יידע איך לעזור לנו."
+        "פוגשים את הדובי הרופא. הוא רוצה לעזור לנו.",
+        "הדובי מקשיב לגוף עם סטטוסקופ. קצת קר, לא כואב.",
+        "אולי הדובי יסתכל בגרון ובאוזניים עם פנס קטן.",
+        "בסוף הדובי יודע איך לעזור לנו."
       ],
       "blood-test": [
         "הארנבון מורח משחה שעושה את העור פחות רגיש.",
-        "גומייה רכה מחבקת את הזרוע, כמו צמיד של בובה.",
-        "דקירה קטנה וקצרה — ומסתכלים על הצעצועים על המדף.",
-        "הארנבון מדביק פלסטר עם ציור — כל הכבוד לנו!"
+        "גומייה רכה מתהדקת על הזרוע, כמו צמיד של בובה.",
+        "דקירה קטנה וקצרה. אפשר להסתכל על הצעצועים על המדף, או לבקש משקפי מציאות מדומה.",
+        "הארנבון מדביק פלסטר עם ציור. כל הכבוד לנו!"
       ],
       "urine": [
         "הולכים לשירותים, כמו בבית.",
         "עושים קצת פיפי לתוך כוס קטנה.",
         "נותנים את הכוס לארנבון.",
-        "זהו!"
+        "זהו, סיימנו!"
       ],
       "xray": [
         "נכנסים לחדר עם מצלמה גדולה.",
-        "לפעמים מלבישים לבוש כבד, כמו שמיכה של בובות — הוא מגן על הגוף.",
-        "עומדים או שוכבים בנחת, כמו בובה על המדף.",
-        "המצלמה מצלמת תמונה — לא מרגישים כלום.",
-        "סיימנו, אפשר לזוז שוב."
+        "לפעמים מלבישים לנו בגד כבד, כמו שמיכה של בובות. הוא מגן על הגוף.",
+        "עומדים או שוכבים בלי לזוז, כמו בובה על המדף.",
+        "המצלמה מצלמת תמונה. לא מרגישים כלום.",
+        "סיימנו, אפשר לזוז."
       ],
       "ultrasound": [
         "שוכבים בנחת על מיטה, כמו בובה בחדר השינה.",
-        "מורחים ג׳ל קצת קר על הבטן.",
-        "מקל חלק מחליק ומצייר תמונה על מסך — לפעמים לוחצים קצת, וזה בסדר.",
-        "אם מפריע אפשר לבקש רגע הפסקה.",
-        "מנגבים את הג׳ל — וסיימנו."
+        "מורחים על הבטן ג׳ל קצת קר.",
+        "מקל קטן וחלק מחליק על הבטן ומצייר תמונה על המסך. לפעמים הוא לוחץ קצת, וזה בסדר.",
+        "אם זה מפריע, אפשר לבקש הפסקה קטנה.",
+        "מנגבים את הג׳ל, וסיימנו."
       ],
       "ct": [
         "שוכבים על מיטה נוחה.",
-        "המיטה זזה לאט לתוך טבעת גדולה, כמו מנהרה של בובות.",
-        "שומעים רעש, ושוכבים בנחת כמו בובה על המדף.",
-        "המיטה חוזרת החוצה — סיימנו."
+        "המיטה נכנסת לאט לתוך טבעת גדולה, כמו מנהרה של בובות.",
+        "שומעים רעש, ושוכבים בלי לזוז, כמו בובה על המדף.",
+        "המיטה יוצאת החוצה, וסיימנו."
       ],
       "iv": [
-        "הארנבון מורח משחה שמרגיעה את העור.",
-        "דקירה קצרה, ואז הארנבון מכניס צינור רך ודק.",
-        "מוציאים את המחט, והצינור הרך נשאר כדי שהמים יטפטפו לאט — כמו ממזלף של בובות.",
-        "הארנבון מדביק מדבקה שמחזיקה את הצינור במקום."
+        "הצינורית הרכה כבר ביד. שמו אותה בהתחלה, אז אין דקירה חדשה.",
+        "הארנבון מחבר אליה צינור דק, והנוזלים נכנסים לאט, טיפה אחרי טיפה.",
+        "בהתחלה אולי קצת קר, ואחר כך כמעט לא מרגישים כלום.",
+        "הארנבון מדביק מדבקה שמחזיקה את הצינורית במקום."
       ],
       "medication": [
         "הארנבון מביא תרופה שעוזרת לגוף.",
-        "לפעמים שותים קצת סירופ מכפית קטנה, כמו בובה.",
-        "ולפעמים התרופה נכנסת דרך הצינור הרך.",
-        "ואפשר לשתות מים מכוס קטנה אחרי, בשביל הטעם."
+        "לפעמים שותים סירופ בטעם פטל מכפית קטנה, כמו בובה.",
+        "ולפעמים התרופה נכנסת דרך הצינורית הרכה.",
+        "אם מותר, אפשר לשתות מים מכוס קטנה אחרי."
       ],
       "inhalation": [
         "הארנבון שם על הפנים מסכה רכה עם אוויר קריר.",
-        "לא צריך לנשום בכוח — רק נושמים רגיל, כמו בובה שישנה.",
-        "לפעמים טיפה מדגדג בעיניים, ואפשר לבקש שהאוויר ייצא לאט יותר.",
-        "אפשר לצפות בסרטון בזמן הזה. אחרי כמה דקות הארנבון מוריד את המסכה — סיימנו."
+        "לא צריך לנשום חזק. נושמים רגיל, כמו בובה שישנה.",
+        "לפעמים זה מדגדג קצת בעיניים, ואפשר לבקש שהאוויר ייצא לאט יותר.",
+        "אפשר לראות סרטון או לבקש משקפי מציאות מדומה. כשהנוזל בכוסית נגמר, הארנבון מוריד את המסכה."
       ],
       "stitches": [
-        "לא צריך להרדים את האזור — הארנבון מתחיל מיד.",
-        "הארנבון מחזיק את האזור ושם עליו דבק (כמו דבק מהגן, רק נקי) — לא כואב.",
-        "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-        "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, והארנבון שם חבישה נקייה מלמעלה."
+        "קודם הארנבון מורח חומר קריר שמרדים את המקום, ומכסה במדבקה שקופה.",
+        "מחכים קצת, עד שהמקום \"הולך לישון\", כמו בובה בעריסה. לפעמים לא צריך להרדים, ואז מתחילים ישר.",
+        "הארנבון סוגר את החתך בדבק (כמו דבק של הגן, רק נקי) או בתפרים קטנים. זה לא כואב.",
+        "בזמן הזה אפשר לראות משהו בטלפון, לדבר עם אמא ואבא או לשמוע סיפור.",
+        "אם הדבק מתחמם קצת, עושים לנו רוח קרירה על הפנים. בסוף הארנבון שם תחבושת נקייה."
       ],
       "cast": [
         "בוחרים אם לשבת או לשכב, ואם אמא או אבא יהיו לידנו.",
         "הארנבון עוטף את היד או הרגל בשכבות רכות.",
-        "עכשיו מחכים רגע בסבלנות בלי לזוז, כמו בובה על המדף — אי אפשר לעצור באמצע, כדי שהגבס יתאים בדיוק.",
-        "הגבס מתקשה לאט ושומר על העצם — וכך היא מחלימה."
+        "עכשיו מחכים בלי לזוז, כמו בובה על המדף. אי אפשר לעצור באמצע, כדי שהגבס יתאים בדיוק.",
+        "הגבס מתקשה לאט ושומר על העצם עד שהיא מחלימה."
       ],
       "bandage": [
-        "הארנבון עוטף תחבושת רכה סביב האזור.",
-        "בעדינות, שכבה על שכבה, כמו לבובה.",
-        "בסוף הארנבון מדביק — נעים ומוגן."
+        "הארנבון עוטף תחבושת רכה סביב המקום.",
+        "בעדינות, שכבה אחרי שכבה, כמו לבובה.",
+        "בסוף הארנבון מדביק אותה. נעים ומוגן."
       ],
       "waiting-results": [
-        "סיימנו את כל הבדיקות — כל הכבוד לנו!",
-        "עכשיו מחכים לתשובות בחדר השקט. אפשר לשחק בצעצועים, לנוח או לראות סרטון.",
-        "הדובי והארנבון עובדים בשביל לעזור לנו. לא שכחו אותנו.",
-        "כשיהיו תשובות — הדובי יבוא לספר לנו."
+        "סיימנו את כל הבדיקות. כל הכבוד לנו!",
+        "עכשיו מחכים לתשובות בחדר השקט. אפשר לשחק בצעצועים, לנוח, לראות סרטון או לבקש משקפי מציאות מדומה.",
+        "הדובי והארנבון עובדים כדי לעזור לנו. לא שכחו אותנו.",
+        "כשיהיו תשובות, הדובי יבוא לספר לנו."
       ]
     },
     "calmLines": [
@@ -230,7 +217,7 @@
     "ui": {
       "decision": "מה הדובי הרופא החליט ←",
       "decisionTitle": "מה הדובי הרופא החליט",
-      "intro": "המסע במיון הילדים דומה לביקור בבית הבובות. מוכנים להיכנס?"
+      "intro": "הביקור במיון הילדים הוא כמו ביקור בבית הבובות. מוכנים להיכנס?"
     },
     "shop": {
       "hat-1": "כובע 1",
@@ -248,222 +235,209 @@
     "stages": {
       "reception": {
         "label": "Reception Desk",
-        "hint": "We write the name in the house entrance book",
-        "story": "When we come into the dollhouse, we write the name in the entrance book and get a little name tag and a pretty bracelet that go with us to every room in the house. At the ER's registration desk we also get a number that goes with us from station to station.",
+        "hint": "We write the name in the book at the entrance",
+        "story": "When we come into the dollhouse, we write the name in the book and get a name tag and a bracelet. They stay with us in every room of the house. At the ER's registration desk we also get a number, and it stays with us at every station.",
         "done": "Got our tag and bracelet!"
       },
       "wait-before-triage": {
         "label": "The Corridor Bench",
-        "hint": "We sit on the bench until the toy soldier calls",
+        "hint": "We sit on the bench until the toy soldier calls us",
         "story": "Before we go into the rooms, we sit on the bench in the corridor until the toy soldier calls us. In the ER too, we wait in the waiting room until the nurse calls us. Sometimes it is busy and noisy there.",
         "done": "We waited!"
       },
       "triage": {
         "label": "Measuring Room",
-        "hint": "The toy soldier helps to measure and check",
-        "story": "In the measuring room the toy soldier measures and checks that the dolls are ready to play. In the ER too, the nurse checks how we feel: takes our temperature, puts a little clip on a finger and a soft cuff on the arm.",
+        "hint": "The toy soldier weighs and measures",
+        "story": "In the measuring room the toy soldier weighs and measures the dolls and checks that they are ready to play. In the ER too, the nurse checks how we feel. She weighs us, takes our temperature, puts a little clip on a finger and a soft cuff on the arm.",
         "done": "All measured!"
       },
       "wait-doctor": {
         "label": "The Guest Room",
-        "hint": "We wait calmly until our name is called",
-        "story": "The teddy-bear doctor helps all the dolls in the house, so sometimes we wait for him in the guest room. In the ER too, we wait for the doctor. The wait can be long, but nobody has forgotten us.",
+        "hint": "We wait calmly until they call us",
+        "story": "The teddy-bear doctor helps all the dolls in the house, so sometimes we wait for him in the guest room. In the ER too, we wait for the doctor. Sometimes we wait a long time, but nobody has forgotten us.",
         "done": "The teddy is here!"
       },
       "doctor": {
         "label": "The Doctor's Room",
         "hint": "The teddy-bear doctor checks gently",
-        "story": "The teddy-bear doctor listens and checks gently, and then decides what we do next. In the ER too, the doctor talks with us and checks the body, and at the end of the check the doctor knows what is best to do."
+        "story": "The teddy-bear doctor listens and checks gently, and then decides what we do. In the ER too, the doctor talks with us and checks us. At the end of the check, the doctor knows what is best to do."
       },
       "decision": {
         "label": "Going Home",
-        "hint": "We are done, we can go home",
-        "story": "At the end of the visit to the dollhouse we go out through the front door. In the ER too, at the end the team tells us what comes next: most often we go home, and sometimes we stay the night in the hospital so they can keep looking after us."
+        "hint": "We're done, and we hear what comes next",
+        "story": "At the end of the visit to the dollhouse we go out through the front door. In the ER too, at the end the team tells us what comes next. Most often we go home, and sometimes we stay the night in the hospital so they can keep looking after us."
       },
       "tests": {
         "label": "The Magic Machine Room",
-        "hint": "Blood tests, an X-ray and more",
-        "story": "In the magic machine room we peek through the little window and see things we can't see with our eyes. In the ER too, sometimes we need tests, like a blood test, a urine test or an X-ray. We only do the tests the doctor decided on.",
+        "hint": "A blood test, an X-ray and more",
+        "story": "In the magic machine room we peek through a little window and see things we can't see with our eyes. In the ER too, sometimes we need tests, like a blood test, a urine test or an X-ray. We only do the tests the doctor decided on.",
         "done": "All checked!"
       },
       "treatment": {
         "label": "The Treatment Corner",
         "hint": "The bunny treats what needs treating",
-        "story": "In the treatment corner the bunny helps dolls who need treatment. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhaler mask or a bandage.",
+        "story": "In the treatment corner the bunny helps dolls who need treatment. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhalation or a bandage.",
         "done": "Treatment done!"
       },
       "consult": {
         "label": "The Owl Comes to Visit",
         "hint": "The wise owl comes to help",
-        "story": "Sometimes the teddy bear calls the wise owl, who knows a lot about one thing. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong — they just want to know more.",
+        "story": "Sometimes the teddy bear calls the wise owl, who knows a lot about one thing. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong. They just want to know more.",
         "done": "We met!"
       },
       "wait-results": {
         "label": "The Quiet Waiting Room",
         "hint": "We wait for the answers",
-        "story": "In the quiet waiting room we wait to hear what the tests found, and we can play with the toys. In the ER too, after the tests we wait for the answers, and sometimes it takes a while. When the answers are ready, the doctor will come and tell us.",
+        "story": "In the quiet waiting room we can play with the toys and wait to hear what the tests found. In the ER too, after the tests we wait for the answers, and sometimes it takes a while. When there are answers, the doctor will come and tell us.",
         "done": "The answers are ready!"
       }
     },
     "distractTitle": "The Playroom 🎪",
     "procedureNarratives": {
-      "temperature": "The toy soldier quickly checks the doll with a thermometer — to make sure it is warm and ready to play.",
-      "saturation": "A tiny clip on the doll’s finger shows how much air gets into its little lungs.",
-      "blood-pressure": "The cuff gently hugs the doll’s arm, tightens, and lets go — like a big hug.",
-      "doctor-exam": "The teddy-bear doctor listens to the doll’s chest and looks in its ears to check everything in the house.",
-      "blood-test": "A small pinch on the doll’s finger takes one tiny drop of blood for a check-up.",
-      "urine": "The doll uses a little cup in the dollhouse bathroom to give a sample for a check.",
+      "weight": "The toy soldier weighs the doll.",
+      "temperature": "The toy soldier takes the doll's temperature, to know that it is ready to play.",
+      "saturation": "A little clip on the doll’s finger checks that it has enough air in its body.",
+      "blood-pressure": "A soft cuff hugs the doll’s arm, squeezes a little and then lets go.",
+      "doctor-exam": "The teddy-bear doctor listens to the doll’s chest and looks in its ears.",
+      "blood-test": "A tiny prick on the tip of the doll’s finger, and they take a drop of blood to check.",
+      "urine": "The doll does a little wee into a small cup in the toilet, and it is sent off to be checked.",
       "xray": "The doll lies on a soft pillow while a camera takes a picture of its bones.",
-      "ultrasound": "A soft gel and a gentle wand show the doll’s tummy on a little screen.",
+      "ultrasound": "With gel and a gentle device, we see the doll’s tummy on a little screen.",
       "ct": "The doll slides slowly into a round tunnel and lies still while the camera takes pictures from all sides.",
-      "iv": "A tiny soft tube sits in the doll’s arm, and water drips in slowly to help it feel well.",
-      "medication": "The doll takes a little medicine from a tiny spoon, the way dolls do when they do not feel well.",
-      "inhalation": "The doll breathes in warm mist through a soft mask, like bubbles in the bath.",
-      "stitches": "The bunny closes the doll’s little scratch with tiny stitches or glue — it does not hurt.",
-      "cast": "A soft wrap goes on the doll’s arm or leg to keep it still while it heals.",
-      "bandage": "The doll’s knee gets a soft bandage, neat like a present.",
-      "waiting-results": "The doll waits in a cosy corner of the house until the results are ready, with a book in its hands."
+      "iv": "The doll has a soft tube in its arm, and fluids that help it go in slowly through it.",
+      "medication": "The doll takes a little medicine from a tiny spoon, the way we do when we don't feel well.",
+      "inhalation": "The doll breathes a mist through a soft mask, and it helps it breathe.",
+      "stitches": "The bunny closes the doll’s little cut with tiny stitches or glue. It doesn't hurt.",
+      "cast": "A cast goes on the doll’s arm or leg, and it protects it until it heals.",
+      "bandage": "The doll’s knee is wrapped in a soft bandage, as pretty as a present.",
+      "waiting-results": "The doll waits with a book in a cosy corner of the house, until the answers are ready."
     },
     "procedureVariants": {
       "temperature": [
         {
           "label": "In the mouth",
           "steps": [
-            "The toy soldier gives us a little thermometer — we put it in the mouth.",
-            "We close the mouth tight-tight, as if there's a sweet from the doll's cupboard inside.",
-            "We wait quietly until the thermometer is done — we can count the toys on the shelf.",
-            "We hear a little beep — the toy soldier looks at the thermometer, and we're done."
+            "The toy soldier gives us a little thermometer, and we put it in the mouth.",
+            "We close the mouth tight, tight, as if there's a sweet inside.",
+            "We wait quietly until the thermometer is done. Meanwhile we can count the toys on the shelf.",
+            "We hear a little beep, the toy soldier looks at the thermometer, and we're done."
           ]
         },
         {
           "label": "Under the armpit",
           "steps": [
-            "The toy soldier puts a little thermometer under the arm.",
-            "We press the arm to the body, as if hugging a favourite toy.",
-            "We wait quietly until the thermometer is done — we can count the toys on the shelf.",
-            "We hear a little beep — the toy soldier looks at the thermometer, and we're done."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "With numbing",
-          "steps": [
-            "First the bunny puts something cool on the spot to make it sleepy, and covers it with a clear sticker.",
-            "We wait a little until the spot around the cut “goes to sleep”, like a doll in its cot.",
-            "The bunny holds the spot and closes it with glue (like kindergarten glue, only clean) or with tiny stitches — it doesn't hurt.",
-            "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-            "If the glue gets a little warm, someone blows cool air on the face, and the bunny puts a clean bandage on top."
-          ]
-        },
-        {
-          "label": "Without numbing",
-          "steps": [
-            "There's no need to make the spot sleepy — the bunny starts right away.",
-            "The bunny holds the spot and puts glue on it (like kindergarten glue, only clean) — it doesn't hurt.",
-            "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-            "If the glue gets a little warm, someone blows cool air on the face, and the bunny puts a clean bandage on top."
+            "The toy soldier puts a little thermometer under the armpit.",
+            "We press the arm against the body, as if hugging a favourite toy.",
+            "We wait quietly until the thermometer is done. Meanwhile we can count the toys on the shelf.",
+            "We hear a little beep, the toy soldier looks at the thermometer, and we're done."
           ]
         }
       ]
     },
     "procedureSteps": {
+      "weight": [
+        "The toy soldier shows us a small scale.",
+        "We step on and stand still for a moment, like a doll on a shelf.",
+        "The scale shows how much we weigh.",
+        "We step off the scale, and that's it, done."
+      ],
       "temperature": [
-        "The toy soldier gives us a little thermometer — we put it in the mouth.",
-        "We close the mouth tight-tight, as if there's a sweet from the doll's cupboard inside.",
-        "We wait quietly until the thermometer is done — we can count the toys on the shelf.",
-        "We hear a little beep — the toy soldier looks at the thermometer, and we're done."
+        "The toy soldier gives us a little thermometer, and we put it in the mouth.",
+        "We close the mouth tight, tight, as if there's a sweet inside.",
+        "We wait quietly until the thermometer is done. Meanwhile we can count the toys on the shelf.",
+        "We hear a little beep, the toy soldier looks at the thermometer, and we're done."
       ],
       "saturation": [
         "The toy soldier puts a small, soft clip on the finger.",
-        "A red light turns on inside it — like the night light in the doll's bedroom.",
-        "It only looks — it doesn't do anything.",
+        "A red light comes on in it, like the night light in the dolls' bedroom.",
+        "The clip doesn't hurt. It only looks.",
         "After a moment the toy soldier takes it off."
       ],
       "blood-pressure": [
         "The toy soldier puts a soft cuff on the arm.",
-        "It fills with air and hugs the arm, like a teddy bear.",
+        "It puffs up and squeezes the arm a little, like armbands in the pool.",
         "We count together with the toy soldier, and the cuff lets go by itself.",
-        "Then the cuff comes off — and that's it, all done."
+        "Then the cuff comes off, and that's it, done."
       ],
       "doctor-exam": [
-        "We meet the teddy-bear doctor, who wants to help us.",
-        "The teddy bear listens to the body with a stethoscope — a little cold, but it doesn't hurt.",
-        "Maybe the teddy bear will look in the throat and ears with a small light.",
-        "At the end, the teddy bear will know how to help us."
+        "We meet the teddy-bear doctor. He wants to help us.",
+        "The teddy bear listens to the body with a stethoscope. It's a bit cold, but it doesn't hurt.",
+        "Maybe the teddy bear will look in the throat and ears with a little torch.",
+        "At the end, the teddy bear knows how to help us."
       ],
       "blood-test": [
-        "The bunny puts a cream on the skin that makes it less sensitive.",
-        "A soft band hugs the arm, like a doll's bracelet.",
-        "A tiny, quick prick — and we look at the toys on the shelf.",
-        "The bunny puts on a plaster with a picture — well done!"
+        "The bunny puts a cream on that makes the skin less sensitive.",
+        "A soft band tightens on the arm, like a doll's bracelet.",
+        "A tiny, short prick. We can look at the toys on the shelf, or ask for virtual reality glasses.",
+        "The bunny puts on a plaster with a picture. Well done, us!"
       ],
       "urine": [
-        "We go to the bathroom, like at home.",
-        "We pee a little into a small cup.",
+        "We go to the toilet, like at home.",
+        "We do a little wee into a small cup.",
         "We give the cup to the bunny.",
-        "That's it!"
+        "That's it, all done!"
       ],
       "xray": [
         "We go into a room with a big camera.",
-        "Sometimes they put a heavy cover on, like a doll's blanket — it protects the body.",
-        "We stand or lie calmly, like a doll on the shelf.",
-        "The camera takes a picture — we don't feel anything.",
-        "We're done, we can move again."
+        "Sometimes they put heavy clothing on us, like a dolls' blanket. It protects the body.",
+        "We stand or lie without moving, like a doll on the shelf.",
+        "The camera takes a picture. We don't feel anything.",
+        "Done, we can move."
       ],
       "ultrasound": [
-        "We lie calmly on a bed, like a doll in the doll's bedroom.",
-        "They spread a slightly cold gel on the tummy.",
-        "A smooth wand glides and draws a picture on a screen — sometimes it presses a little, and that's okay.",
+        "We lie comfortably on a bed, like a doll in the bedroom.",
+        "A slightly cold gel goes on the tummy.",
+        "A small, smooth stick glides over the tummy and draws a picture on the screen. Sometimes it presses a little, and that's okay.",
         "If it bothers us, we can ask for a little break.",
-        "They wipe off the gel — and we're done."
+        "The gel is wiped off, and we're done."
       ],
       "ct": [
         "We lie on a comfy bed.",
-        "The bed slowly moves into a big ring, like a doll's tunnel.",
-        "We hear a noise and lie calmly, like a doll on the shelf.",
-        "The bed comes back out — we're done."
+        "The bed slowly slides into a big ring, like a dolls' tunnel.",
+        "We hear a noise, and we lie without moving, like a doll on the shelf.",
+        "The bed slides back out, and we're done."
       ],
       "iv": [
-        "The bunny puts a cream on the skin that calms it.",
-        "A short prick, and then the bunny puts in a soft, thin tube.",
-        "They take the needle out, and the soft tube stays so water can drip in slowly — like from a doll's watering can.",
-        "The bunny puts a sticker on that holds the tube in place."
+        "The soft tube is already in the arm. It was put in at the start, so there is no new prick.",
+        "The bunny connects a thin tube to it, and the fluids go in slowly, drop by drop.",
+        "At first it may feel a little cold, and then we hardly feel anything.",
+        "The bunny puts on a sticker that holds the tube in place."
       ],
       "medication": [
         "The bunny brings medicine that helps the body.",
-        "Sometimes we drink a little syrup from a tiny spoon, like a doll.",
-        "Sometimes the medicine goes in through the soft tube.",
-        "And we can have some water from a little cup afterwards for the taste."
+        "Sometimes we drink a raspberry-flavoured syrup from a little spoon, like a doll.",
+        "And sometimes the medicine goes in through the soft tube.",
+        "If it's allowed, we can drink some water from a little cup afterwards."
       ],
       "inhalation": [
-        "The bunny puts a soft mask with cool air on the face.",
-        "We don't need to breathe hard — we just breathe normally, like a doll asleep.",
-        "Sometimes it tickles the eyes a little, and we can ask for the air to come out slower.",
-        "We can watch a video meanwhile. After a few minutes the bunny takes the mask off — we're done."
+        "The bunny puts a soft mask with cool air on our face.",
+        "We don't need to breathe hard. We breathe normally, like a sleeping doll.",
+        "Sometimes it tickles the eyes a little, and we can ask for the air to come out more slowly.",
+        "We can watch a video or ask for virtual reality glasses. When the liquid in the little cup is used up, the bunny takes the mask off."
       ],
       "stitches": [
-        "There's no need to make the spot sleepy — the bunny starts right away.",
-        "The bunny holds the spot and puts glue on it (like kindergarten glue, only clean) — it doesn't hurt.",
-        "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-        "If the glue gets a little warm, someone blows cool air on the face, and the bunny puts a clean bandage on top."
+        "First the bunny puts something cool on the spot that makes it numb, and covers it with a clear sticker.",
+        "We wait a little until the spot “goes to sleep”, like a doll in its cot. Sometimes no numbing is needed, and then they start straight away.",
+        "The bunny closes the cut with glue (like kindergarten glue, only clean) or with tiny stitches. It doesn't hurt.",
+        "Meanwhile we can watch something on the phone, talk with mum and dad, or listen to a story.",
+        "If the glue gets a bit warm, someone makes a cool breeze on our face. At the end the bunny puts on a clean bandage."
       ],
       "cast": [
-        "We choose whether to sit or lie down, and whether mom or dad stays close.",
+        "We choose whether to sit or lie down, and whether mum or dad will be next to us.",
         "The bunny wraps the arm or leg in soft layers.",
-        "Now we wait patiently for a moment without moving, like a doll on the shelf — we can't stop in the middle, so the cast fits just right.",
-        "The cast slowly gets hard and keeps the bone safe — and lets it heal."
+        "Now we wait without moving, like a doll on the shelf. We can't stop in the middle, so that the cast fits just right.",
+        "The cast slowly hardens and protects the bone until it heals."
       ],
       "bandage": [
         "The bunny wraps a soft bandage around the spot.",
-        "Gently, layer after layer, like on a doll.",
-        "At the end the bunny sticks it down — cosy and protected."
+        "Gently, layer after layer, like for a doll.",
+        "At the end the bunny sticks it down. Cosy and protected."
       ],
       "waiting-results": [
-        "We finished all the checks — well done!",
-        "Now we wait for the answers in the quiet room. We can play with the toys, rest or watch a video.",
-        "The teddy bear and the bunny are working to help us. They haven't forgotten us.",
-        "When the answers are ready, the teddy bear will come and tell us."
+        "We have finished all the tests. Well done, us!",
+        "Now we wait for the answers in the quiet room. We can play with the toys, rest, watch a video or ask for virtual reality glasses.",
+        "The teddy bear and the bunny are working to help us. Nobody has forgotten us.",
+        "When there are answers, the teddy bear will come and tell us."
       ]
     },
     "calmLines": [
@@ -492,42 +466,42 @@
     "stages": {
       "reception": {
         "label": "Стойка регистрации",
-        "hint": "Записываем имя в книгу входа в домик",
-        "story": "Когда входим в кукольный домик, мы записываем имя в книгу входа и получаем маленький бейджик с именем и красивый браслет, которые будут с нами во всех комнатах домика. В регистратуре приёмного отделения нам тоже дадут номер, который будет с нами на всех остановках.",
+        "hint": "Записываем имя в книжку у входа",
+        "story": "Когда входим в кукольный домик, мы записываем имя в книжку и получаем бейджик с именем и браслет. Они с нами во всех комнатах домика. В регистратуре приёмного покоя нам тоже дают номер, и он с нами на всех остановках.",
         "done": "Бейджик и браслет у нас!"
       },
       "wait-before-triage": {
         "label": "Скамейка в коридоре",
-        "hint": "Сидим на скамейке, пока нас позовёт солдатик",
+        "hint": "Сидим на скамейке, пока нас не позовёт солдатик",
         "story": "Перед тем как зайти в комнаты, мы сидим на скамейке в коридоре, пока нас не позовёт солдатик. В приёмном покое тоже мы ждём в зале ожидания, пока нас не позовёт медсестра. Иногда там много людей и шумно.",
         "done": "Подождали!"
       },
       "triage": {
         "label": "Комната измерений",
-        "hint": "Солдатик помогает измерить и проверить",
-        "story": "В комнате измерений солдатик измеряет и проверяет, что куклы готовы играть. В приёмном покое тоже медсестра проверяет, как мы себя чувствуем: измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку.",
+        "hint": "Солдатик взвешивает и измеряет",
+        "story": "В комнате измерений солдатик взвешивает и измеряет кукол и проверяет, что они готовы играть. В приёмном покое тоже медсестра проверяет, как мы себя чувствуем. Она взвешивает нас, измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку.",
         "done": "Всё измерено!"
       },
       "wait-doctor": {
         "label": "Комната гостей",
-        "hint": "Спокойно ждём, пока назовут наше имя",
-        "story": "Мишка-доктор помогает всем куклам в домике, поэтому иногда его приходится ждать в комнате гостей. В приёмном покое тоже мы ждём врача. Ждать бывает долго, но про нас не забыли.",
+        "hint": "Спокойно ждём, пока нас не позовут",
+        "story": "Мишка-доктор помогает всем куклам в домике, поэтому иногда мы ждём его в комнате для гостей. В приёмном покое тоже мы ждём врача. Иногда ждём долго, но про нас не забыли.",
         "done": "Мишка пришёл!"
       },
       "doctor": {
         "label": "Комната доктора",
         "hint": "Мишка-доктор аккуратно проверяет",
-        "story": "Мишка-доктор слушает и аккуратно осматривает, а потом решает, что делать дальше. В приёмном покое тоже врач разговаривает с нами и осматривает тело, а в конце осмотра знает, что лучше сделать."
+        "story": "Мишка-доктор слушает и бережно осматривает, а потом решает, что делать. В приёмном покое тоже врач разговаривает с нами и осматривает нас. В конце осмотра врач знает, что лучше сделать."
       },
       "decision": {
         "label": "Возвращаемся домой",
-        "hint": "Всё, можно возвращаться домой",
-        "story": "В конце визита в кукольный домик мы выходим через парадную дверь. В приёмном покое тоже в конце команда рассказывает нам, что дальше: чаще всего мы едем домой, а иногда остаёмся ночевать в больнице, чтобы о нас продолжали заботиться."
+        "hint": "Готово, и мы узнаём, что дальше",
+        "story": "В конце визита в кукольный домик мы выходим через парадную дверь. В приёмном покое тоже в конце команда говорит нам, что дальше. Чаще всего мы едем домой, а иногда остаёмся ночевать в больнице, чтобы нас продолжали лечить."
       },
       "tests": {
         "label": "Комната волшебной машины",
-        "hint": "Анализы крови, рентген и другое",
-        "story": "В комнате волшебной машины заглядывают в окошко и видят то, чего не видно глазами. В приёмном покое тоже иногда нужны анализы — например, анализ крови, анализ мочи или рентген. Делают только те анализы, которые решил врач.",
+        "hint": "Анализ крови, рентген и другое",
+        "story": "В комнате волшебной машины мы заглядываем в окошко и видим то, чего не видно глазами. В приёмном покое тоже иногда нужны анализы — например, анализ крови, анализ мочи или рентген. Делают только те анализы, которые решил врач.",
         "done": "Всё проверено!"
       },
       "treatment": {
@@ -539,44 +513,45 @@
       "consult": {
         "label": "Сова приходит в гости",
         "hint": "Мудрая сова приходит помочь",
-        "story": "Иногда мишка зовёт мудрую сову, которая много знает об одной вещи. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо, — просто хотят узнать больше.",
+        "story": "Иногда мишка зовёт мудрую сову, которая много знает об одной вещи. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо. Просто хотят узнать больше.",
         "done": "Познакомились!"
       },
       "wait-results": {
         "label": "Тихая комната ожидания",
         "hint": "Ждём ответов",
-        "story": "В тихой комнате ожидания мы ждём, что покажут анализы, и можно поиграть с игрушками. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут готовы, врач придёт и расскажет нам.",
+        "story": "В тихой комнате ожидания можно поиграть с игрушками и подождать, что покажут анализы. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут, врач придёт и расскажет нам.",
         "done": "Ответы готовы!"
       }
     },
     "distractTitle": "Игровая комната 🎪",
     "procedureNarratives": {
-      "temperature": "Солдатик быстро проверяет куклу градусником — чтобы убедиться, что она тёплая и готова играть.",
-      "saturation": "Маленький зажим на пальце куклы показывает, сколько воздуха попадает в её крошечные лёгкие.",
-      "blood-pressure": "Манжета мягко обнимает руку куклы, крепче, потом отпускает — как большое объятие.",
-      "doctor-exam": "Мишка-доктор слушает грудку куклы и смотрит в ушки, чтобы проверить всё в домике.",
-      "blood-test": "Маленький укол на пальчике куклы — одна капелька крови для проверки.",
-      "urine": "Кукла пользуется маленькой баночкой в ванной домика, чтобы сдать образец для проверки.",
+      "weight": "Солдатик взвешивает куклу.",
+      "temperature": "Солдатик измеряет кукле температуру, чтобы знать, что она готова играть.",
+      "saturation": "Маленькая прищепка на пальчике куклы проверяет, что у неё в теле достаточно воздуха.",
+      "blood-pressure": "Мягкая манжета обнимает ручку куклы, немного сжимает, а потом отпускает.",
+      "doctor-exam": "Мишка-доктор слушает грудку куклы и смотрит ей в ушки.",
+      "blood-test": "Маленький укол в кончик пальчика куклы, и берут капельку крови для проверки.",
+      "urine": "Кукла писает немного в маленький стаканчик в туалете, и его отправляют на проверку.",
       "xray": "Кукла лежит на мягкой подушке, пока камера фотографирует её косточки.",
-      "ultrasound": "Мягкий гель и нежная палочка показывают животик куклы на маленьком экране.",
+      "ultrasound": "С гелем и нежным прибором животик куклы видно на маленьком экране.",
       "ct": "Кукла медленно въезжает в круглый тоннель и лежит тихо, пока камера фотографирует её со всех сторон.",
-      "iv": "В ручку куклы ставят крошечную мягкую трубочку, и водичка медленно капает, чтобы ей стало лучше.",
-      "medication": "Кукла принимает немного лекарства маленькой ложечкой, как когда ей немножко нездоровится.",
-      "inhalation": "Кукла вдыхает тёплый туман через мягкую маску, как пузырьки в ванне.",
-      "stitches": "Зайчик закрывает царапинку куклы крошечными швами или клеем — это не больно.",
-      "cast": "На ручку или ножку куклы надевают мягкую повязку, которая держит её, пока всё заживает.",
-      "bandage": "Коленку куклы аккуратно перевязывают мягким бинтом, как красивый подарок.",
-      "waiting-results": "Кукла ждёт в уютном уголке домика, пока будут готовы результаты, с книжкой в руках."
+      "iv": "У куклы в ручке мягкая трубочка, и через неё медленно поступает жидкость, которая ей помогает.",
+      "medication": "Кукла принимает немного лекарства маленькой ложечкой, как делают, когда плохо себя чувствуют.",
+      "inhalation": "Кукла дышит паром через мягкую маску, и он помогает ей дышать.",
+      "stitches": "Зайчик закрывает маленький порез куклы крошечными швами или клеем. Это не больно.",
+      "cast": "На ручку или ножку куклы накладывают гипс, и он бережёт её, пока она не заживёт.",
+      "bandage": "Коленку куклы обматывают мягким бинтом, красиво, как подарок.",
+      "waiting-results": "Кукла ждёт с книжкой в уютном уголке домика, пока ответы не будут готовы."
     },
     "procedureVariants": {
       "temperature": [
         {
           "label": "Во рту",
           "steps": [
-            "Солдатик даёт нам маленький градусник — кладём его в рот.",
-            "Крепко-крепко закрываем рот, как будто там конфетка из кукольного буфета.",
-            "Тихонько ждём, пока градусник закончит, — можно посчитать игрушки на полке.",
-            "Слышим тихое «бип» — солдатик смотрит градусник, и всё, готово."
+            "Солдатик даёт нам маленький градусник, и мы кладём его в рот.",
+            "Крепко-крепко закрываем рот, как будто там конфета.",
+            "Тихонько ждём, пока градусник не закончит. А пока можно посчитать игрушки на полке.",
+            "Слышим тихое «бип», солдатик смотрит на градусник, и готово."
           ]
         },
         {
@@ -584,130 +559,116 @@
           "steps": [
             "Солдатик кладёт маленький градусник под мышку.",
             "Прижимаем руку к телу, как будто обнимаем любимую игрушку.",
-            "Тихонько ждём, пока градусник закончит, — можно посчитать игрушки на полке.",
-            "Слышим тихое «бип» — солдатик смотрит градусник, и всё, готово."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "С обезболиванием",
-          "steps": [
-            "Сначала зайчик мажет прохладное средство, от которого место засыпает, и закрывает его прозрачной наклейкой.",
-            "Немного ждём, пока место пореза «уснёт», как кукла в кроватке.",
-            "Зайчик держит это место и закрывает его клеем (как клей из садика, только чистый) или маленькими швами — не больно.",
-            "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-            "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху зайчик накладывает чистую повязку."
-          ]
-        },
-        {
-          "label": "Без обезболивания",
-          "steps": [
-            "Обезболивать не нужно — зайчик начинает сразу.",
-            "Зайчик держит это место и наносит на него клей (как клей из садика, только чистый) — не больно.",
-            "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-            "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху зайчик накладывает чистую повязку."
+            "Тихонько ждём, пока градусник не закончит. А пока можно посчитать игрушки на полке.",
+            "Слышим тихое «бип», солдатик смотрит на градусник, и готово."
           ]
         }
       ]
     },
     "procedureSteps": {
+      "weight": [
+        "Солдатик показывает нам маленькие весы.",
+        "Встаём на них и стоим минутку не двигаясь, как кукла на полке.",
+        "Весы показывают, сколько мы весим.",
+        "Сходим с весов — и всё, готово."
+      ],
       "temperature": [
-        "Солдатик даёт нам маленький градусник — кладём его в рот.",
-        "Крепко-крепко закрываем рот, как будто там конфетка из кукольного буфета.",
-        "Тихонько ждём, пока градусник закончит, — можно посчитать игрушки на полке.",
-        "Слышим тихое «бип» — солдатик смотрит градусник, и всё, готово."
+        "Солдатик даёт нам маленький градусник, и мы кладём его в рот.",
+        "Крепко-крепко закрываем рот, как будто там конфета.",
+        "Тихонько ждём, пока градусник не закончит. А пока можно посчитать игрушки на полке.",
+        "Слышим тихое «бип», солдатик смотрит на градусник, и готово."
       ],
       "saturation": [
         "Солдатик надевает на палец маленькую мягкую прищепку.",
-        "В ней загорается красный огонёк — как ночник в кукольной спальне.",
-        "Она только смотрит — ничего не делает.",
+        "В ней загорается красный огонёк, как ночник в кукольной спальне.",
+        "Прищепка не делает больно. Она только смотрит.",
         "Через минутку солдатик её снимает."
       ],
       "blood-pressure": [
         "Солдатик надевает на руку мягкую манжету.",
-        "Она надувается и обнимает руку, как плюшевый мишка.",
+        "Она надувается и немного сжимает руку, как нарукавники в бассейне.",
         "Мы считаем вместе с солдатиком, и манжета сама отпускает.",
         "Потом манжету снимают — и всё, готово."
       ],
       "doctor-exam": [
-        "Встречаем мишку-доктора, который хочет нам помочь.",
-        "Мишка слушает тело стетоскопом — немного холодно, но не больно.",
+        "Встречаем мишку-доктора. Он хочет нам помочь.",
+        "Мишка слушает тело стетоскопом. Немного холодно, но не больно.",
         "Может быть, мишка посмотрит горло и уши маленьким фонариком.",
-        "В конце мишка будет знать, как нам помочь."
+        "В конце мишка знает, как нам помочь."
       ],
       "blood-test": [
-        "Зайчик мажет на кожу крем, от которого она становится менее чувствительной.",
-        "Мягкая резинка обнимает руку, как браслет куклы.",
-        "Маленький быстрый укол — а мы смотрим на игрушки на полке.",
-        "Зайчик клеит пластырь с картинкой — молодцы!"
+        "Зайчик мажет крем, от которого кожа становится менее чувствительной.",
+        "Мягкий жгут затягивается на руке, как браслет куклы.",
+        "Маленький короткий укол. Можно смотреть на игрушки на полке или попросить очки виртуальной реальности.",
+        "Зайчик клеит пластырь с картинкой. Мы молодцы!"
       ],
       "urine": [
         "Идём в туалет, как дома.",
-        "Немного писаем в маленький стаканчик.",
+        "Писаем немного в маленький стаканчик.",
         "Отдаём стаканчик зайчику.",
-        "Всё!"
+        "Вот и всё, готово!"
       ],
       "xray": [
         "Заходим в комнату с большим фотоаппаратом.",
-        "Может быть, наденут тяжёлую накидку, как кукольное одеяло, — она защищает тело.",
-        "Спокойно стоим или лежим, как кукла на полке.",
-        "Фотоаппарат делает снимок — мы ничего не чувствуем.",
-        "Готово, можно снова двигаться."
+        "Иногда на нас надевают тяжёлую одежду, как кукольное одеяло. Она защищает тело.",
+        "Стоим или лежим не двигаясь, как кукла на полке.",
+        "Фотоаппарат делает снимок. Мы ничего не чувствуем.",
+        "Готово, можно двигаться."
       ],
       "ultrasound": [
-        "Спокойно ложимся на кровать, как кукла в кукольной спальне.",
-        "На живот мажут немного холодный гель.",
-        "Гладкая палочка скользит и рисует картинку на экране — иногда немного надавливают, и это нормально.",
+        "Удобно ложимся на кровать, как кукла в спальне.",
+        "На живот наносят немного холодный гель.",
+        "Маленькая гладкая палочка скользит по животу и рисует картинку на экране. Иногда она немного надавливает, и это нормально.",
         "Если мешает, можно попросить маленький перерыв.",
-        "Гель вытирают — и готово."
+        "Гель вытирают, и готово."
       ],
       "ct": [
         "Ложимся на удобную кровать.",
         "Кровать медленно заезжает в большое кольцо, как в кукольный туннель.",
-        "Слышим шум и лежим спокойно, как кукла на полке.",
-        "Кровать выезжает обратно — готово."
+        "Слышим шум и лежим не двигаясь, как кукла на полке.",
+        "Кровать выезжает обратно, и готово."
       ],
       "iv": [
-        "Зайчик мажет на кожу крем, который её успокаивает.",
-        "Короткий укол, а потом зайчик вводит мягкую тонкую трубочку.",
-        "Иглу вынимают, а мягкая трубочка остаётся, чтобы водичка понемногу капала — как из кукольной лейки.",
+        "Мягкая трубочка уже в руке. Её поставили в начале, так что нового укола нет.",
+        "Зайчик подключает к ней тонкую трубку, и жидкость медленно идёт внутрь, капля за каплей.",
+        "Сначала может быть немного холодно, а потом почти ничего не чувствуется.",
         "Зайчик приклеивает наклейку, которая держит трубочку на месте."
       ],
       "medication": [
         "Зайчик приносит лекарство, которое помогает телу.",
-        "Иногда пьём немного сиропа из маленькой ложечки, как кукла.",
-        "Иногда лекарство идёт через мягкую трубочку.",
-        "А потом можно попить воды из маленькой чашки, чтобы убрать вкус."
+        "Иногда пьём сироп со вкусом малины из маленькой ложечки, как кукла.",
+        "А иногда лекарство поступает через мягкую трубочку.",
+        "Если разрешат, потом можно попить воды из маленькой чашки."
       ],
       "inhalation": [
-        "Зайчик надевает на лицо мягкую маску с прохладным воздухом.",
-        "Не нужно дышать сильно — просто дышим как обычно, как кукла во сне.",
+        "Зайчик надевает нам на лицо мягкую маску с прохладным воздухом.",
+        "Не нужно дышать сильно. Дышим как обычно, как кукла, которая спит.",
         "Иногда немного щекочет глаза, и можно попросить, чтобы воздух шёл медленнее.",
-        "В это время можно смотреть мультик. Через несколько минут зайчик снимает маску — готово."
+        "Можно посмотреть видео или попросить очки виртуальной реальности. Когда жидкость в стаканчике закончится, зайчик снимает маску."
       ],
       "stitches": [
-        "Обезболивать не нужно — зайчик начинает сразу.",
-        "Зайчик держит это место и наносит на него клей (как клей из садика, только чистый) — не больно.",
+        "Сначала зайчик мажет прохладное средство, от которого место засыпает, и закрывает его прозрачной наклейкой.",
+        "Немного ждём, пока место «уснёт», как кукла в кроватке. Иногда обезболивать не нужно, и тогда начинают сразу.",
+        "Зайчик закрывает порез клеем (как клей из садика, только чистый) или маленькими швами. Это не больно.",
         "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-        "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху зайчик накладывает чистую повязку."
+        "Если клей немного нагревается, нам на лицо дуют прохладным ветерком. В конце зайчик накладывает чистую повязку."
       ],
       "cast": [
-        "Выбираем, сидеть или лежать, и будут ли мама или папа рядом.",
+        "Выбираем, сидеть или лежать и будет ли рядом мама или папа.",
         "Зайчик обматывает руку или ногу мягкими слоями.",
-        "Теперь терпеливо ждём немного и не двигаемся, как кукла на полке, — останавливаться посередине нельзя, чтобы гипс подошёл точно.",
-        "Гипс медленно твердеет и бережёт кость — и она заживает."
+        "Теперь ждём не двигаясь, как кукла на полке. Останавливаться посередине нельзя, чтобы гипс подошёл точно.",
+        "Гипс медленно твердеет и бережёт кость, пока она не заживёт."
       ],
       "bandage": [
         "Зайчик обматывает это место мягким бинтом.",
-        "Обматывает бережно, слой за слоем, как кукле.",
-        "В конце закрепляет — уютно и надёжно."
+        "Бережно, слой за слоем, как кукле.",
+        "В конце зайчик его закрепляет. Уютно и надёжно."
       ],
       "waiting-results": [
-        "Мы закончили все проверки — молодцы!",
-        "Теперь ждём ответов в тихой комнате. Можно поиграть с игрушками, отдохнуть или посмотреть мультик.",
+        "Все проверки закончены. Мы молодцы!",
+        "Теперь ждём ответов в тихой комнате. Можно поиграть с игрушками, отдохнуть, посмотреть видео или попросить очки виртуальной реальности.",
         "Мишка и зайчик работают, чтобы нам помочь. Про нас не забыли.",
-        "Когда будут ответы, мишка придёт и расскажет нам."
+        "Когда ответы будут, мишка придёт и расскажет нам."
       ]
     },
     "calmLines": [
@@ -718,7 +679,7 @@
     "ui": {
       "decision": "Что решил мишка-доктор →",
       "decisionTitle": "Что решил мишка-доктор",
-      "intro": "Поход в детский приёмный покой похож на визит в кукольный домик. Готовы войти?"
+      "intro": "Поход в детский приёмный покой — как визит в кукольный домик. Готовы войти?"
     },
     "shop": {
       "hat-1": "Шляпка 1",

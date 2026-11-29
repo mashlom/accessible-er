@@ -65,12 +65,12 @@ export function parentProcedure(lang: ParentLang, id: string): Procedure | undef
   const STATION_TITLE: Record<string, string> = { 'waiting-results': 'wait-results', 'doctor-exam': 'doctor' }
   const title = STATION_TITLE[id] ? parentTexts(lang).stages[STATION_TITLE[id]].title : undefined
   // a nurse does these: the same words for each of them (one key)
-  const NURSE_PROCEDURES = ['temperature', 'saturation', 'blood-pressure', 'iv', 'medication', 'inhalation']
+  const NURSE_PROCEDURES = ['weight', 'temperature', 'saturation', 'blood-pressure', 'iv', 'medication', 'inhalation']
   const who = NURSE_PROCEDURES.includes(id) ? keyed((i18nUi as unknown as Record<ParentLang, { labels: { adult: { whoNurse: string } } }>)[lang], 'i18n/ui').labels.adult.whoNurse : undefined
-  // about a minute: the same words for these three (one key)
+  // about a minute: the same words for these four (one key)
   // the doctor exam lasts as long as the doctor station (one time)
   const DOCTOR_TIME = id === 'doctor-exam' ? parentTexts(lang).stages.doctor.waitRange : undefined
-  const MINUTE_PROCEDURES = ['temperature', 'saturation', 'blood-pressure']
+  const MINUTE_PROCEDURES = ['weight', 'temperature', 'saturation', 'blood-pressure']
   const duration = MINUTE_PROCEDURES.includes(id) ? keyed((i18nUi as unknown as Record<ParentLang, { labels: { adult: { durationMinute: string } } }>)[lang], 'i18n/ui').labels.adult.durationMinute : undefined
   return base && tx ? ({ ...base, ...tx, ...(title ? { title } : {}), ...(who ? { who } : {}), ...(duration ? { duration } : { duration: withUnit(lang, DOCTOR_TIME ?? tx.duration) }), ...steps } as Procedure) : undefined
 }

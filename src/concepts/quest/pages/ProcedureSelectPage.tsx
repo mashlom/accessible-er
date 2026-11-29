@@ -5,7 +5,7 @@ import { useQuestTheme } from '../useQuestTheme'
 import { useQuestProgress, OPTIONAL_STAGES, StageId } from '../useQuestProgress'
 import { useI18n } from '../../../hooks/useI18n'
 import { StageIcon } from '../../../components/StageIcon'
-import { WorldProcedureSheet } from '../components/WorldProcedureSheet'
+import { WorldProcedureSheet, choiceHint } from '../components/WorldProcedureSheet'
 import css from '../quest.module.css'
 
 export function ProcedureSelectPage() {
@@ -71,6 +71,7 @@ export function ProcedureSelectPage() {
               <span className={css.worldName} style={{ color: theme.accent }}>
                 {isSelected ? '✓ ' : ''}{skin?.label ?? id}
               </span>
+              {choiceHint(skin, id, t) && <span className={css.pickHint}>{choiceHint(skin, id, t)}</span>}
             </button>
           )
         })}

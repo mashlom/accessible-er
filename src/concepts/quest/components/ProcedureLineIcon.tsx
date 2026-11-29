@@ -1,5 +1,6 @@
 /** Simple line icons for the procedures, drawn in the mockup's style (thin black strokes on a light circle). */
 const PATHS: Record<string, string[]> = {
+  weight: ['M5 7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z', 'M10 9.5l1 2', 'M12 15.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z'],
   temperature: ['M10 14.5V5a2 2 0 1 1 4 0v9.5a4 4 0 1 1-4 0z', 'M12 9v7'],
   saturation: ['M3 12h4l2-5 3 10 2-5h7'],
   'blood-pressure': ['M12 21a8 8 0 1 0 0-16 8 8 0 0 0 0 16z', 'M12 13l3.5-3.5', 'M8 8.5l.8.8M16 8.5l-.8.8M12 7v1'],
@@ -20,7 +21,7 @@ const PATHS: Record<string, string[]> = {
 
 /** The artist's pictures of the procedures (public/procedures/<id>.webp, brief in docs/art/procedure-icons) */
 const PICTURES = new Set([
-  'temperature', 'saturation', 'blood-pressure', 'doctor-exam', 'blood-test', 'urine', 'xray', 'ultrasound', 'ct',
+  'weight', 'temperature', 'saturation', 'blood-pressure', 'doctor-exam', 'blood-test', 'urine', 'xray', 'ultrasound', 'ct',
   'iv', 'medication', 'inhalation', 'stitches', 'cast', 'bandage', 'waiting-results', 'discharge', 'hospital',
 ])
 

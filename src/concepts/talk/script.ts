@@ -100,7 +100,8 @@ export interface Ctx {
   lang: Lang
 }
 
-// the topics of the helper: the labels come from talk.json (topicNames) in the chosen language
+// the topics of the helper: the labels come from talk.json (topicNames) in the chosen language.
+// Roni asks and the family answers, so each label is worded as the family's answer ("להכין כרטיס לצוות").
 const TOPIC_IDS: { emoji: string; go: string }[] = [
   { emoji: '💭', go: 'reason' },
   { emoji: '📍', go: 'where' },
@@ -133,11 +134,12 @@ function dischargeBody(lang: Lang, i: number): string {
 // the words Roni shares with the ui and the care card: read from there, not copied into talk.json
 const sharedWords = (lang: Lang) => {
   const ui = (i18nUi as unknown as Record<Lang, UiWords>)[lang]
-  const home = (homeJson as unknown as Record<Lang, { reason: { title: string; optional: string } }>)[lang]
+  const home = (homeJson as unknown as Record<Lang, { reason: { optional: string } }>)[lang]
   const care = (careI18n as unknown as Record<Lang, { cardSections: { title: string }[] }>)[lang].cardSections
   return {
     calm: { watchBtn: ui.tiles.distract.desc },
-    topicNames: { ask: ui.tiles.requests.title, prep: ui.tiles.procedures.title, calm: ui.buttons.hardNow, reason: home.reason.title },
+    // the answer "it's hard for us right now" has the same words as the home button
+    topicNames: { calm: ui.buttons.hardNow },
     buttons: { helpedLess: ui.storyFeedback.team.rating[1], helpedSome: ui.storyFeedback.team.rating[2], helpedMuch: ui.storyFeedback.team.rating[3] },
     card: { cardNextStep: ui.buttons.continue, questions: { communication: care[0].title, sensitivities: care[1].title, calming: care[2].title, escalators: care[3].title, hardMoments: care[4].title, pain: care[5].title, avoid: care[6].title } },
     prep: { feel: ui.procedurePage.feel },
@@ -146,7 +148,7 @@ const sharedWords = (lang: Lang) => {
 }
 
 type UiWords = {
-  tiles: { distract: { desc: string }; procedures: { title: string }; requests: { title: string } }
+  tiles: { distract: { desc: string } }
   buttons: { hardNow: string; continue: string }
   storyFeedback: { team: { rating: Record<string, string> } }
   procedurePage: { feel: string }
@@ -167,10 +169,17 @@ export function talkText(lang: Lang) {
   }
 }
 
-const talkHome = (lang: Lang) => keyed((homeJson as unknown as Record<Lang, { reasonAsk: string }>)[lang], 'parent/home') ?? homeJson.he
-const uiTiles = (lang: Lang) =>
-  (keyed((i18nUi as unknown as Record<Lang, { tiles: Record<string, { title: string }> }>)[lang], 'i18n/ui') ?? i18nUi.he).tiles
+/** The reasons for the visit, as answers to Roni's question; the one already chosen is marked */
+function reasonChoices(ctx: Ctx): Choice[] {
+  return parentPaths(ctx.lang).map((p) => ({
+    emoji: p.emoji,
+    label: p.label + (p.id === ctx.reasonId ? ' ✓' : ''),
+    go: 'route',
+    action: { kind: 'setReason', id: p.id } as Action,
+  }))
+}
 
+const talkHome = (lang: Lang) => keyed((homeJson as unknown as Record<Lang, { reasonAsk: string }>)[lang], 'parent/home') ?? homeJson.he
 // the Hebrew note is for the other languages: a Hebrew-speaking parent does not need it
 const procedureReadyLabel = (lang: Lang) => (i18nUi as unknown as Record<Lang, { procedurePage: { prepare: string } }>)[lang].procedurePage.prepare
 
@@ -240,9 +249,11 @@ function stageNode(id: string, tail: string | undefined, lang: Lang): TalkNode |
     })
   }
 
+  say.push({ text: talkText(lang).stage.question, mood: 'curious' })
+
   const choices: Choice[] = [
     { label: talkText(lang).stage.hard, go: `stage:${id}:hard` },
-    { label: uiTiles(lang).requests.title, go: `stage:${id}:ask` },
+    { label: talkText(lang).stage.askHere, go: `stage:${id}:ask` },
   ]
   for (const pid of stage.procedureIds ?? []) {
     const p = parentProcedure(lang, pid)
@@ -269,7 +280,7 @@ function prepNode(pid: string, rest: string[], lang: Lang): TalkNode | null {
         { text: `${procedureReadyLabel(lang)}: ${p.prepare}`, mood: 'calm' },
       ],
       choices: [
-        { label: uiTiles(lang).requests.title, go: `prep:${pid}:ask` },
+        { label: talkText(lang).stage.askHere, go: `prep:${pid}:ask` },
         BACK,
       ],
     }
@@ -291,7 +302,7 @@ function prepNode(pid: string, rest: string[], lang: Lang): TalkNode | null {
   // the procedure's opening card
   const choices: Choice[] = []
   choices.push({ label: talkText(lang).prep.feel, go: `prep:${pid}:feel` })
-  choices.push({ label: uiTiles(lang).requests.title, go: `prep:${pid}:ask` })
+  choices.push({ label: talkText(lang).stage.askHere, go: `prep:${pid}:ask` })
   choices.push(BACK)
 
   return {
@@ -299,6 +310,7 @@ function prepNode(pid: string, rest: string[], lang: Lang): TalkNode | null {
       { text: `${p.title}`, mood: 'curious', art: p.emoji },
       { text: p.what },
       { text: talkText(lang).prep.whoDur.replace('{who}', p.who).replace('{duration}', p.duration) },
+      { text: talkText(lang).stage.question, mood: 'curious' },
     ],
     choices,
   }
@@ -318,9 +330,10 @@ export function resolveNode(id: string, ctx: Ctx): TalkNode {
         say: [
           { text: talkText(ctx.lang).intro.hi, mood: 'wave' },
           { text: talkText(ctx.lang).intro.line1, mood: 'happy' },
-          { text: talkText(ctx.lang).intro.line2, mood: 'curious' },
+          { text: talkText(ctx.lang).intro.line2, mood: 'calm' },
+          { text: talkHome(ctx.lang).reasonAsk, mood: 'curious' },
         ],
-        choices: topicChoices(ctx.lang),
+        choices: [...reasonChoices(ctx), { label: talkText(ctx.lang).card.cardNotNow, go: 'topics', quiet: true }],
       }
 
     case 'topics':
@@ -336,15 +349,7 @@ export function resolveNode(id: string, ctx: Ctx): TalkNode {
           { text: talkHome(ctx.lang).reasonAsk, mood: 'curious' },
           { text: talkText(ctx.lang).reason.hint },
         ],
-        choices: [
-          ...parentPaths(ctx.lang).map((p) => ({
-            emoji: p.emoji,
-            label: p.label,
-            go: 'route',
-            action: { kind: 'setReason', id: p.id } as Action,
-          })),
-          BACK,
-        ],
+        choices: [...reasonChoices(ctx), BACK],
       }
 
     case 'route': {
@@ -364,10 +369,11 @@ export function resolveNode(id: string, ctx: Ctx): TalkNode {
             text: talkText(ctx.lang).reason.note,
             mood: 'calm',
           },
+          { text: talkText(ctx.lang).reason.whereAsk, mood: 'curious' },
         ],
         choices: [
           { emoji: '📍', label: talkText(ctx.lang).reason.where, go: 'where' },
-          { emoji: '🎬', label: uiTiles(ctx.lang).procedures.title, go: 'prep' },
+          { emoji: '🎬', label: talkText(ctx.lang).reason.prep, go: 'prep' },
           { label: talkText(ctx.lang).reason.change, go: 'reason', quiet: true },
           BACK,
         ],
@@ -383,7 +389,8 @@ export function resolveNode(id: string, ctx: Ctx): TalkNode {
         choices: [
           ...parentJourney(ctx.lang).map((s) => ({
             emoji: s.emoji,
-            label: s.title + (s.id === ctx.stageId ? ' ✓' : ''),
+            // an answer to "where are you now?": "(if needed)" makes no sense when you are there
+            label: s.title.replace(/\s*\([^)]*\)\s*$/, '') + (s.id === ctx.stageId ? ' ✓' : ''),
             go: `stage:${s.id}`,
             action: { kind: 'setStage', id: s.id } as Action,
           })),
@@ -630,8 +637,8 @@ export function resolveNode(id: string, ctx: Ctx): TalkNode {
             },
           ],
           choices: [
-            { label: talkText(ctx.lang).buttons.moreAsk, go: 'ask' },
-            { emoji: '🗣️', label: talkText(ctx.lang).buttons.howAsk, go: 'calm:say' },
+            { label: talkText(ctx.lang).stage.askMore, go: 'ask' },
+            { emoji: '🗣️', label: talkText(ctx.lang).calm.howSayBtn, go: 'calm:say' },
             BACK,
           ],
         }

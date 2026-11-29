@@ -22,6 +22,7 @@ type Circle = readonly [key: string, icon: string]
 
 const CIRCLES: Record<string, readonly Circle[]> = {
   triage: [
+    ['triage-weight', 'weight'],
     ['triage-temperature', 'temperature'],
     ['triage-oxygen', 'saturation'],
     ['triage-pressure', 'blood-pressure'],
@@ -92,7 +93,7 @@ export function useStageProcedures(stageId: string, options: { withVideo?: boole
   // the measure sheet: the child's text of a measurement, test, treatment or outcome
   let measureSheet: React.ReactNode = null
   if (measureOpen) {
-    const measureKey = ({ 'triage-temperature': 'temperature', 'triage-oxygen': 'saturation', 'triage-pressure': 'blood-pressure' } as Record<string, string>)[measureOpen]
+    const measureKey = ({ 'triage-weight': 'weight', 'triage-temperature': 'temperature', 'triage-oxygen': 'saturation', 'triage-pressure': 'blood-pressure' } as Record<string, string>)[measureOpen]
     const extra = measureOpen.startsWith('tests-') ? testsInfo : measureOpen.startsWith('treatment-') ? treatmentInfo : measureOpen.startsWith('decision-') ? decisionInfo : null
     const raw: Measure | undefined = extra
       ? (pick(extra as never, lang) as Record<string, Measure>)[measureOpen.slice(measureOpen.indexOf('-') + 1)]

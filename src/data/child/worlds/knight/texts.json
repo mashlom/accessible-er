@@ -5,183 +5,191 @@
       "reception": {
         "label": "שער הטירה",
         "hint": "נרשמים בספר האבירים ומקבלים צמיד אביר",
-        "story": "כשמגיעים לשער הטירה, נרשמים בספר האבירים ומקבלים צמיד אביר, איתו אפשר להסתובב בכל הטירה. גם בקבלה של המיון נקבל מספר שילווה אותנו בין התחנות.",
+        "story": "בשער הטירה נרשמים בספר האבירים ומקבלים צמיד אביר. עם הצמיד אפשר להסתובב בכל הטירה. גם בקבלה של המיון מקבלים מספר, והוא איתנו בכל התחנות.",
         "done": "קיבלנו צמיד!"
       },
       "wait-before-triage": {
         "label": "חצר הטירה",
-        "hint": "ממתינים בחצר עד שהרפואן קורא",
-        "story": "לפני שנכנסים פנימה, ממתינים בחצר הטירה עד שהרפואן קורא לנו. גם במיון, מחכים בחדר ההמתנה עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש.",
+        "hint": "מחכים בחצר עד שהרפואן קורא לנו",
+        "story": "לפני שנכנסים לטירה, מחכים בחצר עד שהרפואן קורא לנו. גם במיון מחכים בחדר ההמתנה עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש.",
         "done": "חיכינו!"
       },
       "triage": {
         "label": "בדיקת הכוחות",
-        "hint": "הרפואן בודק שהכול מוכן למסע",
-        "story": "בבדיקת הכוחות, הרפואן בודק שהאביר מוכן למסע. גם במיון, האחות בודקת איך אנחנו מרגישים: מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע.",
+        "hint": "הרפואן בודק שאנחנו מוכנים למסע",
+        "story": "בבדיקת הכוחות הרפואן בודק שהאביר מוכן למסע. גם במיון האחות בודקת איך אנחנו מרגישים. היא שוקלת אותנו, מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע.",
         "done": "הכול נמדד!"
       },
       "wait-doctor": {
         "label": "אולם האבירים",
-        "hint": "ממתינים באולם עד שהקוסם הגדול יקרא",
-        "story": "הקוסם הגדול עוזר לכל האבירים בטירה, ולכן לפעמים ממתינים לו באולם האבירים. גם במיון, מחכים לרופא או לרופאה. ההמתנה יכולה להיות ארוכה, אבל לא שכחו אותנו.",
+        "hint": "מחכים באולם עד שהקוסם הגדול קורא לנו",
+        "story": "הקוסם הגדול עוזר לכל האבירים בטירה, אז לפעמים מחכים לו באולם האבירים. גם במיון מחכים לרופא או לרופאה. לפעמים מחכים הרבה זמן, אבל לא שכחו אותנו.",
         "done": "הקוסם הגיע!"
       },
       "doctor": {
         "label": "פגישה עם הקוסם הגדול",
-        "hint": "הקוסם מחליט מהו הקסם הנכון",
-        "story": "הקוסם הגדול מקשיב ובוחן את כוחות האביר, ואז מחליט מהו הקסם הנכון. גם במיון, הרופא או הרופאה מדברים איתנו ובודקים את הגוף, ובסוף הבדיקה הם יודעים מה כדאי לעשות."
+        "hint": "הקוסם מחליט איזה קסם צריך",
+        "story": "הקוסם הגדול מקשיב ובודק את האביר, ואז מחליט איזה קסם צריך. גם במיון הרופא או הרופאה מדברים איתנו ובודקים אותנו. בסוף הבדיקה הם יודעים מה כדאי לעשות."
       },
       "decision": {
         "label": "טקס הניצחון",
-        "hint": "קיבלתם גלילה — המסע הסתיים!",
-        "story": "בסוף המסע בטירה מתאספים לטקס הניצחון ומקבלים גלילה. גם במיון, בסוף הצוות מסכם איתנו מה הלאה: לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים כדי להמשיך לטפל בנו."
+        "hint": "מקבלים מגילה, והמסע נגמר!",
+        "story": "בסוף המסע בטירה עושים טקס ניצחון ומקבלים מגילה. גם במיון, בסוף הצוות אומר לנו מה הלאה. לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים כדי להמשיך לטפל בנו."
       },
       "tests": {
         "label": "מראת הקסמים",
-        "hint": "המראה רואה מה שעיניים לא יכולות",
-        "story": "מראת הקסמים רואה דברים שעיניים לא יכולות לראות. גם במיון, לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת שתן או צילום. עושים רק את הבדיקות שהרופא החליט עליהן.",
+        "hint": "המראה רואה מה שהעיניים לא רואות",
+        "story": "מראת הקסמים רואה דברים שהעיניים לא רואות. גם במיון לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת שתן או צילום. עושים רק את הבדיקות שהרופא החליט עליהן.",
         "done": "הכול נבדק!"
       },
       "treatment": {
         "label": "חדר הנשק",
-        "hint": "הנפח מתקן מה שנשבר בקרב",
-        "story": "בחדר הנשק הנפח מתקן את מה שצריך תיקון. גם במיון, אם צריך, נותנים לנו את הטיפול שהרופא החליט עליו, כמו תרופה, אינהלציה או תחבושת.",
+        "hint": "הנפח מתקן את מה שצריך",
+        "story": "בחדר הנשק הנפח מתקן את מה שצריך לתקן. גם במיון, אם צריך, מקבלים את הטיפול שהרופא החליט עליו, כמו תרופה, אינהלציה או תחבושת.",
         "done": "הטיפול הסתיים!"
       },
       "consult": {
         "label": "מועצת החכמים",
-        "hint": "חכם נוסף מצטרף לעזור",
-        "story": "לפעמים הקוסם הגדול קורא לעוד חכם ממועצת החכמים, שיודע הרבה על דבר אחד. גם במיון, לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא סימן שמשהו רע — רק שרוצים לדעת עוד.",
+        "hint": "עוד חכם בא לעזור",
+        "story": "לפעמים הקוסם הגדול קורא לעוד חכם, שיודע הרבה על דבר אחד. גם במיון לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא אומר שמשהו רע. פשוט רוצים לדעת עוד.",
         "done": "הכרנו!"
       },
       "wait-results": {
-        "label": "המתנה לנבואה",
-        "hint": "הגביש מעבד את התשובות",
-        "story": "גביש הקוסם מעבד את התשובות, ומחכים לנבואה. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
+        "label": "מחכים לנבואה",
+        "hint": "הגביש מחפש את התשובות",
+        "story": "הגביש של הקוסם מחפש את התשובות, ומחכים לנבואה. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
         "done": "התשובות מוכנות!"
       }
     },
     "procedureNarratives": {
-      "temperature": "הרפואן בודק את האש הפנימית של האביר — כמה חום קסמים נושא הגוף בתוכו.",
-      "saturation": "טבעת הקסם על האצבע מאזינה לנשימת הדם ובודקת שאוויר הנצחון זורם בכל הגוף.",
-      "blood-pressure": "שרוול האבירים לוחץ קלות על הזרוע ומודד את עוצמת זרם החיים.",
-      "doctor-exam": "הקוסם הגדול בוחן את כוחות האביר — מהם יבוא הקסם הנכון לריפוי.",
-      "blood-test": "הקוסם צריך טיפת דם אחת מהאביר כדי להכין את תרכובת הניצחון.",
-      "urine": "האביר ממלא כוסית קטנה שתגלה את סודות הגוף.",
-      "xray": "מראת הקסמים מסתכלת דרך השריון ורואה את עצמות האביר מבפנים.",
-      "ultrasound": "ג׳ל הקסמים מאפשר למראה לשוטט בתוך הגוף ולמצוא מה שצריך לרפא.",
-      "ct": "הטבעת הגדולה סורקת לאט את האביר ומצלמת כל פרט נסתר מבפנים.",
-      "iv": "הנפח מחדיר צינור דק כדי לשלוח את תרכובת הריפוי ישר לדם של האביר.",
-      "medication": "הנפח הכין מרקחת ריפוי — סירופ או תרכובת שתחזק את האביר.",
-      "inhalation": "הנפח מרכיב את קסדת הקרב — הציריה שמכניסה אדי ריפוי ישר לריאות.",
-      "stitches": "הנפח סוגר בזהירות את פצע הקרב — דבק מיוחד או חוט ריפוי מחבר את השריון.",
-      "cast": "שריון הגבס עוטף את העצם ומחזיק אותה יציבה עד להחלמה מלאה.",
-      "bandage": "שריון הגנה רך עוטף את פצע הקרב ושומר עליו עד שיתרפא לגמרי.",
-      "waiting-results": "גביש הקוסם מעבד את תוצאות הניסוי — בקרוב תתגלה התשובה."
+      "weight": "הרפואן שוקל את האביר.",
+      "temperature": "הרפואן מודד לאביר חום.",
+      "saturation": "טבעת קסם קטנה על האצבע בודקת שיש לאביר מספיק אוויר בגוף.",
+      "blood-pressure": "שרוול האבירים לוחץ קצת על הזרוע ומודד לחץ דם.",
+      "doctor-exam": "הקוסם הגדול בודק את האביר, כדי לדעת איזה קסם יעזור לו.",
+      "blood-test": "הקוסם צריך מהאביר טיפת דם קטנה, כדי לבדוק אותה.",
+      "urine": "האביר עושה קצת פיפי לכוסית קטנה, וכך בודקים מה קורה בגוף.",
+      "xray": "מראת הקסמים רואה דרך השריון ומצלמת את העצמות של האביר.",
+      "ultrasound": "עם ג׳ל קסמים, המראה רואה מה יש בתוך הגוף.",
+      "ct": "הטבעת הגדולה עוברת לאט על האביר ומצלמת את הגוף מבפנים.",
+      "iv": "לאביר כבר יש צינורית רכה ביד. הנפח מחבר אליה צינור דק, והנוזלים נכנסים דרכה לגוף.",
+      "medication": "הנפח הכין תרופה שתעזור לאביר להתחזק.",
+      "inhalation": "הנפח שם לאביר מסכה רכה, כמו קסדה, ודרכה נושמים אדים שעוזרים לנשום.",
+      "stitches": "הנפח סוגר בזהירות את הפצע, בדבק מיוחד או בחוט.",
+      "cast": "גבס קשה, כמו שריון, שומר על העצם עד שהיא מחלימה.",
+      "bandage": "תחבושת רכה, כמו שריון קטן, שומרת על הפצע עד שהוא מחלים.",
+      "waiting-results": "הגביש של הקוסם מחפש את התשובות. עוד מעט נדע מה הבדיקות גילו."
     },
     "procedureSteps": {
+      "weight": [
+        "הרפואן מראה לנו משקל קטן.",
+        "עולים עליו ועומדים רגע בלי לזוז, כמו פסל של אביר.",
+        "המשקל מראה כמה אנחנו שוקלים.",
+        "יורדים מהמשקל, וזהו, סיימנו."
+      ],
       "temperature": [
-        "מכניסים שרביט קסמים קטן לפה.",
-        "סוגרים את הפה חזק — כאילו שומרים על סוד.",
-        "מחכים רגע בשקט עד שהשרביט מסיים לקרוא את הקסם.",
-        "שומעים צפצוף קטן — הרפואן קרא את החום הפנימי."
+        "מכניסים לפה מדחום קטן, כמו שרביט קסמים.",
+        "סוגרים את הפה חזק, כאילו יש סוכריה בפנים.",
+        "מחכים רגע בשקט עד שהמדחום מסיים.",
+        "שומעים צפצוף קטן, והרפואן מסתכל על המדחום. סיימנו!"
       ],
       "saturation": [
-        "שמים טבעת קסם קטנה על האצבע.",
-        "האור האדום שבה מאזין לנשימת הדם.",
-        "מחכים רגע בנחת עד שהטבעת מסיימת.",
-        "מורידים את הטבעת — הקסם נקרא."
+        "שמים על האצבע טבעת קסם קטנה.",
+        "נדלק בה אור אדום קטן. זה לא כואב.",
+        "מחכים רגע בשקט עד שהיא מסיימת.",
+        "מורידים את הטבעת, וסיימנו."
       ],
       "blood-pressure": [
-        "שמים שרוול קסמים על הזרוע.",
-        "הוא מתנפח ולוחץ כמו חיבוק חם של השריון.",
-        "סופרים בשקט, והוא משחרר לבד.",
-        "הרפואן קרא את עוצמת הלב."
+        "שמים על הזרוע שרוול רך.",
+        "הוא מתנפח ולוחץ קצת, כמו מצופים בבריכה.",
+        "סופרים בשקט, והוא משתחרר לבד.",
+        "מורידים את השרוול, וסיימנו."
       ],
       "doctor-exam": [
-        "נפגוש את הקוסם הגדול שרוצה לעזור.",
-        "הוא מקשיב לגוף עם כלי קסמים — קצת קר, לא כואב.",
-        "אולי יסתכל בגרון ובאוזניים עם אור קסמים קטן.",
-        "בסוף יידע הקוסם איזה קסם ריפוי נדרש."
+        "פוגשים את הקוסם הגדול. הוא רוצה לעזור לנו.",
+        "הוא מקשיב לגוף עם סטטוסקופ. קצת קר, לא כואב.",
+        "אולי הוא יסתכל בגרון ובאוזניים עם פנס קטן.",
+        "בסוף הקוסם יודע איך לעזור לנו."
       ],
       "blood-test": [
-        "שמים משחת הגנה שמרדימה את עור הזרוע.",
-        "גומיית האבירים מתהדקת קלות על הזרוע.",
-        "דקירה קצרה כמו עקיצת נוצה — ואפשר להסתכל על משהו אחר.",
-        "שמים מדבקת ניצחון — האביר נתן טיפה לקסם."
+        "מורחים על הזרוע משחה שעושה את העור פחות רגיש.",
+        "גומייה רכה מתהדקת קצת על הזרוע.",
+        "דקירה קטנה וקצרה. אפשר להסתכל על משהו אחר, או לבקש משקפי מציאות מדומה.",
+        "מדביקים מדבקת ניצחון. כל הכבוד לנו!"
       ],
       "urine": [
-        "הולכים לחדר הסודי של הטירה.",
+        "הולכים לשירותים של הטירה.",
         "עושים קצת פיפי לתוך כוס קטנה.",
-        "נותנים את הכוס לרפואן — הוא יקרא את סודות הגוף.",
-        "המשימה הסודית הושלמה!"
+        "נותנים את הכוס לרפואן, והוא לוקח אותה לבדיקה.",
+        "זהו, סיימנו!"
       ],
       "xray": [
-        "נכנסים לחדר מראת הקסמים.",
-        "לפעמים מלבישים שריון כבד שמגן על הגוף.",
-        "עומדים בנחת כמו פסל אביר — בלי לזוז.",
-        "מראת הקסמים מצלמת את העצמות מבפנים — לא מרגישים כלום.",
-        "סיימנו, אפשר לזוז שוב."
+        "נכנסים לחדר של מראת הקסמים.",
+        "לפעמים מלבישים לנו שריון כבד שמגן על הגוף.",
+        "עומדים בלי לזוז, כמו פסל של אביר.",
+        "המראה מצלמת את העצמות. לא מרגישים כלום.",
+        "סיימנו, אפשר לזוז."
       ],
       "ultrasound": [
-        "שוכבים בנחת על שולחן הקסמים.",
-        "מורחים ג׳ל קסמים קצת קר על הבטן.",
-        "שרביט החיפוש מחליק ומצייר תמונה של הפנים.",
-        "אם לוחץ קצת — אפשר לבקש שיאט.",
-        "מנגבים את הג׳ל וסיימנו."
+        "שוכבים בנחת על מיטה.",
+        "מורחים על הבטן ג׳ל קצת קר.",
+        "שרביט קטן מחליק על הבטן ומצייר תמונה על המסך.",
+        "אם זה לוחץ, אפשר לבקש שיעשו לאט יותר.",
+        "מנגבים את הג׳ל, וסיימנו."
       ],
       "ct": [
-        "שוכבים על מיטת הטבעת הגדולה.",
-        "המיטה זזה לאט לתוך טבעת הקסמים.",
-        "שומעים רעשי קסם, ושוכבים בנחת כמו פסל.",
-        "המיטה חוזרת החוצה — הטבעת ראתה הכל."
+        "שוכבים על מיטה ליד טבעת גדולה.",
+        "המיטה נכנסת לאט לתוך הטבעת.",
+        "שומעים רעש, ושוכבים בלי לזוז, כמו פסל.",
+        "המיטה יוצאת החוצה, וסיימנו."
       ],
       "iv": [
-        "שמים משחת הגנה שמרדימה את עור הזרוע.",
-        "הנפח מכניס צינור דק ורך — דקירה קצרה בלבד.",
-        "מוציאים את המחט, והצינור הרך נשאר להעביר את הקסם.",
-        "מדביקים מדבקת שריון שמחזיקה הכל במקום."
+        "הצינורית הרכה כבר ביד. שמו אותה בהתחלה, אז אין דקירה חדשה.",
+        "הנפח מחבר אליה צינור דק, והנוזלים נכנסים לאט.",
+        "בהתחלה אולי קצת קר, ואחר כך כמעט לא מרגישים כלום.",
+        "מדבקה מחזיקה את הצינורית במקום, כמו שריון קטן."
       ],
       "medication": [
-        "הנפח הכין מרקחת ריפוי מיוחדת.",
-        "המרקחת מגיעה בסירופ — לפעמים מתוקה, לפעמים עם טעם.",
-        "שותים לאט, וקסם הריפוי מתפשט בכל הגוף.",
-        "אפשר לשתות מים אחרי — המרקחת קיבלה."
+        "הנפח מביא תרופה שעוזרת לגוף.",
+        "לפעמים זה סירופ בטעם פטל.",
+        "שותים לאט, לגימה קטנה אחרי לגימה.",
+        "אם מותר, אפשר לשתות מים אחרי."
       ],
       "inhalation": [
-        "הנפח מרכיב ציריה — קסדת הקרב הרכה שמגנה על הנשימה.",
-        "מהציריה יוצאים אדי ריפוי — אוויר לח וקריר.",
-        "לא צריך לנשום בכוח — רק נושמים רגיל, כמו אביר שנח אחרי קרב.",
-        "אחרי כמה דקות מסירים — הריאות קיבלו את הקסם."
+        "הנפח שם על הפנים מסכה רכה, כמו קסדה של אביר.",
+        "מהמסכה יוצא אוויר לח וקריר. נושמים רגיל, כמו אביר שנח אחרי קרב.",
+        "בזמן הזה אפשר לראות סרטון או לבקש משקפי מציאות מדומה.",
+        "כשהנוזל בכוסית נגמר, הנפח מוריד את המסכה. סיימנו!"
       ],
       "stitches": [
-        "לפעמים שמים קסם קור על הפצע ומכסים במגן שקוף — מחכים שיעבוד.",
-        "הנפח סוגר את הפצע בדבק מיוחד או בחוט ריפוי — לא כואב.",
-        "אפשר להסתכל על משהו אחר בזמן הזה.",
-        "שמים חבישת הגנה מלמעלה — הפצע בדרך להחלמה."
+        "קודם שמים על הפצע חומר קריר שמרדים אותו, ומכסים במדבקה שקופה.",
+        "מחכים קצת, עד שהפצע \"נרדם\". לפעמים לא צריך להרדים, ואז מתחילים ישר.",
+        "הנפח סוגר את הפצע בדבק מיוחד או בחוט. זה לא כואב.",
+        "בזמן הזה אפשר להסתכל על משהו אחר, לדבר עם אמא ואבא או לשמוע סיפור.",
+        "בסוף שמים מלמעלה תחבושת שמגינה על הפצע."
       ],
       "cast": [
-        "בוחרים את התנוחה הנוחה — יושבים או שוכבים.",
-        "עוטפים את היד או הרגל בשכבות רכות ומגינות.",
-        "מחכים בנחת בלי לזוז — השריון מתקשה ומתאים לגוף.",
-        "שריון הגבס מוכן — מגן על העצם עד שתחלים."
+        "בוחרים איך נוח לנו: לשבת או לשכב.",
+        "עוטפים את היד או הרגל בשכבות רכות.",
+        "מחכים בלי לזוז, עד שהגבס מתקשה.",
+        "הגבס מוכן. הוא שומר על העצם, כמו שריון, עד שהיא מחלימה."
       ],
       "bandage": [
-        "שריון הגנה רך — תחבושת קסמים נקייה ומוכנה.",
-        "עוטפת בעדינות סביב האזור, שכבה על שכבה.",
-        "נדבקת בסוף ומגנה — הפצע מוגן מבחוץ, ריפוי קורה מבפנים."
+        "מביאים תחבושת רכה ונקייה.",
+        "עוטפים בעדינות, שכבה אחרי שכבה.",
+        "בסוף מדביקים אותה. עכשיו הפצע מוגן, כמו בשריון."
       ],
       "waiting-results": [
-        "סיימנו את כל הניסויים — כל הכבוד, אביר!",
-        "גביש הקוסם עובד על התשובות.",
-        "אפשר לנוח, לשחק או לראות סרטון.",
-        "כשהגביש יסיים — הקוסם יבוא לספר לנו."
+        "סיימנו את כל הבדיקות. כל הכבוד לנו!",
+        "הגביש של הקוסם מחפש את התשובות.",
+        "אפשר לשחק, לנוח, לראות סרטון או לבקש משקפי מציאות מדומה.",
+        "כשיהיו תשובות, הקוסם יבוא לספר לנו."
       ]
     },
     "calmLines": [
       "גם לאבירים קשה לפעמים 🛡️",
-      "כשקשה לאביר, הוא נושם עמוק מאוד",
-      "נשום איתי — שאיפה… נשיפה…"
+      "כשקשה לאבירים, הם נושמים עמוק",
+      "נושמים יחד: שואפים… נושפים…"
     ],
     "distractTitle": "הצלחית הקסומה 🪄",
     "procedureVariants": {
@@ -189,48 +197,27 @@
         {
           "label": "בפה",
           "steps": [
-            "מכניסים שרביט קסמים קטן לפה.",
-            "סוגרים את הפה חזק — כאילו שומרים על סוד.",
-            "מחכים רגע בשקט עד שהשרביט מסיים לקרוא את הקסם.",
-            "שומעים צפצוף קטן — הרפואן קרא את החום הפנימי."
+            "מכניסים לפה מדחום קטן, כמו שרביט קסמים.",
+            "סוגרים את הפה חזק, כאילו יש סוכריה בפנים.",
+            "מחכים רגע בשקט עד שהמדחום מסיים.",
+            "שומעים צפצוף קטן, והרפואן מסתכל על המדחום. סיימנו!"
           ]
         },
         {
           "label": "מתחת לבית השחי",
           "steps": [
-            "מכניסים שרביט קסמים קטן מתחת לבית השחי.",
-            "מצמידים את הזרוע לגוף — חזק, כמו אביר שמחזיק מגן.",
-            "מחכים רגע בשקט עד שהשרביט מסיים לקרוא את הקסם.",
-            "שומעים צפצוף קטן — הרפואן קרא את החום הפנימי."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "עם אלחוש",
-          "steps": [
-            "קודם שמים קסם קור על הפצע ומכסים במגן שקוף.",
-            "מחכים קצת עד שהקסם עובד והפצע \"נרדם\".",
-            "הנפח סוגר את הפצע בדבק מיוחד או בחוט ריפוי — לא כואב.",
-            "בזמן הזה אפשר להסתכל על משהו אחר, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "שמים חבישת הגנה מלמעלה — הפצע בדרך להחלמה."
-          ]
-        },
-        {
-          "label": "בלי אלחוש",
-          "steps": [
-            "לא צריך קסם קור — הנפח מתחיל מיד.",
-            "הנפח סוגר את הפצע בדבק מיוחד — לא כואב.",
-            "בזמן הזה אפשר להסתכל על משהו אחר, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "שמים חבישת הגנה מלמעלה — הפצע בדרך להחלמה."
+            "שמים מדחום קטן, כמו שרביט קסמים, מתחת לבית השחי.",
+            "מצמידים את הזרוע לגוף, כמו אביר שמחזיק מגן.",
+            "מחכים רגע בשקט עד שהמדחום מסיים.",
+            "שומעים צפצוף קטן, והרפואן מסתכל על המדחום. סיימנו!"
           ]
         }
       ]
     },
     "ui": {
-      "decision": "החלטת הקוסם ←",
-      "decisionTitle": "החלטת הקוסם",
-      "intro": "המסע במיון הילדים דומה למסע של אביר בטירה. מוכנים לצאת להרפתקה?"
+      "decision": "מה הקוסם החליט ←",
+      "decisionTitle": "מה הקוסם החליט",
+      "intro": "הביקור במיון הילדים הוא כמו מסע של אביר בטירה. מוכנים לצאת לדרך?"
     },
     "shop": {
       "helmet": "קסדה",
@@ -249,183 +236,191 @@
       "reception": {
         "label": "The Castle Gate",
         "hint": "We sign the knights' book and get a knight's bracelet",
-        "story": "When we arrive at the castle gate, we sign the knights' book and get a knight's bracelet, so we can walk around the whole castle. At the ER's registration desk we also get a number that goes with us from station to station.",
+        "story": "At the castle gate we sign the knights' book and get a knight's bracelet. With the bracelet we can walk around the whole castle. At the ER's registration desk we also get a number, and it stays with us at every station.",
         "done": "Got our bracelet!"
       },
       "wait-before-triage": {
         "label": "The Castle Yard",
-        "hint": "We wait in the yard until the healer calls",
+        "hint": "We wait in the yard until the healer calls us",
         "story": "Before we go inside, we wait in the castle yard until the healer calls us. In the ER too, we wait in the waiting room until the nurse calls us. Sometimes it is busy and noisy there.",
         "done": "We waited!"
       },
       "triage": {
         "label": "Strength Check",
-        "hint": "The healer checks that you are ready for the quest",
-        "story": "At the strength check, the healer checks that the knight is ready for the quest. In the ER too, the nurse checks how we feel: takes our temperature, puts a little clip on a finger and a soft cuff on the arm.",
+        "hint": "The healer checks that we are ready for the quest",
+        "story": "At the strength check, the healer checks that the knight is ready for the quest. In the ER too, the nurse checks how we feel. She weighs us, takes our temperature, puts a little clip on a finger and a soft cuff on the arm.",
         "done": "All measured!"
       },
       "wait-doctor": {
         "label": "The Knights' Hall",
         "hint": "We wait in the hall until the great wizard calls",
-        "story": "The great wizard helps every knight in the castle, so sometimes we wait for him in the knights' hall. In the ER too, we wait for the doctor. The wait can be long, but nobody has forgotten us.",
+        "story": "The great wizard helps all the knights in the castle, so sometimes we wait for him in the knights' hall. In the ER too, we wait for the doctor. Sometimes we wait a long time, but nobody has forgotten us.",
         "done": "The wizard is here!"
       },
       "doctor": {
         "label": "Meeting the Great Wizard",
         "hint": "The wizard decides which magic is needed",
-        "story": "The great wizard listens and examines the knight's powers, and then decides which magic is right. In the ER too, the doctor talks with us and checks the body, and at the end of the check the doctor knows what is best to do."
+        "story": "The great wizard listens to the knight and checks him, and then decides which magic is needed. In the ER too, the doctor talks with us and checks us. At the end of the check, the doctor knows what is best to do."
       },
       "decision": {
         "label": "End of the Journey",
-        "hint": "You got the scroll — the quest is over!",
-        "story": "At the end of the quest in the castle we gather for the victory ceremony and get a scroll. In the ER too, at the end the team tells us what comes next: most often we go home, and sometimes we stay the night in the hospital so they can keep looking after us."
+        "hint": "We get a scroll, and the quest is over!",
+        "story": "At the end of the quest, the castle holds a victory ceremony and we get a scroll. In the ER too, at the end the team tells us what comes next. Most often we go home, and sometimes we stay the night in the hospital so they can keep looking after us."
       },
       "tests": {
         "label": "The Magic Mirror",
-        "hint": "The mirror sees what eyes cannot",
+        "hint": "The mirror sees what our eyes can't",
         "story": "The magic mirror sees things that eyes cannot see. In the ER too, sometimes we need tests, like a blood test, a urine test or an X-ray. We only do the tests the doctor decided on.",
         "done": "All checked!"
       },
       "treatment": {
         "label": "The Weapon Room",
-        "hint": "The smith fixes what was broken in battle",
-        "story": "In the weapon room the smith fixes whatever needs fixing. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhaler mask or a bandage.",
+        "hint": "The smith fixes what needs fixing",
+        "story": "In the weapon room the smith fixes whatever needs fixing. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhalation or a bandage.",
         "done": "Treatment done!"
       },
       "consult": {
         "label": "The Council of Sages",
-        "hint": "Another sage joins to help",
-        "story": "Sometimes the great wizard calls another sage from the council of sages, one who knows a lot about one thing. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong — they just want to know more.",
+        "hint": "Another sage comes to help",
+        "story": "Sometimes the great wizard calls another sage, one who knows a lot about one thing. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong. They just want to know more.",
         "done": "We met!"
       },
       "wait-results": {
         "label": "Waiting for the Prophecy",
-        "hint": "The crystal processes the answers",
-        "story": "The wizard's crystal is working on the answers, and we wait for the prophecy. In the ER too, after the tests we wait for the answers, and sometimes it takes a while. When the answers are ready, the doctor will come and tell us.",
+        "hint": "The crystal is looking for the answers",
+        "story": "The wizard's crystal is looking for the answers, and we wait for the prophecy. In the ER too, after the tests we wait for the answers, and sometimes it takes a while. When there are answers, the doctor will come and tell us.",
         "done": "The answers are ready!"
       }
     },
     "procedureNarratives": {
-      "temperature": "The healer checks the knight's inner fire — how much magic heat the body carries inside.",
-      "saturation": "The magic ring on the finger listens to the breath of the blood and checks that the air of victory flows through the whole body.",
-      "blood-pressure": "The knights' sleeve presses gently on the arm and measures the strength of the flow of life.",
-      "doctor-exam": "The great wizard examines the knight's powers — the right magic for healing will come from it.",
-      "blood-test": "The wizard needs one drop of blood from the knight to prepare the potion of victory.",
-      "urine": "The knight fills a small cup that will reveal the body's secrets.",
-      "xray": "The magic mirror looks through the armour and sees the knight's bones from the inside.",
-      "ultrasound": "The magic gel lets the mirror wander inside the body and find what needs healing.",
-      "ct": "The great ring slowly scans the knight and takes a picture of every hidden detail inside.",
-      "iv": "The smith inserts a thin tube to send the healing potion straight into the knight's blood.",
-      "medication": "The smith has prepared a healing potion — a syrup or a mixture that will make the knight stronger.",
-      "inhalation": "The smith puts on the battle helmet — a tube that brings healing vapours straight into the lungs.",
-      "stitches": "The smith carefully closes the battle wound — a special glue or healing thread joins the armour.",
-      "cast": "The plaster armour wraps the bone and keeps it still until it heals completely.",
-      "bandage": "A soft protective armour wraps the battle wound and keeps it safe until it fully heals.",
-      "waiting-results": "The wizard's crystal processes the results of the tests — the answer will be revealed soon."
+      "weight": "The healer weighs the knight.",
+      "temperature": "The healer takes the knight's temperature.",
+      "saturation": "A little magic ring on the finger checks that the knight has enough air in the body.",
+      "blood-pressure": "The knights' sleeve squeezes the arm a little and measures blood pressure.",
+      "doctor-exam": "The great wizard checks the knight, to know which magic will help.",
+      "blood-test": "The wizard needs a tiny drop of blood from the knight, to check it.",
+      "urine": "The knight does a little wee into a small cup, and that's how they check what's going on in the body.",
+      "xray": "The magic mirror sees through the armour and takes a picture of the knight's bones.",
+      "ultrasound": "With magic gel, the mirror sees what is inside the body.",
+      "ct": "The great ring slowly passes over the knight and takes pictures of the body from the inside.",
+      "iv": "The knight already has a soft tube in the arm. The smith connects a thin tube to it, and the fluids go into the body through it.",
+      "medication": "The smith has prepared a medicine that will help the knight get stronger.",
+      "inhalation": "The smith puts a soft mask on the knight, like a helmet, and through it we breathe a mist that helps us breathe.",
+      "stitches": "The smith carefully closes the wound, with special glue or with thread.",
+      "cast": "A hard cast, like armour, protects the bone until it heals.",
+      "bandage": "A soft bandage, like a little piece of armour, protects the wound until it heals.",
+      "waiting-results": "The wizard's crystal is looking for the answers. Soon we'll know what the tests found."
     },
     "procedureSteps": {
+      "weight": [
+        "The healer shows us a small scale.",
+        "We step on and stand still for a moment, like a knight statue.",
+        "The scale shows how much we weigh.",
+        "We step off the scale, and that's it, done."
+      ],
       "temperature": [
-        "We put a small magic wand in the mouth.",
-        "We close the mouth tight — as if we are keeping a secret.",
-        "We wait quietly until the wand finishes reading the magic.",
-        "We hear a small beep — the healer has read the inner heat."
+        "We put a small thermometer in the mouth, like a magic wand.",
+        "We close the mouth tight, as if there's a sweet inside.",
+        "We wait quietly for a moment until the thermometer is done.",
+        "We hear a little beep, and the healer looks at the thermometer. Done!"
       ],
       "saturation": [
-        "We put a small magic ring on the finger.",
-        "Its red light listens to the breath of the blood.",
-        "We wait calmly until the ring finishes.",
-        "We take the ring off — the magic has been read."
+        "We put a little magic ring on the finger.",
+        "A tiny red light comes on in it. It doesn't hurt.",
+        "We wait quietly for a moment until it's done.",
+        "We take the ring off, and we're done."
       ],
       "blood-pressure": [
-        "We put a magic sleeve on the arm.",
-        "It swells and presses like a warm hug from the armour.",
+        "We put a soft sleeve on the arm.",
+        "It puffs up and squeezes a little, like armbands in the pool.",
         "We count quietly, and it lets go by itself.",
-        "The healer has read the strength of the heart."
+        "We take the sleeve off, and we're done."
       ],
       "doctor-exam": [
-        "We meet the great wizard who wants to help.",
-        "He listens to the body with magic tools — a little cold, but not painful.",
-        "Maybe he will look at the throat and ears with a small magic light.",
-        "In the end the wizard will know which healing magic is needed."
+        "We meet the great wizard. He wants to help us.",
+        "He listens to the body with a stethoscope. It's a bit cold, but it doesn't hurt.",
+        "Maybe he'll look in the throat and ears with a little torch.",
+        "At the end, the wizard knows how to help us."
       ],
       "blood-test": [
-        "We put on a protective cream that numbs the skin of the arm.",
-        "The knights' band tightens gently on the arm.",
-        "A short prick, like a feather bite — and we can look at something else.",
-        "We put on a victory sticker — the knight gave a drop to the magic."
+        "We put a cream on the arm that makes the skin less sensitive.",
+        "A soft band tightens a little on the arm.",
+        "A tiny, short prick. We can look at something else, or ask for virtual reality glasses.",
+        "We put on a victory sticker. Well done, us!"
       ],
       "urine": [
-        "We go to the secret room of the castle.",
+        "We go to the castle's toilet.",
         "We do a little wee into a small cup.",
-        "We give the cup to the healer — he will read the body's secrets.",
-        "The secret mission is complete!"
+        "We give the cup to the healer, and he takes it to be checked.",
+        "That's it, all done!"
       ],
       "xray": [
         "We go into the magic mirror room.",
-        "Sometimes we wear a heavy armour that protects the body.",
-        "We stand calmly like a knight statue — without moving.",
-        "The magic mirror takes a picture of the bones from the inside — we feel nothing.",
-        "We are done, we can move again."
+        "Sometimes they put heavy armour on us to protect the body.",
+        "We stand without moving, like a knight statue.",
+        "The mirror takes a picture of the bones. We don't feel anything.",
+        "Done, we can move."
       ],
       "ultrasound": [
-        "We lie calmly on the magic table.",
-        "We spread a little cool magic gel on the tummy.",
-        "The search wand glides and draws a picture of the inside.",
-        "If it presses a little, we can ask it to slow down.",
-        "We wipe off the gel — and we are done."
+        "We lie comfortably on a bed.",
+        "A slightly cold gel goes on the tummy.",
+        "A little wand glides over the tummy and draws a picture on the screen.",
+        "If it presses, we can ask them to go more slowly.",
+        "The gel is wiped off, and we're done."
       ],
       "ct": [
-        "We lie on the bed of the great ring.",
-        "The bed moves slowly into the magic ring.",
-        "We hear magic sounds and lie calmly like a statue.",
-        "The bed comes back out — the ring has seen everything."
+        "We lie on a bed next to a big ring.",
+        "The bed slowly slides into the ring.",
+        "We hear a noise, and we lie without moving, like a statue.",
+        "The bed slides back out, and we're done."
       ],
       "iv": [
-        "We put on a protective cream that numbs the skin of the arm.",
-        "The smith inserts a thin, soft tube — only a short prick.",
-        "We take out the needle, and the soft tube stays to carry the magic.",
-        "We put on an armour sticker that holds everything in place."
+        "The soft tube is already in the arm. It was put in at the start, so there is no new prick.",
+        "The smith connects a thin tube to it, and the fluids go in slowly.",
+        "At first it may feel a little cold, and then we hardly feel anything.",
+        "A sticker holds the tube in place, like a little piece of armour."
       ],
       "medication": [
-        "The smith has prepared a special healing potion.",
-        "The potion comes as a syrup — sometimes sweet, sometimes with a taste.",
-        "We drink it slowly, and the healing magic spreads through the whole body.",
-        "We can drink water after — the potion has been received."
+        "The smith brings a medicine that helps the body.",
+        "Sometimes it's a raspberry-flavoured syrup.",
+        "We drink slowly, one little sip after another.",
+        "If it's allowed, we can drink some water afterwards."
       ],
       "inhalation": [
-        "The smith puts on a tube — the soft battle helmet that protects the breath.",
-        "Healing vapours come out of the tube — cool, moist air.",
-        "We do not need to breathe hard — we just breathe normally, like a knight resting after battle.",
-        "After a few minutes it is taken off — the lungs have received the magic."
+        "The smith puts a soft mask on our face, like a knight's helmet.",
+        "Cool, moist air comes out of the mask. We breathe normally, like a knight resting after a battle.",
+        "Meanwhile we can watch a video or ask for virtual reality glasses.",
+        "When the liquid in the little cup is used up, the smith takes the mask off. Done!"
       ],
       "stitches": [
-        "Sometimes we put cold magic on the wound and cover it with a clear shield — we wait for it to work.",
-        "The smith closes the wound with a special glue or healing thread — it does not hurt.",
-        "We can look at something else during this.",
-        "We put a protective dressing on top — the wound is on its way to healing."
+        "First they put something cool on the wound that makes it numb, and cover it with a clear sticker.",
+        "We wait a little until the wound “goes to sleep”. Sometimes no numbing is needed, and then they start straight away.",
+        "The smith closes the wound with special glue or with thread. It doesn't hurt.",
+        "Meanwhile we can look at something else, talk with mum and dad, or listen to a story.",
+        "At the end they put a bandage on top that protects the wound."
       ],
       "cast": [
-        "We choose a comfortable position — sitting or lying.",
-        "We wrap the hand or the leg in soft, protective layers.",
-        "We wait calmly without moving — the armour hardens and fits the body.",
-        "The plaster armour is ready — it protects the bone until it heals."
+        "We choose what is comfortable for us: sitting or lying down.",
+        "The arm or leg is wrapped in soft layers.",
+        "We wait without moving until the cast hardens.",
+        "The cast is ready. It protects the bone, like armour, until it heals."
       ],
       "bandage": [
-        "Soft protective armour — a clean, ready magic bandage.",
-        "It wraps gently around the area, layer after layer.",
-        "It sticks at the end and protects — the wound is safe from outside, healing happens inside."
+        "They bring a soft, clean bandage.",
+        "It is wrapped gently, layer after layer.",
+        "At the end it is stuck down. Now the wound is protected, as if in armour."
       ],
       "waiting-results": [
-        "We have finished all the tests — well done, knight!",
-        "The wizard's crystal works on the answers.",
-        "We can rest, play, or watch a video.",
-        "When the crystal is finished, the wizard will come and tell us."
+        "We have finished all the tests. Well done, us!",
+        "The wizard's crystal is looking for the answers.",
+        "We can play, rest, watch a video or ask for virtual reality glasses.",
+        "When there are answers, the wizard will come and tell us."
       ]
     },
     "calmLines": [
-      "Even knights find it hard sometimes 🛡️",
-      "When a knight finds it hard, they breathe very deeply",
-      "Breathe with me — in… out…"
+      "Knights find it hard sometimes too 🛡️",
+      "When knights find it hard, they take a deep breath",
+      "Let's breathe together: in… out…"
     ],
     "distractTitle": "The Magic Bowl 🪄",
     "procedureVariants": {
@@ -433,48 +428,27 @@
         {
           "label": "In the mouth",
           "steps": [
-            "We put a small magic wand in the mouth.",
-            "We close the mouth tight — as if we are keeping a secret.",
-            "We wait quietly until the wand finishes reading the magic.",
-            "We hear a small beep — the healer has read the inner heat."
+            "We put a small thermometer in the mouth, like a magic wand.",
+            "We close the mouth tight, as if there's a sweet inside.",
+            "We wait quietly for a moment until the thermometer is done.",
+            "We hear a little beep, and the healer looks at the thermometer. Done!"
           ]
         },
         {
           "label": "Under the armpit",
           "steps": [
-            "We put a small magic wand under the arm.",
-            "We press the arm to the body — firmly, the way a knight holds a shield.",
-            "We wait quietly until the wand finishes reading the magic.",
-            "We hear a small beep — the healer has read the inner heat."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "With numbing",
-          "steps": [
-            "First they put cold magic on the wound and cover it with a clear shield.",
-            "We wait a little until the magic works and the wound “goes to sleep”.",
-            "The smith closes the wound with a special glue or healing thread — it does not hurt.",
-            "Meanwhile we can look at something else, talk with mom and dad, or listen to a story.",
-            "We put a protective dressing on top — the wound is on its way to healing."
-          ]
-        },
-        {
-          "label": "Without numbing",
-          "steps": [
-            "No magic is needed — the smith starts right away.",
-            "The smith closes the wound with a special glue — it does not hurt.",
-            "Meanwhile we can look at something else, talk with mom and dad, or listen to a story.",
-            "We put a protective dressing on top — the wound is on its way to healing."
+            "We put a small thermometer, like a magic wand, under the arm.",
+            "We press the arm against the body, like a knight holding a shield.",
+            "We wait quietly for a moment until the thermometer is done.",
+            "We hear a little beep, and the healer looks at the thermometer. Done!"
           ]
         }
       ]
     },
     "ui": {
-      "decision": "Wizard decides →",
-      "decisionTitle": "The wizard's decision",
-      "intro": "A visit to the children's ER is like a knight's quest in the castle. Ready for the adventure?"
+      "decision": "What the wizard decided →",
+      "decisionTitle": "What the wizard decided",
+      "intro": "A visit to the children's ER is like a knight's quest in the castle. Ready to set off?"
     },
     "shop": {
       "helmet": "Helmet",
@@ -493,7 +467,7 @@
       "reception": {
         "label": "Ворота замка",
         "hint": "Записываемся в книгу рыцарей и получаем браслет рыцаря",
-        "story": "Когда приходим к воротам замка, мы записываемся в книгу рыцарей и получаем браслет рыцаря, с которым можно ходить по всему замку. В регистратуре приёмного отделения нам тоже дадут номер, который будет с нами на всех остановках.",
+        "story": "У ворот замка мы записываемся в книгу рыцарей и получаем браслет рыцаря. С браслетом можно ходить по всему замку. В регистратуре приёмного покоя нам тоже дают номер, и он с нами на всех остановках.",
         "done": "Браслет у нас!"
       },
       "wait-before-triage": {
@@ -505,24 +479,24 @@
       "triage": {
         "label": "Проверка сил",
         "hint": "Лекарь проверяет, готовы ли мы к походу",
-        "story": "На проверке сил лекарь проверяет, что рыцарь готов к походу. В приёмном покое тоже медсестра проверяет, как мы себя чувствуем: измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку.",
+        "story": "На проверке сил лекарь проверяет, что рыцарь готов к походу. В приёмном покое тоже медсестра проверяет, как мы себя чувствуем. Она взвешивает нас, измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку.",
         "done": "Всё измерено!"
       },
       "wait-doctor": {
         "label": "Зал рыцарей",
         "hint": "Ждём в зале, пока нас позовёт великий волшебник",
-        "story": "Великий волшебник помогает всем рыцарям в замке, поэтому иногда его приходится ждать в зале рыцарей. В приёмном покое тоже мы ждём врача. Ждать бывает долго, но про нас не забыли.",
+        "story": "Великий волшебник помогает всем рыцарям в замке, поэтому иногда мы ждём его в зале рыцарей. В приёмном покое тоже мы ждём врача. Иногда ждём долго, но про нас не забыли.",
         "done": "Волшебник пришёл!"
       },
       "doctor": {
         "label": "Встреча с великим волшебником",
         "hint": "Волшебник решает, какое нужно волшебство",
-        "story": "Великий волшебник слушает и изучает силы рыцаря, а потом решает, какое волшебство нужно. В приёмном покое тоже врач разговаривает с нами и осматривает тело, а в конце осмотра знает, что лучше сделать."
+        "story": "Великий волшебник слушает и осматривает рыцаря, а потом решает, какое волшебство нужно. В приёмном покое тоже врач разговаривает с нами и осматривает нас. В конце осмотра врач знает, что лучше сделать."
       },
       "decision": {
         "label": "Конец путешествия",
-        "hint": "Ты получил свиток — поход окончен!",
-        "story": "В конце похода в замке мы собираемся на праздник победы и получаем свиток. В приёмном покое тоже в конце команда рассказывает нам, что дальше: чаще всего мы едем домой, а иногда остаёмся ночевать в больнице, чтобы о нас продолжали заботиться."
+        "hint": "Получаем свиток, и поход окончен!",
+        "story": "В конце похода в замке устраивают праздник победы, и мы получаем свиток. В приёмном покое тоже в конце команда говорит нам, что дальше. Чаще всего мы едем домой, а иногда остаёмся ночевать в больнице, чтобы нас продолжали лечить."
       },
       "tests": {
         "label": "Волшебное зеркало",
@@ -532,144 +506,152 @@
       },
       "treatment": {
         "label": "Оружейная",
-        "hint": "Кузнец чинит то, что сломалось в бою",
+        "hint": "Кузнец чинит то, что нужно",
         "story": "В оружейной кузнец чинит то, что нужно починить. В приёмном покое тоже, если нужно, нам дают лечение, которое решил врач, — например, лекарство, ингаляцию или повязку.",
         "done": "Лечение завершено!"
       },
       "consult": {
         "label": "Совет мудрецов",
         "hint": "Ещё один мудрец приходит помочь",
-        "story": "Иногда великий волшебник зовёт ещё одного мудреца из совета мудрецов, который много знает об одном деле. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо, — просто хотят узнать больше.",
+        "story": "Иногда великий волшебник зовёт ещё одного мудреца, который много знает об одном деле. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо. Просто хотят узнать больше.",
         "done": "Познакомились!"
       },
       "wait-results": {
-        "label": "Ожидание пророчества",
-        "hint": "Кристалл обрабатывает ответы",
-        "story": "Кристалл волшебника работает над ответами, и мы ждём пророчества. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут готовы, врач придёт и расскажет нам.",
+        "label": "Ждём пророчества",
+        "hint": "Кристалл ищет ответы",
+        "story": "Кристалл волшебника ищет ответы, и мы ждём пророчества. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут, врач придёт и расскажет нам.",
         "done": "Ответы готовы!"
       }
     },
     "procedureNarratives": {
-      "temperature": "Лекарь проверяет внутренний огонь рыцаря — сколько магического тепла в его теле.",
-      "saturation": "Волшебное кольцо на пальце прислушивается к дыханию крови и проверяет, что воздух победы течёт по всему телу.",
-      "blood-pressure": "Рукав рыцарей мягко сжимает руку и измеряет силу потока жизни.",
-      "doctor-exam": "Великий волшебник изучает силы рыцаря — от них зависит, какое волшебство поможет вылечить.",
-      "blood-test": "Волшебнику нужна одна капля крови рыцаря, чтобы приготовить зелье победы.",
-      "urine": "Рыцарь наполняет маленький стаканчик, который раскроет тайны тела.",
-      "xray": "Волшебное зеркало смотрит сквозь доспехи и видит кости рыцаря изнутри.",
-      "ultrasound": "Волшебный гель позволяет зеркалу бродить внутри тела и найти то, что нужно вылечить.",
-      "ct": "Большое кольцо медленно сканирует рыцаря и снимает каждую скрытую деталь внутри.",
-      "iv": "Кузнец вводит тонкую трубку, чтобы отправить целебное зелье прямо в кровь рыцаря.",
-      "medication": "Кузнец приготовил целебное зелье — сироп или смесь, которая укрепит рыцаря.",
-      "inhalation": "Кузнец надевает боевой шлем — трубку, которая вдыхает целебные пары прямо в лёгкие.",
-      "stitches": "Кузнец аккуратно закрывает рану — особый клей или целебная нить соединяет доспех.",
-      "cast": "Гипсовый доспех обхватывает кость и держит её неподвижно, пока она полностью не заживёт.",
-      "bandage": "Мягкий защитный доспех обхватывает боевую рану и бережёт её, пока она полностью не заживёт.",
-      "waiting-results": "Кристалл волшебника обрабатывает результаты испытаний — скоро откроется ответ."
+      "weight": "Лекарь взвешивает рыцаря.",
+      "temperature": "Лекарь измеряет рыцарю температуру.",
+      "saturation": "Маленькое волшебное кольцо на пальце проверяет, что у рыцаря в теле достаточно воздуха.",
+      "blood-pressure": "Рукав рыцарей немного сжимает руку и измеряет давление.",
+      "doctor-exam": "Великий волшебник осматривает рыцаря, чтобы узнать, какое волшебство ему поможет.",
+      "blood-test": "Волшебнику нужна маленькая капля крови рыцаря, чтобы её проверить.",
+      "urine": "Рыцарь писает немного в маленький стаканчик, и так проверяют, что происходит в теле.",
+      "xray": "Волшебное зеркало видит сквозь доспехи и фотографирует кости рыцаря.",
+      "ultrasound": "С волшебным гелем зеркало видит, что внутри тела.",
+      "ct": "Большое кольцо медленно проходит над рыцарем и фотографирует тело изнутри.",
+      "iv": "У рыцаря в руке уже есть мягкая трубочка. Кузнец подключает к ней тонкую трубку, и через неё жидкость идёт в тело.",
+      "medication": "Кузнец приготовил лекарство, которое поможет рыцарю набраться сил.",
+      "inhalation": "Кузнец надевает рыцарю мягкую маску, как шлем, и через неё мы дышим паром, который помогает дышать.",
+      "stitches": "Кузнец аккуратно закрывает рану особым клеем или нитью.",
+      "cast": "Твёрдый гипс, как доспех, бережёт кость, пока она не заживёт.",
+      "bandage": "Мягкая повязка, как маленький доспех, бережёт рану, пока она не заживёт.",
+      "waiting-results": "Кристалл волшебника ищет ответы. Скоро узнаем, что показали анализы."
     },
     "procedureSteps": {
+      "weight": [
+        "Лекарь показывает нам маленькие весы.",
+        "Встаём на них и стоим минутку не двигаясь, как статуя рыцаря.",
+        "Весы показывают, сколько мы весим.",
+        "Сходим с весов — и всё, готово."
+      ],
       "temperature": [
-        "В рот кладём маленькую волшебную палочку.",
-        "Рот закрываем крепко — как будто храним секрет.",
-        "Тихо ждём, пока палочка дочитает заклинание.",
-        "Слышим короткий писк — лекарь прочитал внутренний жар."
+        "Кладём в рот маленький градусник, как волшебную палочку.",
+        "Крепко закрываем рот, как будто там конфета.",
+        "Тихонько ждём минутку, пока градусник не закончит.",
+        "Слышим тихий писк, и лекарь смотрит на градусник. Готово!"
       ],
       "saturation": [
-        "На палец надеваем маленькое волшебное кольцо.",
-        "Его красный свет слушает дыхание крови.",
-        "Спокойно ждём, пока кольцо закончит.",
-        "Снимаем кольцо — волшебство прочитано."
+        "Надеваем на палец маленькое волшебное кольцо.",
+        "В нём загорается маленький красный огонёк. Это не больно.",
+        "Тихонько ждём минутку, пока оно не закончит.",
+        "Снимаем кольцо, и готово."
       ],
       "blood-pressure": [
-        "На руку надеваем волшебный рукав.",
-        "Он надувается и сжимает, как тёплое объятие доспеха.",
+        "Надеваем на руку мягкий рукав.",
+        "Он надувается и немного сжимает, как нарукавники в бассейне.",
         "Тихо считаем, и он сам отпускает.",
-        "Лекарь прочитал силу сердца."
+        "Снимаем рукав, и готово."
       ],
       "doctor-exam": [
-        "Встречаем великого волшебника, который хочет помочь.",
-        "Он слушает тело волшебными инструментами — немного холодно, но не больно.",
-        "Может быть, посмотрит горло и уши маленьким волшебным светом.",
-        "В конце волшебник узнает, какое целебное волшебство нужно."
+        "Встречаем великого волшебника. Он хочет нам помочь.",
+        "Он слушает тело стетоскопом. Немного холодно, но не больно.",
+        "Может быть, он посмотрит горло и уши маленьким фонариком.",
+        "В конце волшебник знает, как нам помочь."
       ],
       "blood-test": [
-        "На кожу руки наносим защитный крем, который её обезболивает.",
-        "Ремешок рыцарей мягко затягивается на руке.",
-        "Короткий укол, как укус пера — и можно смотреть на что-то другое.",
-        "Клеим наклейку победы — рыцарь отдал каплю волшебству."
+        "На руку наносим крем, от которого кожа становится менее чувствительной.",
+        "Мягкий жгут немного затягивается на руке.",
+        "Маленький короткий укол. Можно смотреть на что-то другое или попросить очки виртуальной реальности.",
+        "Клеим наклейку победы. Мы молодцы!"
       ],
       "urine": [
-        "Идём в тайную комнату замка.",
-        "Немного делаем в маленький стаканчик.",
-        "Отдаём стаканчик лекарю — он прочитает тайны тела.",
-        "Тайное задание выполнено!"
+        "Идём в туалет замка.",
+        "Писаем немного в маленький стаканчик.",
+        "Отдаём стаканчик лекарю, и он относит его на проверку.",
+        "Вот и всё, готово!"
       ],
       "xray": [
         "Заходим в комнату волшебного зеркала.",
-        "Иногда надеваем тяжёлый доспех, который защищает тело.",
-        "Стоим спокойно, как статуя рыцаря, — не двигаясь.",
-        "Волшебное зеркало делает снимок костей изнутри — ничего не чувствуем.",
-        "Всё, теперь можно снова двигаться."
+        "Иногда на нас надевают тяжёлый доспех, который защищает тело.",
+        "Стоим не двигаясь, как статуя рыцаря.",
+        "Зеркало фотографирует кости. Мы ничего не чувствуем.",
+        "Готово, можно двигаться."
       ],
       "ultrasound": [
-        "Спокойно ложимся на волшебный стол.",
-        "Немного прохладного волшебного геля наносим на живот.",
-        "Волшебная палочка-искатель скользит и рисует картинку того, что внутри.",
-        "Если немного давит — можно попросить замедлить.",
-        "Вытираем гель — и всё."
+        "Удобно ложимся на кровать.",
+        "На живот наносят немного холодный гель.",
+        "Маленькая палочка скользит по животу и рисует картинку на экране.",
+        "Если давит, можно попросить делать медленнее.",
+        "Гель вытирают, и готово."
       ],
       "ct": [
-        "Ложимся на кровать большого кольца.",
-        "Кровать медленно въезжает в волшебное кольцо.",
-        "Слышим волшебные звуки и лежим спокойно, как статуя.",
-        "Кровать выезжает обратно — кольцо всё увидело."
+        "Ложимся на кровать рядом с большим кольцом.",
+        "Кровать медленно заезжает в кольцо.",
+        "Слышим шум и лежим не двигаясь, как статуя.",
+        "Кровать выезжает обратно, и готово."
       ],
       "iv": [
-        "На кожу руки наносим защитный крем, который её обезболивает.",
-        "Кузнец вводит тонкую мягкую трубку — только короткий укол.",
-        "Вынимаем иголку, а мягкая трубка остаётся, чтобы передавать волшебство.",
-        "Клеим наклейку-доспех, которая всё держит на месте."
+        "Мягкая трубочка уже в руке. Её поставили в начале, так что нового укола нет.",
+        "Кузнец подключает к ней тонкую трубку, и жидкость медленно идёт внутрь.",
+        "Сначала может быть немного холодно, а потом почти ничего не чувствуется.",
+        "Наклейка, как маленький доспех, держит трубочку на месте."
       ],
       "medication": [
-        "Кузнец приготовил особое целебное зелье.",
-        "Зелье бывает в виде сиропа — иногда сладкого, иногда с каким-то вкусом.",
-        "Пьём медленно, и целебное волшебство расходится по всему телу.",
-        "После можно выпить воды — зелье принято."
+        "Кузнец приносит лекарство, которое помогает телу.",
+        "Иногда это сироп со вкусом малины.",
+        "Пьём медленно, маленькими глоточками.",
+        "Если разрешат, потом можно попить воды."
       ],
       "inhalation": [
-        "Кузнец надевает трубку — мягкий боевой шлем, который защищает дыхание.",
-        "Из трубки идут целебные пары — прохладный, влажный воздух.",
-        "Не нужно дышать сильно — дышим обычно, как рыцарь, отдыхающий после боя.",
-        "Через несколько минут шлем снимают — лёгкие получили волшебство."
+        "Кузнец надевает нам на лицо мягкую маску, как шлем рыцаря.",
+        "Из маски идёт прохладный влажный воздух. Дышим как обычно, как рыцарь, который отдыхает после боя.",
+        "В это время можно посмотреть видео или попросить очки виртуальной реальности.",
+        "Когда жидкость в стаканчике закончится, кузнец снимает маску. Готово!"
       ],
       "stitches": [
-        "Иногда на рану кладут холодное волшебство и закрывают прозрачным щитом — ждём, пока оно подействует.",
-        "Кузнец закрывает рану особым клеем или целебной нитью — не больно.",
-        "Во время этого можно смотреть на что-то другое.",
-        "Сверху накладывают защитную повязку — рана идёт на поправку."
+        "Сначала на рану наносят прохладное средство, от которого она засыпает, и закрывают прозрачной наклейкой.",
+        "Немного ждём, пока рана «уснёт». Иногда обезболивать не нужно, и тогда начинают сразу.",
+        "Кузнец закрывает рану особым клеем или нитью. Это не больно.",
+        "В это время можно смотреть на что-то другое, говорить с мамой и папой или слушать сказку.",
+        "В конце сверху накладывают повязку, которая защищает рану."
       ],
       "cast": [
-        "Выбираем удобное положение — сидя или лёжа.",
-        "Обматываем руку или ногу мягкими защитными слоями.",
-        "Спокойно ждём, не двигаясь, — доспех застывает и подходит телу.",
-        "Гипсовый доспех готов — он защищает кость, пока она не заживёт."
+        "Выбираем, как нам удобно: сидя или лёжа.",
+        "Руку или ногу обматывают мягкими слоями.",
+        "Ждём не двигаясь, пока гипс не затвердеет.",
+        "Гипс готов. Он бережёт кость, как доспех, пока она не заживёт."
       ],
       "bandage": [
-        "Мягкий защитный доспех — чистая, готовая волшебная повязка.",
-        "Она мягко обвивает место, слой за слоем.",
-        "В конце прикрепляется и защищает — рана снаружи защищена, а внутри идёт исцеление."
+        "Приносят мягкую чистую повязку.",
+        "Её бережно обматывают, слой за слоем.",
+        "В конце её закрепляют. Теперь рана защищена, как доспехом."
       ],
       "waiting-results": [
-        "Все испытания закончены — молодец, рыцарь!",
-        "Кристалл волшебника работает над ответами.",
-        "Можно отдохнуть, поиграть или посмотреть видео.",
-        "Когда кристалл закончит, волшебник придёт и расскажет нам."
+        "Все проверки закончены. Мы молодцы!",
+        "Кристалл волшебника ищет ответы.",
+        "Можно поиграть, отдохнуть, посмотреть видео или попросить очки виртуальной реальности.",
+        "Когда ответы будут, волшебник придёт и расскажет нам."
       ]
     },
     "calmLines": [
-      "Даже рыцарям иногда бывает трудно 🛡️",
-      "Когда рыцарю трудно, он очень глубоко дышит",
-      "Дыши со мной — вдох… выдох…"
+      "Рыцарям тоже иногда бывает трудно 🛡️",
+      "Когда рыцарям трудно, они глубоко дышат",
+      "Дышим вместе: вдох… выдох…"
     ],
     "distractTitle": "Волшебная чаша 🪄",
     "procedureVariants": {
@@ -677,48 +659,27 @@
         {
           "label": "Во рту",
           "steps": [
-            "В рот кладём маленькую волшебную палочку.",
-            "Рот закрываем крепко — как будто храним секрет.",
-            "Тихо ждём, пока палочка дочитает заклинание.",
-            "Слышим короткий писк — лекарь прочитал внутренний жар."
+            "Кладём в рот маленький градусник, как волшебную палочку.",
+            "Крепко закрываем рот, как будто там конфета.",
+            "Тихонько ждём минутку, пока градусник не закончит.",
+            "Слышим тихий писк, и лекарь смотрит на градусник. Готово!"
           ]
         },
         {
           "label": "Под мышкой",
           "steps": [
-            "Под мышку кладём маленькую волшебную палочку.",
-            "Прижимаем руку к телу — крепко, как рыцарь держит щит.",
-            "Тихо ждём, пока палочка дочитает заклинание.",
-            "Слышим короткий писк — лекарь прочитал внутренний жар."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "С обезболиванием",
-          "steps": [
-            "Сначала на рану кладут холодное волшебство и закрывают прозрачным щитом.",
-            "Немного ждём, пока волшебство подействует и рана «уснёт».",
-            "Кузнец закрывает рану особым клеем или целебной нитью — не больно.",
-            "Во время этого можно смотреть на что-то другое, говорить с мамой и папой или слушать сказку.",
-            "Сверху накладывают защитную повязку — рана идёт на поправку."
-          ]
-        },
-        {
-          "label": "Без обезболивания",
-          "steps": [
-            "Волшебство не нужно — кузнец начинает сразу.",
-            "Кузнец закрывает рану особым клеем — не больно.",
-            "Во время этого можно смотреть на что-то другое, говорить с мамой и папой или слушать сказку.",
-            "Сверху накладывают защитную повязку — рана идёт на поправку."
+            "Кладём под мышку маленький градусник, как волшебную палочку.",
+            "Прижимаем руку к телу, как рыцарь держит щит.",
+            "Тихонько ждём минутку, пока градусник не закончит.",
+            "Слышим тихий писк, и лекарь смотрит на градусник. Готово!"
           ]
         }
       ]
     },
     "ui": {
-      "decision": "Решение волшебника →",
-      "decisionTitle": "Решение волшебника",
-      "intro": "Поход в детский приёмный покой похож на поход рыцаря в замке. Готовы к приключению?"
+      "decision": "Что решил волшебник →",
+      "decisionTitle": "Что решил волшебник",
+      "intro": "Поход в детский приёмный покой — как поход рыцаря в замке. Готовы отправиться в путь?"
     },
     "shop": {
       "helmet": "Шлем",

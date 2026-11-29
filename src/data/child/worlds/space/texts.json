@@ -5,79 +5,80 @@
       "reception": {
         "label": "כניסה לתחנה",
         "hint": "נרשמים בתחנת החלל ומקבלים צמיד אסטרונאוט",
-        "story": "כשמגיעים לתחנת החלל, נרשמים בכניסה ומקבלים צמיד אסטרונאוט, איתו אפשר לעבור בכל התחנה. גם בקבלה של המיון נקבל מספר שילווה אותנו בין התחנות.",
+        "story": "כשמגיעים לתחנת החלל, נרשמים בכניסה ומקבלים צמיד אסטרונאוט. איתו אפשר לעבור בכל התחנה. גם במיון נרשמים בקבלה ומקבלים מספר, שילווה אותנו בכל התחנות.",
         "done": "קיבלנו צמיד!"
       },
       "wait-before-triage": {
         "label": "תא ההמתנה",
-        "hint": "ממתינים בתחנה עד שמהנדס הטיסה קורא לבדיקה",
-        "story": "לפני הבדיקות, ממתינים בתא ההמתנה עד שמהנדס הטיסה קורא לנו. גם במיון, מחכים בחדר ההמתנה עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש.",
+        "hint": "מחכים בתא עד שמהנדס הטיסה קורא לנו",
+        "story": "לפני הבדיקות מחכים בתא ההמתנה עד שמהנדס הטיסה קורא לנו. גם במיון מחכים בחדר ההמתנה עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש.",
         "done": "חיכינו!"
       },
       "triage": {
         "label": "בדיקות לפני המראה",
         "hint": "מהנדס הטיסה בודק שאנחנו מוכנים לטיסה",
-        "story": "לפני ההמראה, מהנדס הטיסה בודק שאנחנו מוכנים לטיסה. גם במיון, האחות בודקת איך אנחנו מרגישים: מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע.",
+        "story": "לפני ההמראה, מהנדס הטיסה בודק שאנחנו מוכנים לטיסה. גם במיון האחות בודקת איך אנחנו מרגישים: היא שוקלת אותנו, מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע.",
         "done": "הכול נמדד!"
       },
       "wait-doctor": {
         "label": "חדר בקרה",
-        "hint": "ממתינים לקברניט שיסיים תדרוך",
-        "story": "מפקד החללית עוזר לכל הצוות בתחנה, ולכן לפעמים מחכים לו בחדר הבקרה. גם במיון, מחכים לרופא או לרופאה. ההמתנה יכולה להיות ארוכה, אבל לא שכחו אותנו.",
+        "hint": "מחכים שמפקד החללית יתפנה",
+        "story": "מפקד החללית עוזר לכל הצוות בתחנה, ולכן לפעמים מחכים לו בחדר הבקרה. גם במיון מחכים לרופא או לרופאה. לפעמים מחכים הרבה זמן, אבל לא שכחו אותנו.",
         "done": "המפקד הגיע!"
       },
       "doctor": {
         "label": "פגישה עם מפקד החללית",
-        "hint": "מפקד החללית קובע את מסלול הטיסה",
-        "story": "מפקד החללית מקשיב ובודק, ואז קובע את מסלול הטיסה. גם במיון, הרופא או הרופאה מדברים איתנו ובודקים את הגוף, ובסוף הבדיקה הם יודעים מה כדאי לעשות."
+        "hint": "מפקד החללית מחליט לאן טסים",
+        "story": "מפקד החללית מקשיב לנו ובודק אותנו, ואז מחליט לאן טסים. גם במיון הרופא או הרופאה מדברים איתנו ובודקים אותנו, ובסוף הבדיקה הם יודעים מה כדאי לעשות."
       },
       "decision": {
         "label": "נחיתה מוצלחת!",
         "hint": "חזרנו לכדור הארץ בשלום!",
-        "story": "בסוף המסע בחלל, החללית נוחתת. גם במיון, בסוף הצוות מסכם איתנו מה הלאה: לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים כדי להמשיך לטפל בנו."
+        "story": "בסוף המסע בחלל, החללית נוחתת. גם במיון, בסוף הצוות אומר לנו מה הלאה: לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים כדי להמשיך לטפל בנו."
       },
       "tests": {
         "label": "סורק החלל",
         "hint": "הסורק רואה מה שהעין לא רואה",
-        "story": "סורק החלל רואה דברים שהעין לא רואה. גם במיון, לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת שתן או צילום. עושים רק את הבדיקות שהרופא החליט עליהן.",
+        "story": "סורק החלל רואה דברים שהעין לא רואה. גם במיון לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת שתן או צילום. עושים רק את הבדיקות שהרופא החליט עליהן.",
         "done": "הכול נבדק!"
       },
       "treatment": {
         "label": "תיקון התחנה",
         "hint": "הטכנאי מתקן את מה שצריך",
-        "story": "בתיקון התחנה, הטכנאי מתקן את מה שצריך. גם במיון, אם צריך, נותנים לנו את הטיפול שהרופא החליט עליו, כמו תרופה, אינהלציה או תחבושת.",
+        "story": "הטכנאי של התחנה מתקן את מה שצריך. גם במיון, אם צריך, נותנים לנו את הטיפול שהרופא החליט עליו, כמו תרופה, אינהלציה או תחבושת.",
         "done": "הטיפול הסתיים!"
       },
       "consult": {
         "label": "מרכז פיקוד",
         "hint": "מומחה נוסף מצטרף לעזור",
-        "story": "לפעמים מפקד החללית קורא למומחה ממרכז הפיקוד, כדי שיעזור. גם במיון, לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא סימן שמשהו רע — רק שרוצים לדעת עוד.",
+        "story": "לפעמים מפקד החללית קורא למומחה ממרכז הפיקוד, שיבוא לעזור. גם במיון, לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא אומר שמשהו רע. פשוט רוצים לדעת עוד.",
         "done": "הכרנו!"
       },
       "wait-results": {
         "label": "עיבוד נתונים",
-        "hint": "המחשב מנתח את הנתונים",
-        "story": "המחשב של התחנה מנתח את הנתונים, ומחכים לשמוע מה הוא גילה. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
+        "hint": "המחשב בודק את הדגימות",
+        "story": "המחשב של התחנה בודק את הדגימות, ומחכים לשמוע מה הוא מצא. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
         "done": "התשובות מוכנות!"
       }
     },
     "procedureNarratives": {
-      "temperature": "מהנדס הטיסה מודד את חום גוף האסטרונאוט לפני ההמראה — כדי לוודא שהגוף כשיר למשימה.",
-      "saturation": "חיישן החמצן בודק שמספיק אוויר זורם בדם — בדיוק כמו שעובד בחליפת החלל.",
-      "blood-pressure": "מהנדס הטיסה מודד את לחץ הדם כדי לוודא שהגוף מוכן לתנאי המשימה.",
-      "doctor-exam": "מפקד החללית בוחן את האסטרונאוט לפני ההמראה — לפי הבדיקה יוחלט מהי המשימה הבאה.",
-      "blood-test": "מעבדת התחנה צריכה דגימת דם קטנה כדי לנתח את מצב הגוף לקראת הטיסה.",
-      "urine": "בדיקת דגימה מיוחדת — כוסית שתגלה לקברניט שהגוף מוכן לתנאי החלל.",
-      "xray": "סורק התחנה מצלם את מבנה הגוף מבפנים — בדיוק כמו סריקות שמבצעים באסטרונאוטים.",
-      "ultrasound": "ג׳ל הסריקה מאפשר לסונאר לנוע בתוך הגוף ולמצוא מה שצריך לתקן.",
-      "ct": "הטבעת הגדולה בונה מפה תלת-ממדית של הגוף — כמו מיפוי כוכב לא ידוע.",
-      "iv": "הצינור הדק מזרים נוזלי חיוניים ישירות לדם — כמו מערכת ההזנה של תחנת החלל.",
-      "medication": "הטכנאי הכין את תרכובת הריפוי — כמוסה או סירופ שיחזיר את האסטרונאוט לכוחותיו.",
-      "inhalation": "אדי התרופה דרך המסכה פותחים את נתיב האוויר — בדיוק כמו מערכת הנשמה בחלל.",
-      "stitches": "הטכנאי מתקן את הפגיעה בזהירות — דבק מיוחד שיאחה מה שנפגע במשימה.",
-      "cast": "שריון גבס מחזיק את העצם יציבה — כמו מסגרת התחנה שמחזיקה הכל במקום.",
-      "bandage": "חיפוי מגן עוטף את האזור הפגוע — כמו שמגנים על חלקי חלל עדינים.",
-      "waiting-results": "המחשב מנתח את נתוני המשימה — בקרוב יהיו לנו תוצאות."
+      "weight": "מהנדס הטיסה שוקל אותנו לפני ההמראה.",
+      "temperature": "מהנדס הטיסה מודד לנו חום לפני ההמראה.",
+      "saturation": "אטב קטן על האצבע בודק שיש לנו מספיק אוויר בדם.",
+      "blood-pressure": "שרוול רך על הזרוע מתנפח, לוחץ קצת ובודק איך הלב עובד.",
+      "doctor-exam": "מפקד החללית בודק אותנו, ואז מחליט מה עושים.",
+      "blood-test": "מעבדת התחנה צריכה טיפת דם קטנה, כדי לגלות מה קורה בגוף.",
+      "urine": "קצת פיפי בכוסית קטנה יספר למפקד החללית מה קורה בגוף.",
+      "xray": "הסורק של התחנה מצלם את מה שבתוך הגוף, ולא מרגישים כלום.",
+      "ultrasound": "מורחים ג׳ל על העור, ומכשיר קטן מחליק עליו ומראה מה יש בפנים.",
+      "ct": "הטבעת הגדולה מצלמת לאט את כל הגוף מבפנים, כמו מפה של כוכב חדש.",
+      "iv": "דרך הצינורית הרכה שביד, הטכנאי נותן לגוף נוזלים שעוזרים לו.",
+      "medication": "הטכנאי מביא תרופה שעוזרת לגוף. שותים אותה, או שהיא נכנסת דרך הצינורית.",
+      "inhalation": "דרך מסכה רכה נושמים אדים של תרופה, והם עוזרים לנשום יותר בקלות.",
+      "stitches": "הטכנאי סוגר את הפצע בזהירות, בדבק מיוחד או בתפרים קטנים.",
+      "cast": "הגבס מחזיק את העצם במקום, כמו השלד של התחנה, עד שהיא מחלימה.",
+      "bandage": "תחבושת רכה עוטפת את המקום ושומרת עליו עד שהוא מחלים.",
+      "waiting-results": "המחשב של התחנה בודק את הדגימות שלנו, ומחכים לתשובה."
     },
     "distractTitle": "חלון התצפית 🪟",
     "procedureVariants": {
@@ -85,141 +86,127 @@
         {
           "label": "בפה",
           "steps": [
-            "מהנדס הטיסה נותן לנו מדחום קטן — שמים אותו בפה.",
-            "סוגרים את הפה חזק־חזק, כאילו יש בפנים כוכב קטן.",
-            "מחכים בשקט עד שהמדחום מסיים — אפשר להסתכל על הכוכבים מהחלון.",
-            "שומעים ביפ קטן — מהנדס הטיסה כותב ביומן התחנה, וסיימנו."
+            "מהנדס הטיסה נותן לנו מדחום קטן, ושמים אותו בפה.",
+            "סוגרים את הפה, כאילו יש סוכריה בפה.",
+            "מחכים בשקט עד שהמדחום מסיים. אפשר להסתכל על הכוכבים בחלון.",
+            "שומעים ביפ קטן, מהנדס הטיסה כותב ביומן התחנה, וסיימנו."
           ]
         },
         {
           "label": "מתחת לבית השחי",
           "steps": [
             "מהנדס הטיסה שם מדחום קטן מתחת לבית השחי.",
-            "מצמידים את הזרוע לגוף, כאילו סוגרים חליפת חלל.",
-            "מחכים בשקט עד שהמדחום מסיים — אפשר להסתכל על הכוכבים מהחלון.",
-            "שומעים ביפ קטן — מהנדס הטיסה כותב ביומן התחנה, וסיימנו."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "עם אלחוש",
-          "steps": [
-            "קודם הטכנאי מורח חומר קריר שמרדים את האזור, ומכסה בסרט שקוף.",
-            "מחכים קצת עד שהאזור של החתך \"הולך לישון\", כמו בחוסר משקל.",
-            "הטכנאי מחזיק את האזור וסוגר אותו בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים — לא כואב.",
-            "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, והטכנאי שם חבישה נקייה מלמעלה."
-          ]
-        },
-        {
-          "label": "בלי אלחוש",
-          "steps": [
-            "לא צריך להרדים את האזור — הטכנאי מתחיל מיד.",
-            "הטכנאי מחזיק את האזור ושם עליו דבק (כמו דבק מהגן, רק נקי) — לא כואב.",
-            "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, והטכנאי שם חבישה נקייה מלמעלה."
+            "מצמידים את היד לגוף, כאילו סוגרים חליפת חלל.",
+            "מחכים בשקט עד שהמדחום מסיים. אפשר להסתכל על הכוכבים בחלון.",
+            "שומעים ביפ קטן, מהנדס הטיסה כותב ביומן התחנה, וסיימנו."
           ]
         }
       ]
     },
     "procedureSteps": {
+      "weight": [
+        "מהנדס הטיסה מראה לנו משקל קטן.",
+        "עולים עליו ועומדים רגע בלי לזוז, כמו אסטרונאוט שמחכה להמראה.",
+        "המשקל מראה כמה אנחנו שוקלים.",
+        "יורדים מהמשקל, וזהו, סיימנו."
+      ],
       "temperature": [
-        "מהנדס הטיסה נותן לנו מדחום קטן — שמים אותו בפה.",
-        "סוגרים את הפה חזק־חזק, כאילו יש בפנים כוכב קטן.",
-        "מחכים בשקט עד שהמדחום מסיים — אפשר להסתכל על הכוכבים מהחלון.",
-        "שומעים ביפ קטן — מהנדס הטיסה כותב ביומן התחנה, וסיימנו."
+        "מהנדס הטיסה נותן לנו מדחום קטן, ושמים אותו בפה.",
+        "סוגרים את הפה, כאילו יש סוכריה בפה.",
+        "מחכים בשקט עד שהמדחום מסיים. אפשר להסתכל על הכוכבים בחלון.",
+        "שומעים ביפ קטן, מהנדס הטיסה כותב ביומן התחנה, וסיימנו."
       ],
       "saturation": [
         "מהנדס הטיסה שם אטב קטן ורך על האצבע.",
-        "נדלק בו אור אדום — כמו נורית על לוח התחנה.",
-        "הוא רק מסתכל — לא עושה כלום.",
+        "נדלק בו אור אדום, כמו נורה בלוח של החללית.",
+        "האטב רק מסתכל, ולא עושה כלום.",
         "אחרי רגע מהנדס הטיסה מוריד אותו."
       ],
       "blood-pressure": [
         "מהנדס הטיסה שם שרוול רך על הזרוע.",
-        "הוא מתנפח ומחבק את הזרוע, כמו חליפת חלל רכה.",
-        "סופרים יחד עם מהנדס הטיסה, והשרוול משחרר לבד.",
-        "אחר כך מורידים את השרוול — וזהו, סיימנו."
+        "השרוול מתנפח ולוחץ קצת על הזרוע, כמו מצופים בבריכה.",
+        "סופרים יחד עם מהנדס הטיסה, והשרוול משתחרר לבד.",
+        "אחר כך מורידים את השרוול, וסיימנו."
       ],
       "doctor-exam": [
-        "נפגוש את מפקד החללית, שרוצה לעזור לנו.",
-        "מפקד החללית מקשיב לגוף עם צינור — קצת קריר, לא כואב.",
-        "אולי מפקד החללית יסתכל בגרון ובאוזניים עם אור קטן, כמו כוכב.",
-        "בסוף מפקד החללית יידע איזה טיפול נחוץ לנו."
+        "פוגשים את מפקד החללית, שרוצה לעזור לנו.",
+        "הוא מקשיב לגוף עם סטטוסקופ. הוא קצת קר, אבל לא כואב.",
+        "אולי הוא יסתכל בגרון ובאוזניים עם פנס קטן.",
+        "בסוף מפקד החללית יידע איך לעזור לנו."
       ],
       "blood-test": [
         "מהנדס הטיסה מורח משחה שעושה את העור פחות רגיש.",
-        "סרט רך מתהדק על הזרוע, כמו רצועה של חליפת חלל.",
-        "דקירה קטנה וקצרה — ומסתכלים על הכוכבים מהחלון.",
-        "טיפת הדם נשלחת למעבדת התחנה, ומהנדס הטיסה מדביק פלסטר — כל הכבוד לנו!"
+        "שמים על הזרוע גומייה רכה, כמו רצועה של חליפת חלל.",
+        "דקירה קטנה וקצרה. אפשר להסתכל על הכוכבים בחלון, או לבקש משקפי מציאות מדומה.",
+        "טיפת הדם הולכת למעבדת התחנה, ומהנדס הטיסה מדביק פלסטר. כל הכבוד לנו!"
       ],
       "urine": [
         "הולכים לשירותים, כמו תמיד.",
         "עושים קצת פיפי לתוך כוס קטנה.",
-        "נותנים את הכוס למהנדס הטיסה, והוא לוקח את הדגימה למעבדת התחנה.",
+        "נותנים את הכוס למהנדס הטיסה, והוא לוקח אותה למעבדת התחנה.",
         "זהו!"
       ],
       "xray": [
         "נכנסים לחדר הסורק של התחנה.",
-        "לפעמים מלבישים לבוש כבד שמגן על הגוף.",
-        "עומדים או שוכבים בנחת, כמו בחוסר משקל.",
-        "הסורק מצלם את העצמות — לא מרגישים כלום.",
-        "סיימנו, אפשר לזוז שוב."
+        "לפעמים שמים עלינו בגד כבד ששומר על הגוף.",
+        "עומדים או שוכבים בלי לזוז, כמו אסטרונאוט שמחכה להמראה.",
+        "הסורק מצלם את העצמות, ולא מרגישים כלום.",
+        "סיימנו, אפשר לזוז."
       ],
       "ultrasound": [
-        "שוכבים בנחת על מיטה, כמו בתא.",
-        "מורחים ג׳ל קצת קר על הבטן.",
-        "חיישן חלק מחליק ומצייר מפה על המסך — לפעמים לוחצים קצת, וזה בסדר.",
-        "אם מפריע אפשר לבקש רגע הפסקה.",
-        "מנגבים את הג׳ל — וסיימנו."
+        "שוכבים בנוח על מיטה, כמו בתא של החללית.",
+        "מורחים על הבטן ג׳ל קצת קר.",
+        "מכשיר חלק מחליק על הבטן ומראה תמונה על המסך. לפעמים הוא לוחץ קצת, וזה בסדר.",
+        "אם מפריע, אפשר לבקש הפסקה קטנה.",
+        "מנגבים את הג׳ל, וסיימנו."
       ],
       "ct": [
         "שוכבים על מיטה נוחה.",
-        "המיטה זזה לאט לתוך הטבעת הגדולה של התחנה.",
-        "שומעים זמזום שקט, ושוכבים בנחת, כמו בחוסר משקל.",
-        "המיטה חוזרת החוצה — סיימנו."
+        "המיטה נכנסת לאט לתוך הטבעת הגדולה של התחנה.",
+        "שומעים זמזום שקט, ושוכבים בלי לזוז, כמו אסטרונאוט שמחכה להמראה.",
+        "המיטה יוצאת החוצה, וסיימנו."
       ],
       "iv": [
-        "טכנאי התחנה מורח משחה שמרגיעה את העור.",
-        "דקירה קצרה, ואז הטכנאי מכניס צינור רך ודק.",
-        "מוציאים את המחט, והצינור הרך נשאר כדי שהמים יטפטפו לאט — כמו ממערכת האספקה של התחנה.",
-        "הטכנאי מדביק פלסטר שמחזיק את הצינור במקום."
+        "הצינורית הרכה כבר נמצאת ביד. שמו אותה בהתחלה, אז אין עוד דקירה.",
+        "הטכנאי מחבר אליה צינור דק, והנוזלים נכנסים לאט.",
+        "בהתחלה אולי מרגישים קצת קר, ואחר כך כמעט לא מרגישים כלום.",
+        "הטכנאי מדביק פלסטר שמחזיק את הצינורית במקום."
       ],
       "medication": [
-        "טכנאי התחנה מביא תרופה שעוזרת לגוף.",
-        "לפעמים שותים קצת סירופ מכפית קטנה.",
-        "ולפעמים התרופה נכנסת דרך הצינור הרך.",
-        "ואפשר לשתות מים מבקבוק קטן אחרי, בשביל הטעם."
+        "הטכנאי מביא תרופה שעוזרת לגוף.",
+        "לפעמים שותים קצת סירופ בטעם פטל מכפית קטנה.",
+        "ולפעמים התרופה נכנסת דרך הצינורית הרכה ביד.",
+        "אם מותר, אפשר לשתות מים אחרי."
       ],
       "inhalation": [
         "הטכנאי שם על הפנים מסכה רכה עם אוויר קריר.",
-        "לא צריך לנשום בכוח — רק נושמים רגיל, כמו בתא שקט.",
-        "לפעמים טיפה מדגדג באף, ואפשר לבקש שהאוויר ייצא לאט יותר.",
-        "אפשר לצפות בסרטון בזמן הזה. אחרי כמה דקות הטכנאי מוריד את המסכה — סיימנו."
+        "לא צריך לנשום חזק. נושמים רגיל, כמו בתא שקט.",
+        "לפעמים זה קצת מדגדג באף, ואפשר לבקש שהאוויר ייצא לאט יותר.",
+        "אפשר לראות סרטון או לבקש משקפי מציאות מדומה. כשהנוזל בכוסית נגמר, הטכנאי מוריד את המסכה, וסיימנו."
       ],
       "stitches": [
-        "לא צריך להרדים את האזור — הטכנאי מתחיל מיד.",
-        "הטכנאי מחזיק את האזור ושם עליו דבק (כמו דבק מהגן, רק נקי) — לא כואב.",
-        "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-        "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, והטכנאי שם חבישה נקייה מלמעלה."
+        "קודם הטכנאי מורח חומר קריר שמרדים את המקום, ומכסה אותו במדבקה שקופה.",
+        "מחכים קצת עד שהמקום \"נרדם\", כמו אסטרונאוט שישן בתא שלו. לפעמים לא צריך להרדים, ואז מתחילים ישר.",
+        "הטכנאי סוגר את החתך בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים. זה לא כואב.",
+        "בינתיים אפשר לראות משהו בטלפון, לדבר עם אמא ואבא או לשמוע סיפור.",
+        "אם הדבק קצת מתחמם, נושפים לנו אוויר קר על הפנים. בסוף הטכנאי שם תחבושת נקייה מלמעלה."
       ],
       "cast": [
         "בוחרים אם לשבת או לשכב, ואם אמא או אבא יהיו לידנו.",
         "הטכנאי עוטף את היד או הרגל בשכבות רכות.",
-        "עכשיו מחכים רגע בסבלנות בלי לזוז, כמו בחוסר משקל — אי אפשר לעצור באמצע, כדי שהגבס יתאים בדיוק.",
-        "הגבס מתקשה לאט ומחזיק את העצם במקום, כמו שלד התחנה מחזיק הכל — וכך היא מחלימה."
+        "עכשיו מחכים בלי לזוז, כמו אסטרונאוט שמחכה להמראה. לא עוצרים באמצע, כדי שהגבס יתאים בדיוק.",
+        "הגבס מתקשה לאט ומחזיק את העצם במקום, וכך היא מחלימה."
       ],
       "bandage": [
-        "הטכנאי עוטף תחבושת רכה סביב האזור.",
-        "בעדינות, שכבה על שכבה, כמו מעטפת מגן.",
-        "בסוף הטכנאי מדביק — נעים ומוגן, ואפשר להמשיך בתחנה."
+        "הטכנאי עוטף את המקום בתחבושת רכה.",
+        "בעדינות, שכבה על שכבה, כמו שכבת מגן.",
+        "בסוף הטכנאי מדביק אותה, ואפשר להמשיך במסע."
       ],
       "waiting-results": [
-        "סיימנו את כל הבדיקות — כל הכבוד לנו!",
-        "עכשיו מחכים לתוצאות בתא. אפשר לשחק, לנוח או לראות סרטון.",
-        "מעבדת התחנה בודקת את הדגימות שלנו, ומהנדס הטיסה והטכנאי לא שכחו אותנו.",
-        "כשיהיו תוצאות — מפקד החללית יבוא לספר לנו."
+        "סיימנו את כל הבדיקות. כל הכבוד לנו!",
+        "עכשיו מחכים לתשובות בתא. אפשר לשחק, לנוח, לראות סרטון או לבקש משקפי מציאות מדומה.",
+        "מעבדת התחנה בודקת את הדגימות שלנו. מהנדס הטיסה והטכנאי לא שכחו אותנו.",
+        "כשיהיו תשובות, מפקד החללית יבוא לספר לנו."
       ]
     },
     "calmLines": [
@@ -228,8 +215,8 @@
       "אפשר גם לספור איתי לאט עד עשר. אחת… שתיים… שלוש…"
     ],
     "ui": {
-      "decision": "החלטת מפקד החללית ←",
-      "decisionTitle": "החלטת מפקד החללית",
+      "decision": "ההחלטה של מפקד החללית ←",
+      "decisionTitle": "ההחלטה של מפקד החללית",
       "intro": "המסע במיון הילדים דומה למסע בחלל. מוכנים להמריא?"
     },
     "shop": {
@@ -249,31 +236,31 @@
       "reception": {
         "label": "Station Entrance",
         "hint": "We register at the space station and get an astronaut's bracelet",
-        "story": "When we arrive at the space station, we register at the entrance and get an astronaut's bracelet, so we can go all around the station. At the ER's registration desk we also get a number that goes with us from station to station.",
+        "story": "When we arrive at the space station, we register at the entrance and get an astronaut's bracelet. With it we can go all around the station. In the ER too, we register at the reception desk and get a number that stays with us at every station.",
         "done": "Got our bracelet!"
       },
       "wait-before-triage": {
         "label": "Waiting Cabin",
-        "hint": "We wait at the station until the flight engineer calls us for the check",
+        "hint": "We wait in the cabin until the flight engineer calls us",
         "story": "Before the checks, we wait in the waiting cabin until the flight engineer calls us. In the ER too, we wait in the waiting room until the nurse calls us. Sometimes it is busy and noisy there.",
         "done": "We waited!"
       },
       "triage": {
         "label": "Checks Before Launch",
         "hint": "The flight engineer checks that we are ready to fly",
-        "story": "Before the launch, the flight engineer checks that we are ready to fly. In the ER too, the nurse checks how we feel: takes our temperature, puts a little clip on a finger and a soft cuff on the arm.",
+        "story": "Before the launch, the flight engineer checks that we are ready to fly. In the ER too, the nurse checks how we feel: weighs us, takes our temperature, puts a little clip on a finger and a soft cuff on the arm.",
         "done": "All measured!"
       },
       "wait-doctor": {
         "label": "Control Room",
-        "hint": "We wait for the ship commander to finish the briefing",
-        "story": "The ship commander helps the whole crew on the station, so sometimes we wait for the commander in the control room. In the ER too, we wait for the doctor. The wait can be long, but nobody has forgotten us.",
+        "hint": "We wait until the ship commander is free",
+        "story": "The ship commander helps the whole crew on the station, so sometimes we wait for the commander in the control room. In the ER too, we wait for the doctor. Sometimes we wait a long time, but nobody has forgotten us.",
         "done": "The commander is here!"
       },
       "doctor": {
         "label": "Meeting the Ship Commander",
-        "hint": "The ship commander sets the flight route",
-        "story": "The ship commander listens and checks, and then sets the flight route. In the ER too, the doctor talks with us and checks the body, and at the end of the check the doctor knows what is best to do."
+        "hint": "The ship commander decides where we fly",
+        "story": "The ship commander listens to us and checks us, and then decides where we fly. In the ER too, the doctor talks with us and checks us, and at the end of the check the doctor knows what is best to do."
       },
       "decision": {
         "label": "Successful Landing!",
@@ -289,39 +276,40 @@
       "treatment": {
         "label": "Station Repair",
         "hint": "The technician fixes what needs fixing",
-        "story": "At the station repair, the technician fixes what needs fixing. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhaler mask or a bandage.",
+        "story": "The station technician fixes what needs fixing. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhaler mask or a bandage.",
         "done": "Treatment done!"
       },
       "consult": {
         "label": "Command Centre",
         "hint": "Another expert joins to help",
-        "story": "Sometimes the ship commander calls an expert from the command centre to help. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong — they just want to know more.",
+        "story": "Sometimes the ship commander calls an expert from the command centre to help. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong. They just want to know more.",
         "done": "We met!"
       },
       "wait-results": {
         "label": "Data Processing",
-        "hint": "The computer analyses the data",
-        "story": "The station computer analyses the data, and we wait to hear what it found. In the ER too, after the tests we wait for the answers, and sometimes it takes a while. When the answers are ready, the doctor will come and tell us.",
+        "hint": "The computer is checking the samples",
+        "story": "The station computer is checking the samples, and we wait to hear what it found. In the ER too, after the tests we wait for the answers, and sometimes it takes a while. When the answers are ready, the doctor will come and tell us.",
         "done": "The answers are ready!"
       }
     },
     "procedureNarratives": {
-      "temperature": "The flight engineer measures the astronaut's body temperature before the launch — to make sure the body is fit for the mission.",
-      "saturation": "The oxygen sensor checks that enough air flows in the blood — just like in a space suit.",
-      "blood-pressure": "The flight engineer measures the blood pressure to make sure the body is ready for the conditions of the mission.",
-      "doctor-exam": "The ship commander examines the astronaut before the launch — the next mission will be decided from it.",
-      "blood-test": "The station lab needs a small blood sample to analyse the state of the body before the flight.",
-      "urine": "A special sample test — a cup that will show the ship commander that the body is ready for space conditions.",
-      "xray": "The station scanner takes a picture of the body's structure from the inside — just like the scans done on astronauts.",
-      "ultrasound": "The scanning gel lets the sonar move inside the body and find what needs fixing.",
-      "ct": "The big ring builds a 3D map of the body — like mapping an unknown star.",
-      "iv": "A thin tube sends essential liquids straight into the blood — like the feeding system of a space station.",
-      "medication": "The station technician has prepared a healing mixture — a capsule or a syrup that will return the astronaut to full strength.",
-      "inhalation": "Medicine vapours through the mask open the airway — just like the breathing system in space.",
-      "stitches": "The technician carefully repairs the injury — a special glue that will join what was damaged on the mission.",
-      "cast": "A plaster armour holds the bone still — like the station's frame that keeps everything in place.",
-      "bandage": "A protective dressing wraps the injured area — like protecting delicate parts of a spacecraft.",
-      "waiting-results": "The computer analyses the mission data — soon we will have results."
+      "weight": "The flight engineer weighs us before the launch.",
+      "temperature": "The flight engineer takes our temperature before the launch.",
+      "saturation": "A little clip on the finger checks that we have enough air in our blood.",
+      "blood-pressure": "A soft cuff on the arm fills with air, squeezes a little and checks how the heart is working.",
+      "doctor-exam": "The ship commander checks us, and then decides what to do.",
+      "blood-test": "The station lab needs a small drop of blood, to find out what is happening in the body.",
+      "urine": "A little pee in a small cup will tell the ship commander what is happening in the body.",
+      "xray": "The station scanner takes a picture of what is inside the body, and we don't feel anything.",
+      "ultrasound": "They spread gel on the skin, and a small device glides over it and shows what is inside.",
+      "ct": "The big ring slowly takes pictures of the whole body from the inside, like a map of a new planet.",
+      "iv": "Through the soft tube in the hand, the technician gives the body fluids that help it.",
+      "medication": "The technician brings medicine that helps the body. We drink it, or it goes in through the soft tube.",
+      "inhalation": "Through a soft mask we breathe in medicine vapour, and it helps us breathe more easily.",
+      "stitches": "The technician carefully closes the wound, with special glue or tiny stitches.",
+      "cast": "The cast holds the bone in place, like the station's frame, until it heals.",
+      "bandage": "A soft bandage wraps the spot and keeps it safe until it heals.",
+      "waiting-results": "The station computer is checking our samples, and we wait for the answer."
     },
     "distractTitle": "The Observation Window 🪟",
     "procedureVariants": {
@@ -329,10 +317,10 @@
         {
           "label": "In the mouth",
           "steps": [
-            "The flight engineer gives us a little thermometer — we put it in the mouth.",
-            "We close the mouth tight-tight, as if there is a tiny star inside.",
-            "We wait quietly until the thermometer is done — we can look at the stars through the window.",
-            "We hear a little beep — the flight engineer writes it in the station log, and we're done."
+            "The flight engineer gives us a little thermometer, and we put it in the mouth.",
+            "We close the mouth, as if there is a sweet in it.",
+            "We wait quietly until the thermometer is done. We can look at the stars through the window.",
+            "We hear a little beep, the flight engineer writes it in the station log, and we're done."
           ]
         },
         {
@@ -340,130 +328,116 @@
           "steps": [
             "The flight engineer puts a little thermometer under the arm.",
             "We press the arm to the body, as if zipping up a spacesuit.",
-            "We wait quietly until the thermometer is done — we can look at the stars through the window.",
-            "We hear a little beep — the flight engineer writes it in the station log, and we're done."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "With numbing",
-          "steps": [
-            "First the technician puts something cool on the spot to make it sleepy, and covers it with a clear film.",
-            "We wait a little until the spot around the cut “goes to sleep”, like in weightlessness.",
-            "The technician holds the spot and closes it with glue (like kindergarten glue, only clean) or with tiny stitches — it doesn't hurt.",
-            "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-            "If the glue gets a little warm, someone blows cool air on the face, and the technician puts a clean bandage on top."
-          ]
-        },
-        {
-          "label": "Without numbing",
-          "steps": [
-            "There's no need to make the spot sleepy — the technician starts right away.",
-            "The technician holds the spot and puts glue on it (like kindergarten glue, only clean) — it doesn't hurt.",
-            "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-            "If the glue gets a little warm, someone blows cool air on the face, and the technician puts a clean bandage on top."
+            "We wait quietly until the thermometer is done. We can look at the stars through the window.",
+            "We hear a little beep, the flight engineer writes it in the station log, and we're done."
           ]
         }
       ]
     },
     "procedureSteps": {
+      "weight": [
+        "The flight engineer shows us a small scale.",
+        "We step on and stand still for a moment, like an astronaut waiting for the launch.",
+        "The scale shows how much we weigh.",
+        "We step off the scale, and that's it, done."
+      ],
       "temperature": [
-        "The flight engineer gives us a little thermometer — we put it in the mouth.",
-        "We close the mouth tight-tight, as if there is a tiny star inside.",
-        "We wait quietly until the thermometer is done — we can look at the stars through the window.",
-        "We hear a little beep — the flight engineer writes it in the station log, and we're done."
+        "The flight engineer gives us a little thermometer, and we put it in the mouth.",
+        "We close the mouth, as if there is a sweet in it.",
+        "We wait quietly until the thermometer is done. We can look at the stars through the window.",
+        "We hear a little beep, the flight engineer writes it in the station log, and we're done."
       ],
       "saturation": [
         "The flight engineer puts a small, soft clip on the finger.",
-        "A red light turns on inside it — like an indicator on the station panel.",
-        "It only looks — it doesn't do anything.",
+        "A red light turns on inside it, like a light on the spaceship's panel.",
+        "The clip only looks, and doesn't do anything.",
         "After a moment the flight engineer takes it off."
       ],
       "blood-pressure": [
         "The flight engineer puts a soft cuff on the arm.",
-        "It fills with air and hugs the arm, like a soft spacesuit.",
+        "It fills with air and squeezes the arm a little, like armbands in the pool.",
         "We count together with the flight engineer, and the cuff lets go by itself.",
-        "Then the cuff comes off — and that's it, all done."
+        "Then the cuff comes off, and we're done."
       ],
       "doctor-exam": [
         "We meet the ship commander, who wants to help us.",
-        "The commander listens to the body with a tube — a little cool, but it does not hurt.",
-        "Maybe the commander will look in the throat and ears with a small light, like a little star.",
-        "At the end the commander will know what treatment we need."
+        "The commander listens to the body with a stethoscope. It is a little cold, but it doesn't hurt.",
+        "Maybe the commander will look in the throat and ears with a small torch.",
+        "At the end the ship commander will know how to help us."
       ],
       "blood-test": [
         "The flight engineer puts a cream on the skin that makes it less sensitive.",
         "A soft band wraps around the arm, like a spacesuit strap.",
-        "A tiny, quick prick — and we look at the stars through the window.",
-        "The drop of blood goes to the station lab, and the flight engineer puts on a plaster — well done!"
+        "A tiny, quick prick. We can look at the stars through the window, or ask for virtual reality glasses.",
+        "The drop of blood goes to the station lab, and the flight engineer puts on a plaster. Well done!"
       ],
       "urine": [
         "We go to the toilet, like always.",
         "We pee a little into a small cup.",
-        "We give the cup to the flight engineer, who takes the sample to the station lab.",
+        "We give the cup to the flight engineer, who takes it to the station lab.",
         "That's it!"
       ],
       "xray": [
         "We go into the station scanner room.",
-        "Sometimes they put a heavy cover on that protects the body.",
-        "We stand or lie calmly, like in weightlessness.",
-        "The scanner takes a picture of the bones — we don't feel anything.",
-        "We're done, we can move again."
+        "Sometimes they put a heavy cover on us to protect the body.",
+        "We stand or lie without moving, like an astronaut waiting for launch.",
+        "The scanner takes a picture of the bones, and we don't feel anything.",
+        "We're done, we can move."
       ],
       "ultrasound": [
-        "We lie calmly on a bed, like in the cabin.",
+        "We lie comfortably on a bed, like in the spaceship's cabin.",
         "They spread a slightly cold gel on the tummy.",
-        "A smooth sensor glides and draws a map on the screen — sometimes it presses a little, and that's okay.",
+        "A smooth device glides over the tummy and shows a picture on the screen. Sometimes it presses a little, and that's okay.",
         "If it bothers us, we can ask for a little break.",
-        "They wipe off the gel — and we're done."
+        "They wipe off the gel, and we're done."
       ],
       "ct": [
         "We lie on a comfy bed.",
         "The bed slowly moves into the big ring of the station.",
-        "We hear a quiet hum and lie calmly, like in weightlessness.",
-        "The bed comes back out — we're done."
+        "We hear a quiet hum, and lie without moving, like an astronaut waiting for launch.",
+        "The bed comes out, and we're done."
       ],
       "iv": [
-        "The station technician puts a cream on the skin that calms it.",
-        "A short prick, and then the technician puts in a soft, thin tube.",
-        "They take the needle out, and the soft tube stays so water can drip in slowly — like from the station feeding system.",
+        "The soft tube is already in the hand. It was put there at the start, so there is no new prick.",
+        "The technician connects a thin tube to it, and the fluids go in slowly.",
+        "At first it may feel a little cold, and then we barely feel anything.",
         "The technician puts on a plaster that holds the tube in place."
       ],
       "medication": [
         "The station technician brings medicine that helps the body.",
-        "Sometimes we drink a little syrup from a tiny spoon.",
-        "Sometimes the medicine goes in through the soft tube.",
-        "And we can have some water from a small bottle afterwards for the taste."
+        "Sometimes we drink a little raspberry syrup from a tiny spoon.",
+        "Sometimes the medicine goes in through the soft tube in the hand.",
+        "If it is allowed, we can drink some water afterwards."
       ],
       "inhalation": [
         "The technician puts a soft mask with cool air on the face.",
-        "We don't need to breathe hard — we just breathe normally, like in a quiet cabin.",
+        "We don't need to breathe hard. We just breathe normally, like in a quiet cabin.",
         "Sometimes it tickles the nose a little, and we can ask for the air to come out slower.",
-        "We can watch a video meanwhile. After a few minutes the technician takes the mask off — we're done."
+        "We can watch a video or ask for virtual reality glasses. When the liquid in the little cup runs out, the technician takes the mask off, and we're done."
       ],
       "stitches": [
-        "There's no need to make the spot sleepy — the technician starts right away.",
-        "The technician holds the spot and puts glue on it (like kindergarten glue, only clean) — it doesn't hurt.",
-        "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-        "If the glue gets a little warm, someone blows cool air on the face, and the technician puts a clean bandage on top."
+        "First the technician puts something cool on the spot to make it sleepy, and covers it with a clear sticker.",
+        "We wait a little until the spot “goes to sleep”, like an astronaut asleep in the cabin. Sometimes no numbing is needed, and then we start right away.",
+        "The technician closes the cut with glue (like kindergarten glue, only clean) or with tiny stitches. It doesn't hurt.",
+        "Meanwhile we can watch something on the phone, talk with mum and dad, or listen to a story.",
+        "If the glue gets a little warm, someone blows cool air on our face. At the end the technician puts a clean bandage on top."
       ],
       "cast": [
-        "We choose whether to sit or lie down, and whether mom or dad stays close.",
+        "We choose whether to sit or lie down, and whether mum or dad stays close.",
         "The technician wraps the arm or leg in soft layers.",
-        "Now we wait patiently for a moment without moving, like in weightlessness — we can't stop in the middle, so the cast fits just right.",
-        "The cast slowly hardens and holds the bone in place, like the station frame holds everything — and it heals."
+        "Now we wait without moving, like an astronaut waiting for launch. We don't stop in the middle, so the cast fits just right.",
+        "The cast slowly hardens and holds the bone in place, and that's how it heals."
       ],
       "bandage": [
-        "The technician wraps a soft bandage around the spot.",
+        "The technician wraps the spot in a soft bandage.",
         "Gently, layer after layer, like a protective shell.",
-        "At the end the technician sticks it down — cosy and protected, ready to move on through the station."
+        "At the end the technician sticks it down, and we can go on with the journey."
       ],
       "waiting-results": [
-        "We finished all the checks — well done!",
-        "Now we wait for the results in the cabin. We can play, rest or watch a video.",
-        "The station lab is studying our samples, and the flight engineer and the technician haven't forgotten us.",
-        "When the results are ready, the commander will come and tell us."
+        "We've finished all the checks. Well done!",
+        "Now we wait for the results in the cabin. We can play, rest, watch a video or ask for virtual reality glasses.",
+        "The station lab is checking our samples. The flight engineer and the technician haven't forgotten us.",
+        "When the results are ready, the ship commander will come and tell us."
       ]
     },
     "calmLines": [
@@ -493,31 +467,31 @@
       "reception": {
         "label": "Вход на станцию",
         "hint": "Регистрируемся на космической станции и получаем браслет космонавта",
-        "story": "У входа на космическую станцию мы регистрируемся и получаем браслет космонавта, с которым можно ходить по всей станции. В регистратуре приёмного отделения нам тоже дадут номер, который будет с нами на всех остановках.",
+        "story": "Когда прилетаем на космическую станцию, мы регистрируемся у входа и получаем браслет космонавта. С ним можно ходить по всей станции. В приёмном покое мы тоже сначала регистрируемся и получаем номер, который будет с нами на всех остановках.",
         "done": "Браслет у нас!"
       },
       "wait-before-triage": {
         "label": "Каюта ожидания",
-        "hint": "Ждём на станции, пока бортинженер позовёт на проверку",
+        "hint": "Ждём в каюте, пока нас позовёт бортинженер",
         "story": "Перед проверками мы ждём в каюте ожидания, пока нас не позовёт бортинженер. В приёмном покое тоже мы ждём в зале ожидания, пока нас не позовёт медсестра. Иногда там много людей и шумно.",
         "done": "Подождали!"
       },
       "triage": {
         "label": "Проверки перед взлётом",
         "hint": "Бортинженер проверяет, что мы готовы к полёту",
-        "story": "Перед взлётом бортинженер проверяет, что мы готовы к полёту. В приёмном покое тоже медсестра проверяет, как мы себя чувствуем: измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку.",
+        "story": "Перед взлётом бортинженер проверяет, что мы готовы к полёту. В приёмном покое тоже медсестра проверяет, как мы себя чувствуем: взвешивает нас, измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку.",
         "done": "Всё измерено!"
       },
       "wait-doctor": {
         "label": "Диспетчерская",
-        "hint": "Ждём, пока командир корабля закончит инструктаж",
-        "story": "Командир корабля помогает всему экипажу станции, поэтому иногда его приходится ждать в диспетчерской. В приёмном покое тоже мы ждём врача. Ждать бывает долго, но про нас не забыли.",
+        "hint": "Ждём, пока командир корабля освободится",
+        "story": "Командир корабля помогает всему экипажу станции, поэтому иногда его приходится ждать в диспетчерской. В приёмном покое тоже мы ждём врача. Иногда ждать приходится долго, но про нас не забыли.",
         "done": "Командир пришёл!"
       },
       "doctor": {
         "label": "Встреча с командиром",
-        "hint": "Командир корабля определяет маршрут полёта",
-        "story": "Командир корабля слушает и осматривает, а потом определяет маршрут полёта. В приёмном покое тоже врач разговаривает с нами и осматривает тело, а в конце осмотра знает, что лучше сделать."
+        "hint": "Командир корабля решает, куда летим",
+        "story": "Командир корабля слушает нас и осматривает, а потом решает, куда летим. В приёмном покое тоже врач разговаривает с нами и осматривает нас, а в конце осмотра знает, что лучше сделать."
       },
       "decision": {
         "label": "Удачная посадка!",
@@ -533,39 +507,40 @@
       "treatment": {
         "label": "Ремонт станции",
         "hint": "Техник чинит то, что нужно починить",
-        "story": "На ремонте станции техник чинит то, что нужно починить. В приёмном покое тоже, если нужно, нам дают лечение, которое решил врач, — например, лекарство, ингаляцию или повязку.",
+        "story": "Техник станции чинит то, что нужно. В приёмном покое тоже, если нужно, нам дают лечение, которое решил врач, — например, лекарство, ингаляцию или повязку.",
         "done": "Лечение завершено!"
       },
       "consult": {
         "label": "Командный центр",
         "hint": "Ещё один эксперт присоединяется помочь",
-        "story": "Иногда командир корабля зовёт на помощь эксперта из командного центра. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо, — просто хотят узнать больше.",
+        "story": "Иногда командир корабля зовёт на помощь эксперта из командного центра. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо. Просто хотят узнать больше.",
         "done": "Познакомились!"
       },
       "wait-results": {
         "label": "Обработка данных",
-        "hint": "Компьютер анализирует данные",
-        "story": "Компьютер станции анализирует данные, и мы ждём, что он покажет. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут готовы, врач придёт и расскажет нам.",
+        "hint": "Компьютер проверяет образцы",
+        "story": "Компьютер станции проверяет образцы, и мы ждём, чтобы узнать, что он нашёл. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут готовы, врач придёт и расскажет нам.",
         "done": "Ответы готовы!"
       }
     },
     "procedureNarratives": {
-      "temperature": "Бортинженер измеряет температуру тела космонавта перед стартом — чтобы убедиться, что тело готово к миссии.",
-      "saturation": "Датчик кислорода проверяет, что в крови течёт достаточно воздуха — точно так же, как в скафандре.",
-      "blood-pressure": "Бортинженер измеряет давление, чтобы убедиться, что тело готово к условиям миссии.",
-      "doctor-exam": "Командир корабля осматривает космонавта перед стартом — по этому осмотру решат, какая миссия будет следующей.",
-      "blood-test": "Лаборатории станции нужен небольшой образец крови, чтобы проанализировать состояние тела перед полётом.",
-      "urine": "Особый анализ образца — чашка, которая покажет командиру корабля, что тело готово к условиям космоса.",
-      "xray": "Сканер станции снимает строение тела изнутри — точно так же, как сканируют космонавтов.",
-      "ultrasound": "Гель для сканирования позволяет сонару двигаться внутри тела и находить то, что нужно починить.",
-      "ct": "Большое кольцо строит трёхмерную карту тела — как картографирование неизвестной звезды.",
-      "iv": "Тонкая трубка подаёт жизненно важные жидкости прямо в кровь — как система питания космической станции.",
-      "medication": "Техник станции приготовил целебную смесь — капсулу или сироп, которые вернут космонавта к силам.",
-      "inhalation": "Пары лекарства через маску открывают дыхательные пути — точно так же, как система дыхания в космосе.",
-      "stitches": "Техник аккуратно чинит повреждение — особый клей соединит то, что пострадало в миссии.",
-      "cast": "Гипсовый доспех держит кость неподвижно — как каркас станции, который удерживает всё на месте.",
-      "bandage": "Защитная повязка обхватывает повреждённое место — как защита тонких деталей космического корабля.",
-      "waiting-results": "Компьютер анализирует данные миссии — скоро у нас будут результаты."
+      "weight": "Бортинженер взвешивает нас перед взлётом.",
+      "temperature": "Бортинженер измеряет нам температуру перед взлётом.",
+      "saturation": "Маленькая прищепка на пальце проверяет, что в крови достаточно воздуха.",
+      "blood-pressure": "Мягкая манжета на руке надувается, немного сжимает руку и проверяет, как работает сердце.",
+      "doctor-exam": "Командир корабля нас осматривает, а потом решает, что делать.",
+      "blood-test": "Лаборатории станции нужна маленькая капелька крови, чтобы узнать, что происходит в теле.",
+      "urine": "Немного мочи в маленьком стаканчике расскажет командиру корабля, что происходит в теле.",
+      "xray": "Сканер станции делает снимок того, что внутри тела, и мы ничего не чувствуем.",
+      "ultrasound": "На кожу мажут гель, а маленький прибор скользит по ней и показывает, что внутри.",
+      "ct": "Большое кольцо медленно снимает всё тело изнутри, как карту новой планеты.",
+      "iv": "Через мягкую трубочку в руке техник даёт телу жидкость, которая ему помогает.",
+      "medication": "Техник приносит лекарство, которое помогает телу. Мы его пьём, или оно идёт через мягкую трубочку.",
+      "inhalation": "Через мягкую маску мы дышим паром лекарства, и он помогает дышать легче.",
+      "stitches": "Техник аккуратно закрывает рану особым клеем или маленькими швами.",
+      "cast": "Гипс держит кость на месте, как каркас станции, пока она не заживёт.",
+      "bandage": "Мягкий бинт обхватывает это место и бережёт его, пока оно не заживёт.",
+      "waiting-results": "Компьютер станции проверяет наши образцы, и мы ждём ответа."
     },
     "distractTitle": "Иллюминатор 🪟",
     "procedureVariants": {
@@ -573,10 +548,10 @@
         {
           "label": "Во рту",
           "steps": [
-            "Бортинженер даёт нам маленький градусник — кладём его в рот.",
-            "Крепко-крепко закрываем рот, как будто там маленькая звёздочка.",
-            "Тихонько ждём, пока градусник закончит, — можно посмотреть в иллюминатор на звёзды.",
-            "Слышим тихое «бип» — бортинженер записывает в журнал станции, и всё, готово."
+            "Бортинженер даёт нам маленький градусник, и мы кладём его в рот.",
+            "Закрываем рот, как будто во рту конфета.",
+            "Тихонько ждём, пока градусник закончит. Можно посмотреть на звёзды в иллюминатор.",
+            "Слышим тихое «бип», бортинженер записывает в журнал станции, и всё, готово."
           ]
         },
         {
@@ -584,130 +559,116 @@
           "steps": [
             "Бортинженер кладёт маленький градусник под мышку.",
             "Прижимаем руку к телу, как будто застёгиваем скафандр.",
-            "Тихонько ждём, пока градусник закончит, — можно посмотреть в иллюминатор на звёзды.",
-            "Слышим тихое «бип» — бортинженер записывает в журнал станции, и всё, готово."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "С обезболиванием",
-          "steps": [
-            "Сначала техник мажет прохладное средство, от которого место засыпает, и закрывает его прозрачной плёнкой.",
-            "Немного ждём, пока место пореза «уснёт», как в невесомости.",
-            "Техник держит это место и закрывает его клеем (как клей из садика, только чистый) или маленькими швами — не больно.",
-            "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-            "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху техник накладывает чистую повязку."
-          ]
-        },
-        {
-          "label": "Без обезболивания",
-          "steps": [
-            "Обезболивать не нужно — техник начинает сразу.",
-            "Техник держит это место и наносит на него клей (как клей из садика, только чистый) — не больно.",
-            "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-            "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху техник накладывает чистую повязку."
+            "Тихонько ждём, пока градусник закончит. Можно посмотреть на звёзды в иллюминатор.",
+            "Слышим тихое «бип», бортинженер записывает в журнал станции, и всё, готово."
           ]
         }
       ]
     },
     "procedureSteps": {
+      "weight": [
+        "Бортинженер показывает нам маленькие весы.",
+        "Встаём на них и стоим минутку не двигаясь, как космонавт перед взлётом.",
+        "Весы показывают, сколько мы весим.",
+        "Сходим с весов — и всё, готово."
+      ],
       "temperature": [
-        "Бортинженер даёт нам маленький градусник — кладём его в рот.",
-        "Крепко-крепко закрываем рот, как будто там маленькая звёздочка.",
-        "Тихонько ждём, пока градусник закончит, — можно посмотреть в иллюминатор на звёзды.",
-        "Слышим тихое «бип» — бортинженер записывает в журнал станции, и всё, готово."
+        "Бортинженер даёт нам маленький градусник, и мы кладём его в рот.",
+        "Закрываем рот, как будто во рту конфета.",
+        "Тихонько ждём, пока градусник закончит. Можно посмотреть на звёзды в иллюминатор.",
+        "Слышим тихое «бип», бортинженер записывает в журнал станции, и всё, готово."
       ],
       "saturation": [
         "Бортинженер надевает на палец маленькую мягкую прищепку.",
-        "В ней загорается красный огонёк — как индикатор на пульте станции.",
-        "Она только смотрит — ничего не делает.",
+        "В ней загорается красный огонёк, как лампочка на пульте корабля.",
+        "Прищепка только смотрит и ничего не делает.",
         "Через минутку бортинженер её снимает."
       ],
       "blood-pressure": [
         "Бортинженер надевает на руку мягкую манжету.",
-        "Она надувается и обнимает руку, как мягкий скафандр.",
+        "Она надувается и немного сжимает руку, как нарукавники в бассейне.",
         "Мы считаем вместе с бортинженером, и манжета сама отпускает.",
-        "Потом манжету снимают — и всё, готово."
+        "Потом манжету снимают, и всё, готово."
       ],
       "doctor-exam": [
         "Встречаем командира корабля, который хочет нам помочь.",
-        "Командир слушает тело трубочкой — немного прохладно, но не больно.",
-        "Может быть, командир посмотрит горло и уши маленьким фонариком, как звёздочку.",
-        "В конце командир будет знать, какое лечение нам нужно."
+        "Командир слушает тело стетоскопом. Стетоскоп немного холодный, но это не больно.",
+        "Может быть, командир посмотрит горло и уши маленьким фонариком.",
+        "В конце командир корабля будет знать, как нам помочь."
       ],
       "blood-test": [
         "Бортинженер мажет на кожу крем, от которого она становится менее чувствительной.",
         "Мягкая лента обхватывает руку, как ремешок скафандра.",
-        "Маленький быстрый укол — а мы смотрим на звёзды в иллюминатор.",
-        "Капелька крови уезжает в лабораторию станции, а бортинженер клеит пластырь — молодцы!"
+        "Маленький быстрый укол. Можно смотреть на звёзды в иллюминатор или попросить очки виртуальной реальности.",
+        "Капелька крови уезжает в лабораторию станции, а бортинженер клеит пластырь. Молодцы!"
       ],
       "urine": [
         "Идём в туалет, как всегда.",
         "Немного писаем в маленький стаканчик.",
-        "Отдаём стаканчик бортинженеру — он отнесёт образец в лабораторию станции.",
+        "Отдаём стаканчик бортинженеру, и он относит его в лабораторию станции.",
         "Всё!"
       ],
       "xray": [
         "Заходим в комнату со сканером станции.",
-        "Может быть, наденут тяжёлую накидку, которая защищает тело.",
-        "Спокойно стоим или лежим, как в невесомости.",
-        "Сканер делает снимок костей — мы ничего не чувствуем.",
-        "Готово, можно снова двигаться."
+        "Иногда на нас надевают тяжёлую накидку, которая защищает тело.",
+        "Стоим или лежим не двигаясь, как космонавт перед взлётом.",
+        "Сканер делает снимок костей, и мы ничего не чувствуем.",
+        "Готово, можно двигаться."
       ],
       "ultrasound": [
-        "Спокойно ложимся на кровать, как в каюте.",
+        "Удобно ложимся на кровать, как в каюте корабля.",
         "На живот мажут немного холодный гель.",
-        "Гладкий датчик скользит и рисует на экране карту — иногда немного надавливают, и это нормально.",
+        "Гладкий прибор скользит по животу и показывает картинку на экране. Иногда он немного надавливает, и это нормально.",
         "Если мешает, можно попросить маленький перерыв.",
-        "Гель вытирают — и готово."
+        "Гель вытирают, и готово."
       ],
       "ct": [
         "Ложимся на удобную кровать.",
         "Кровать медленно заезжает в большое кольцо станции.",
-        "Слышим тихий шум и лежим спокойно, как в невесомости.",
-        "Кровать выезжает обратно — готово."
+        "Слышим тихое жужжание и лежим не двигаясь, как космонавт перед взлётом.",
+        "Кровать выезжает, и готово."
       ],
       "iv": [
-        "Техник станции мажет на кожу крем, который её успокаивает.",
-        "Короткий укол, а потом техник вводит мягкую тонкую трубочку.",
-        "Иглу вынимают, а мягкая трубочка остаётся, чтобы водичка понемногу капала — как из системы питания станции.",
+        "Мягкая трубочка уже стоит в руке. Её поставили в самом начале, поэтому нового укола не будет.",
+        "Техник подсоединяет к ней тонкую трубку, и жидкость понемногу поступает.",
+        "Сначала может быть немного холодно, а потом почти ничего не чувствуется.",
         "Техник приклеивает пластырь, который держит трубочку на месте."
       ],
       "medication": [
         "Техник станции приносит лекарство, которое помогает телу.",
-        "Иногда пьём немного сиропа из маленькой тюбика-ложечки.",
-        "Иногда лекарство идёт через мягкую трубочку.",
-        "А потом можно попить воды из бутылочки, чтобы убрать вкус."
+        "Иногда пьём немного малинового сиропа из маленькой ложечки.",
+        "Иногда лекарство идёт через мягкую трубочку в руке.",
+        "Если разрешат, потом можно попить воды."
       ],
       "inhalation": [
         "Техник надевает на лицо мягкую маску с прохладным воздухом.",
-        "Не нужно дышать сильно — просто дышим как обычно, как в тихой каюте.",
+        "Не нужно дышать сильно. Просто дышим как обычно, как в тихой каюте.",
         "Иногда немного щекочет в носу, и можно попросить, чтобы воздух шёл медленнее.",
-        "В это время можно смотреть мультик. Через несколько минут техник снимает маску — готово."
+        "Можно посмотреть мультик или попросить очки виртуальной реальности. Когда жидкость в стаканчике закончится, техник снимает маску, и готово."
       ],
       "stitches": [
-        "Обезболивать не нужно — техник начинает сразу.",
-        "Техник держит это место и наносит на него клей (как клей из садика, только чистый) — не больно.",
+        "Сначала техник мажет прохладное средство, от которого место засыпает, и закрывает его прозрачной наклейкой.",
+        "Немного ждём, пока место «уснёт», как космонавт, который спит в своей каюте. Иногда обезболивать не нужно, и тогда начинают сразу.",
+        "Техник закрывает порез клеем (как клей из садика, только чистый) или маленькими швами. Это не больно.",
         "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-        "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху техник накладывает чистую повязку."
+        "Если клей немного нагревается, нам дуют на лицо прохладным воздухом. В конце техник накладывает сверху чистую повязку."
       ],
       "cast": [
         "Выбираем, сидеть или лежать, и будут ли мама или папа рядом.",
         "Техник обматывает руку или ногу мягкими слоями.",
-        "Теперь терпеливо ждём немного и не двигаемся, как в невесомости — останавливаться посередине нельзя, чтобы гипс подошёл точно.",
-        "Гипс медленно твердеет и держит кость на месте, как каркас станции держит всё, — и она заживает."
+        "Теперь ждём не двигаясь, как космонавт перед взлётом. Посередине не останавливаемся, чтобы гипс подошёл точно.",
+        "Гипс медленно твердеет и держит кость на месте, и так она заживает."
       ],
       "bandage": [
         "Техник обматывает это место мягким бинтом.",
         "Обматывает бережно, слой за слоем, как защитная оболочка.",
-        "В конце закрепляет — уютно и надёжно, можно идти дальше по станции."
+        "В конце техник закрепляет бинт, и можно продолжать путешествие."
       ],
       "waiting-results": [
-        "Мы закончили все проверки — молодцы!",
-        "Теперь ждём результатов в каюте. Можно поиграть, отдохнуть или посмотреть мультик.",
-        "Лаборатория станции изучает наши образцы, а бортинженер и техник помнят про нас.",
-        "Когда будут результаты, командир придёт и расскажет нам."
+        "Мы закончили все проверки. Молодцы!",
+        "Теперь ждём результатов в каюте. Можно поиграть, отдохнуть, посмотреть мультик или попросить очки виртуальной реальности.",
+        "Лаборатория станции проверяет наши образцы. Бортинженер и техник про нас не забыли.",
+        "Когда будут результаты, командир корабля придёт и расскажет нам."
       ]
     },
     "calmLines": [

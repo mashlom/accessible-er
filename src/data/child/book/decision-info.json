@@ -3,8 +3,8 @@
     "discharge": {
       "title": "Выписка",
       "what": "Выписка — это когда ты едешь домой. Врач решает, что тебе можно уехать, и объясняет, что делать дома: какие лекарства принимать и когда прийти снова.",
-      "feel": "Может быть радостно и немного волнительно. Иногда ещё немного устаёшь, это нормально.",
-      "prepare": "Можно заранее собрать свои вещи и попросить объяснить правила дома ещё раз.",
+      "feel": "Можно радоваться и волноваться. Иногда ещё чувствуется усталость, и это нормально.",
+      "prepare": "Можно заранее собрать свои вещи и попросить ещё раз объяснить, что делать дома.",
       "canAsk": [
         "Попросить объяснить, что делать дома",
         "Спросить, когда нужно прийти снова",
@@ -13,23 +13,23 @@
     },
     "hospital": {
       "title": "Госпитализация",
-      "what": "Госпитализация — это когда ты остаёшься в больнице. У тебя будет своя комнатка и кровать, где ты будешь лежать. Рядом будут другие дети. Родители смогут приходить днём и общаться с тобой, а ты можешь в любой момент им позвонить.",
-      "feel": "Сначала может быть непривычно: новое место и незнакомые звуки. Это нормально. Со временем комната станет понятной, и будет проще.",
-      "prepare": "Можно взять что-нибудь своё из дома: любимую игрушку, книжку, подушку. Можно спросить, как устроена комната и когда приходят родители.",
+      "what": "Иногда в больнице остаются на какое-то время. Там есть кровать и тумбочка для тебя, а у мамы или папы — кресло рядом с тобой. С тобой всегда будет взрослый из семьи. В отделении есть класс, где можно играть, учиться и мастерить, и есть игровая комната.",
+      "feel": "Сначала может быть непривычно: новое место и незнакомые звуки. Это нормально. Со временем к комнате привыкаешь, и становится легче.",
+      "prepare": "Можно взять что-нибудь своё из дома: любимую игрушку, книжку, подушку. Можно спросить, как устроена комната и когда можно пойти в класс или в игровую.",
       "canAsk": [
-        "Узнать, когда родители смогут прийти днём",
-        "Позвонить маме или папе, когда захочешь",
-        "Узнать, какие дети рядом и что они делают"
+        "Спросить, когда можно пойти в игровую",
+        "Спросить, что делают в классе отделения",
+        "Спросить, какие дети будут рядом и чем они занимаются"
       ],
-      "videoText": "Настоящее видео: как устроена палата в отделении или снятая социальная история. В демо здесь только место — съёмку нужно делать в самом отделении."
+      "videoText": "Здесь будет настоящее видео палаты в отделении или снятая социальная история. В демо это только место для видео: снимать нужно в самом отделении."
     }
   },
   "en": {
     "discharge": {
       "title": "Going home",
       "what": "Going home means you are leaving the hospital and going back home. The doctor decides that you can go, and explains what to do at home: which medicine to take and when to come back.",
-      "feel": "It may feel happy and a little exciting. Sometimes you are still a bit tired, and that is normal.",
-      "prepare": "You can pack your things beforehand, and ask for the rules at home to be explained again.",
+      "feel": "You may feel happy and excited. Sometimes you are still tired, and that is okay.",
+      "prepare": "You can pack your things in advance, and ask them to explain again what to do at home.",
       "canAsk": [
         "Ask them to explain what to do at home",
         "Ask when you need to come back",
@@ -38,23 +38,23 @@
     },
     "hospital": {
       "title": "Staying in the hospital",
-      "what": "Staying in the hospital means you stay here for a while. You will have your own little room and a bed to lie in. Other children will be nearby. Your parents can come during the day and talk with you, and you can call them at any time.",
-      "feel": "At first it may feel strange: a new place and unfamiliar sounds. That is normal. Over time the room will feel familiar, and it will get easier.",
-      "prepare": "You can bring something of your own from home: a favourite toy, a book or a pillow. You can ask how the room works and when your parents can come.",
+      "what": "Sometimes you stay in the hospital for a while. There is a bed and a bedside cabinet for you, and mum or dad has an armchair next to you. An adult from your family will always be with you. The ward also has a classroom where you can play, learn and make things, and there is a playroom.",
+      "feel": "At first it may feel strange: a new place and unfamiliar sounds. That is okay. Over time you get used to the room, and it gets easier.",
+      "prepare": "You can bring something of your own from home: a favourite toy, a book or a pillow. You can ask how the room works, and when you can go to the classroom or the playroom.",
       "canAsk": [
-        "Find out when your parents can come during the day",
-        "Call mum or dad whenever you want",
-        "Find out which children are nearby and what they are doing"
+        "Ask when you can go to the playroom",
+        "Ask what children do in the ward classroom",
+        "Ask who the children next to you will be and what they are doing"
       ],
-      "videoText": "A real video of how the ward room is set up, or a filmed social story. In the demo this is only a placeholder — the filming has to be done in the department itself."
+      "videoText": "There will be a real video of the ward room here, or a filmed social story. In the demo this is only a placeholder: the filming has to be done in the ward itself."
     }
   },
   "he": {
     "discharge": {
       "title": "שחרור הביתה",
-      "what": "שחרור הביתה זה כשנוסעים הביתה. הרופא מחליט שאפשר ללכת, ומסביר מה עושים בבית: איזו תרופה לקחת ומתי לחזור.",
-      "feel": "אפשר להרגיש שמחה וקצת התרגשות. לפעמים עדיין קצת עייפים, וזה נורמלי.",
-      "prepare": "אפשר לארוז מראש את הדברים, ולבקש שיסבירו שוב את הכללים בבית.",
+      "what": "שחרור זה כשנוסעים הביתה. הרופא מחליט שאפשר ללכת, ומסביר מה עושים בבית: איזו תרופה לקחת ומתי לחזור.",
+      "feel": "אפשר לשמוח ולהתרגש. לפעמים עדיין עייפים, וזה בסדר.",
+      "prepare": "אפשר לארוז את הדברים מראש, ולבקש שיסבירו שוב מה עושים בבית.",
       "canAsk": [
         "לבקש שיסבירו מה עושים בבית",
         "לשאול מתי צריך לחזור",
@@ -63,15 +63,15 @@
     },
     "hospital": {
       "title": "שהייה בבית החולים",
-      "what": "שהייה בבית החולים זה כשנשארים כאן לזמן מה. יהיה לך חדר קטן משלך ומיטה לשכב בה. ילדים אחרים יהיו לידך. ההורים יכולים לבוא בזמן היום ולדבר איתך, ואתה יכול להתקשר אליהם בכל רגע.",
-      "feel": "בהתחלה זה יכול להרגיש מוזר: מקום חדש וצלילים לא מוכרים. זה נורמלי. עם הזמן החדר יהיה מוכר, ויהיה יותר קל.",
-      "prepare": "אפשר לקחת מהבית משהו שלך: צעצוע אהוב, ספר או כרית. אפשר לשאול איך החדר עובד ומתי ההורים יכולים לבוא.",
+      "what": "לפעמים נשארים בבית החולים לזמן מה. יש שם מיטה וארונית בשבילך, ולאמא או לאבא יש כורסה לידך. תמיד יהיה איתך מבוגר מהמשפחה. במחלקה יש גם כיתה שאפשר לשחק בה, ללמוד וליצור, ויש משחקייה.",
+      "feel": "בהתחלה זה יכול להרגיש מוזר: מקום חדש וקולות לא מוכרים. זה בסדר. עם הזמן מתרגלים לחדר, ונהיה יותר קל.",
+      "prepare": "אפשר לקחת מהבית משהו שלך: צעצוע אהוב, ספר או כרית. אפשר לשאול איך החדר עובד, ומתי אפשר ללכת לכיתה או למשחקייה.",
       "canAsk": [
-        "לברר מתי ההורים יכולים לבוא בזמן היום",
-        "להתקשר לאמא או לאבא כשתרצה",
-        "לברר אילו ילדים יהיו לידך ומה הם עושים"
+        "לשאול מתי אפשר ללכת למשחקייה",
+        "לשאול מה עושים בכיתה של המחלקה",
+        "לשאול מי הילדים שיהיו לידך ומה הם עושים"
       ],
-      "videoText": "סרטון אמיתי של איך נראה החדר במחלקה, או סיפור חברתי מצולם. בדמו זה שמור מקום בלבד — הצילום צריך להיעשות במחלקה עצמה."
+      "videoText": "כאן יהיה סרטון אמיתי של החדר במחלקה, או סיפור חברתי מצולם. בדמו זה רק שומר מקום: צריך לצלם במחלקה עצמה."
     }
   }
 }

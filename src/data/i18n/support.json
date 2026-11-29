@@ -3,27 +3,27 @@
     "distressTips": [
       {
         "title": "להפחית מילים",
-        "body": "בזמן הצפה, פחות מילים עוזרות יותר. משפט קצר אחד, קול רגוע, והמון סבלנות בין המשפטים."
+        "body": "כשהילד/ה מוצף/ת, פחות מילים עוזרות יותר. משפט קצר אחד, קול רגוע, והרבה סבלנות בין משפט למשפט."
       },
       {
         "title": "לפנות מרחב",
-        "body": "בקשו מהצוות שאדם אחד בלבד יישאר קרוב, ושאר האנשים יתרחקו קצת. פחות גירויים = יותר רוגע."
+        "body": "בקשו מהצוות שרק אדם אחד יישאר קרוב, ושהשאר יתרחקו קצת. כשיש פחות גירויים, רגוע יותר."
       },
       {
         "title": "להוריד גירויים",
-        "body": "אוזניות, כובע, הורדת אור, או חפץ מרגיע. אפשר לבקש מהצוות מרחב שקט."
+        "body": "אוזניות, כובע, אור חלש יותר, או חפץ מרגיע. אפשר לבקש מהצוות מקום שקט."
       },
       {
         "title": "לבקש הפסקה",
-        "body": "מותר לעצור. אפשר להגיד לצוות \"אנחנו צריכים דקה\" — רוב הפעולות יכולות לחכות רגע קצר."
+        "body": "מותר לעצור. אפשר להגיד לצוות \"אנחנו צריכים דקה\". את רוב הדברים אפשר לדחות לרגע."
       },
       {
         "title": "לחזור למוכר",
-        "body": "חפץ, שיר, סרטון או משחק מוכר מהבית עוזרים לעגן. שגרה קטנה ומוכרת מרגיעה בתוך מקום זר."
+        "body": "חפץ, שיר, סרטון או משחק מוכר מהבית עוזרים להרגיש בטוח. גם הרגל קטן ומוכר מרגיע במקום זר."
       },
       {
-        "title": "לתווך לצוות",
-        "body": "אתם המומחים לילד שלכם. אמרו לצוות במשפט קצר מה עוזר ומה מסלים — זה בסדר גמור לכוון אותם."
+        "title": "לספר לצוות מה עוזר",
+        "body": "אתם מכירים את הילד/ה שלכם הכי טוב. ספרו לצוות במשפט קצר מה עוזר ומה מחמיר. זה בסדר גמור לכוון אותם."
       }
     ],
     "readySentences": [
@@ -38,35 +38,39 @@
     "staffRequests": [
       {
         "title": "אוזניות, אטמי אוזניים או מרחב שקט",
-        "detail": "מרחב מותאם עם פחות רעש ואור, למי שמוצף או צריך להירגע."
+        "detail": "מקום עם פחות רעש ואור, למי שמוצף או צריך להירגע."
       },
       {
         "title": "פחות אנשי צוות בחדר",
-        "detail": "שאדם אחד יוביל וידבר, ושאר הצוות ימתין בחוץ ככל האפשר."
+        "detail": "שאדם אחד יוביל וידבר, ושאר הצוות יחכה בחוץ, כמה שאפשר."
       },
       {
         "title": "הסבר לפני נגיעה",
-        "detail": "קודם מסבירים, ואחר כך נוגעים או מבצעים פעולה. חשוב שלא תהיה הפתעה לילד."
+        "detail": "קודם מסבירים, ורק אחר כך נוגעים או עושים משהו. חשוב שהילד/ה לא יופתע/תופתע."
       },
       {
-        "title": "מיקרו־בחירות",
-        "detail": "לאפשר לילד/ה בחירות קטנות — לעמוד או לשבת, יד ימין או שמאל, איזו אצבע, מאיפה מתחילים. בחירה קטנה נותנת תחושת שליטה ומקלה."
+        "title": "בחירות קטנות",
+        "detail": "לתת לילד/ה לבחור דברים קטנים: לעמוד או לשבת, יד ימין או שמאל, איזו אצבע, מאיפה מתחילים. בחירה קטנה נותנת תחושה של שליטה, וזה מקל."
       },
       {
-        "title": "זמן עיבוד ותגובה",
-        "detail": "זמן קצר בין הוראה לביצוע, ובין שאלה לתשובה, בלי למהר."
+        "title": "זמן לעכל ולענות",
+        "detail": "לתת רגע בין הוראה לביצוע, ובין שאלה לתשובה, בלי למהר."
       },
       {
         "title": "משחה מאלחשת",
-        "detail": "הסבר מראש, משחה מאלחשת לפני דקירה, והסחת דעת בזמן הפעולה."
+        "detail": "הסבר מראש, משחה מאלחשת לפני דקירה, והסחת דעת בזמן הדקירה."
       },
       {
-        "title": "עמעום האור בחדר",
-        "detail": "הנמכת אור, הורדת רעש, וסגירת דלת — כדי להפחית עומס חושי."
+        "title": "פחות אור ורעש בחדר",
+        "detail": "להנמיך את האור, להפחית רעש ולסגור את הדלת, כדי שיהיה פחות עומס."
       },
       {
         "title": "תקשורת חלופית",
-        "detail": "שימוש בתמונות, הצבעה או אמצעי תקשורת אחר, אם דיבור קשה לילד כרגע."
+        "detail": "תמונות, הצבעה או דרך אחרת לתקשר, אם קשה לילד/ה לדבר עכשיו."
+      },
+      {
+        "title": "משקפי מציאות מדומה",
+        "detail": "בהמתנות ובבדיקת דם אפשר לבקש משקפי מציאות מדומה, כדי להסתכל על משהו אחר."
       }
     ]
   },
@@ -78,7 +82,7 @@
       },
       {
         "title": "Make some space",
-        "body": "Ask the staff to keep just one person close, and for everyone else to step back a little. Less stimulation = more calm."
+        "body": "Ask the staff to keep just one person close, and for everyone else to step back a little. Less going on means more calm."
       },
       {
         "title": "Reduce stimulation",
@@ -86,15 +90,15 @@
       },
       {
         "title": "Ask for a break",
-        "body": "It's okay to pause. You can tell the staff \"we need a minute\" — most procedures can wait a short moment."
+        "body": "It's okay to stop. You can tell the staff \"we need a minute\". Most things can wait a moment."
       },
       {
         "title": "Go back to the familiar",
-        "body": "A familiar object, song, video or game from home helps your child feel grounded. A small, familiar routine is calming in an unfamiliar place."
+        "body": "A familiar object, song, video or game from home helps your child feel safe. Even a small, familiar habit is calming in a strange place."
       },
       {
-        "title": "Guide the staff",
-        "body": "You are the experts on your child. Tell the staff in one short sentence what helps and what makes things worse — it's completely fine to guide them."
+        "title": "Tell the staff what helps",
+        "body": "You know your child best. Tell the staff in one short sentence what helps and what makes things worse. It's completely fine to guide them."
       }
     ],
     "readySentences": [
@@ -109,7 +113,7 @@
     "staffRequests": [
       {
         "title": "Headphones, earplugs or a quiet space",
-        "detail": "An adapted space with less noise and light, for a child who is overwhelmed or needs to calm down."
+        "detail": "A space with less noise and light, for a child who is overwhelmed or needs to calm down."
       },
       {
         "title": "Fewer staff in the room",
@@ -117,27 +121,31 @@
       },
       {
         "title": "Explanation before touch",
-        "detail": "First an explanation, then the touch or action. It is important that it is not a surprise for the child."
+        "detail": "First explain, and only then touch or do something. It's important that your child isn't taken by surprise."
       },
       {
         "title": "Small choices",
-        "detail": "Let your child make small choices — stand or sit, right hand or left, which finger, where to start. A small choice gives a sense of control and makes things easier."
+        "detail": "Let your child choose small things: stand or sit, right hand or left, which finger, where to start. A small choice gives a sense of control, and that makes it easier."
       },
       {
-        "title": "Time to process and respond",
-        "detail": "A little time between an instruction and doing it, and between a question and an answer, without rushing."
+        "title": "Time to take it in and answer",
+        "detail": "Give a moment between an instruction and doing it, and between a question and an answer, without rushing."
       },
       {
         "title": "Numbing cream",
-        "detail": "An explanation in advance, numbing cream before a needle, and distraction during the procedure."
+        "detail": "An explanation in advance, numbing cream before a needle, and distraction during the needle."
       },
       {
-        "title": "Dimming the lights in the room",
-        "detail": "Dimming the lights, lowering noise, and closing the door — to reduce sensory overload."
+        "title": "Less light and noise in the room",
+        "detail": "Dim the lights, cut the noise and close the door, so there's less to take in."
       },
       {
         "title": "Alternative communication",
         "detail": "Using pictures, pointing or another way of communicating, if speaking is hard for your child right now."
+      },
+      {
+        "title": "Virtual reality (VR) glasses",
+        "detail": "During waits and blood tests you can ask for VR glasses, so your child can look at something else."
       }
     ]
   },
@@ -149,7 +157,7 @@
       },
       {
         "title": "Дать больше пространства",
-        "body": "Попросите персонал, чтобы рядом остался только один человек, а остальные немного отошли. Меньше раздражителей = больше спокойствия."
+        "body": "Попросите персонал, чтобы рядом остался только один человек, а остальные немного отошли. Чем меньше раздражителей, тем спокойнее."
       },
       {
         "title": "Убрать раздражители",
@@ -157,15 +165,15 @@
       },
       {
         "title": "Попросить паузу",
-        "body": "Остановиться — можно. Скажите персоналу: «Нам нужна минута» — большинство процедур могут немного подождать."
+        "body": "Остановиться можно. Скажите персоналу: «Нам нужна минута». Почти всё может немного подождать."
       },
       {
         "title": "Вернуться к привычному",
-        "body": "Знакомый предмет, песня, видео или игра из дома помогают ребёнку почувствовать опору. Маленький привычный ритуал успокаивает в незнакомом месте."
+        "body": "Знакомый предмет, песня, видео или игра из дома помогают ребёнку почувствовать себя в безопасности. Даже маленькая привычка успокаивает в незнакомом месте."
       },
       {
-        "title": "Подсказать персоналу",
-        "body": "Вы лучше всех знаете своего ребёнка. Скажите персоналу коротко, что помогает, а что усиливает стресс, — направлять их совершенно нормально."
+        "title": "Рассказать персоналу, что помогает",
+        "body": "Вы лучше всех знаете своего ребёнка. Коротко скажите персоналу, что помогает, а что делает хуже. Подсказывать им — совершенно нормально."
       }
     ],
     "readySentences": [
@@ -180,7 +188,7 @@
     "staffRequests": [
       {
         "title": "Наушники, беруши или тихое место",
-        "detail": "Специальное пространство с меньшим шумом и светом — для ребёнка, который перегружен или которому нужно успокоиться."
+        "detail": "Место, где меньше шума и света, — для ребёнка, который перегружен или которому нужно успокоиться."
       },
       {
         "title": "Меньше персонала в комнате",
@@ -188,27 +196,31 @@
       },
       {
         "title": "Объяснение перед прикосновением",
-        "detail": "Сначала объяснение, потом прикосновение или действие. Важно, чтобы для ребенка оно не было неожиданным."
+        "detail": "Сначала объяснить, и только потом прикасаться или что-то делать. Важно, чтобы это не стало для ребёнка неожиданностью."
       },
       {
         "title": "Маленькие выборы",
-        "detail": "Дать ребёнку маленький выбор — стоять или сидеть, правая рука или левая, какой палец, с чего начать. Даже небольшой выбор даёт ощущение контроля и облегчает ситуацию."
+        "detail": "Дать ребёнку выбрать что-то небольшое: стоять или сидеть, правая рука или левая, какой палец, с чего начать. Маленький выбор даёт ощущение контроля, и от этого легче."
       },
       {
-        "title": "Время на осмысление и ответ",
-        "detail": "Немного времени между просьбой и её выполнением, между вопросом и ответом — без спешки."
+        "title": "Время понять и ответить",
+        "detail": "Дать немного времени между просьбой и её выполнением, между вопросом и ответом, без спешки."
       },
       {
         "title": "Анестезирующая мазь",
-        "detail": "Объяснение заранее, обезболивающий крем перед уколом и отвлечение во время процедуры."
+        "detail": "Объяснение заранее, обезболивающий крем перед уколом и отвлечение во время укола."
       },
       {
-        "title": "Приглушить свет",
-        "detail": "Приглушить свет, уменьшить шум и закрыть дверь — чтобы снизить сенсорную нагрузку."
+        "title": "Меньше света и шума в комнате",
+        "detail": "Приглушить свет, уменьшить шум и закрыть дверь, чтобы нагрузка была меньше."
       },
       {
         "title": "Альтернативная коммуникация",
         "detail": "Картинки, указывание или другой способ общения, если ребёнку сейчас трудно говорить."
+      },
+      {
+        "title": "Очки виртуальной реальности",
+        "detail": "Во время ожидания и анализа крови можно попросить очки виртуальной реальности, чтобы ребёнок смотрел на что-то другое."
       }
     ]
   }

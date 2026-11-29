@@ -8,7 +8,8 @@ export type WorldLang = 'he' | 'en' | 'ru'
 export interface WorldText {
   name?: string
   /** story: how the station is like the same step in the ER (the designed sheet); done: the station's own "I did it" button */
-  stages?: Record<string, { label?: string; hint?: string; story?: string; done?: string }>
+  /** choiceHint: the plain subtitle on the doctor's decision sheet, when the shared one repeats the station's name ('' hides it) */
+  stages?: Record<string, { label?: string; hint?: string; story?: string; done?: string; choiceHint?: string }>
   procedureNarratives?: Record<string, string>
   procedureSteps?: Record<string, string[]>
   procedureVariants?: Record<string, { label: string; steps: string[] }[]>

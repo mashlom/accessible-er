@@ -4,80 +4,82 @@
     "stages": {
       "reception": {
         "label": "כניסה למחנה",
-        "hint": "נרשמים במחנה הספארי ומקבלים צמיד מסייר",
-        "story": "כשנכנסים לספארי, יש להרשם בכניסה ולקבל צמיד של סיירים, איתו נוכל להסתובב ברחבי הספארי. גם בקבלה של המיון נקבל מספר שילווה אותנו בין התחנות.",
+        "hint": "נרשמים במחנה ומקבלים צמיד של סיירים",
+        "story": "כשנכנסים לספארי, נרשמים בכניסה ומקבלים צמיד של סיירים. איתו אפשר להסתובב בכל הספארי. גם במיון נרשמים בקבלה ומקבלים מספר, שילווה אותנו בכל התחנות.",
         "done": "קיבלנו צמיד!"
       },
       "wait-before-triage": {
         "label": "בצל העץ",
-        "hint": "נחים בצל העץ עד שהמדריך קורא",
-        "story": "לפני שיוצאים לשטח, נחים בצל העץ עד שהמדריך קורא לנו. גם במיון, מחכים בחדר ההמתנה עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש.",
+        "hint": "נחים בצל העץ עד שהמדריך קורא לנו",
+        "story": "לפני שיוצאים לדרך, נחים בצל העץ עד שהמדריך קורא לנו. גם במיון מחכים בחדר ההמתנה עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש.",
         "done": "חיכינו!"
       },
       "triage": {
         "label": "בדיקת הציוד",
-        "hint": "המדריך בודק שהכול מוכן ליציאה לשטח",
-        "story": "לפני שיוצאים לשטח, המדריך בודק שהכול מוכן לדרך. גם במיון, האחות בודקת איך אנחנו מרגישים: מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע.",
+        "hint": "המדריך בודק שהכול מוכן לדרך",
+        "story": "לפני שיוצאים לדרך, המדריך בודק שהכול מוכן. גם במיון האחות בודקת איך אנחנו מרגישים: היא שוקלת אותנו, מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע.",
         "done": "הכול נמדד!"
       },
       "wait-doctor": {
-        "label": "ממתינים למדריך הספארי",
-        "hint": "מדריך הספארי עסוק — מחכים בסבלנות",
-        "story": "מדריך הספארי עוזר לכל המטיילים בספארי, ולכן לפעמים מחכים לו. גם במיון, מחכים לרופא או לרופאה. ההמתנה יכולה להיות ארוכה, אבל לא שכחו אותנו.",
+        "label": "מחכים למדריך הספארי",
+        "hint": "מדריך הספארי עסוק, אז מחכים לו",
+        "story": "מדריך הספארי עוזר לכל המטיילים, ולכן לפעמים מחכים לו. גם במיון מחכים לרופא או לרופאה. לפעמים מחכים הרבה זמן, אבל לא שכחו אותנו.",
         "done": "מדריך הספארי הגיע!"
       },
       "doctor": {
         "label": "פגישה עם מדריך הספארי",
         "hint": "מדריך הספארי מחליט מה עושים",
-        "story": "מדריך הספארי מקשיב ובודק, ואז מחליט איך ממשיכים במסע. גם במיון, הרופא או הרופאה מדברים איתנו ובודקים את הגוף, ובסוף הבדיקה הם יודעים מה כדאי לעשות."
+        "story": "מדריך הספארי מקשיב לנו ובודק אותנו, ואז מחליט איך ממשיכים. גם במיון הרופא או הרופאה מדברים איתנו ובודקים אותנו, ובסוף הבדיקה הם יודעים מה כדאי לעשות."
       },
       "decision": {
         "label": "חזרה למחנה!",
-        "hint": "השקיעה יפה — המסע הסתיים!",
-        "story": "בסוף המסע בספארי חוזרים למחנה. גם במיון, בסוף הצוות מסכם איתנו מה הלאה: לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים כדי להמשיך לטפל בנו."
+        "hint": "איזו שקיעה יפה! המסע נגמר",
+        "story": "בסוף המסע בספארי חוזרים למחנה. גם במיון, בסוף הצוות אומר לנו מה הלאה: לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים כדי להמשיך לטפל בנו."
       },
       "tests": {
         "label": "מעבדת השטח",
-        "hint": "בודקים את הדגימות מהשטח",
-        "story": "במעבדת השטח בודקים דגימות כדי לגלות דברים שלא רואים בעיניים. גם במיון, לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת שתן או צילום. עושים רק את הבדיקות שהרופא החליט עליהן.",
+        "hint": "בודקים דגימות במעבדה",
+        "story": "במעבדת השטח בודקים דגימות, ומגלים דברים שלא רואים בעיניים. גם במיון לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת שתן או צילום. עושים רק את הבדיקות שהרופא החליט עליהן.",
         "done": "הכול נבדק!"
       },
       "treatment": {
         "label": "עמדת הטיפול",
-        "hint": "המרפא עוזר",
+        "hint": "המרפא מטפל במה שצריך",
         "story": "בעמדת הטיפול המרפא עוזר למטיילים שצריכים טיפול. גם במיון, אם צריך, נותנים לנו את הטיפול שהרופא החליט עליו, כמו תרופה, אינהלציה או תחבושת.",
         "done": "הטיפול הסתיים!"
       },
       "consult": {
         "label": "מומחה מהסוואנה",
         "hint": "מומחה נוסף מגיע",
-        "story": "לפעמים מדריך הספארי קורא למומחה שמכיר היטב חלק אחד של הסוואנה. גם במיון, לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא סימן שמשהו רע — רק שרוצים לדעת עוד.",
+        "story": "לפעמים מדריך הספארי קורא למומחה שמכיר טוב חלק אחד של הסוואנה. גם במיון, לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא אומר שמשהו רע. פשוט רוצים לדעת עוד.",
         "done": "הכרנו!"
       },
       "wait-results": {
-        "label": "ממתינים לתוצאות",
+        "label": "מחכים לתשובות",
         "hint": "הדגימות בבדיקה",
-        "story": "הדגימות במעבדת השטח, ומחכים לשמוע מה הן גילו. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
-        "done": "התשובות מוכנות!"
+        "story": "הדגימות במעבדת השטח, ומחכים לשמוע מה מצאו. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
+        "done": "התשובות מוכנות!",
+        "choiceHint": ""
       }
     },
     "procedureNarratives": {
-      "temperature": "המדריך בודק את חום הגוף — בדיוק כמו שבודקים חיות בספארי לפני שיוצאים לשטח.",
-      "saturation": "חיישן החמצן הקטן בודק שדם הגיבור נושא מספיק אוויר לאורך כל המסע.",
-      "blood-pressure": "המדריך מודד את עוצמת הלב — כדי לוודא שהכול מוכן לתנאי השדה.",
-      "doctor-exam": "מדריך הספארי בודק אותנו ומחליט מהו הטיפול הנכון לחזרה לשטח.",
-      "blood-test": "מעבדת השדה צריכה דגימת דם קטנה כדי לגלות מה קורה בגוף.",
-      "urine": "כוסית הדגימה תגלה למדריך הספארי מה מתרחש בגוף הגיבור.",
-      "xray": "ציוד הסריקה של הספארי מצלם את פנים הגוף — רואים הכל בלי להרגיש כלום.",
-      "ultrasound": "ג׳ל הבדיקה מאפשר לציוד לסרוק בתוך הגוף ולמצוא מה שצריך לטפל בו.",
-      "ct": "הטבעת הסורקת עוברת לאט ומצלמת מפה מפורטת של כל מה שבפנים.",
-      "iv": "הצינור הדק מזרים נוזלי ריפוי ישירות לדם — כמו שמחזירים כוח לחיות השדה.",
-      "medication": "מדריך הספארי הכין את תרופת הג׳ונגל — סירופ או תרכובת שתחזיר את הכוח.",
-      "inhalation": "אדי הריפוי של השדה נכנסים דרך המסכה ועוזרים לנשימה לזרום בחופשיות.",
-      "stitches": "המרפא מתקן את הפצע בזהירות — דבק מיוחד או חוט שיאחה.",
-      "cast": "מגן הגבס עוטף את העצם כמו שעץ חזק תומך בגזע — ומחזיק עד שיחלים.",
-      "bandage": "תחבושת השדה עוטפת את הפצע ומגנה עליו מהסביבה עד שיתרפא.",
-      "waiting-results": "מעבדת השטח מנתחת את הדגימות — עוד מעט נדע מה גילה הספארי."
+      "weight": "המדריך שוקל אותנו לפני שיוצאים לדרך.",
+      "temperature": "המדריך מודד לנו חום לפני שיוצאים לדרך.",
+      "saturation": "אטב קטן על האצבע בודק שיש לנו מספיק אוויר בדם.",
+      "blood-pressure": "שרוול רך על הזרוע מתנפח, לוחץ קצת ובודק איך הלב עובד.",
+      "doctor-exam": "מדריך הספארי בודק אותנו, ואז מחליט מה עושים.",
+      "blood-test": "מעבדת השטח צריכה טיפת דם קטנה, כדי לגלות מה קורה בגוף.",
+      "urine": "קצת פיפי בכוסית קטנה יספר למדריך הספארי מה קורה בגוף.",
+      "xray": "מכשיר צילום גדול מצלם את מה שבתוך הגוף, ולא מרגישים כלום.",
+      "ultrasound": "מורחים ג׳ל על העור, ומכשיר קטן מחליק עליו ומראה מה יש בפנים.",
+      "ct": "הטבעת הגדולה מצלמת לאט את כל מה שיש בתוך הגוף.",
+      "iv": "דרך הצינורית הרכה שביד, המרפא נותן לגוף נוזלים שעוזרים לו.",
+      "medication": "המרפא מביא תרופה שעוזרת לגוף. שותים אותה, או שהיא נכנסת דרך הצינורית.",
+      "inhalation": "דרך מסכה רכה נושמים אדים של תרופה, והם עוזרים לנשום יותר בקלות.",
+      "stitches": "המרפא סוגר את הפצע בזהירות, בדבק מיוחד או בתפרים קטנים.",
+      "cast": "הגבס עוטף את היד או הרגל ושומר על העצם, עד שהיא מחלימה.",
+      "bandage": "תחבושת רכה עוטפת את הפצע ושומרת עליו עד שהוא מחלים.",
+      "waiting-results": "מעבדת השטח בודקת את הדגימות שלנו, ומחכים לתשובה."
     },
     "distractTitle": "מבט אל הסוואנה 🌅",
     "procedureVariants": {
@@ -85,141 +87,127 @@
         {
           "label": "בפה",
           "steps": [
-            "המדריך נותן לנו מדחום קטן — שמים אותו בפה.",
-            "סוגרים את הפה חזק־חזק, כמו איילה שמסתתרת בעשב הגבוה.",
-            "מחכים בשקט עד שהמדחום מסיים — אפשר לספור את העצים לאורך הדרך.",
-            "שומעים ביפ קטן — המדריך כותב במחברת השטח, וסיימנו."
+            "המדריך נותן לנו מדחום קטן, ושמים אותו בפה.",
+            "סוגרים את הפה, כאילו יש סוכריה בפה.",
+            "מחכים בשקט עד שהמדחום מסיים. אפשר לספור את העצים בדרך.",
+            "שומעים ביפ קטן, המדריך כותב במחברת, וסיימנו."
           ]
         },
         {
           "label": "מתחת לבית השחי",
           "steps": [
             "המדריך שם מדחום קטן מתחת לבית השחי.",
-            "מצמידים את הזרוע לגוף, כמו מטייל שמחזיק תרמיל.",
-            "מחכים בשקט עד שהמדחום מסיים — אפשר לספור את העצים לאורך הדרך.",
-            "שומעים ביפ קטן — המדריך כותב במחברת השטח, וסיימנו."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "עם אלחוש",
-          "steps": [
-            "קודם המרפא מורח חומר קריר שמרדים את האזור, ומכסה בסרט שקוף.",
-            "מחכים קצת עד שהאזור של החתך \"הולך לישון\", כמו אריה אחרי ארוחת צהריים.",
-            "המרפא מחזיק את האזור וסוגר אותו בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים — לא כואב.",
-            "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, והמרפא שם חבישה נקייה מלמעלה."
-          ]
-        },
-        {
-          "label": "בלי אלחוש",
-          "steps": [
-            "לא צריך להרדים את האזור — המרפא מתחיל מיד.",
-            "המרפא מחזיק את האזור ושם עליו דבק (כמו דבק מהגן, רק נקי) — לא כואב.",
-            "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-            "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, והמרפא שם חבישה נקייה מלמעלה."
+            "מצמידים את היד לגוף, כמו שמחזיקים תרמיל.",
+            "מחכים בשקט עד שהמדחום מסיים. אפשר לספור את העצים בדרך.",
+            "שומעים ביפ קטן, המדריך כותב במחברת, וסיימנו."
           ]
         }
       ]
     },
     "procedureSteps": {
+      "weight": [
+        "המדריך מראה לנו משקל קטן.",
+        "עולים עליו ועומדים רגע בלי לזוז, כמו ג׳ירפה שעומדת בשקט.",
+        "המשקל מראה כמה אנחנו שוקלים.",
+        "יורדים מהמשקל, וזהו, סיימנו."
+      ],
       "temperature": [
-        "המדריך נותן לנו מדחום קטן — שמים אותו בפה.",
-        "סוגרים את הפה חזק־חזק, כמו איילה שמסתתרת בעשב הגבוה.",
-        "מחכים בשקט עד שהמדחום מסיים — אפשר לספור את העצים לאורך הדרך.",
-        "שומעים ביפ קטן — המדריך כותב במחברת השטח, וסיימנו."
+        "המדריך נותן לנו מדחום קטן, ושמים אותו בפה.",
+        "סוגרים את הפה, כאילו יש סוכריה בפה.",
+        "מחכים בשקט עד שהמדחום מסיים. אפשר לספור את העצים בדרך.",
+        "שומעים ביפ קטן, המדריך כותב במחברת, וסיימנו."
       ],
       "saturation": [
         "המדריך שם אטב קטן ורך על האצבע.",
-        "נדלק בו אור אדום — כמו מדורה בסוואנה בלילה.",
-        "הוא רק מסתכל — לא עושה כלום.",
+        "נדלק בו אור אדום, כמו מדורה קטנה בלילה.",
+        "האטב רק מסתכל, ולא עושה כלום.",
         "אחרי רגע המדריך מוריד אותו."
       ],
       "blood-pressure": [
         "המדריך שם שרוול רך על הזרוע.",
-        "הוא מתנפח ומחבק את הזרוע, כמו שמיכה חמה ליד המדורה.",
-        "סופרים יחד עם המדריך, והשרוול משחרר לבד.",
-        "אחר כך מורידים את השרוול — וזהו, סיימנו."
+        "השרוול מתנפח ולוחץ קצת על הזרוע, כמו מצופים בבריכה.",
+        "סופרים יחד עם המדריך, והשרוול משתחרר לבד.",
+        "אחר כך מורידים את השרוול, וסיימנו."
       ],
       "doctor-exam": [
-        "נפגוש את מדריך הספארי, שרוצה לעזור לנו.",
-        "מדריך הספארי מקשיב לגוף עם צינור — קצת קריר, לא כואב.",
-        "אולי מדריך הספארי יסתכל בגרון ובאוזניים עם אור קטן, כמו בלילה בסוואנה.",
-        "בסוף מדריך הספארי יידע איזה טיפול נחוץ לנו."
+        "פוגשים את מדריך הספארי, שרוצה לעזור לנו.",
+        "הוא מקשיב לגוף עם סטטוסקופ. הוא קצת קר, אבל לא כואב.",
+        "אולי הוא יסתכל בגרון ובאוזניים עם פנס קטן.",
+        "בסוף מדריך הספארי יידע איך לעזור לנו."
       ],
       "blood-test": [
         "המדריך מורח משחה שעושה את העור פחות רגיש.",
-        "גומייה רכה מתהדקת על הזרוע, כמו רצועה של תרמיל טיולים.",
-        "דקירה קטנה וקצרה — ומסתכלים על הסוואנה מהחלון.",
-        "טיפת הדם נשלחת למעבדת השטח, והמדריך מדביק פלסטר — כל הכבוד לנו!"
+        "שמים על הזרוע גומייה רכה, כמו רצועה של תרמיל.",
+        "דקירה קטנה וקצרה. אפשר להסתכל על הסוואנה בחלון, או לבקש משקפי מציאות מדומה.",
+        "טיפת הדם הולכת למעבדת השטח, והמדריך מדביק פלסטר. כל הכבוד לנו!"
       ],
       "urine": [
         "הולכים לשירותים, כמו תמיד.",
         "עושים קצת פיפי לתוך כוס קטנה.",
-        "נותנים את הכוס למדריך, והוא לוקח את הדגימה למעבדת השטח.",
+        "נותנים את הכוס למדריך, והוא לוקח אותה למעבדת השטח.",
         "זהו!"
       ],
       "xray": [
-        "נכנסים לחדר עם סורק גדול.",
-        "לפעמים מלבישים לבוש כבד שמגן על הגוף.",
-        "עומדים או שוכבים בנחת, כמו איילה בשיחים כשאריה עובר לידה.",
-        "הסורק מצלם את העצמות — לא מרגישים כלום.",
-        "סיימנו, אפשר לזוז שוב."
+        "נכנסים לחדר עם מכשיר צילום גדול.",
+        "לפעמים שמים עלינו בגד כבד ששומר על הגוף.",
+        "עומדים או שוכבים בלי לזוז, כמו איילה שמתחבאת בשיחים.",
+        "המכשיר מצלם את העצמות, ולא מרגישים כלום.",
+        "סיימנו, אפשר לזוז."
       ],
       "ultrasound": [
-        "שוכבים בנחת על מיטה, כמו באוהל.",
-        "מורחים ג׳ל קצת קר על הבטן.",
-        "חיישן חלק מחליק ומצייר מפה על המסך — לפעמים לוחצים קצת, וזה בסדר.",
-        "אם מפריע אפשר לבקש רגע הפסקה.",
-        "מנגבים את הג׳ל — וסיימנו."
+        "שוכבים בנוח על מיטה, כמו באוהל.",
+        "מורחים על הבטן ג׳ל קצת קר.",
+        "מכשיר חלק מחליק על הבטן ומראה תמונה על המסך. לפעמים הוא לוחץ קצת, וזה בסדר.",
+        "אם מפריע, אפשר לבקש הפסקה קטנה.",
+        "מנגבים את הג׳ל, וסיימנו."
       ],
       "ct": [
         "שוכבים על מיטה נוחה.",
-        "המיטה זזה לאט לתוך טבעת גדולה, כמו קשת ליד הדרך.",
-        "שומעים רעש, ושוכבים בשקט, כמו איילה בשיחים כשאריה עובר לידה.",
-        "המיטה חוזרת החוצה — סיימנו."
+        "המיטה נכנסת לאט לתוך טבעת גדולה.",
+        "שומעים רעש, ושוכבים בלי לזוז, כמו איילה שמתחבאת בשיחים.",
+        "המיטה יוצאת החוצה, וסיימנו."
       ],
       "iv": [
-        "המרפא מורח משחה שמרגיעה את העור.",
-        "דקירה קצרה, ואז המרפא מכניס צינור רך ודק.",
-        "מוציאים את המחט, והצינור הרך נשאר כדי שהמים יטפטפו לאט — כמו מהמימייה של הטיול.",
-        "המרפא מדביק פלסטר שמחזיק את הצינור במקום."
+        "הצינורית הרכה כבר נמצאת ביד. שמו אותה בהתחלה, אז אין עוד דקירה.",
+        "המרפא מחבר אליה צינור דק, והנוזלים נכנסים לאט.",
+        "בהתחלה אולי מרגישים קצת קר, ואחר כך כמעט לא מרגישים כלום.",
+        "המרפא מדביק פלסטר שמחזיק את הצינורית במקום."
       ],
       "medication": [
         "המרפא מביא תרופה שעוזרת לגוף.",
-        "לפעמים שותים קצת מיץ של פרי הבאובב, מכפית קטנה.",
-        "ולפעמים התרופה נכנסת דרך הצינור הרך.",
-        "ואפשר לשתות מים מהמימייה אחרי, בשביל הטעם."
+        "לפעמים שותים קצת סירופ בטעם פטל מכפית קטנה.",
+        "ולפעמים התרופה נכנסת דרך הצינורית הרכה ביד.",
+        "אם מותר, אפשר לשתות מים אחרי."
       ],
       "inhalation": [
         "המרפא שם על הפנים מסכה רכה עם אוויר קריר.",
-        "לא צריך לנשום בכוח — רק נושמים רגיל, כמו ביער שקט בבוקר.",
-        "לפעמים טיפה מדגדג באף, ואפשר לבקש שהאוויר ייצא לאט יותר.",
-        "אפשר לצפות בסרטון בזמן הזה. אחרי כמה דקות המרפא מוריד את המסכה — סיימנו."
+        "לא צריך לנשום חזק. נושמים רגיל, כמו בבוקר שקט במחנה.",
+        "לפעמים זה קצת מדגדג באף, ואפשר לבקש שהאוויר ייצא לאט יותר.",
+        "אפשר לראות סרטון או לבקש משקפי מציאות מדומה. כשהנוזל בכוסית נגמר, המרפא מוריד את המסכה, וסיימנו."
       ],
       "stitches": [
-        "לא צריך להרדים את האזור — המרפא מתחיל מיד.",
-        "המרפא מחזיק את האזור ושם עליו דבק (כמו דבק מהגן, רק נקי) — לא כואב.",
-        "בזמן הזה אפשר לצפות בפלאפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-        "אם הדבק מתחמם קצת — עושים אוויר קר בפנים, והמרפא שם חבישה נקייה מלמעלה."
+        "קודם המרפא מורח חומר קריר שמרדים את המקום, ומכסה אותו במדבקה שקופה.",
+        "מחכים קצת עד שהמקום \"נרדם\", כמו אריה אחרי ארוחת צהריים. לפעמים לא צריך להרדים, ואז מתחילים ישר.",
+        "המרפא סוגר את החתך בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים. זה לא כואב.",
+        "בינתיים אפשר לראות משהו בטלפון, לדבר עם אמא ואבא או לשמוע סיפור.",
+        "אם הדבק קצת מתחמם, נושפים לנו אוויר קר על הפנים. בסוף המרפא שם תחבושת נקייה מלמעלה."
       ],
       "cast": [
         "בוחרים אם לשבת או לשכב, ואם אמא או אבא יהיו לידנו.",
         "המרפא עוטף את היד או הרגל בשכבות רכות.",
-        "עכשיו מחכים רגע בסבלנות בלי לזוז, כמו איילה בשיחים — אי אפשר לעצור באמצע, כדי שהגבס יתאים בדיוק.",
-        "הגבס מתקשה לאט ושומר על העצם — וכך היא מחלימה, כמו עץ שגדל ישר."
+        "עכשיו מחכים בלי לזוז, כמו איילה בשיחים. לא עוצרים באמצע, כדי שהגבס יתאים בדיוק.",
+        "הגבס מתקשה לאט ושומר על העצם, וכך היא מחלימה."
       ],
       "bandage": [
-        "המרפא עוטף תחבושת רכה סביב האזור.",
+        "המרפא עוטף את המקום בתחבושת רכה.",
         "בעדינות, שכבה על שכבה, כמו גפן סביב ענף.",
-        "בסוף המרפא מדביק — נעים ומוגן, ואפשר להמשיך בשביל."
+        "בסוף המרפא מדביק אותה, ואפשר להמשיך בדרך."
       ],
       "waiting-results": [
-        "סיימנו את כל הבדיקות — כל הכבוד לנו!",
-        "עכשיו מחכים לתשובות במחנה. אפשר לשחק, לנוח או לראות סרטון.",
-        "מעבדת השטח בודקת את הדגימות שלנו, והמדריך והמרפא לא שכחו אותנו.",
-        "כשיהיו תשובות — מדריך הספארי יבוא לספר לנו."
+        "סיימנו את כל הבדיקות. כל הכבוד לנו!",
+        "עכשיו מחכים לתשובות במחנה. אפשר לשחק, לנוח, לראות סרטון או לבקש משקפי מציאות מדומה.",
+        "מעבדת השטח בודקת את הדגימות שלנו. המדריך והמרפא לא שכחו אותנו.",
+        "כשיהיו תשובות, מדריך הספארי יבוא לספר לנו."
       ]
     },
     "calmLines": [
@@ -230,7 +218,7 @@
     "ui": {
       "decision": "ההחלטה של מדריך הספארי ←",
       "decisionTitle": "ההחלטה של מדריך הספארי",
-      "intro": "המסע במיון הילדים דומה למסע בספארי. מוכנים לצאת לדרך?"
+      "intro": "המסע במיון הילדים דומה לטיול בספארי. מוכנים לצאת לדרך?"
     },
     "shop": {
       "hat": "כובע ספארי",
@@ -249,80 +237,82 @@
     "stages": {
       "reception": {
         "label": "Camp Entrance",
-        "hint": "We register at the safari camp and get a ranger's bracelet",
-        "story": "When we arrive at the safari, we sign in at the entrance and get a ranger's bracelet, so we can walk around the whole safari. At the ER's registration desk we also get a number that goes with us from station to station.",
+        "hint": "We register at the camp and get a ranger's bracelet",
+        "story": "When we come into the safari, we register at the entrance and get a ranger's bracelet. With it we can go all around the safari. In the ER too, we register at the reception desk and get a number that stays with us at every station.",
         "done": "Got our bracelet!"
       },
       "wait-before-triage": {
         "label": "In the Tree's Shade",
-        "hint": "We rest in the shade of the tree until the guide calls",
-        "story": "Before we go out into the field, we rest in the shade of the tree until the guide calls us. In the ER too, we wait in the waiting room until the nurse calls us. Sometimes it is busy and noisy there.",
+        "hint": "We rest in the shade of the tree until the guide calls us",
+        "story": "Before we set off, we rest in the shade of the tree until the guide calls us. In the ER too, we wait in the waiting room until the nurse calls us. Sometimes it is busy and noisy there.",
         "done": "We waited!"
       },
       "triage": {
         "label": "Equipment Check",
-        "hint": "The guide checks that you are ready to go out into the field",
-        "story": "Before we go out into the field, the guide checks that everything is ready. In the ER too, the nurse checks how we feel: takes our temperature, puts a little clip on a finger and a soft cuff on the arm.",
+        "hint": "The guide checks that everything is ready for the trip",
+        "story": "Before we set off, the guide checks that everything is ready. In the ER too, the nurse checks how we feel: weighs us, takes our temperature, puts a little clip on a finger and a soft cuff on the arm.",
         "done": "All measured!"
       },
       "wait-doctor": {
         "label": "Waiting for the Safari Leader",
-        "hint": "The safari leader is busy — we wait patiently",
-        "story": "The safari leader helps every traveller in the safari, so sometimes we wait for him. In the ER too, we wait for the doctor. The wait can be long, but nobody has forgotten us.",
+        "hint": "The safari leader is busy, so we wait for him",
+        "story": "The safari leader helps all the travellers, so sometimes we wait for him. In the ER too, we wait for the doctor. Sometimes we wait a long time, but nobody has forgotten us.",
         "done": "The safari leader is here!"
       },
       "doctor": {
         "label": "Meeting the Safari Leader",
         "hint": "The safari leader decides what to do",
-        "story": "The safari leader listens and checks, and then decides how the journey goes on. In the ER too, the doctor talks with us and checks the body, and at the end of the check the doctor knows what is best to do."
+        "story": "The safari leader listens to us and checks us, and then decides how we go on. In the ER too, the doctor talks with us and checks us, and at the end of the check the doctor knows what is best to do."
       },
       "decision": {
         "label": "Back to Camp!",
-        "hint": "The sunset is beautiful — the journey is over!",
+        "hint": "What a beautiful sunset! The journey is over",
         "story": "At the end of the safari journey we go back to camp. In the ER too, at the end the team tells us what comes next: most often we go home, and sometimes we stay the night in the hospital so they can keep looking after us."
       },
       "tests": {
         "label": "Field Lab",
-        "hint": "We check the samples from the field",
-        "story": "At the field lab they check samples to find out things we can't see with our eyes. In the ER too, sometimes we need tests, like a blood test, a urine test or an X-ray. We only do the tests the doctor decided on.",
+        "hint": "We check samples in the lab",
+        "story": "At the field lab they check samples and find out things we can't see with our eyes. In the ER too, sometimes we need tests, like a blood test, a urine test or an X-ray. We only do the tests the doctor decided on.",
         "done": "All checked!"
       },
       "treatment": {
         "label": "Treatment Post",
-        "hint": "The herbalist helps",
+        "hint": "The herbalist treats what needs treating",
         "story": "At the treatment post the herbalist helps travellers who need treatment. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhaler mask or a bandage.",
         "done": "Treatment done!"
       },
       "consult": {
         "label": "Expert from the Savanna",
         "hint": "Another expert is coming",
-        "story": "Sometimes the safari leader calls an expert who knows one part of the savanna very well. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong — they just want to know more.",
+        "story": "Sometimes the safari leader calls an expert who knows one part of the savanna very well. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong. They just want to know more.",
         "done": "We met!"
       },
       "wait-results": {
         "label": "Waiting for Results",
         "hint": "The samples are being tested",
         "story": "The samples are at the field lab, and we wait to hear what they found. In the ER too, after the tests we wait for the answers, and sometimes it takes a while. When the answers are ready, the doctor will come and tell us.",
-        "done": "The answers are ready!"
+        "done": "The answers are ready!",
+        "choiceHint": ""
       }
     },
     "procedureNarratives": {
-      "temperature": "The guide checks the body temperature — just like animals are checked at the safari before going out into the field.",
-      "saturation": "A small oxygen sensor checks that the hero's blood carries enough air all through the journey.",
-      "blood-pressure": "The guide measures the strength of the heart — to make sure the hero is ready for field conditions.",
-      "doctor-exam": "The safari leader examines the traveller and decides the right treatment for going back out into the field.",
-      "blood-test": "The field lab needs one small blood sample to find out what is happening in the body.",
-      "urine": "The sample cup will show the safari leader what is happening in the hero's body.",
-      "xray": "The safari scanner takes a picture of the inside of the body — everything is seen without feeling anything.",
-      "ultrasound": "The test gel lets the equipment scan inside the body and find what needs treatment.",
-      "ct": "The scanning ring moves slowly and makes a detailed map of everything inside.",
-      "iv": "A thin tube sends healing liquid straight into the blood — like giving strength back to animals in the field.",
-      "medication": "The safari leader has prepared the jungle medicine — a syrup or a mixture that will bring back strength.",
-      "inhalation": "Healing vapours of the field come through the mask and help breathing flow freely.",
-      "stitches": "The herbalist carefully repairs the wound — a special glue or a thread that will close it.",
-      "cast": "The plaster wrap holds the bone like a strong tree supports its trunk — until it heals.",
-      "bandage": "The field dressing wraps the wound and protects it from the surroundings until it heals.",
-      "waiting-results": "The field lab analyses the samples — soon we will know what the safari found."
+      "weight": "The guide weighs us before we set off.",
+      "temperature": "The guide takes our temperature before we set off.",
+      "saturation": "A little clip on the finger checks that we have enough air in our blood.",
+      "blood-pressure": "A soft cuff on the arm fills with air, squeezes a little and checks how the heart is working.",
+      "doctor-exam": "The safari leader checks us, and then decides what to do.",
+      "blood-test": "The field lab needs a small drop of blood, to find out what is happening in the body.",
+      "urine": "A little pee in a small cup will tell the safari leader what is happening in the body.",
+      "xray": "A big camera takes a picture of what is inside the body, and we don't feel anything.",
+      "ultrasound": "They spread gel on the skin, and a small device glides over it and shows what is inside.",
+      "ct": "The big ring slowly takes pictures of everything inside the body.",
+      "iv": "Through the soft tube in the hand, the herbalist gives the body fluids that help it.",
+      "medication": "The herbalist brings medicine that helps the body. We drink it, or it goes in through the soft tube.",
+      "inhalation": "Through a soft mask we breathe in medicine vapour, and it helps us breathe more easily.",
+      "stitches": "The herbalist carefully closes the wound, with special glue or tiny stitches.",
+      "cast": "The cast wraps the arm or leg and keeps the bone safe until it heals.",
+      "bandage": "A soft bandage wraps the wound and keeps it safe until it heals.",
+      "waiting-results": "The field lab is checking our samples, and we wait for the answer."
     },
     "distractTitle": "A View of the Savanna 🌅",
     "procedureVariants": {
@@ -330,140 +320,126 @@
         {
           "label": "In the mouth",
           "steps": [
-            "The guide gives us a little thermometer — we put it in the mouth.",
-            "We close the mouth tight-tight, like a deer hiding in the tall grass.",
-            "We wait quietly until the thermometer is done — we can count the trees by the road.",
-            "We hear a little beep — the guide writes it in the field notebook, and we're done."
+            "The guide gives us a little thermometer, and we put it in the mouth.",
+            "We close the mouth, as if there is a sweet in it.",
+            "We wait quietly until the thermometer is done. We can count the trees along the way.",
+            "We hear a little beep, the guide writes it in the notebook, and we're done."
           ]
         },
         {
           "label": "Under the armpit",
           "steps": [
             "The guide puts a little thermometer under the arm.",
-            "We press the arm to the body, like a traveller holding a backpack.",
-            "We wait quietly until the thermometer is done — we can count the trees by the road.",
-            "We hear a little beep — the guide writes it in the field notebook, and we're done."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "With numbing",
-          "steps": [
-            "First the herbalist puts something cool on the spot to make it sleepy, and covers it with a clear film.",
-            "We wait a little until the spot around the cut “goes to sleep”, like a lion after lunch.",
-            "The herbalist holds the spot and closes it with glue (like kindergarten glue, only clean) or with tiny stitches — it doesn't hurt.",
-            "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-            "If the glue gets a little warm, someone blows cool air on the face, and the herbalist puts a clean bandage on top."
-          ]
-        },
-        {
-          "label": "Without numbing",
-          "steps": [
-            "There's no need to make the spot sleepy — the herbalist starts right away.",
-            "The herbalist holds the spot and puts glue on it (like kindergarten glue, only clean) — it doesn't hurt.",
-            "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-            "If the glue gets a little warm, someone blows cool air on the face, and the herbalist puts a clean bandage on top."
+            "We press the arm to the body, like holding a backpack.",
+            "We wait quietly until the thermometer is done. We can count the trees along the way.",
+            "We hear a little beep, the guide writes it in the notebook, and we're done."
           ]
         }
       ]
     },
     "procedureSteps": {
+      "weight": [
+        "The guide shows us a small scale.",
+        "We step on and stand still for a moment, like a giraffe standing still.",
+        "The scale shows how much we weigh.",
+        "We step off the scale, and that's it, done."
+      ],
       "temperature": [
-        "The guide gives us a little thermometer — we put it in the mouth.",
-        "We close the mouth tight-tight, like a deer hiding in the tall grass.",
-        "We wait quietly until the thermometer is done — we can count the trees by the road.",
-        "We hear a little beep — the guide writes it in the field notebook, and we're done."
+        "The guide gives us a little thermometer, and we put it in the mouth.",
+        "We close the mouth, as if there is a sweet in it.",
+        "We wait quietly until the thermometer is done. We can count the trees along the way.",
+        "We hear a little beep, the guide writes it in the notebook, and we're done."
       ],
       "saturation": [
         "The guide puts a small, soft clip on the finger.",
-        "A red light turns on inside it — like a campfire in the night savanna.",
-        "It only looks — it doesn't do anything.",
+        "A red light turns on inside it, like a little campfire at night.",
+        "The clip only looks, and doesn't do anything.",
         "After a moment the guide takes it off."
       ],
       "blood-pressure": [
         "The guide puts a soft cuff on the arm.",
-        "It fills with air and hugs the arm, like a warm blanket by the campfire.",
+        "It fills with air and squeezes the arm a little, like armbands in the pool.",
         "We count together with the guide, and the cuff lets go by itself.",
-        "Then the cuff comes off — and that's it, all done."
+        "Then the cuff comes off, and we're done."
       ],
       "doctor-exam": [
         "We meet the safari leader, who wants to help us.",
-        "The safari leader listens to the body with a tube — a little cool, but it does not hurt.",
-        "Maybe the safari leader will look in the throat and ears with a small light, like at night in the savanna.",
-        "At the end the safari leader will know what treatment we need."
+        "The safari leader listens to the body with a stethoscope. It is a little cold, but it doesn't hurt.",
+        "Maybe he will look in the throat and ears with a small torch.",
+        "At the end the safari leader will know how to help us."
       ],
       "blood-test": [
         "The guide puts a cream on the skin that makes it less sensitive.",
         "A soft band wraps around the arm, like a backpack strap.",
-        "A tiny, quick prick — and we look at the savanna outside the window.",
-        "The drop of blood goes to the field lab, and the guide puts on a plaster — well done!"
+        "A tiny, quick prick. We can look at the savanna outside the window, or ask for virtual reality glasses.",
+        "The drop of blood goes to the field lab, and the guide puts on a plaster. Well done!"
       ],
       "urine": [
         "We go to the toilet, like always.",
         "We pee a little into a small cup.",
-        "We give the cup to the guide, who takes the sample to the field lab.",
+        "We give the cup to the guide, who takes it to the field lab.",
         "That's it!"
       ],
       "xray": [
-        "We go into a room with a big scanner.",
-        "Sometimes they put a heavy cover on that protects the body.",
-        "We stand or lie calmly, like a gazelle in the bushes when a lion walks by.",
-        "The scanner takes a picture of the bones — we do not feel anything.",
-        "We're done, we can move again."
+        "We go into a room with a big camera.",
+        "Sometimes they put a heavy cover on us to protect the body.",
+        "We stand or lie without moving, like a deer hiding in the bushes.",
+        "The camera takes a picture of the bones, and we don't feel anything.",
+        "We're done, we can move."
       ],
       "ultrasound": [
-        "We lie calmly on a bed, like in a tent.",
+        "We lie comfortably on a bed, like in a tent.",
         "They spread a slightly cold gel on the tummy.",
-        "A smooth sensor glides and draws a map on the screen — sometimes it presses a little, and that's okay.",
+        "A smooth device glides over the tummy and shows a picture on the screen. Sometimes it presses a little, and that's okay.",
         "If it bothers us, we can ask for a little break.",
-        "They wipe off the gel — and we're done."
+        "They wipe off the gel, and we're done."
       ],
       "ct": [
         "We lie on a comfy bed.",
-        "The bed slowly moves into a big ring, like an arch by the road.",
-        "We hear a noise and lie very still, like a gazelle in the bushes when a lion walks by.",
-        "The bed comes back out — we're done."
+        "The bed slowly goes into a big ring.",
+        "We hear a noise, and lie without moving, like a deer hiding in the bushes.",
+        "The bed comes out, and we're done."
       ],
       "iv": [
-        "The herbalist puts a cream on the skin that calms it.",
-        "A short prick, and then the herbalist puts in a soft, thin tube.",
-        "They take the needle out, and the soft tube stays so water can drip in slowly — like from a canteen.",
+        "The soft tube is already in the hand. It was put there at the start, so there is no new prick.",
+        "The herbalist connects a thin tube to it, and the fluids go in slowly.",
+        "At first it may feel a little cold, and then we barely feel anything.",
         "The herbalist puts on a plaster that holds the tube in place."
       ],
       "medication": [
         "The herbalist brings medicine that helps the body.",
-        "Sometimes we drink a little baobab juice from a tiny spoon.",
-        "Sometimes the medicine goes in through the soft tube.",
-        "And we can have some water from the canteen afterwards for the taste."
+        "Sometimes we drink a little raspberry syrup from a tiny spoon.",
+        "Sometimes the medicine goes in through the soft tube in the hand.",
+        "If it is allowed, we can drink some water afterwards."
       ],
       "inhalation": [
         "The herbalist puts a soft mask with cool air on the face.",
-        "We don't need to breathe hard — we just breathe normally, like in a quiet morning forest.",
+        "We don't need to breathe hard. We just breathe normally, like on a quiet morning at the camp.",
         "Sometimes it tickles the nose a little, and we can ask for the air to come out slower.",
-        "We can watch a video meanwhile. After a few minutes the herbalist takes the mask off — we're done."
+        "We can watch a video or ask for virtual reality glasses. When the liquid in the little cup runs out, the herbalist takes the mask off, and we're done."
       ],
       "stitches": [
-        "There's no need to make the spot sleepy — the herbalist starts right away.",
-        "The herbalist holds the spot and puts glue on it (like kindergarten glue, only clean) — it doesn't hurt.",
-        "Meanwhile we can watch something on the phone, talk with mom and dad, or listen to a story.",
-        "If the glue gets a little warm, someone blows cool air on the face, and the herbalist puts a clean bandage on top."
+        "First the herbalist puts something cool on the spot to make it sleepy, and covers it with a clear sticker.",
+        "We wait a little until the spot “goes to sleep”, like a lion after lunch. Sometimes no numbing is needed, and then we start right away.",
+        "The herbalist closes the cut with glue (like kindergarten glue, only clean) or with tiny stitches. It doesn't hurt.",
+        "Meanwhile we can watch something on the phone, talk with mum and dad, or listen to a story.",
+        "If the glue gets a little warm, someone blows cool air on our face. At the end the herbalist puts a clean bandage on top."
       ],
       "cast": [
-        "We choose whether to sit or lie down, and whether mom or dad stays close.",
+        "We choose whether to sit or lie down, and whether mum or dad stays close.",
         "The herbalist wraps the arm or leg in soft layers.",
-        "Now we wait patiently for a moment without moving, like a gazelle in the bushes — we can't stop in the middle, so the cast fits just right.",
-        "The cast slowly hardens and keeps the bone safe — and it heals, like a tree that grows straight."
+        "Now we wait without moving, like a deer in the bushes. We don't stop in the middle, so the cast fits just right.",
+        "The cast slowly hardens and keeps the bone safe, and that's how it heals."
       ],
       "bandage": [
-        "The herbalist wraps a soft bandage around the spot.",
+        "The herbalist wraps the spot in a soft bandage.",
         "Gently, layer after layer, like a vine around a branch.",
-        "At the end the herbalist sticks it down — cosy and protected, ready for the trail."
+        "At the end the herbalist sticks it down, and we can carry on with our trip."
       ],
       "waiting-results": [
-        "We finished all the checks — well done!",
-        "Now we wait for the answers at the camp. We can play, rest or watch a video.",
-        "The field lab is studying our samples, and the guide and the herbalist haven't forgotten us.",
+        "We've finished all the checks. Well done!",
+        "Now we wait for the answers at the camp. We can play, rest, watch a video or ask for virtual reality glasses.",
+        "The field lab is checking our samples. The guide and the herbalist haven't forgotten us.",
         "When the answers are ready, the safari leader will come and tell us."
       ]
     },
@@ -475,7 +451,7 @@
     "ui": {
       "decision": "Safari leader decides →",
       "decisionTitle": "The safari leader's decision",
-      "intro": "A visit to the children's ER is like a journey through the safari. Ready to set off?"
+      "intro": "A visit to the children's ER is like a trip to the safari. Ready to set off?"
     },
     "shop": {
       "hat": "Safari hat",
@@ -494,80 +470,82 @@
     "stages": {
       "reception": {
         "label": "Вход в лагерь",
-        "hint": "Регистрируемся в сафари-лагере и получаем браслет следопыта",
-        "story": "Когда приходим в сафари, мы регистрируемся у входа и получаем браслет следопыта, с которым можно ходить по всему сафари. В регистратуре приёмного отделения нам тоже дадут номер, который будет с нами на всех остановках.",
+        "hint": "Регистрируемся в лагере и получаем браслет следопыта",
+        "story": "Когда приходим в сафари, мы регистрируемся у входа и получаем браслет следопыта. С ним можно ходить по всему сафари. В приёмном покое мы тоже сначала регистрируемся и получаем номер, который будет с нами на всех остановках.",
         "done": "Браслет у нас!"
       },
       "wait-before-triage": {
         "label": "В тени дерева",
         "hint": "Отдыхаем в тени дерева, пока нас позовёт проводник",
-        "story": "Перед выходом в поле мы отдыхаем в тени дерева, пока нас не позовёт проводник. В приёмном покое тоже мы ждём в зале ожидания, пока нас не позовёт медсестра. Иногда там много людей и шумно.",
+        "story": "Перед тем как отправиться в путь, мы отдыхаем в тени дерева, пока нас не позовёт проводник. В приёмном покое тоже мы ждём в зале ожидания, пока нас не позовёт медсестра. Иногда там много людей и шумно.",
         "done": "Подождали!"
       },
       "triage": {
         "label": "Проверка снаряжения",
-        "hint": "Проводник проверяет, готовы ли мы выйти в поле",
-        "story": "Перед выходом в поле проводник проверяет, что всё готово. В приёмном покое тоже медсестра проверяет, как мы себя чувствуем: измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку.",
+        "hint": "Проводник проверяет, что всё готово в путь",
+        "story": "Перед тем как отправиться в путь, проводник проверяет, что всё готово. В приёмном покое тоже медсестра проверяет, как мы себя чувствуем: взвешивает нас, измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку.",
         "done": "Всё измерено!"
       },
       "wait-doctor": {
         "label": "Ждём вожатого",
-        "hint": "Вожатый занят — терпеливо ждём",
-        "story": "Вожатый помогает всем путешественникам в сафари, поэтому иногда его приходится ждать. В приёмном покое тоже мы ждём врача. Ждать бывает долго, но про нас не забыли.",
+        "hint": "Вожатый занят, поэтому мы его ждём",
+        "story": "Вожатый помогает всем путешественникам, поэтому иногда его приходится ждать. В приёмном покое тоже мы ждём врача. Иногда ждать приходится долго, но про нас не забыли.",
         "done": "Вожатый пришёл!"
       },
       "doctor": {
         "label": "Встреча с вожатым",
         "hint": "Вожатый решает, что делать",
-        "story": "Вожатый слушает и осматривает, а потом решает, как продолжить путешествие. В приёмном покое тоже врач разговаривает с нами и осматривает тело, а в конце осмотра знает, что лучше сделать."
+        "story": "Вожатый слушает нас и осматривает, а потом решает, как мы пойдём дальше. В приёмном покое тоже врач разговаривает с нами и осматривает нас, а в конце осмотра знает, что лучше сделать."
       },
       "decision": {
         "label": "Возвращаемся в лагерь!",
-        "hint": "Закат красивый — путешествие окончено!",
+        "hint": "Какой красивый закат! Путешествие окончено",
         "story": "В конце путешествия по сафари мы возвращаемся в лагерь. В приёмном покое тоже в конце команда рассказывает нам, что дальше: чаще всего мы едем домой, а иногда остаёмся ночевать в больнице, чтобы о нас продолжали заботиться."
       },
       "tests": {
         "label": "Полевая лаборатория",
-        "hint": "Проверяем образцы из поля",
-        "story": "В полевой лаборатории проверяют образцы, чтобы узнать то, чего не видно глазами. В приёмном покое тоже иногда нужны анализы — например, анализ крови, анализ мочи или рентген. Делают только те анализы, которые решил врач.",
+        "hint": "Проверяем образцы в лаборатории",
+        "story": "В полевой лаборатории проверяют образцы и узнают то, чего не видно глазами. В приёмном покое тоже иногда нужны анализы — например, анализ крови, анализ мочи или рентген. Делают только те анализы, которые решил врач.",
         "done": "Всё проверено!"
       },
       "treatment": {
         "label": "Пост лечения",
-        "hint": "Травник помогает",
+        "hint": "Травник лечит то, что нужно",
         "story": "На посту лечения травник помогает путешественникам, которым нужно лечение. В приёмном покое тоже, если нужно, нам дают лечение, которое решил врач, — например, лекарство, ингаляцию или повязку.",
         "done": "Лечение завершено!"
       },
       "consult": {
         "label": "Эксперт из саванны",
         "hint": "Скоро придёт ещё один эксперт",
-        "story": "Иногда вожатый зовёт эксперта, который хорошо знает одну часть саванны. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо, — просто хотят узнать больше.",
+        "story": "Иногда вожатый зовёт эксперта, который хорошо знает одну часть саванны. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо. Просто хотят узнать больше.",
         "done": "Познакомились!"
       },
       "wait-results": {
         "label": "Ждём результатов",
         "hint": "Образцы проверяются",
-        "story": "Образцы в полевой лаборатории, и мы ждём, что они покажут. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут готовы, врач придёт и расскажет нам.",
-        "done": "Ответы готовы!"
+        "story": "Образцы в полевой лаборатории, и мы ждём, чтобы узнать, что там нашли. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут готовы, врач придёт и расскажет нам.",
+        "done": "Ответы готовы!",
+        "choiceHint": ""
       }
     },
     "procedureNarratives": {
-      "temperature": "Проводник проверяет температуру тела — так же, как проверяют животных в сафари перед выходом в поле.",
-      "saturation": "Маленький датчик кислорода проверяет, что кровь героя несёт достаточно воздуха на протяжении всего пути.",
-      "blood-pressure": "Проводник измеряет силу сердца — чтобы убедиться, что герой готов к условиям поля.",
-      "doctor-exam": "Вожатый осматривает путешественника и решает, какое лечение нужно, чтобы вернуться в поле.",
-      "blood-test": "Полевой лаборатории нужен один маленький образец крови, чтобы понять, что происходит в теле.",
-      "urine": "Чашка с образцом покажет вожатому, что происходит в теле героя.",
-      "xray": "Сканер сафари снимает внутреннее строение тела — всё видно, и ничего не чувствуешь.",
-      "ultrasound": "Гель для проверки позволяет аппарату сканировать внутри тела и найти то, что нужно лечить.",
-      "ct": "Сканирующее кольцо движется медленно и строит подробную карту всего внутри.",
-      "iv": "Тонкая трубка доставляет целебную жидкость прямо в кровь — как возвращают силы животным в поле.",
-      "medication": "Вожатый приготовил лекарство джунглей — сироп или смесь, которая вернёт силы.",
-      "inhalation": "Целебные пары поля проходят через маску и помогают дыханию идти свободно.",
-      "stitches": "Травник аккуратно чинит рану — особый клей или нитка, которые её закроют.",
-      "cast": "Гипсовая повязка обхватывает кость, как крепкое дерево поддерживает ствол, и держит её, пока она не заживёт.",
-      "bandage": "Полевая повязка обхватывает рану и защищает её от окружающей среды, пока она не заживёт.",
-      "waiting-results": "Полевая лаборатория анализирует образцы — скоро мы узнаем, что нашло сафари."
+      "weight": "Проводник взвешивает нас перед тем, как отправиться в путь.",
+      "temperature": "Проводник измеряет нам температуру перед тем, как отправиться в путь.",
+      "saturation": "Маленькая прищепка на пальце проверяет, что в крови достаточно воздуха.",
+      "blood-pressure": "Мягкая манжета на руке надувается, немного сжимает руку и проверяет, как работает сердце.",
+      "doctor-exam": "Вожатый нас осматривает, а потом решает, что делать.",
+      "blood-test": "Полевой лаборатории нужна маленькая капелька крови, чтобы узнать, что происходит в теле.",
+      "urine": "Немного мочи в маленьком стаканчике расскажет вожатому, что происходит в теле.",
+      "xray": "Большой аппарат делает снимок того, что внутри тела, и мы ничего не чувствуем.",
+      "ultrasound": "На кожу мажут гель, а маленький прибор скользит по ней и показывает, что внутри.",
+      "ct": "Большое кольцо медленно снимает всё, что есть внутри тела.",
+      "iv": "Через мягкую трубочку в руке травник даёт телу жидкость, которая ему помогает.",
+      "medication": "Травник приносит лекарство, которое помогает телу. Мы его пьём, или оно идёт через мягкую трубочку.",
+      "inhalation": "Через мягкую маску мы дышим паром лекарства, и он помогает дышать легче.",
+      "stitches": "Травник аккуратно закрывает рану особым клеем или маленькими швами.",
+      "cast": "Гипс обхватывает руку или ногу и бережёт кость, пока она не заживёт.",
+      "bandage": "Мягкий бинт обхватывает рану и бережёт её, пока она не заживёт.",
+      "waiting-results": "Полевая лаборатория проверяет наши образцы, и мы ждём ответа."
     },
     "distractTitle": "Вид на саванну 🌅",
     "procedureVariants": {
@@ -575,140 +553,126 @@
         {
           "label": "Во рту",
           "steps": [
-            "Проводник даёт нам маленький градусник — кладём его в рот.",
-            "Крепко-крепко закрываем рот, как лань, притаившаяся в траве.",
-            "Тихонько ждём, пока градусник закончит, — можно посчитать деревья у дороги.",
-            "Слышим тихое «бип» — проводник записывает в походный блокнот, и всё, готово."
+            "Проводник даёт нам маленький градусник, и мы кладём его в рот.",
+            "Закрываем рот, как будто во рту конфета.",
+            "Тихонько ждём, пока градусник закончит. Можно посчитать деревья по дороге.",
+            "Слышим тихое «бип», проводник записывает в блокнот, и всё, готово."
           ]
         },
         {
           "label": "Под мышкой",
           "steps": [
             "Проводник кладёт маленький градусник под мышку.",
-            "Прижимаем руку к телу, как путешественник, который держит рюкзак.",
-            "Тихонько ждём, пока градусник закончит, — можно посчитать деревья у дороги.",
-            "Слышим тихое «бип» — проводник записывает в походный блокнот, и всё, готово."
-          ]
-        }
-      ],
-      "stitches": [
-        {
-          "label": "С обезболиванием",
-          "steps": [
-            "Сначала травник мажет прохладное средство, от которого место засыпает, и закрывает его прозрачной плёнкой.",
-            "Немного ждём, пока место пореза «уснёт», как лев после обеда.",
-            "Травник держит это место и закрывает его клеем (как клей из садика, только чистый) или маленькими швами — не больно.",
-            "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-            "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху травник накладывает чистую повязку."
-          ]
-        },
-        {
-          "label": "Без обезболивания",
-          "steps": [
-            "Обезболивать не нужно — травник начинает сразу.",
-            "Травник держит это место и наносит на него клей (как клей из садика, только чистый) — не больно.",
-            "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-            "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху травник накладывает чистую повязку."
+            "Прижимаем руку к телу, как будто держим рюкзак.",
+            "Тихонько ждём, пока градусник закончит. Можно посчитать деревья по дороге.",
+            "Слышим тихое «бип», проводник записывает в блокнот, и всё, готово."
           ]
         }
       ]
     },
     "procedureSteps": {
+      "weight": [
+        "Проводник показывает нам маленькие весы.",
+        "Встаём на них и стоим минутку не двигаясь, как жираф, который стоит тихо.",
+        "Весы показывают, сколько мы весим.",
+        "Сходим с весов — и всё, готово."
+      ],
       "temperature": [
-        "Проводник даёт нам маленький градусник — кладём его в рот.",
-        "Крепко-крепко закрываем рот, как лань, притаившаяся в траве.",
-        "Тихонько ждём, пока градусник закончит, — можно посчитать деревья у дороги.",
-        "Слышим тихое «бип» — проводник записывает в походный блокнот, и всё, готово."
+        "Проводник даёт нам маленький градусник, и мы кладём его в рот.",
+        "Закрываем рот, как будто во рту конфета.",
+        "Тихонько ждём, пока градусник закончит. Можно посчитать деревья по дороге.",
+        "Слышим тихое «бип», проводник записывает в блокнот, и всё, готово."
       ],
       "saturation": [
         "Проводник надевает на палец маленькую мягкую прищепку.",
-        "В ней загорается красный огонёк — как костёр в ночной саванне.",
-        "Она только смотрит — ничего не делает.",
+        "В ней загорается красный огонёк, как маленький костёр ночью.",
+        "Прищепка только смотрит и ничего не делает.",
         "Через минутку проводник её снимает."
       ],
       "blood-pressure": [
         "Проводник надевает на руку мягкую манжету.",
-        "Она надувается и обнимает руку, как тёплый плед у костра.",
+        "Она надувается и немного сжимает руку, как нарукавники в бассейне.",
         "Мы считаем вместе с проводником, и манжета сама отпускает.",
-        "Потом манжету снимают — и всё, готово."
+        "Потом манжету снимают, и всё, готово."
       ],
       "doctor-exam": [
         "Встречаем вожатого, который хочет нам помочь.",
-        "Вожатый слушает тело трубочкой — немного прохладно, но не больно.",
-        "Может быть, вожатый посмотрит горло и уши маленьким фонариком, как ночью в саванне.",
-        "В конце вожатый будет знать, какое лечение нам нужно."
+        "Вожатый слушает тело стетоскопом. Стетоскоп немного холодный, но это не больно.",
+        "Может быть, он посмотрит горло и уши маленьким фонариком.",
+        "В конце вожатый будет знать, как нам помочь."
       ],
       "blood-test": [
         "Проводник мажет на кожу крем, от которого она становится менее чувствительной.",
         "Мягкая резинка обхватывает руку, как ремешок походного рюкзака.",
-        "Маленький быстрый укол — а мы смотрим на саванну за окном.",
-        "Капелька крови едет в полевую лабораторию, а проводник клеит пластырь — молодцы!"
+        "Маленький быстрый укол. Можно смотреть на саванну за окном или попросить очки виртуальной реальности.",
+        "Капелька крови едет в полевую лабораторию, а проводник клеит пластырь. Молодцы!"
       ],
       "urine": [
         "Идём в туалет, как всегда.",
         "Немного писаем в маленький стаканчик.",
-        "Отдаём стаканчик проводнику — он отнесёт образец в полевую лабораторию.",
+        "Отдаём стаканчик проводнику, и он относит его в полевую лабораторию.",
         "Всё!"
       ],
       "xray": [
-        "Заходим в комнату с большим сканером.",
-        "Может быть, наденут тяжёлую накидку, которая защищает тело.",
-        "Спокойно стоим или лежим, как лань в кустах, когда мимо идёт лев.",
-        "Сканер делает снимок костей — мы ничего не чувствуем.",
-        "Готово, можно снова двигаться."
+        "Заходим в комнату с большим аппаратом для снимков.",
+        "Иногда на нас надевают тяжёлую накидку, которая защищает тело.",
+        "Стоим или лежим не двигаясь, как лань, которая прячется в кустах.",
+        "Аппарат делает снимок костей, и мы ничего не чувствуем.",
+        "Готово, можно двигаться."
       ],
       "ultrasound": [
-        "Спокойно ложимся на кровать, как на коврик в палатке.",
+        "Удобно ложимся на кровать, как в палатке.",
         "На живот мажут немного холодный гель.",
-        "Гладкий датчик скользит и рисует на экране карту — иногда немного надавливают, и это нормально.",
+        "Гладкий прибор скользит по животу и показывает картинку на экране. Иногда он немного надавливает, и это нормально.",
         "Если мешает, можно попросить маленький перерыв.",
-        "Гель вытирают — и готово."
+        "Гель вытирают, и готово."
       ],
       "ct": [
         "Ложимся на удобную кровать.",
-        "Кровать медленно заезжает в большое кольцо, как в арку у дороги.",
-        "Слышим шум и лежим тихо, как лань в кустах, когда мимо идёт лев.",
-        "Кровать выезжает обратно — готово."
+        "Кровать медленно заезжает в большое кольцо.",
+        "Слышим шум и лежим не двигаясь, как лань, которая прячется в кустах.",
+        "Кровать выезжает, и готово."
       ],
       "iv": [
-        "Травник мажет на кожу крем, который её успокаивает.",
-        "Короткий укол, а потом травник вводит мягкую тонкую трубочку.",
-        "Иглу вынимают, а мягкая трубочка остаётся, чтобы водичка понемногу капала — как из походной фляжки.",
+        "Мягкая трубочка уже стоит в руке. Её поставили в самом начале, поэтому нового укола не будет.",
+        "Травник подсоединяет к ней тонкую трубку, и жидкость понемногу поступает.",
+        "Сначала может быть немного холодно, а потом почти ничего не чувствуется.",
         "Травник приклеивает пластырь, который держит трубочку на месте."
       ],
       "medication": [
         "Травник приносит лекарство, которое помогает телу.",
-        "Иногда пьём немного сока из плода баобаба, из маленькой ложечки.",
-        "Иногда лекарство идёт через мягкую трубочку.",
-        "А потом можно попить воды из фляжки, чтобы убрать вкус."
+        "Иногда пьём немного малинового сиропа из маленькой ложечки.",
+        "Иногда лекарство идёт через мягкую трубочку в руке.",
+        "Если разрешат, потом можно попить воды."
       ],
       "inhalation": [
         "Травник надевает на лицо мягкую маску с прохладным воздухом.",
-        "Не нужно дышать сильно — просто дышим как обычно, как в тихом утреннем лесу.",
+        "Не нужно дышать сильно. Просто дышим как обычно, как тихим утром в лагере.",
         "Иногда немного щекочет в носу, и можно попросить, чтобы воздух шёл медленнее.",
-        "В это время можно смотреть мультик. Через несколько минут травник снимает маску — готово."
+        "Можно посмотреть мультик или попросить очки виртуальной реальности. Когда жидкость в стаканчике закончится, травник снимает маску, и готово."
       ],
       "stitches": [
-        "Обезболивать не нужно — травник начинает сразу.",
-        "Травник держит это место и наносит на него клей (как клей из садика, только чистый) — не больно.",
+        "Сначала травник мажет прохладное средство, от которого место засыпает, и закрывает его прозрачной наклейкой.",
+        "Немного ждём, пока место «уснёт», как лев после обеда. Иногда обезболивать не нужно, и тогда начинают сразу.",
+        "Травник закрывает порез клеем (как клей из садика, только чистый) или маленькими швами. Это не больно.",
         "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-        "Если клей немного нагревается — на лицо дуют прохладным воздухом, а сверху травник накладывает чистую повязку."
+        "Если клей немного нагревается, нам дуют на лицо прохладным воздухом. В конце травник накладывает сверху чистую повязку."
       ],
       "cast": [
         "Выбираем, сидеть или лежать, и будут ли мама или папа рядом.",
         "Травник обматывает руку или ногу мягкими слоями.",
-        "Теперь терпеливо ждём немного и не двигаемся, как лань в кустах — останавливаться посередине нельзя, чтобы гипс подошёл точно.",
-        "Гипс медленно твердеет и бережёт кость — и она заживает, как дерево, которое растёт прямо."
+        "Теперь ждём не двигаясь, как лань в кустах. Посередине не останавливаемся, чтобы гипс подошёл точно.",
+        "Гипс медленно твердеет и бережёт кость, и так она заживает."
       ],
       "bandage": [
         "Травник обматывает это место мягким бинтом.",
         "Обматывает бережно, слой за слоем, как лиана вокруг ветки.",
-        "В конце закрепляет — уютно и надёжно, можно идти дальше по тропе."
+        "В конце травник закрепляет бинт, и можно идти дальше."
       ],
       "waiting-results": [
-        "Мы закончили все проверки — молодцы!",
-        "Теперь ждём ответов в лагере. Можно поиграть, отдохнуть или посмотреть мультик.",
-        "Полевая лаборатория изучает наши образцы, а проводник и травник помнят про нас.",
+        "Мы закончили все проверки. Молодцы!",
+        "Теперь ждём ответов в лагере. Можно поиграть, отдохнуть, посмотреть мультик или попросить очки виртуальной реальности.",
+        "Полевая лаборатория проверяет наши образцы. Проводник и травник про нас не забыли.",
         "Когда будут ответы, вожатый придёт и расскажет нам."
       ]
     },
@@ -720,7 +684,7 @@
     "ui": {
       "decision": "Решение вожатого →",
       "decisionTitle": "Решение вожатого",
-      "intro": "Поход в детский приёмный покой похож на путешествие по сафари. Готовы отправиться в путь?"
+      "intro": "Поход в детский приёмный покой похож на прогулку по сафари. Готовы отправиться в путь?"
     },
     "shop": {
       "hat": "Панама",
