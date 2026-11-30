@@ -1054,6 +1054,8 @@
     "child/worlds/dino/texts:calmLines.0",
     "child/worlds/dino/texts:calmLines.1",
     "child/worlds/dino/texts:calmLines.2",
+    "child/worlds/dino/texts:procedureNarratives.bandage",
+    "child/worlds/dino/texts:procedureNarratives.saturation",
     "child/worlds/dino/texts:procedureSteps.blood-pressure.1",
     "child/worlds/dino/texts:procedureSteps.blood-pressure.3",
     "child/worlds/dino/texts:procedureSteps.cast.0",
