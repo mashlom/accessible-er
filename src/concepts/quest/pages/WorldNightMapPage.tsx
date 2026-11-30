@@ -246,6 +246,7 @@ export function WorldNightMapPage({ underSheet }: { underSheet?: boolean } = {})
       progress={{ done, total: visibleOptionals.length }}
       noTitle
       starsTotal={starsTotal}
+      backTo="/map"
     />
   )
 }
