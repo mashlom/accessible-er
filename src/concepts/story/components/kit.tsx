@@ -18,7 +18,7 @@ export function TitleRow({ fallback = '/', iconBack = true, children }: { fallba
   const content = iconBack ? <span aria-hidden>{dir === 'rtl' ? '→' : '←'}</span> : label
   return (
     <div className={styles.titleRow}>
-      <button type="button" className={`${cls} app-no-print`} onClick={() => back(fallback)} aria-label={iconBack ? label : undefined}>
+      <button type="button" className={`${cls} app-no-print`} onClick={() => back(fallback)} aria-label={iconBack ? label.replace(/[←→]/g, '').trim() : undefined}>
         {content}
       </button>
       <div className={styles.titleRowMain}>{children}</div>
