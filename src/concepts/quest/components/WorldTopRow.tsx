@@ -28,7 +28,7 @@ export function WorldTopRow({ light, backTo }: { light?: boolean; backTo?: strin
 {backTo ? (
         <button type="button" className={`${css.worldPill} ${css.worldTopMiddle}`} onClick={() => goBackTo(backTo)}>
           <span aria-hidden className={css.worldPillIcon} style={{ display: 'inline-grid', placeItems: 'center' }}>{dir === 'rtl' ? '→' : '←'}</span>
-          {t('ui.buttons.backToMap').replace(/[←→]/g, '').trim()}
+          {t('ui.buttons.firstMap')}
         </button>
       ) : (
             <button type="button" className={`${css.worldPill} ${css.worldTopMiddle}`} onClick={() => goBackTo(WORLD_SELECT, { absolute: true })}>
