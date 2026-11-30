@@ -39,6 +39,9 @@ function useFocusOnNavigate() {
   }, [pathname])
 }
 
+/** The accessibility statement link in the accessibility menu, in the menu's languages. */
+const STATEMENT_LINK_LABEL = { he: 'הצהרת נגישות (PDF)', en: 'Accessibility statement (PDF)' } as const
+
 export default function App() {
   useHistoryTrail()
   useDocumentTitle()
@@ -48,8 +51,11 @@ export default function App() {
   useEffect(() => {
     document.documentElement.lang = lang
     document.documentElement.dir = dir
-    // the accessibility menu in the same language (it keeps the visitor's settings)
-    MashlomA11y.setLang(lang)
+    // the accessibility menu in the same language (it keeps the visitor's settings). It has Hebrew and English
+    // texts only, so Russian shows the English ones. The statement is a PDF behind a Drive address (main.tsx),
+    // which the widget cannot tell is a PDF: the link's label says so.
+    const menuLang = lang === 'he' ? 'he' : 'en'
+    MashlomA11y.setLang(menuLang, { statement: STATEMENT_LINK_LABEL[menuLang] })
   }, [lang, dir])
   return (
     <>
