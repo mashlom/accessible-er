@@ -75,6 +75,21 @@ export function GoingHomePage() {
         })}
       </div>
 
+      {/* Laniado's own discharge leaflets (one PDF, its contents page links each topic); they are in Hebrew */}
+      <a
+        href={`${import.meta.env.BASE_URL}discharge/laniado-leaflets.pdf`}
+        target="_blank"
+        rel="noopener"
+        className={`${styles.crossLink} ${styles.endLink}`}
+        style={{ marginTop: 'var(--space-5)' }}
+      >
+        <span className={styles.stopIcon} aria-hidden><LineIcon id="tile-card" emoji="📄" size={22} /></span>
+        <span>
+          {tx.leaflets} (PDF)
+          {tx.leafletsNote && <span style={{ display: 'block', fontWeight: 400, fontSize: '0.85rem', color: '#6f6573' }}>{tx.leafletsNote}</span>}
+        </span>
+      </a>
+
       <div className={styles.center} style={{ marginTop: 'var(--space-5)' }}>
         <p style={{ fontWeight: 700, fontSize: '1.1rem', color: '#0f0341', fontFamily: 'Rubik, var(--font)' }}>
           {tx.closing}
