@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react'
+import type { KeyboardEvent, MouseEvent, ReactNode } from 'react'
 import { useBack } from '../../nav'
 import { useI18n } from '../../../hooks/useI18n'
 import styles from '../story.module.css'
@@ -100,17 +100,21 @@ export function ChipButton({
   on,
   onClick,
   children,
+  radio,
 }: {
   on: boolean
-  onClick: () => void
+  onClick: (e: MouseEvent<HTMLButtonElement>) => void
   children: ReactNode
+  /** one option of a radio group (useRadioGroup) instead of an on/off toggle */
+  radio?: { role: 'radio'; 'aria-checked': boolean; tabIndex: number; onKeyDown: (e: KeyboardEvent<HTMLElement>) => void }
 }) {
   return (
     <button
       type="button"
       className={`${styles.pchip} ${on ? styles.pchipOn : ''}`}
-      aria-pressed={on}
+      aria-pressed={radio ? undefined : on}
       onClick={onClick}
+      {...radio}
     >
       {children}
     </button>

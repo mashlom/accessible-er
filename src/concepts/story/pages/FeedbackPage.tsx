@@ -10,6 +10,7 @@ import styles from '../pages.module.css'
 import { useI18n } from '../../../hooks/useI18n'
 import i18nUi from '../../../data/i18n/ui.json'
 import { sendToTeam } from '../../../lib/mail'
+import { useRadioGroup } from '../../../hooks/useRadioGroup'
 
 type FeedbackTexts = {
   subtitle: string
@@ -33,6 +34,7 @@ type FeedbackTexts = {
 // the choices are stored by id; the team's Hebrew words for them are in i18n/ui.json (storyFeedback.team)
 const HELP_IDS = ['trail', 'tests', 'map', 'calm', 'ask', 'roni'] as const
 const DIAG_IDS = ['diagnosed', 'inProcess', 'no', 'noAnswer'] as const
+const RATINGS = [1, 2, 3] as const
 type TeamWords = { help: Record<string, string>; diag: Record<string, string>; rating: Record<string, string>; unset: string; none: string; topic: string; labels: Record<string, string> }
 const team = keyed((i18nUi as unknown as { he: { storyFeedback: { team: TeamWords } } }).he, 'i18n/ui').storyFeedback.team
 
@@ -63,6 +65,11 @@ export function FeedbackPage() {
   const [note, setNote] = useState(saved?.note ?? '')
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'failed'>('idle')
   const noteId = useId()
+  const ratingTitleId = useId()
+  const diagTitleId = useId()
+  // the two single-choice questions are radio groups (WCAG 4.1.2): arrows move and choose, one Tab stop each
+  const ratingRadio = useRadioGroup(RATINGS, rating, setRating, dir)
+  const diagRadio = useRadioGroup(DIAG_IDS, diagnosis as (typeof DIAG_IDS)[number] | null, setDiagnosis, dir)
 
   // the feedback goes straight to the team's mail (mashlom.me@gmail.com); a copy stays on this device
   async function submit() {
@@ -98,19 +105,19 @@ export function FeedbackPage() {
     <div dir={dir} lang={lang} className={styles.trailLook} style={{ textAlign: 'start' }}>
     <Scene title={t('ui.tiles.feedback.title')} subtitle={tx.subtitle}>
       <div className={shell.stack}>
-        <Panel title={tx.ratingTitle} emoji="🌤️" icon={<LineIcon id="feedback" size={22} />}>
-          <div className={styles.faces}>
+        <Panel title={tx.ratingTitle} emoji="🌤️" icon={<LineIcon id="feedback" size={22} />} titleId={ratingTitleId}>
+          <div className={styles.faces} role="radiogroup" aria-labelledby={ratingTitleId}>
             {[
               { v: 1, e: '😕', l: tx.faces[0] },
               { v: 2, e: '🙂', l: tx.faces[1] },
               { v: 3, e: '😀', l: tx.faces[2] },
-            ].map((f) => (
+            ].map((f, i) => (
               <button
                 key={f.v}
                 type="button"
                 className={`${styles.face} ${rating === f.v ? styles.faceOn : ''}`}
                 onClick={() => setRating(f.v)}
-                aria-pressed={rating === f.v}
+                {...ratingRadio(i)}
               >
                 <LineIcon id={`face-${f.v}`} emoji={f.e} size={40} />
                 {f.l}
@@ -137,13 +144,16 @@ export function FeedbackPage() {
           </div>
         </Panel>
 
-        <Panel title={tx.diagTitle} emoji="🧩" icon={<LineIcon id="puzzle" size={22} />}>
-          <div className={shell.chipRow}>
+        <Panel title={tx.diagTitle} emoji="🧩" icon={<LineIcon id="puzzle" size={22} />} titleId={diagTitleId}>
+          <div className={shell.chipRow} role="radiogroup" aria-labelledby={diagTitleId}>
             {DIAG_IDS.map((opt, i) => (
               <ChipButton
                 key={opt}
                 on={diagnosis === opt}
-                onClick={() => setDiagnosis(diagnosis === opt ? null : opt)}
+                // a click on the chosen answer still clears it, as before; Space (a click without a pointer,
+                // detail 0) only chooses, as a radio button does
+                onClick={(e) => setDiagnosis(diagnosis === opt && e.detail > 0 ? null : opt)}
+                radio={diagRadio(i)}
               >
                 {tx.diag[i] ?? opt}
               </ChipButton>
