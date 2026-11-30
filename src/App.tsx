@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { useDocumentTitle } from './lib/pageTitle'
 import { focusMain } from './lib/focusMain'
+import MashlomA11y from '@mashlom.me/a11y'
 import { useI18n } from './hooks/useI18n'
 import { KeysOverlay } from './components/KeysOverlay'
 import { ConceptBase, useHistoryTrail } from './concepts/nav'
@@ -47,6 +48,8 @@ export default function App() {
   useEffect(() => {
     document.documentElement.lang = lang
     document.documentElement.dir = dir
+    // the accessibility menu in the same language (it keeps the visitor's settings)
+    MashlomA11y.setLang(lang)
   }, [lang, dir])
   return (
     <>
