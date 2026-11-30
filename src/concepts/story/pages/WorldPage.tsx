@@ -183,8 +183,8 @@ export function WorldPage() {
       </nav>
 
       {/* "how was it?" at the end of the page: it is for the end of the visit */}
-      <Link to="/feedback" state={{ from: '/' }} className={`${styles.reasonStrip} ${styles.homeBanner}`}>
-        <span className={styles.reasonStripEmoji} aria-hidden><LineIcon id="feedback" emoji="💬" size={22} /></span>
+      {/* the same look as "why did we come today?": the title and its line, no icon */}
+      <Link to="/feedback" state={{ from: '/' }} className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homeBannerAsReason}`}>
         <span className={styles.reasonStripText}>
           {tileText(lang as HomeLang, 'feedback').name}
           <span className={styles.reasonStripDesc}>{tileText(lang as HomeLang, 'feedback').desc}</span>

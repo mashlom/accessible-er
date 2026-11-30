@@ -1645,3 +1645,6 @@ button.dest {
   border-radius: 24px;
 }
 .home .homePair + .destGrid { margin-top: 12px; }
+
+/* "how was it?" in the look of "why did we come today?": centred, the title bold */
+.home .homeBannerAsReason { text-align: center; font-weight: 700; }
