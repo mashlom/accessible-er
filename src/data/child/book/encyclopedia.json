@@ -17,13 +17,15 @@
     },
     "doctor": {
       "title": "איך עובד הסטטוסקופ?",
-      "text": "פעם רופאים הצמידו את האוזן לגב של החולה, והקשיבו לנשימה ולדופק של הלב. אבל ככה קשה לשמוע צלילים שקטים, וגם לא נוח להצמיד את האוזן לחזה של מישהו אחר. אז מישהו המציא צינור שמקשיבים דרכו. קוראים לו סטטוסקופ: \"סטתוס\" ביוונית זה \"חזה\".\n\nהצינור אוסף את הקולות מתוך הגוף ומוביל אותם ישר לאוזן. לכן שומעים אותם חזק וברור יותר, והרעש בחדר כמעט לא מפריע.\n\nבקצה של הסטטוסקופ יש ראש מתכת עם שני צדדים. צד אחד הוא דיסק דק מפלסטיק, שקוראים לו ממברנה. הוא שומע טוב צלילים גבוהים, כמו הנשימה והקולות של מסתמי הלב. הצד השני דומה לכוס קטנה, והוא שומע טוב יותר צלילים נמוכים. הרופא הופך את הראש כדי להקשיב לדברים שונים.\n\nככה הרופא שומע טוב וברור את הקולות של הגוף.",
+      "text": "הסטטוסקופ הוא צינור שמקשיבים דרכו לגוף. הרופא שם את הקצה שלו על החזה או על הגב, ושומע את הנשימה ואת הלב. ככה הוא שומע אותם חזק וברור.",
+      "more": "פעם רופאים הצמידו את האוזן לגב של החולה, והקשיבו לנשימה ולדופק של הלב. אבל ככה קשה לשמוע צלילים שקטים, וגם לא נוח להצמיד את האוזן לחזה של מישהו אחר. אז מישהו המציא צינור שמקשיבים דרכו. קוראים לו סטטוסקופ: \"סטתוס\" ביוונית זה \"חזה\".\n\nהצינור אוסף את הקולות מתוך הגוף ומוביל אותם ישר לאוזן. לכן שומעים אותם חזק וברור יותר, והרעש בחדר כמעט לא מפריע.\n\nבקצה של הסטטוסקופ יש ראש מתכת עם שני צדדים. צד אחד הוא דיסק דק מפלסטיק, שקוראים לו ממברנה. הוא שומע טוב צלילים גבוהים, כמו הנשימה והקולות של מסתמי הלב. הצד השני דומה לכוס קטנה, והוא שומע טוב יותר צלילים נמוכים. הרופא הופך את הראש כדי להקשיב לדברים שונים.",
       "draft": true
     },
     "consult": {
       "title": "מי הם מומחים?",
-      "draft": true,
-      "text": "רופא מומחה מכיר טוב מאוד חלק אחד בגוף, למשל את הלב או את העיניים. כשהרופא במיון רוצה לבדוק משהו לעומק, הוא קורא למומחה.\n\nקרדיולוג מכיר את הלב ואת כלי הדם. רופא עיניים מטפל בעיניים. נוירולוג מכיר את המוח ואת העצבים. אורתופד מטפל בעצמות, במפרקים ובשרירים. רופא ריאות מטפל בריאות ובנשימה. גסטרואנטרולוג בודק את הבטן: הקיבה והמעיים. נפרולוג מכיר את הכליות. רופא עור מטפל בעור. רופא אף אוזן גרון מטפל באוזניים, בגרון ובאף. המטולוג מכיר את הדם.\n\nהמומחה מגיע, שואל שאלות ובודק אותך היטב. הוא יכול לבקש עוד בדיקה או טיפול, שמתאימים בדיוק לחלק הזה בגוף.\n\nלא צריך לזכור את כל השמות. מספיק לדעת שלכל מומחה יש חלק בגוף שהוא מכיר במיוחד."
+      "text": "רופא מומחה מכיר טוב מאוד חלק אחד בגוף, למשל את הלב או את העיניים. כשהרופא במיון רוצה לבדוק משהו לעומק, הוא קורא למומחה. המומחה שואל שאלות ובודק, ולפעמים מבקש עוד בדיקה או טיפול.",
+      "more": "קרדיולוג מכיר את הלב ואת כלי הדם. רופא עיניים מטפל בעיניים. נוירולוג מכיר את המוח ואת העצבים. אורתופד מטפל בעצמות, במפרקים ובשרירים. רופא ריאות מטפל בריאות ובנשימה. גסטרואנטרולוג בודק את הבטן: הקיבה והמעיים. נפרולוג מכיר את הכליות. רופא עור מטפל בעור. רופא אף אוזן גרון מטפל באוזניים, בגרון ובאף. המטולוג מכיר את הדם.\n\nלא צריך לזכור את כל השמות. מספיק לדעת שלכל מומחה יש חלק בגוף שהוא מכיר במיוחד.",
+      "draft": true
     },
     "wait-results": {
       "title": "למה התוצאות לוקחות זמן?",
@@ -31,9 +33,10 @@
       "draft": true
     },
     "decision": {
-      "title": "איך מחליטים לשחרר?",
-      "draft": true,
-      "text": "הרופא מסתכל על הכול: הבדיקה שלו, המדידות, התוצאות של הבדיקות והצילומים. הוא חושב לא רק על מה שרואים עכשיו, אלא גם על מה שיכול לקרות אחר כך.\n\nהולכים הביתה כשהמצב רגוע ולא משתנה מהר. כדורים אפשר לקחת גם בבית, לבד או עם ההורים. אבל כשמקבלים תרופה בעירוי, צריך שמישהו יהיה לידך וישגיח כל הזמן. לפעמים צריך למדוד את הנשימה או את הלב הרבה פעמים, כדי לראות מיד אם המצב משתנה. ולפעמים בדיקה עוד לא מוכנה, ובלי התשובה שלה אי אפשר לדעת מה קורה. במקרים כאלה עדיף להישאר במקום שיש בו רופאים ואחיות כל הזמן.\n\nלהישאר בבית החולים זה לא מפחיד. אולי עכשיו זה המקום הכי בטוח, בזמן שהגוף מתחזק. הרופא תמיד מסביר למה החליטו כך, ומה יהיה אחר כך."
+      "title": "איך מחליטים אם חוזרים הביתה?",
+      "text": "הרופא מסתכל על הכול: הבדיקה שלו, המדידות והתוצאות. כשהמצב רגוע, חוזרים הביתה. כשצריך שמישהו ישגיח כל הזמן, נשארים בבית החולים. הרופא תמיד מסביר למה החליטו כך.",
+      "more": "הולכים הביתה כשהמצב רגוע ולא משתנה מהר. כדורים אפשר לקחת גם בבית, לבד או עם ההורים. אבל כשמקבלים תרופה בעירוי, צריך שמישהו יהיה לידך וישגיח כל הזמן. לפעמים צריך למדוד את הנשימה או את הלב הרבה פעמים, כדי לראות מיד אם המצב משתנה. ולפעמים בדיקה עוד לא מוכנה, ובלי התשובה שלה אי אפשר לדעת מה קורה. במקרים כאלה עדיף להישאר במקום שיש בו רופאים ואחיות כל הזמן.\n\nלהישאר בבית החולים זה לא מפחיד. אולי עכשיו זה המקום הכי בטוח, בזמן שהגוף מתחזק. הרופא תמיד מסביר למה החליטו כך, ומה יהיה אחר כך.",
+      "draft": true
     },
     "triage-temperature": {
       "title": "למה מודדים חום?",
@@ -42,7 +45,8 @@
     },
     "triage-oxygen": {
       "title": "מה זה סטורציה?",
-      "text": "סטורציה היא מספר באחוזים, שאומר כמה חמצן נושא ההמוגלובין. המוגלובין הוא חלבון שנמצא בתאי הדם האדומים, והוא כמו משאית קטנה: הוא אוסף חמצן בריאות ומחלק אותו לכל הגוף. כשכל ה\"משאיות\" מלאות, הסטורציה בערך 100%. כשהן מובילות פחות חמצן, המספר יורד.\n\nהמכשיר על האצבע (פולסאוקסימטר) מאיר דרך האצבע בשני סוגים של אור: אדום ואינפרא־אדום. המוגלובין עם חמצן ובלי חמצן מעביר כל אחד מהם בצורה אחרת. המכשיר משווה בין השניים ומראה אחוז.\n\nאצל אדם בריא הסטורציה בדרך כלל בין 95% ל-100%. אם היא נמוכה יותר, הרופא בודק למה ומחליט מה לעשות. המכשיר יכול לטעות אם האצבע קרה, אם יש לק או אם האצבע זזה הרבה. לכן לפעמים האחות מודדת שוב.",
+      "text": "הסטורציה מראה כמה חמצן יש בדם. מודדים אותה עם אטב קטן על האצבע, שמאיר דרכה אור. אצל רוב האנשים המספר קרוב ל־100. זה לא כואב.",
+      "more": "סטורציה היא מספר באחוזים, שאומר כמה חמצן נושא ההמוגלובין. המוגלובין הוא חלבון שנמצא בתאי הדם האדומים, והוא כמו משאית קטנה: הוא אוסף חמצן בריאות ומחלק אותו לכל הגוף. כשכל ה\"משאיות\" מלאות, הסטורציה בערך 100%. כשהן מובילות פחות חמצן, המספר יורד.\n\nהמכשיר על האצבע (פולסאוקסימטר) מאיר דרך האצבע בשני סוגים של אור: אדום ואינפרא־אדום. המוגלובין עם חמצן ובלי חמצן מעביר כל אחד מהם בצורה אחרת. המכשיר משווה בין השניים ומראה אחוז.\n\nאצל אדם בריא הסטורציה בדרך כלל בין 95% ל-100%. אם היא נמוכה יותר, הרופא בודק למה ומחליט מה לעשות. המכשיר יכול לטעות אם האצבע קרה, אם יש לק או אם האצבע זזה הרבה. לכן לפעמים האחות מודדת שוב.",
       "draft": true
     },
     "triage-pressure": {
@@ -52,33 +56,39 @@
     },
     "tests-blood-test": {
       "title": "מה אפשר ללמוד מבדיקת דם?",
-      "draft": true,
-      "text": "הדם זורם בכל הגוף ונושא את כל מה שהגוף צריך: חמצן, מזון ועזרה נגד מחלות. לכן בבדיקת דם אפשר לגלות הרבה דברים, גם כשלא מרגישים כלום.\n\nבדם יש כמה סוגים של תאים, ולכל אחד יש תפקיד. תאים אדומים נושאים חמצן, כמו משאיות קטנות. תאים לבנים שומרים על הגוף מחיידקים, וכשיש זיהום יש יותר מהם. חלקיקים קטנים שנקראים טסיות עוזרים לדם להיקרש כשיש חתך.\n\nבדיקת דם מראה כמה יש מכל סוג, ואם הכול עובד טוב. הרופא משווה את המספרים למה שרגיל אצל ילדים בגיל שלך. אם משהו שונה, הרופא חושב למה, ואולי מבקש עוד בדיקה.\n\nבדיקה אחת לא מספרת הכול. הרופא מסתכל על התוצאות, על איך שמרגישים ועל מה שמצא כשבדק."
+      "text": "הדם זורם בכל הגוף ונושא את מה שהגוף צריך. לכן בבדיקת דם אפשר לגלות הרבה דברים, גם כשלא מרגישים כלום. הרופא משווה את התוצאות למה שרגיל אצל ילדים בגיל שלך.",
+      "more": "בדם יש כמה סוגים של תאים, ולכל אחד יש תפקיד. תאים אדומים נושאים חמצן, כמו משאיות קטנות. תאים לבנים שומרים על הגוף מחיידקים, וכשיש זיהום יש יותר מהם. חלקיקים קטנים שנקראים טסיות עוזרים לדם להיקרש כשיש חתך.\n\nבדיקה אחת לא מספרת הכול. הרופא מסתכל על התוצאות, על איך שמרגישים ועל מה שמצא כשבדק.",
+      "draft": true
     },
     "tests-urine": {
-      "title": "מה אפשר ללמוד מבדיקת שתן?",
-      "draft": true,
-      "text": "הכליות עובדות כמו מסננת. הן מנקות את הדם, ומה שהגוף לא צריך יוצא בשתן. לכן השתן יכול לספר איך הכליות עובדות ומה קורה בגוף.\n\nלבדיקה צריך קצת שתן בכוס נקייה. לפעמים מבקשים לאסוף אותו מאמצע הזרם, כדי שפחות חיידקים מהעור יגיעו לכוס. אם יצא רק מעט, זה בסדר. אפשר לבקש עזרה מהאחות.\n\nבמעבדה מסתכלים על הצבע ועל כמה השתן שקוף, ואחר כך בודקים מה יש בו. לפעמים מוצאים סוכר, חלבון, דם או סימנים של זיהום. הרופא משווה כל דבר למה שרגיל.\n\nהשתן משתנה במשך היום, לפי מה שאוכלים, שותים וכמה זזים. לכן בדיקה אחת לא מספרת הכול. הרופא מסתכל על התוצאה יחד עם איך שמרגישים, ואם צריך, מבקש לעשות את הבדיקה שוב."
+      "title": "מה אפשר ללמוד מבדיקת פיפי?",
+      "text": "הכליות מנקות את הדם, ומה שהגוף לא צריך יוצא בפיפי. לכן בדיקת פיפי מספרת לרופא מה קורה בגוף. צריך רק קצת פיפי בכוס נקייה, ואפשר לבקש עזרה מהאחות.",
+      "more": "לפעמים מבקשים לאסוף את הפיפי מאמצע הזרם, כדי שפחות חיידקים מהעור יגיעו לכוס. אם יצא רק מעט, זה בסדר.\n\nבמעבדה מסתכלים על הצבע ועל כמה הפיפי שקוף, ואחר כך בודקים מה יש בו. לפעמים מוצאים סוכר, חלבון, דם או סימנים של זיהום. הרופא משווה כל דבר למה שרגיל.\n\nהפיפי משתנה במשך היום, לפי מה שאוכלים, שותים וכמה זזים. לכן בדיקה אחת לא מספרת הכול. הרופא מסתכל על התוצאה יחד עם איך שמרגישים, ואם צריך, מבקש לעשות את הבדיקה שוב.",
+      "draft": true
     },
     "tests-xray": {
       "title": "מה זה רנטגן?",
-      "draft": true,
-      "text": "פעם, כשעצם נשברה, רופאים יכלו רק למשש אותה בידיים. אחר כך מדענים גילו קרניים מיוחדות.\n\nלקרניים האלה קוראים קרני רנטגן, על שם המדען שגילה אותן, וילהלם רנטגן. זה היה ב־1895.\n\nקרני רנטגן עוברות בקלות דרך העור והשרירים, אבל העצמות עוצרות אותן הרבה יותר. לכן בתמונה העצמות נראות בהירות, והשאר כהה יותר. ככה הרופא רואה אם העצם שלמה או שיש בה סדק.\n\nהצילום עצמו מהיר, והקרניים פועלות רק לרגע. כדאי להוריד קודם תכשיטים ממתכת: מתכת עוצרת את הקרניים כמו עצם, ובתמונה היא נראית כמו כתם בהיר שיכול להסתיר את מה שהרופא צריך לראות.\n\nלא עושים רנטגן סתם. הרופא מחליט אם צריך צילום, ומה צריך לראות בו. לפעמים מכסים חלקים בגוף בסינר כבד, שהקרניים לא עוברות דרכו. הסינר מכסה את מה שלא צריך להיות בתמונה."
+      "text": "רנטגן הוא צילום שרואה את העצמות. הקרניים עוברות דרך העור, אבל העצמות עוצרות אותן, ולכן בתמונה העצמות נראות בהירות. הצילום מהיר מאוד, וצריך רק לא לזוז לרגע.",
+      "more": "פעם, כשעצם נשברה, רופאים יכלו רק למשש אותה בידיים. אחר כך מדענים גילו קרניים מיוחדות.\n\nלקרניים האלה קוראים קרני רנטגן, על שם המדען שגילה אותן, וילהלם רנטגן. זה היה ב־1895.\n\nהצילום עצמו מהיר, והקרניים פועלות רק לרגע. כדאי להוריד קודם תכשיטים ממתכת: מתכת עוצרת את הקרניים כמו עצם, ובתמונה היא נראית כמו כתם בהיר שיכול להסתיר את מה שהרופא צריך לראות.\n\nלא עושים רנטגן סתם. הרופא מחליט אם צריך צילום, ומה צריך לראות בו. לפעמים מכסים חלקים בגוף בסינר כבד, שהקרניים לא עוברות דרכו. הסינר מכסה את מה שלא צריך להיות בתמונה.",
+      "draft": true
     },
     "tests-ultrasound": {
       "title": "איך עובד אולטרסאונד?",
-      "draft": true,
-      "text": "אולטרסאונד הוא צליל. לא צליל שאפשר לשמוע, אלא צליל כל כך גבוה שאנשים לא שומעים אותו.\n\nהרופא מעביר על העור מכשיר קטן וחלק, שנקרא גשש. קודם מורחים על העור ג'ל שקוף. הג'ל עוזר לצליל להיכנס לגוף, כדי שלא ילך לאיבוד באוויר שבין הגשש לעור.\n\nהגשש שולח את הצליל פנימה. הצליל פוגע באיברים וחוזר, כמו הד בחדר ריק. הגשש קולט את ההד ושולח אותו למחשב. המחשב בודק מאיזה מרחק וכמה מהר ההד חזר, ומצייר תמונה על המסך.\n\nרקמה צפופה מחזירה הד חזק יותר, ולכן איברים ועצמות נראים על המסך בצורה שונה. הרופא מסתכל על התמונה ובודק אם הכול בסדר.\n\nאולטרסאונד לא כואב, ואין בו קרני רנטגן. הג'ל יכול להיות קצת קר, והגשש יכול ללחוץ קצת."
+      "text": "אולטרסאונד הוא צליל כל כך גבוה שאי אפשר לשמוע אותו. מורחים על העור ג'ל, ומעבירים עליו מכשיר קטן וחלק. הצליל חוזר מהגוף כמו הד, והמחשב מצייר ממנו תמונה. זה לא כואב, אבל הג'ל יכול להיות קצת קר.",
+      "more": "הרופא מעביר על העור מכשיר קטן וחלק, שנקרא גשש. קודם מורחים על העור ג'ל שקוף. הג'ל עוזר לצליל להיכנס לגוף, כדי שלא ילך לאיבוד באוויר שבין הגשש לעור.\n\nהגשש שולח את הצליל פנימה. הצליל פוגע באיברים וחוזר, כמו הד בחדר ריק. הגשש קולט את ההד ושולח אותו למחשב. המחשב בודק מאיזה מרחק וכמה מהר ההד חזר, ומצייר תמונה על המסך.\n\nרקמה צפופה מחזירה הד חזק יותר, ולכן איברים ועצמות נראים על המסך בצורה שונה. הרופא מסתכל על התמונה ובודק אם הכול בסדר.",
+      "draft": true
     },
     "tests-ct": {
       "title": "איך עובד סי־טי?",
-      "draft": true,
-      "text": "גם סי־טי משתמש בקרני רנטגן, אבל הוא מצלם הרבה תמונות ולא רק אחת. התמונות מסודרות אחת אחרי השנייה, כמו פרוסות לחם דקות.\n\nשוכבים על מיטה, והמיטה נכנסת לאט לתוך מכשיר גדול ועגול. המכשיר מסתובב מסביב ושולח קרניים מכמה צדדים.\n\nכל סיבוב לוקח רק כמה שניות. בזמן הזה המחשב מקבל הרבה תמונות ובונה מהן פרוסה אחרי פרוסה. ככה הרופא רואה מה יש בתוך הגוף, מכמה צדדים.\n\nלכן חשוב לשכב בלי לזוז. אם זזים, התמונה יוצאת מטושטשת, כמו תמונה שצילמו תוך כדי ריצה, וצריך לצלם שוב.\n\nסי־טי לוקח יותר זמן מצילום רנטגן רגיל, אבל המכשיר לא נוגע בך וזה לא כואב. בפנים יכול להיות קצת רועש, והמיטה יכולה לזוז קדימה ואחורה."
+      "text": "סי־טי הוא צילום מיוחד שמצלם הרבה תמונות של הגוף. שוכבים על מיטה שנכנסת לאט לתוך מכשיר גדול ועגול. חשוב לשכב בלי לזוז. המכשיר לא נוגע בך וזה לא כואב, אבל יכול להיות קצת רועש.",
+      "more": "גם סי־טי משתמש בקרני רנטגן, אבל הוא מצלם הרבה תמונות ולא רק אחת. התמונות מסודרות אחת אחרי השנייה, כמו פרוסות לחם דקות.\n\nכל סיבוב לוקח רק כמה שניות. בזמן הזה המחשב מקבל הרבה תמונות ובונה מהן פרוסה אחרי פרוסה. ככה הרופא רואה מה יש בתוך הגוף, מכמה צדדים.\n\nלכן חשוב לשכב בלי לזוז. אם זזים, התמונה יוצאת מטושטשת, כמו תמונה שצילמו תוך כדי ריצה, וצריך לצלם שוב.",
+      "draft": true
     },
     "treatment-iv": {
       "title": "בשביל מה צריך עירוי?",
-      "draft": true,
-      "text": "כדור נכנס קודם לקיבה, ושם הוא צריך להימס ולהיספג. זה לוקח זמן, ולפעמים התרופה לא עובדת מהר מספיק. ויש פעמים שיש בחילה, או שקשה לבלוע כדור.\n\nאבל אפשר להכניס תרופה ישר לדם. דרך העירוי היא נכנסת לאט ובקצב קבוע, מעט בכל פעם. הרופא יכול לעצור או לשנות את הכמות בכל רגע, אם צריך.\n\nלמה התרופה נכנסת בטיפות? כי הגוף לא אוהב שינויים פתאומיים. הרבה תרופה בבת אחת יכולה להזיק, ומעט בכל פעם עוזר.\n\nאי אפשר לחיות בלי מים. במחלות מסוימות קשה לשתות, ואז הגוף מתייבש. זה מסוכן מאוד. לכן המציאו דרך להכניס מים ישר לדם.\n\nבהתחלה ניסו להכניס מים רגילים. אבל התברר שבדם יש כמות קבועה של מלח. אם נכנסים לדם מים רגילים, המלח מתדלל, ותאי הדם סופגים מים, מתנפחים ומתפוצצים. לכן נותנים מים עם אותם מלחים שיש בדם. ככה תאי הדם נשארים שלמים."
+      "text": "בעירוי התרופה או המים נכנסים ישר לדם, לאט, טיפה אחרי טיפה. ככה התרופה עובדת מהר יותר מכדור, והרופא יכול לשנות את הכמות בכל רגע. כשקשה לשתות, העירוי נותן לגוף את המים שהוא צריך.",
+      "more": "כדור נכנס קודם לקיבה, ושם הוא צריך להימס ולהיספג. זה לוקח זמן, ולפעמים התרופה לא עובדת מהר מספיק. ויש פעמים שיש בחילה, או שקשה לבלוע כדור.\n\nלמה התרופה נכנסת בטיפות? כי הגוף לא אוהב שינויים פתאומיים. הרבה תרופה בבת אחת יכולה להזיק, ומעט בכל פעם עוזר.\n\nבהתחלה ניסו להכניס מים רגילים. אבל התברר שבדם יש כמות קבועה של מלח. אם נכנסים לדם מים רגילים, המלח מתדלל, ותאי הדם סופגים מים, מתנפחים ומתפוצצים. לכן נותנים מים עם אותם מלחים שיש בדם. ככה תאי הדם נשארים שלמים.",
+      "draft": true
     },
     "treatment-medication": {
       "title": "איך תרופה נכנסת לגוף?",
@@ -86,7 +96,7 @@
       "draft": true
     },
     "treatment-inhalation": {
-      "title": "איך עובדת אינהלציה?",
+      "title": "איך עובדת מסכת שאיפה?",
       "text": "אפשר גם לנשום תרופה. ככה היא מגיעה בדיוק למקום שצריך: לגרון ולריאות.\n\nהמכשיר הופך את התרופה לאדים דקים וקלים, כמו האדים מכוס תה חם. כמעט לא רואים אותם.\n\nנושמים רגוע ולאט. אם קשה, אפשר לנשום רגיל כמה רגעים ואז להמשיך. כשהנוזל בכוסית נגמר, מורידים את המסכה.",
       "draft": true
     },
@@ -124,13 +134,15 @@
     },
     "doctor": {
       "title": "How does a stethoscope work?",
-      "text": "Long ago, doctors put their ear against the patient's back and listened to the breathing and the heartbeat. But that way it is hard to hear quiet sounds, and it is awkward to put your ear on someone else's chest. So someone invented a tube to listen through. It is called a stethoscope: \"stethos\" is Greek for \"chest\".\n\nThe tube gathers the sounds from inside the body and carries them straight to the ear. So they sound louder and clearer, and the noise in the room hardly gets in the way.\n\nAt the end of the stethoscope there is a metal head with two sides. One side is a thin plastic disc, called the diaphragm. It hears high sounds well, like breathing and the sounds of the heart valves. The other side looks like a little cup, and it hears low sounds better. The doctor turns the head over to listen to different things.\n\nThat way the doctor can hear the sounds of the body well and clearly.",
+      "text": "A stethoscope is a tube for listening to the body. The doctor puts its end on your chest or back and hears your breathing and your heart. That way they sound loud and clear.",
+      "more": "Long ago, doctors put their ear against the patient's back and listened to the breathing and the heartbeat. But that way it is hard to hear quiet sounds, and it is awkward to put your ear on someone else's chest. So someone invented a tube to listen through. It is called a stethoscope: \"stethos\" is Greek for \"chest\".\n\nThe tube gathers the sounds from inside the body and carries them straight to the ear. So they sound louder and clearer, and the noise in the room hardly gets in the way.\n\nAt the end of the stethoscope there is a metal head with two sides. One side is a thin plastic disc, called the diaphragm. It hears high sounds well, like breathing and the sounds of the heart valves. The other side looks like a little cup, and it hears low sounds better. The doctor turns the head over to listen to different things.",
       "draft": true
     },
     "consult": {
       "title": "Who are specialists?",
-      "draft": true,
-      "text": "A specialist doctor knows one part of the body very well, for example the heart or the eyes. When the doctor in the emergency room wants to check something more closely, they call a specialist.\n\nA cardiologist knows the heart and the blood vessels. An eye doctor treats the eyes. A neurologist knows the brain and the nerves. An orthopaedic doctor treats bones, joints and muscles. A lung doctor treats the lungs and breathing. A gastroenterologist checks the tummy: the stomach and the intestines. A kidney doctor knows the kidneys. A skin doctor treats the skin. An ENT doctor treats the ears, throat and nose. A blood doctor knows the blood.\n\nThe specialist comes, asks questions and examines you carefully. They may ask for another test or treatment that is just right for that part of the body.\n\nYou do not need to remember all the names. It is enough to know that each specialist has a part of the body they know especially well."
+      "text": "A specialist knows one part of the body very well, for example the heart or the eyes. When the ER doctor wants to look at something more closely, they call a specialist. The specialist asks questions and examines, and sometimes asks for another test or treatment.",
+      "more": "A cardiologist knows the heart and the blood vessels. An eye doctor treats the eyes. A neurologist knows the brain and the nerves. An orthopaedic doctor treats bones, joints and muscles. A lung doctor treats the lungs and breathing. A gastroenterologist checks the tummy: the stomach and the intestines. A kidney doctor knows the kidneys. A skin doctor treats the skin. An ENT doctor treats the ears, throat and nose. A blood doctor knows the blood.\n\nYou do not need to remember all the names. It is enough to know that each specialist has a part of the body they know especially well.",
+      "draft": true
     },
     "wait-results": {
       "title": "Why do results take time?",
@@ -139,8 +151,9 @@
     },
     "decision": {
       "title": "How is the decision to go home made?",
-      "draft": true,
-      "text": "The doctor looks at everything: their own check-up, the measurements, the test results and the pictures. They think not only about what can be seen now, but also about what might happen later.\n\nWe go home when things are calm and not changing quickly. Pills can be taken at home too, by yourself or with your parents. But when you get medicine through a drip, someone needs to be next to you and keep an eye on it all the time. Sometimes the breathing or the heart needs to be measured many times, to see straight away if things change. And sometimes a test is not ready yet, and without its answer nobody can know what is going on. In cases like these it is better to stay where there are doctors and nurses all the time.\n\nStaying in the hospital is not scary. Right now it may be the safest place, while the body gets stronger. The doctor always explains why this was decided, and what will happen next."
+      "text": "The doctor looks at everything: their own exam, the measurements and the results. When things are calm, you go home. When someone needs to keep watch all the time, you stay in the hospital. The doctor always explains why.",
+      "more": "We go home when things are calm and not changing quickly. Pills can be taken at home too, by yourself or with your parents. But when you get medicine through a drip, someone needs to be next to you and keep an eye on it all the time. Sometimes the breathing or the heart needs to be measured many times, to see straight away if things change. And sometimes a test is not ready yet, and without its answer nobody can know what is going on. In cases like these it is better to stay where there are doctors and nurses all the time.\n\nStaying in the hospital is not scary. Right now it may be the safest place, while the body gets stronger. The doctor always explains why this was decided, and what will happen next.",
+      "draft": true
     },
     "triage-temperature": {
       "title": "Why do we measure temperature?",
@@ -149,7 +162,8 @@
     },
     "triage-oxygen": {
       "title": "What is saturation?",
-      "text": "Saturation is a number, in per cent, that says how much oxygen haemoglobin is carrying. Haemoglobin is a protein in the red blood cells, and it is like a little truck: it picks up oxygen in the lungs and delivers it all over the body. When all the \"trucks\" are full, saturation is about 100%. When they carry less oxygen, the number goes down.\n\nThe device on the finger (a pulse oximeter) shines two kinds of light through the finger: red and infrared. Haemoglobin with oxygen and without oxygen lets each of them through differently. The device compares the two and shows a percentage.\n\nIn a healthy person saturation is usually between 95% and 100%. If it is lower, the doctor checks why and decides what to do. The device can be wrong if the finger is cold, if there is nail polish, or if the finger moves a lot. So sometimes the nurse measures again.",
+      "text": "Saturation shows how much oxygen is in the blood. It is measured with a small clip on the finger that shines a light through it. For most people the number is close to 100. It does not hurt.",
+      "more": "Saturation is a number, in per cent, that says how much oxygen haemoglobin is carrying. Haemoglobin is a protein in the red blood cells, and it is like a little truck: it picks up oxygen in the lungs and delivers it all over the body. When all the \"trucks\" are full, saturation is about 100%. When they carry less oxygen, the number goes down.\n\nThe device on the finger (a pulse oximeter) shines two kinds of light through the finger: red and infrared. Haemoglobin with oxygen and without oxygen lets each of them through differently. The device compares the two and shows a percentage.\n\nIn a healthy person saturation is usually between 95% and 100%. If it is lower, the doctor checks why and decides what to do. The device can be wrong if the finger is cold, if there is nail polish, or if the finger moves a lot. So sometimes the nurse measures again.",
       "draft": true
     },
     "triage-pressure": {
@@ -159,33 +173,39 @@
     },
     "tests-blood-test": {
       "title": "What can a blood test show?",
-      "draft": true,
-      "text": "Blood flows all through the body and carries everything the body needs: oxygen, food and help against illness. So a blood test can show many things, even when you do not feel anything.\n\nThere are a few kinds of cells in the blood, and each has a job. Red cells carry oxygen, like little trucks. White cells protect the body from germs, and when there is an infection there are more of them. Tiny bits called platelets help the blood clot when there is a cut.\n\nA blood test shows how much there is of each kind, and whether everything is working well. The doctor compares the numbers with what is usual for children your age. If something is different, the doctor thinks about why, and may ask for another test.\n\nOne test does not tell everything. The doctor looks at the results, at how you feel, and at what they found when they examined you."
+      "text": "Blood flows through the whole body and carries what the body needs. That is why a blood test can show many things, even when you feel nothing. The doctor compares the results with what is usual for children your age.",
+      "more": "There are a few kinds of cells in the blood, and each has a job. Red cells carry oxygen, like little trucks. White cells protect the body from germs, and when there is an infection there are more of them. Tiny bits called platelets help the blood clot when there is a cut.\n\nOne test does not tell everything. The doctor looks at the results, at how you feel, and at what they found when they examined you.",
+      "draft": true
     },
     "tests-urine": {
       "title": "What can a urine test show?",
-      "draft": true,
-      "text": "The kidneys work like a sieve. They clean the blood, and what the body does not need comes out in the urine. So urine can tell how the kidneys are working and what is going on in the body.\n\nFor the test a little urine is needed in a clean cup. Sometimes you are asked to collect it from the middle of the stream, so that fewer germs from the skin get into the cup. If only a little comes out, that is fine. You can ask the nurse for help.\n\nIn the lab they look at the colour and at how clear the urine is, and then check what is in it. Sometimes they find sugar, protein, blood or signs of an infection. The doctor compares each thing with what is usual.\n\nUrine changes during the day, depending on what you eat and drink and how much you move. So one test does not tell everything. The doctor looks at the result together with how you feel, and if needed, asks for the test to be done again."
+      "text": "The kidneys clean the blood, and what the body does not need leaves in your wee. That is why a urine test tells the doctor what is going on in the body. You only need a little in a clean cup, and you can ask the nurse for help.",
+      "more": "For the test a little urine is needed in a clean cup. Sometimes you are asked to collect it from the middle of the stream, so that fewer germs from the skin get into the cup. If only a little comes out, that is fine. You can ask the nurse for help.\n\nIn the lab they look at the colour and at how clear the urine is, and then check what is in it. Sometimes they find sugar, protein, blood or signs of an infection. The doctor compares each thing with what is usual.\n\nUrine changes during the day, depending on what you eat and drink and how much you move. So one test does not tell everything. The doctor looks at the result together with how you feel, and if needed, asks for the test to be done again.",
+      "draft": true
     },
     "tests-xray": {
       "title": "What is an X-ray?",
-      "draft": true,
-      "text": "Long ago, when a bone was broken, doctors could only feel it with their hands. Then scientists discovered special rays.\n\nThese rays are called X-rays. They were discovered by a scientist called Wilhelm Röntgen, in 1895.\n\nX-rays pass easily through skin and muscles, but bones stop them much more. So on the picture the bones look light, and everything else looks darker. That way the doctor can see whether a bone is whole or has a crack.\n\nThe picture itself is quick, and the rays are on only for a moment. It is a good idea to take off metal jewellery first: metal stops the rays like bone does, and on the picture it looks like a bright spot that can hide what the doctor needs to see.\n\nX-rays are not taken for no reason. The doctor decides whether a picture is needed and what needs to be seen on it. Sometimes parts of the body are covered with a heavy apron that the rays cannot pass through. The apron covers what does not need to be in the picture."
+      "text": "An X-ray is a picture that shows the bones. The rays pass through the skin, but the bones stop them, so the bones look bright in the picture. The picture is very quick, and you only need to keep still for a moment.",
+      "more": "Long ago, when a bone was broken, doctors could only feel it with their hands. Then scientists discovered special rays.\n\nThese rays are called X-rays. They were discovered by a scientist called Wilhelm Röntgen, in 1895.\n\nThe picture itself is quick, and the rays are on only for a moment. It is a good idea to take off metal jewellery first: metal stops the rays like bone does, and on the picture it looks like a bright spot that can hide what the doctor needs to see.\n\nX-rays are not taken for no reason. The doctor decides whether a picture is needed and what needs to be seen on it. Sometimes parts of the body are covered with a heavy apron that the rays cannot pass through. The apron covers what does not need to be in the picture.",
+      "draft": true
     },
     "tests-ultrasound": {
       "title": "How does an ultrasound work?",
-      "draft": true,
-      "text": "Ultrasound is sound. Not sound you can hear, but sound so high that people cannot hear it.\n\nThe doctor moves a small smooth device, called a probe, over the skin. First a clear gel is put on the skin. The gel helps the sound go into the body, so it does not get lost in the air between the probe and the skin.\n\nThe probe sends the sound inside. The sound hits the organs and comes back, like an echo in an empty room. The probe picks up the echo and sends it to a computer. The computer works out how far away the echo came from and how fast it came back, and draws a picture on the screen.\n\nDenser tissue sends back a stronger echo, so organs and bones look different on the screen. The doctor looks at the picture and checks whether everything is fine.\n\nAn ultrasound does not hurt, and it has no X-rays. The gel can be a little cold, and the probe may press a little."
+      "text": "Ultrasound is a sound so high that nobody can hear it. Gel goes on the skin, and a small smooth device slides over it. The sound bounces back from the body like an echo, and the computer draws a picture from it. It does not hurt, but the gel can feel a bit cold.",
+      "more": "The doctor moves a small smooth device, called a probe, over the skin. First a clear gel is put on the skin. The gel helps the sound go into the body, so it does not get lost in the air between the probe and the skin.\n\nThe probe sends the sound inside. The sound hits the organs and comes back, like an echo in an empty room. The probe picks up the echo and sends it to a computer. The computer works out how far away the echo came from and how fast it came back, and draws a picture on the screen.\n\nDenser tissue sends back a stronger echo, so organs and bones look different on the screen. The doctor looks at the picture and checks whether everything is fine.",
+      "draft": true
     },
     "tests-ct": {
       "title": "How does a CT scan work?",
-      "draft": true,
-      "text": "A CT scan uses X-rays too, but it takes lots of pictures, not just one. The pictures are lined up one after another, like thin slices of bread.\n\nYou lie on a bed, and the bed slowly goes into a big round machine. The machine turns around you and sends rays from several sides.\n\nEach turn takes only a few seconds. During that time the computer gets lots of pictures and builds them up slice after slice. That way the doctor sees what is inside the body, from several sides.\n\nThat is why it is important to lie without moving. If you move, the picture comes out blurry, like a photo taken while running, and it has to be taken again.\n\nA CT scan takes longer than an ordinary X-ray, but the machine does not touch you and it does not hurt. It can be a little noisy inside, and the bed may move forward and back."
+      "text": "A CT scan is a special scan that takes many pictures of the body. You lie on a bed that slowly moves into a big round machine. It is important to lie still. The machine does not touch you and it does not hurt, but it can be a little noisy.",
+      "more": "A CT scan uses X-rays too, but it takes lots of pictures, not just one. The pictures are lined up one after another, like thin slices of bread.\n\nEach turn takes only a few seconds. During that time the computer gets lots of pictures and builds them up slice after slice. That way the doctor sees what is inside the body, from several sides.\n\nThat is why it is important to lie without moving. If you move, the picture comes out blurry, like a photo taken while running, and it has to be taken again.",
+      "draft": true
     },
     "treatment-iv": {
       "title": "Why is a drip needed?",
-      "draft": true,
-      "text": "A pill first goes into the stomach, and there it has to dissolve and be taken in. That takes time, and sometimes the medicine does not work fast enough. And sometimes you feel sick, or it is hard to swallow a pill.\n\nBut medicine can go straight into the blood. Through a drip it goes in slowly and steadily, a little at a time. The doctor can stop it or change the amount at any moment, if needed.\n\nWhy does the medicine go in drop by drop? Because the body does not like sudden changes. A lot of medicine all at once can do harm, and a little at a time helps.\n\nWe cannot live without water. With some illnesses it is hard to drink, and then the body dries out. That is very dangerous. So people invented a way to put water straight into the blood.\n\nAt first they tried putting in plain water. But it turned out that the blood always has a certain amount of salt in it. If plain water gets into the blood, the salt gets watered down, and the blood cells soak up water, swell and burst. So the water that is given has the same salts that are in the blood. That way the blood cells stay whole."
+      "text": "With a drip, medicine or water goes straight into the blood, slowly, drop by drop. That way the medicine works faster than a pill, and the doctor can change the amount at any moment. When it is hard to drink, the drip gives the body the water it needs.",
+      "more": "A pill first goes into the stomach, and there it has to dissolve and be taken in. That takes time, and sometimes the medicine does not work fast enough. And sometimes you feel sick, or it is hard to swallow a pill.\n\nWhy does the medicine go in drop by drop? Because the body does not like sudden changes. A lot of medicine all at once can do harm, and a little at a time helps.\n\nAt first they tried putting in plain water. But it turned out that the blood always has a certain amount of salt in it. If plain water gets into the blood, the salt gets watered down, and the blood cells soak up water, swell and burst. So the water that is given has the same salts that are in the blood. That way the blood cells stay whole.",
+      "draft": true
     },
     "treatment-medication": {
       "title": "How does medicine get into the body?",
@@ -231,13 +251,15 @@
     },
     "doctor": {
       "title": "Как работает стетоскоп?",
-      "text": "Раньше врачи прикладывали ухо к спине больного и слушали дыхание и стук сердца. Но так трудно расслышать тихие звуки, да и прикладывать ухо к чужой груди неудобно. Тогда кто-то придумал трубочку, через которую можно слушать. Её называют стетоскопом: «стетос» по-гречески значит «грудь».\n\nТрубочка собирает звуки изнутри тела и ведёт их прямо к уху. Поэтому их слышно громче и яснее, а шум в комнате почти не мешает.\n\nНа конце стетоскопа есть металлическая головка с двумя сторонами. Одна сторона — тонкий пластиковый диск, его называют мембраной. Он хорошо слышит высокие звуки, например дыхание и звуки сердечных клапанов. Другая сторона похожа на маленькую чашечку, и она лучше слышит низкие звуки. Врач переворачивает головку, чтобы послушать разное.\n\nТак врач хорошо и ясно слышит звуки тела.",
+      "text": "Стетоскоп — это трубка, через которую слушают тело. Врач прикладывает её конец к груди или спине и слышит дыхание и сердце. Так их слышно громко и чётко.",
+      "more": "Раньше врачи прикладывали ухо к спине больного и слушали дыхание и стук сердца. Но так трудно расслышать тихие звуки, да и прикладывать ухо к чужой груди неудобно. Тогда кто-то придумал трубочку, через которую можно слушать. Её называют стетоскопом: «стетос» по-гречески значит «грудь».\n\nТрубочка собирает звуки изнутри тела и ведёт их прямо к уху. Поэтому их слышно громче и яснее, а шум в комнате почти не мешает.\n\nНа конце стетоскопа есть металлическая головка с двумя сторонами. Одна сторона — тонкий пластиковый диск, его называют мембраной. Он хорошо слышит высокие звуки, например дыхание и звуки сердечных клапанов. Другая сторона похожа на маленькую чашечку, и она лучше слышит низкие звуки. Врач переворачивает головку, чтобы послушать разное.",
       "draft": true
     },
     "consult": {
       "title": "Кто такие специалисты?",
-      "draft": true,
-      "text": "Врач-специалист очень хорошо знает одну часть тела, например сердце или глаза. Когда врач в приёмном покое хочет проверить что-то подробнее, он зовёт специалиста.\n\nКардиолог знает сердце и сосуды. Офтальмолог лечит глаза. Невролог знает мозг и нервы. Ортопед лечит кости, суставы и мышцы. Пульмонолог лечит лёгкие и дыхание. Гастроэнтеролог проверяет живот: желудок и кишечник. Нефролог знает почки. Дерматолог лечит кожу. ЛОР лечит уши, горло и нос. Гематолог знает кровь.\n\nСпециалист приходит, задаёт вопросы и внимательно тебя осматривает. Он может попросить ещё одно обследование или лечение, которое подходит именно для этой части тела.\n\nНе нужно запоминать все названия. Достаточно знать, что у каждого специалиста есть часть тела, которую он знает особенно хорошо."
+      "text": "Врач-специалист очень хорошо знает одну часть тела, например сердце или глаза. Когда врач в приёмном покое хочет проверить что-то подробнее, он зовёт специалиста. Специалист задаёт вопросы и осматривает, а иногда просит сделать ещё один анализ или лечение.",
+      "more": "Кардиолог знает сердце и сосуды. Офтальмолог лечит глаза. Невролог знает мозг и нервы. Ортопед лечит кости, суставы и мышцы. Пульмонолог лечит лёгкие и дыхание. Гастроэнтеролог проверяет живот: желудок и кишечник. Нефролог знает почки. Дерматолог лечит кожу. ЛОР лечит уши, горло и нос. Гематолог знает кровь.\n\nНе нужно запоминать все названия. Достаточно знать, что у каждого специалиста есть часть тела, которую он знает особенно хорошо.",
+      "draft": true
     },
     "wait-results": {
       "title": "Почему результаты ждут?",
@@ -246,8 +268,9 @@
     },
     "decision": {
       "title": "Как решают, можно ли домой?",
-      "draft": true,
-      "text": "Врач смотрит на всё: свой осмотр, измерения, результаты анализов и снимки. Он думает не только о том, что видно сейчас, но и о том, что может случиться потом.\n\nДомой едут, когда всё спокойно и быстро не меняется. Таблетки можно пить и дома, самостоятельно или с родителями. Но когда лекарство идёт через капельницу, нужно, чтобы рядом кто-то был и всё время следил. Иногда нужно много раз измерять дыхание или работу сердца, чтобы сразу увидеть, если что-то меняется. А иногда анализ ещё не готов, и без его ответа нельзя понять, что происходит. В таких случаях лучше остаться там, где всё время есть врачи и медсёстры.\n\nОстаться в больнице — это не страшно. Может быть, сейчас это самое безопасное место, пока тело набирается сил. Врач всегда объясняет, почему так решили и что будет дальше."
+      "text": "Врач смотрит на всё: свой осмотр, измерения и результаты. Когда всё спокойно, едут домой. Когда нужно, чтобы кто-то всё время присматривал, остаются в больнице. Врач всегда объясняет, почему так решили.",
+      "more": "Домой едут, когда всё спокойно и быстро не меняется. Таблетки можно пить и дома, самостоятельно или с родителями. Но когда лекарство идёт через капельницу, нужно, чтобы рядом кто-то был и всё время следил. Иногда нужно много раз измерять дыхание или работу сердца, чтобы сразу увидеть, если что-то меняется. А иногда анализ ещё не готов, и без его ответа нельзя понять, что происходит. В таких случаях лучше остаться там, где всё время есть врачи и медсёстры.\n\nОстаться в больнице — это не страшно. Может быть, сейчас это самое безопасное место, пока тело набирается сил. Врач всегда объясняет, почему так решили и что будет дальше.",
+      "draft": true
     },
     "triage-temperature": {
       "title": "Зачем измерять температуру?",
@@ -256,7 +279,8 @@
     },
     "triage-oxygen": {
       "title": "Что такое сатурация?",
-      "text": "Сатурация — это число в процентах. Оно показывает, сколько кислорода несёт гемоглобин. Гемоглобин — это белок в красных клетках крови, и он похож на маленький грузовичок: он забирает кислород в лёгких и развозит его по всему телу. Когда все «грузовички» полные, сатурация около 100%. Когда они везут меньше кислорода, число становится меньше.\n\nПрибор на пальце (пульсоксиметр) светит через палец двумя видами света: красным и инфракрасным. Гемоглобин с кислородом и без кислорода пропускает каждый из них по-разному. Прибор сравнивает их и показывает процент.\n\nУ здорового человека сатурация обычно от 95% до 100%. Если она ниже, врач выясняет почему и решает, что делать. Прибор может ошибиться, если палец холодный, если на ногтях лак или если палец много двигается. Поэтому иногда медсестра измеряет ещё раз.",
+      "text": "Сатурация показывает, сколько кислорода в крови. Её измеряют маленькой прищепкой на пальце, которая светит сквозь него. У большинства людей число близко к 100. Это не больно.",
+      "more": "Сатурация — это число в процентах. Оно показывает, сколько кислорода несёт гемоглобин. Гемоглобин — это белок в красных клетках крови, и он похож на маленький грузовичок: он забирает кислород в лёгких и развозит его по всему телу. Когда все «грузовички» полные, сатурация около 100%. Когда они везут меньше кислорода, число становится меньше.\n\nПрибор на пальце (пульсоксиметр) светит через палец двумя видами света: красным и инфракрасным. Гемоглобин с кислородом и без кислорода пропускает каждый из них по-разному. Прибор сравнивает их и показывает процент.\n\nУ здорового человека сатурация обычно от 95% до 100%. Если она ниже, врач выясняет почему и решает, что делать. Прибор может ошибиться, если палец холодный, если на ногтях лак или если палец много двигается. Поэтому иногда медсестра измеряет ещё раз.",
       "draft": true
     },
     "triage-pressure": {
@@ -266,33 +290,39 @@
     },
     "tests-blood-test": {
       "title": "Что можно узнать из крови?",
-      "draft": true,
-      "text": "Кровь течёт по всему телу и несёт всё, что телу нужно: кислород, питание и защиту от болезней. Поэтому анализ крови может многое показать, даже когда ничего не чувствуешь.\n\nВ крови есть несколько видов клеток, и у каждого своя работа. Красные клетки несут кислород, как маленькие грузовички. Белые клетки защищают тело от микробов, и когда есть инфекция, их становится больше. Маленькие частички, которые называют кровяными пластинками, помогают крови свернуться, когда есть порез.\n\nАнализ крови показывает, сколько клеток каждого вида и всё ли хорошо работает. Врач сравнивает цифры с тем, что обычно бывает у детей твоего возраста. Если что-то отличается, врач думает почему и, может быть, попросит сделать ещё один анализ.\n\nОдин анализ не рассказывает всего. Врач смотрит на результаты, на то, как ты себя чувствуешь, и на то, что увидел при осмотре."
+      "text": "Кровь течёт по всему телу и несёт то, что телу нужно. Поэтому анализ крови может показать многое, даже когда ничего не чувствуешь. Врач сравнивает результаты с тем, что обычно бывает у детей твоего возраста.",
+      "more": "В крови есть несколько видов клеток, и у каждого своя работа. Красные клетки несут кислород, как маленькие грузовички. Белые клетки защищают тело от микробов, и когда есть инфекция, их становится больше. Маленькие частички, которые называют кровяными пластинками, помогают крови свернуться, когда есть порез.\n\nОдин анализ не рассказывает всего. Врач смотрит на результаты, на то, как ты себя чувствуешь, и на то, что увидел при осмотре.",
+      "draft": true
     },
     "tests-urine": {
       "title": "Что можно узнать из мочи?",
-      "draft": true,
-      "text": "Почки работают как ситечко. Они очищают кровь, а то, что телу не нужно, выходит с мочой. Поэтому моча может рассказать, как работают почки и что происходит в теле.\n\nДля анализа нужно немного мочи в чистом стаканчике. Иногда просят собрать её из середины струи, чтобы в стаканчик попало меньше микробов с кожи. Если получилось совсем немного, ничего страшного. Можно попросить медсестру помочь.\n\nВ лаборатории смотрят на цвет и на то, насколько моча прозрачная, а потом проверяют, что в ней есть. Иногда находят сахар, белок, кровь или признаки инфекции. Врач сравнивает каждое с тем, что бывает обычно.\n\nМоча меняется в течение дня: от того, что ешь и пьёшь, и от того, сколько двигаешься. Поэтому один анализ не рассказывает всего. Врач смотрит на результат вместе с тем, как ты себя чувствуешь, и если нужно, просит сделать анализ ещё раз."
+      "text": "Почки очищают кровь, и то, что телу не нужно, выходит с мочой. Поэтому анализ мочи рассказывает врачу, что происходит в теле. Нужно совсем немного в чистом стаканчике, и можно попросить медсестру помочь.",
+      "more": "Для анализа нужно немного мочи в чистом стаканчике. Иногда просят собрать её из середины струи, чтобы в стаканчик попало меньше микробов с кожи. Если получилось совсем немного, ничего страшного. Можно попросить медсестру помочь.\n\nВ лаборатории смотрят на цвет и на то, насколько моча прозрачная, а потом проверяют, что в ней есть. Иногда находят сахар, белок, кровь или признаки инфекции. Врач сравнивает каждое с тем, что бывает обычно.\n\nМоча меняется в течение дня: от того, что ешь и пьёшь, и от того, сколько двигаешься. Поэтому один анализ не рассказывает всего. Врач смотрит на результат вместе с тем, как ты себя чувствуешь, и если нужно, просит сделать анализ ещё раз.",
+      "draft": true
     },
     "tests-xray": {
       "title": "Что такое рентген?",
-      "draft": true,
-      "text": "Раньше, когда кость ломалась, врачи могли только ощупать её руками. Потом учёные открыли особые лучи.\n\nЭти лучи называют рентгеновскими, в честь учёного, который их открыл, — Вильгельма Рентгена. Это было в 1895 году.\n\nРентгеновские лучи легко проходят через кожу и мышцы, а кости задерживают их гораздо сильнее. Поэтому на снимке кости светлые, а всё остальное темнее. Так врач видит, цела кость или в ней есть трещина.\n\nСнимок делается быстро, и лучи включаются только на мгновение. Металлические украшения лучше заранее снять: металл задерживает лучи, как кость, и на снимке выглядит светлым пятном, которое может закрыть то, что нужно увидеть врачу.\n\nРентген не делают просто так. Врач решает, нужен ли снимок и что на нём надо увидеть. Иногда части тела закрывают тяжёлым фартуком, через который лучи не проходят. Фартук закрывает то, чего не должно быть на снимке."
+      "text": "Рентген — это снимок, на котором видны кости. Лучи проходят сквозь кожу, но кости их задерживают, поэтому на снимке кости светлые. Снимок делается очень быстро, нужно только не двигаться одну секунду.",
+      "more": "Раньше, когда кость ломалась, врачи могли только ощупать её руками. Потом учёные открыли особые лучи.\n\nЭти лучи называют рентгеновскими, в честь учёного, который их открыл, — Вильгельма Рентгена. Это было в 1895 году.\n\nСнимок делается быстро, и лучи включаются только на мгновение. Металлические украшения лучше заранее снять: металл задерживает лучи, как кость, и на снимке выглядит светлым пятном, которое может закрыть то, что нужно увидеть врачу.\n\nРентген не делают просто так. Врач решает, нужен ли снимок и что на нём надо увидеть. Иногда части тела закрывают тяжёлым фартуком, через который лучи не проходят. Фартук закрывает то, чего не должно быть на снимке.",
+      "draft": true
     },
     "tests-ultrasound": {
       "title": "Как работает УЗИ?",
-      "draft": true,
-      "text": "УЗИ — это звук. Не тот звук, который можно услышать, а такой высокий, что люди его не слышат.\n\nВрач водит по коже небольшим гладким прибором, который называется датчиком. Сначала на кожу наносят прозрачный гель. Гель помогает звуку пройти в тело, чтобы он не потерялся в воздухе между датчиком и кожей.\n\nДатчик посылает звук внутрь. Звук ударяется об органы и возвращается, как эхо в пустой комнате. Датчик ловит эхо и отправляет его в компьютер. Компьютер проверяет, с какого расстояния и как быстро вернулось эхо, и рисует картинку на экране.\n\nПлотная ткань возвращает более сильное эхо, поэтому органы и кости на экране выглядят по-разному. Врач смотрит на картинку и проверяет, всё ли в порядке.\n\nУЗИ не больно, и в нём нет рентгеновских лучей. Гель может быть немного холодным, а датчик может немного давить."
+      "text": "Ультразвук — это такой высокий звук, что его никто не слышит. На кожу наносят гель и водят по ней маленьким гладким прибором. Звук возвращается от тела, как эхо, и компьютер рисует из него картинку. Это не больно, но гель может быть немного холодным.",
+      "more": "Врач водит по коже небольшим гладким прибором, который называется датчиком. Сначала на кожу наносят прозрачный гель. Гель помогает звуку пройти в тело, чтобы он не потерялся в воздухе между датчиком и кожей.\n\nДатчик посылает звук внутрь. Звук ударяется об органы и возвращается, как эхо в пустой комнате. Датчик ловит эхо и отправляет его в компьютер. Компьютер проверяет, с какого расстояния и как быстро вернулось эхо, и рисует картинку на экране.\n\nПлотная ткань возвращает более сильное эхо, поэтому органы и кости на экране выглядят по-разному. Врач смотрит на картинку и проверяет, всё ли в порядке.",
+      "draft": true
     },
     "tests-ct": {
       "title": "Как работает КТ?",
-      "draft": true,
-      "text": "КТ тоже использует рентгеновские лучи, но делает много снимков, а не один. Снимки идут один за другим, как тонкие ломтики хлеба.\n\nНужно лечь на кушетку, и она медленно въезжает в большой круглый аппарат. Аппарат вращается вокруг и посылает лучи с разных сторон.\n\nКаждый оборот занимает всего несколько секунд. За это время компьютер получает много снимков и собирает из них слой за слоем. Так врач видит, что внутри тела, с разных сторон.\n\nПоэтому важно лежать не двигаясь. Если двигаться, снимок получится размытым, как фотография, сделанная на бегу, и придётся снимать ещё раз.\n\nКТ занимает больше времени, чем обычный рентгеновский снимок, но аппарат тебя не касается, и это не больно. Внутри может быть немного шумно, и кушетка может ездить вперёд и назад."
+      "text": "КТ — это особый снимок, который делает много фотографий тела. Ты лежишь на кровати, которая медленно въезжает в большой круглый аппарат. Важно лежать не двигаясь. Аппарат тебя не трогает, и это не больно, но может быть немного шумно.",
+      "more": "КТ тоже использует рентгеновские лучи, но делает много снимков, а не один. Снимки идут один за другим, как тонкие ломтики хлеба.\n\nКаждый оборот занимает всего несколько секунд. За это время компьютер получает много снимков и собирает из них слой за слоем. Так врач видит, что внутри тела, с разных сторон.\n\nПоэтому важно лежать не двигаясь. Если двигаться, снимок получится размытым, как фотография, сделанная на бегу, и придётся снимать ещё раз.",
+      "draft": true
     },
     "treatment-iv": {
       "title": "Зачем нужна капельница?",
-      "draft": true,
-      "text": "Таблетка сначала попадает в желудок, и там ей нужно раствориться и всосаться. Это занимает время, и иногда лекарство действует недостаточно быстро. А бывает, что тошнит или трудно проглотить таблетку.\n\nНо лекарство можно ввести прямо в кровь. Через капельницу оно поступает медленно и равномерно, понемногу. Врач может в любой момент остановить его или изменить количество, если нужно.\n\nПочему лекарство идёт по капле? Потому что тело не любит резких перемен. Много лекарства сразу может навредить, а понемногу — помогает.\n\nБез воды жить нельзя. При некоторых болезнях трудно пить, и тогда тело теряет воду. Это очень опасно. Поэтому придумали, как вводить воду прямо в кровь.\n\nСначала пробовали вводить простую воду. Но оказалось, что в крови всегда есть определённое количество соли. Если в кровь попадает простая вода, соль разбавляется, а клетки крови впитывают воду, раздуваются и лопаются. Поэтому дают воду с такими же солями, как в крови. Так клетки крови остаются целыми."
+      "text": "Через капельницу лекарство или вода попадают прямо в кровь, медленно, капля за каплей. Так лекарство действует быстрее, чем таблетка, и врач может в любой момент изменить количество. Когда трудно пить, капельница даёт телу нужную воду.",
+      "more": "Таблетка сначала попадает в желудок, и там ей нужно раствориться и всосаться. Это занимает время, и иногда лекарство действует недостаточно быстро. А бывает, что тошнит или трудно проглотить таблетку.\n\nПочему лекарство идёт по капле? Потому что тело не любит резких перемен. Много лекарства сразу может навредить, а понемногу — помогает.\n\nСначала пробовали вводить простую воду. Но оказалось, что в крови всегда есть определённое количество соли. Если в кровь попадает простая вода, соль разбавляется, а клетки крови впитывают воду, раздуваются и лопаются. Поэтому дают воду с такими же солями, как в крови. Так клетки крови остаются целыми.",
+      "draft": true
     },
     "treatment-medication": {
       "title": "Как лекарство попадает в тело?",

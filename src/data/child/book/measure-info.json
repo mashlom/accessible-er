@@ -22,8 +22,7 @@
     "saturation": {
       "what": "На палец надевают маленькую прищепку с лампочкой. Свет проходит через палец, и прибор показывает, сколько кислорода в крови.",
       "feel": "Прищепка немного сжимает палец. Это не больно, просто немного странно. Можно попросить сначала надеть её маме или папе и посмотреть.",
-      "prepare": "Можно попросить объяснить, что делает прибор, и спокойно посидеть минуту или две.",
-      "videoName": "Измерение сатурации"
+      "prepare": "Можно попросить объяснить, что делает прибор, и спокойно посидеть минуту или две."
     },
     "blood-pressure": {
       "what": "На руку надевают мягкую манжету. Она надувается и сжимает руку, как нарукавники в бассейне, а потом медленно отпускает.",
@@ -54,8 +53,7 @@
     "saturation": {
       "what": "A small clip with a light goes on a finger. The light passes through the finger, and the device shows how much oxygen is in the blood.",
       "feel": "The clip squeezes the finger a little. It does not hurt, it just feels a bit strange. You can ask to see it on mum or dad first.",
-      "prepare": "You can ask them to explain what the device does, and sit quietly for a minute or two.",
-      "videoName": "Measuring saturation"
+      "prepare": "You can ask them to explain what the device does, and sit quietly for a minute or two."
     },
     "blood-pressure": {
       "what": "A soft cuff goes on your arm. It puffs up and squeezes your arm, like armbands in a swimming pool, and then slowly lets go.",
@@ -84,10 +82,9 @@
       }
     },
     "saturation": {
-      "what": "שמים על האצבע קליפס קטן עם אור. האור עובר דרך האצבע, והמכשיר מראה כמה חמצן יש בדם.",
-      "feel": "הקליפס לוחץ קצת על האצבע. זה לא כואב, רק קצת מוזר. אפשר לבקש לראות אותו קודם על אמא או אבא.",
-      "prepare": "אפשר לבקש שיסבירו מה המכשיר עושה, ולשבת בשקט דקה או שתיים.",
-      "videoName": "מדידת סטורציה"
+      "what": "שמים על האצבע אטב קטן עם אור. האור עובר דרך האצבע, והמכשיר מראה כמה חמצן יש בדם.",
+      "feel": "האטב לוחץ קצת על האצבע. זה לא כואב, רק קצת מוזר. אפשר לבקש לראות אותו קודם על אמא או אבא.",
+      "prepare": "אפשר לבקש שיסבירו מה המכשיר עושה, ולשבת בשקט דקה או שתיים."
     },
     "blood-pressure": {
       "what": "שמים על היד שרוול רך. הוא מתנפח ולוחץ על היד, כמו מצופים בבריכה, ואז משתחרר לאט.",

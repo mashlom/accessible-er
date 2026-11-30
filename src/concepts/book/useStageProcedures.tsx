@@ -1,4 +1,3 @@
-import { keyed } from '../../lib/keyed'
 import { useEffect, useState } from 'react'
 import { useI18n } from '../../hooks/useI18n'
 import encyclopedia from '../../data/child/book/encyclopedia.json'
@@ -7,7 +6,6 @@ import { parentProcedure } from '../../data/parent'
 import testsInfo from '../../data/child/book/tests-info.json'
 import treatmentInfo from '../../data/child/book/treatment-info.json'
 import decisionInfo from '../../data/child/book/decision-info.json'
-import i18nUi from '../../data/i18n/ui.json'
 import css from './book.module.css'
 import quest from '../quest/quest.module.css'
 import { ProcedureLineIcon } from '../quest/components/ProcedureLineIcon'
@@ -52,14 +50,14 @@ const CIRCLES: Record<string, readonly Circle[]> = {
 const NO_STAGE_INSERT = ['triage', 'tests', 'treatment']
 
 type Way = { label: string; what: string; feel: string; prepare: string }
-type Measure = { title: string; videoName?: string; videoText?: string; world?: string; what?: string; feel?: string; prepare?: string; canAsk?: string[]; armpit?: Way; mouth?: Way }
-type Insert = { title: string; text: string; draft?: boolean }
+type Measure = { title: string; world?: string; what?: string; feel?: string; prepare?: string; canAsk?: string[]; armpit?: Way; mouth?: Way }
+type Insert = { title: string; text: string; more?: string; draft?: boolean }
 
 const pick = <T,>(data: Record<string, T> | Record<string, Record<string, T>>, lang: string) =>
   ((data as Record<string, unknown>)[lang] ?? (data as Record<string, unknown>).he) as never
 
-export function useStageProcedures(stageId: string, options: { withVideo?: boolean; withInserts?: boolean } = {}) {
-  // the books that show the video stories have no "It's interesting" inserts
+export function useStageProcedures(stageId: string, options: { withInserts?: boolean } = {}) {
+  // Roni's book has no "It's interesting" inserts
   const withInserts = options.withInserts ?? true
   const { lang, t } = useI18n()
   const [insertKey, setInsertKey] = useState<string | null>(null)
@@ -102,7 +100,6 @@ export function useStageProcedures(stageId: string, options: { withVideo?: boole
       const info0: Measure = raw.armpit ? { ...raw, ...raw.armpit, ...(tempWay === 'mouth' && raw.mouth ? raw.mouth : {}) } : raw
       // the measurement's title is the adult text of the same procedure
       const info: Measure = { ...info0, title: (!extra && parentProcedure(lang, measureKey)?.title) || info0.title }
-      const plate = options.withVideo ? keyed((i18nUi as unknown as Record<'he' | 'en' | 'ru', { procedurePage: { videoTitle: string; videoText: string } }>)[lang as 'he' | 'en' | 'ru'], 'i18n/ui').procedurePage : null
       measureSheet = (
         <div className={css.sheetBackdrop} onClick={() => setMeasureOpen(null)}>
           <div className={css.sheet} role="dialog" aria-modal="true" aria-label={info.title} onClick={(e) => e.stopPropagation()}>
@@ -132,15 +129,6 @@ export function useStageProcedures(stageId: string, options: { withVideo?: boole
                 </ul>
               </>
             )}
-            {plate && (
-              <div className={css.videoSlot}>
-                <span className={css.videoSlotIcon} aria-hidden>🎬</span>
-                <div>
-                  <strong>{plate.videoTitle}</strong>
-                  <p>{(info.videoText ?? plate.videoText).replace('{title}', info.videoName ?? info.title)}</p>
-                </div>
-              </div>
-            )}
             <div className={css.sheetActions}>
               {withInserts && !!(pick(encyclopedia as never, lang) as Record<string, Insert>)[measureOpen] && (
                 <button type="button" className={css.sheetBtnOutline} onClick={() => { setInsertKey(measureOpen); setMeasureOpen(null) }}>
@@ -163,12 +151,14 @@ export function useStageProcedures(stageId: string, options: { withVideo?: boole
     <div className={css.sheetBackdrop} onClick={() => setInsertKey(null)}>
       <div className={css.sheet} role="dialog" aria-modal="true" aria-label={insert.title} onClick={(e) => e.stopPropagation()}>
         <h2 className={css.sheetTitle}>{insert.title}</h2>
-        {insert.draft && (
-          <p style={{ marginTop: '0.25rem', marginBottom: '0.75rem' }}>
-            <strong><em>{t('ui.text.draft')}</em></strong>
-          </p>
-        )}
         <p style={{ whiteSpace: 'pre-line' }}>{insert.text}</p>
+        {/* the details (names, numbers, history) wait under their own heading, so the short text reads first */}
+        {insert.more && (
+          <details className={css.insertMore}>
+            <summary>{t('ui.labels.book.more')}</summary>
+            <p style={{ whiteSpace: 'pre-line' }}>{insert.more}</p>
+          </details>
+        )}
         <div className={css.sheetActions}>
           <button type="button" className={css.sheetBtnSolid} onClick={() => setInsertKey(null)}>
             {closeLabel}

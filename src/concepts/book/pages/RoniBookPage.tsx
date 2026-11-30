@@ -1,4 +1,3 @@
-import { keyed } from '../../../lib/keyed'
 import { useEffect, useMemo, useState } from 'react'
 import { ParentSheet } from '../../quest/components/ParentInfo'
 import quest from '../../quest/quest.module.css'
@@ -6,7 +5,6 @@ import { useI18n } from '../../../hooks/useI18n'
 import { Roni, type RoniMood } from '../../../components/Roni'
 import { useSessionAvatar } from '../../../hooks/useSessionAvatar'
 import { parentJourney } from '../../../data/parent'
-import i18nUi from '../../../data/i18n/ui.json'
 import roniLines from '../../../data/child/book/roni.json'
 import css from '../book.module.css'
 import { useStageProcedures } from '../useStageProcedures'
@@ -59,7 +57,7 @@ export function RoniBookPage() {
 
   const stageId = pages[index]
   // the stage's circles (measurements, tests, treatments, outcomes) and their sheets, as in "How it works"
-  const procs = useStageProcedures(stageId, { withVideo: true, withInserts: false })
+  const procs = useStageProcedures(stageId, { withInserts: false })
   const isSelect = stageId === SELECT_PAGE
   const isIntro = stageId === INTRO_PAGE
   const line = isSelect ? undefined : lines[stageId]
@@ -140,16 +138,6 @@ export function RoniBookPage() {
         <p className={css.mainText}>{isIntro || isDisposition || isOutcome ? line?.text : `${stagePages.indexOf(stageId) + 1}. ${line?.text ?? ''}`}</p>
         <p className={css.subText}>{line?.sub}</p>
         {procs.circles}
-        {/* the same placeholder as in the story's procedure pages: a filmed clip of this stage would sit here */}
-        {!isIntro && !isSelect && !isDisposition && !isOutcome && stageOf(stageId) && (
-          <div className={css.videoSlot}>
-            <span className={css.videoSlotIcon} aria-hidden>🎬</span>
-            <div>
-              <strong>{keyed((i18nUi as unknown as Record<'he' | 'en' | 'ru', { procedurePage: { videoTitle: string; videoText: string } }>)[lang], 'i18n/ui').procedurePage.videoTitle}</strong>
-              <p>{keyed((i18nUi as unknown as Record<'he' | 'en' | 'ru', { procedurePage: { videoTitle: string; videoText: string } }>)[lang], 'i18n/ui').procedurePage.videoText.replace('{title}', stageOf(stageId)?.title ?? '')}</p>
-            </div>
-          </div>
-        )}
       </div>
 
 

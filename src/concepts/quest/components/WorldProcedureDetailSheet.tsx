@@ -1,7 +1,7 @@
 import { lockBodyScroll } from '../../../lib/scrollLock'
 import { useEffect, useRef, useState } from 'react'
 import { useGoBackTo } from '../../nav'
-import { parentJourney, parentProcedure } from '../../../data/parent'
+import { parentJourney, parentProcedure, childProcedureTitle } from '../../../data/parent'
 import { OPTIONAL_STAGES, useQuestProgress } from '../useQuestProgress'
 import { useQuestTheme } from '../useQuestTheme'
 import { useI18n } from '../../../hooks/useI18n'
@@ -59,6 +59,7 @@ export function WorldProcedureDetailSheet({ id }: { id: string }) {
   }, [])
 
   if (!procedure) return null
+  const title = childProcedureTitle(lang, id) ?? procedure.title
 
   const themedSteps = theme.procedureSteps?.[id]
   // the variants (the methods) come first; a world without them shows its own steps, else the shared story
@@ -75,7 +76,7 @@ export function WorldProcedureDetailSheet({ id }: { id: string }) {
           ref={moreRef}
           role="dialog"
           aria-modal="true"
-          aria-label={procedure.title}
+          aria-label={title}
           onClick={(e) => e.stopPropagation()}
         >
           <button ref={handleRef} type="button" className={css.sheetHandle} onClick={back} aria-label={t('ui.buttons.close')}>
@@ -87,7 +88,7 @@ export function WorldProcedureDetailSheet({ id }: { id: string }) {
             <Bubbles />
             <span className={css.procBigEmoji}><ProcedureLineIcon id={id} emoji={procedure.emoji} /></span>
           </div>
-          <h1 className={css.stageSheetTitle} style={{ color: theme.accent }}>{procedure.title}</h1>
+          <h1 className={css.stageSheetTitle} style={{ color: theme.accent }}>{title}</h1>
           {narrative && <p className={css.stageSheetHint}>{narrative}</p>}
 
           {steps && steps.length > 0 && (

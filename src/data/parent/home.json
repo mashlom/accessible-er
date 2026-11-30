@@ -32,7 +32,8 @@
       "optional": " · לפי הצורך",
       "note": "זו רק דוגמה. הסדר והזמנים יכולים להשתנות לפי החלטת הצוות הרפואי והעומס במיון.",
       "toTrail": "לשביל שלנו",
-      "clear": "ניקוי הבחירה"
+      "clear": "ניקוי הבחירה",
+      "desc": "בוחרים את הסיבה לביקור, ואז רואים מה צפוי"
     },
     "trail": {
       "together": "כאן אפשר להכיר את שלבי הביקור ולהתכונן אליהם יחד.",
@@ -73,11 +74,11 @@
         ],
         [
           "ציוד או אביזרים לבית",
-          "לפעמים צריך בבית ציוד קטן. למשל, כדי להתקלח בלי להרטיב את הגבס, אפשר לעטוף אותו בניילון. אפשר גם לשאול את הרופא/ה אם יש אביזרים שכדאי לקנות, שיקלו על הילד/ה."
+          "לפעמים צריך בבית ציוד קטן. למשל, כדי להתקלח בלי להרטיב את הגבס, אפשר לעטוף אותו בניילון. אפשר גם לשאול את הרופא אם יש אביזרים שכדאי לקנות, שיקלו על הילד."
         ],
         [
-          "מעקב אצל רופא/ת הילדים",
-          "חשוב להמשיך במעקב אצל רופא/ת הילדים, לפי ההמלצות. שם מכירים את הילד/ה, וימשיכו ללוות אתכם גם אחרי הביקור."
+          "מעקב אצל רופא הילדים",
+          "חשוב להמשיך במעקב אצל רופא הילדים, לפי ההמלצות. שם מכירים את הילד, וימשיכו ללוות אתכם גם אחרי הביקור."
         ]
       ],
       "closing": "כל הכבוד לכם. נתראה — ושיהיה לכם רק טוב 💛",
@@ -91,7 +92,7 @@
     "credits": {
       "disclaimer": "הכלי אינו מחליף את הצוות הרפואי ואינו נותן ייעוץ רפואי. אין צורך בפרטים מזהים.",
       "animations": "אנימציות: Noto Animated Emoji של Google, ברישיון CC BY 4.0.",
-      "ai": "האיורים נוצרו בבינה מלאכותית."
+      "short": "האנימציות מבית גוגל. האיורים נוצרו בבינה מלאכותית."
     }
   },
   "en": {
@@ -127,7 +128,8 @@
       "optional": " · if needed",
       "note": "This is just an example. The order and times can change depending on the medical team's decision and how busy the ER is.",
       "toTrail": "To our trail",
-      "clear": "Clear the choice"
+      "clear": "Clear the choice",
+      "desc": "Choose the reason for the visit, then see what to expect"
     },
     "trail": {
       "together": "Here you can get to know the stages of the visit and prepare for them together.",
@@ -186,7 +188,7 @@
     "credits": {
       "disclaimer": "The tool does not replace the medical team or give medical advice. No identifying details are needed.",
       "animations": "Animations: Noto Animated Emoji by Google, under CC BY 4.0.",
-      "ai": "The illustrations were made with AI."
+      "short": "Animations by Google. Illustrations made with AI."
     }
   },
   "ru": {
@@ -222,7 +224,8 @@
       "optional": " · по необходимости",
       "note": "Это только пример. Порядок и время могут меняться по решению медицинской команды и в зависимости от загруженности приёмного покоя.",
       "toTrail": "К нашему пути",
-      "clear": "Сбросить выбор"
+      "clear": "Сбросить выбор",
+      "desc": "Выберите причину визита и посмотрите, что вас ждёт"
     },
     "trail": {
       "together": "Здесь можно познакомиться с этапами визита и вместе к ним подготовиться.",
@@ -281,7 +284,7 @@
     "credits": {
       "disclaimer": "Инструмент не заменяет медицинскую команду и не даёт медицинских советов. Личные данные не нужны.",
       "animations": "Анимации: Noto Animated Emoji от Google, лицензия CC BY 4.0.",
-      "ai": "Иллюстрации созданы с помощью ИИ."
+      "short": "Анимации от Google. Иллюстрации сделаны с ИИ."
     }
   }
 }

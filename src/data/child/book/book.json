@@ -93,7 +93,7 @@
         "hint": "The doctor checks and decides"
       },
       "decision": {
-        "label": "Discharge or hospital stay",
+        "label": "Going home or staying?",
         "hint": "The end of the visit"
       },
       "tests": {
@@ -208,7 +208,7 @@
         "hint": "Врач осматривает и решает"
       },
       "decision": {
-        "label": "Выписка или госпитализация",
+        "label": "Едем домой или остаёмся?",
         "hint": "Конец визита"
       },
       "tests": {
@@ -323,7 +323,7 @@
         "hint": "בודקים ומחליטים מה הלאה"
       },
       "decision": {
-        "label": "שחרור או אשפוז",
+        "label": "חוזרים הביתה או נשארים?",
         "hint": "סוף הביקור"
       },
       "tests": {

@@ -2,6 +2,8 @@ import texts from './texts.json'
 
 /** The steps a child hears before a procedure (shared by all worlds): src/data/child/procedures/texts.json */
 export interface ProcedureSteps {
+  /** the child's own word for the procedure, when it is not the parent's ("בדיקת פיפי") */
+  title?: string
   story?: string[]
   storyVariants?: { label: string; steps: string[] }[]
 }

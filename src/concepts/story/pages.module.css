@@ -73,6 +73,11 @@
   font-weight: 700;
   color: var(--s-ink-faint);
 }
+.reasonStripDesc {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 400;
+}
 .reasonStripChange {
   flex-shrink: 0;
   padding: 0.45rem 0.9rem;
@@ -154,6 +159,14 @@
   color: var(--s-ink-faint);
   text-align: center;
   line-height: 1.7;
+}
+/* the credit: one short line; the full credit (the licence) opens under it */
+.footCredits summary {
+  display: list-item;
+  list-style-position: inside;
+  padding-block: 12px;
+  cursor: pointer;
+  text-decoration: underline;
 }
 
 /* ============================================================

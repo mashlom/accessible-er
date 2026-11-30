@@ -142,7 +142,10 @@ export function WorldPage() {
         </div>
       ) : (
         <Link to="/reason" className={styles.reasonStrip}>
-          <span className={styles.reasonStripText}>{tx.reasonAsk}</span>
+          <span className={styles.reasonStripText}>
+            {tx.reason.title}
+            <span className={styles.reasonStripDesc}>{tx.reason.desc}</span>
+          </span>
         </Link>
       )}
 
@@ -182,8 +185,10 @@ export function WorldPage() {
       {/* the credits of the animations and the pictures (CC BY 4.0 and the AI disclosure) */}
       <footer className={styles.footNote}>
         <p>{tx.credits.disclaimer}</p>
-        <p>{tx.credits.animations}</p>
-        <p>{tx.credits.ai}</p>
+        <details className={styles.footCredits}>
+          <summary>{tx.credits.short}</summary>
+          <p>{tx.credits.animations}</p>
+        </details>
       </footer>
     </div>
   )

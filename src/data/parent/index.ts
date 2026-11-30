@@ -55,11 +55,18 @@ export function parentJourney(lang: ParentLang): JourneyStage[] {
 }
 
 /** A procedure as shown to the parent: the code's procedure (id, emoji, story steps) with the parent texts on top */
+/** The title a child reads: the child's own word when there is one, otherwise the parent's title. */
+export function childProcedureTitle(lang: ParentLang, id: string): string | undefined {
+  return procedureSteps(lang, id)?.title ?? parentProcedure(lang, id)?.title
+}
+
 export function parentProcedure(lang: ParentLang, id: string): Procedure | undefined {
   const base = getProcedure(id)
   const tx = parentTexts(lang).procedures[id]
   // the steps a child hears are shared by all worlds: their own file (src/data/child/procedures)
-  const steps = procedureSteps(lang, id)
+  // the child's title stays on the child's screens (childProcedureTitle)
+  const steps = { ...procedureSteps(lang, id) }
+  delete steps.title
   // the waiting for results has the station's title
   // these two procedures have their station's title
   const STATION_TITLE: Record<string, string> = { 'waiting-results': 'wait-results', 'doctor-exam': 'doctor' }
