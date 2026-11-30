@@ -4,7 +4,9 @@ import { usePersistentState } from '../hooks/usePersistentState'
 import i18nUi from '../data/i18n/ui.json'
 import { DAY_MS } from '../lib/storage'
 import { emptyCard, isCardEmpty, type CareCard } from '../data/careCard'
-import { CareCardView, careCardHeading } from '../components/careCard/CareCardView'
+import { useState } from 'react'
+import { CareCardView, careCardHeading, careCardText } from '../components/careCard/CareCardView'
+import { sendToEr } from '../lib/mail'
 import { LineIcon } from '../components/LineIcon'
 import styles from './CareCardViewPage.module.css'
 
@@ -15,8 +17,12 @@ export function CareCardViewPage() {
   const lang: Lang = 'he'
   const [card] = usePersistentState<CareCard>('care-card', emptyCard, DAY_MS)
   const back = useBack()
+  // the card to the ER's mail, only when the parent presses the button
+  const [mail, setMail] = useState<'idle' | 'sending' | 'sent' | 'failed'>('idle')
   const ui = keyed((i18nUi as unknown as Record<Lang, { cardView: Record<string, string>; buttons: { back: string } }>)[lang], 'i18n/ui')
   const cv = ui.cardView
+  // "sending…": the same word as the feedback page's
+  const sendingText = keyed((i18nUi as unknown as Record<Lang, { storyFeedback: { sending: string } }>)[lang], 'i18n/ui').storyFeedback.sending
   const emptyTitle = keyed((i18nUi as unknown as Record<Lang, { card: { empty: { title: string; hint: string } } }>)[lang], 'i18n/ui').card.empty
   if (isCardEmpty(card)) {
     return (
@@ -31,6 +37,16 @@ export function CareCardViewPage() {
   }
 
   const heading = careCardHeading(card, lang)
+  const sendMail = async () => {
+    setMail('sending')
+    try {
+      await sendToEr(cv.emailTopic, careCardText(card))
+      setMail('sent')
+    } catch (error) {
+      console.warn(error)
+      setMail('failed')
+    }
+  }
 
   return (
     <div className={styles.staffScreen}>
@@ -48,11 +64,22 @@ export function CareCardViewPage() {
           <CareCardView lineIcons classes={{ rows: styles.rows, row: styles.row, label: styles.label, value: styles.value }} />
         </div>
         {/* the parent's way out of the card, once the staff has read it */}
+        <p className={`${styles.emailHint} app-no-print`}>{cv.emailHint}</p>
         <div className={`${styles.actions} app-no-print`}>
+          <button
+            type="button"
+            className={`${styles.actionBtn} ${styles.actionMain}`}
+            onClick={sendMail}
+            disabled={mail === 'sending' || mail === 'sent'}
+            aria-busy={mail === 'sending'}
+          >
+            {mail === 'sending' ? sendingText : mail === 'sent' ? cv.emailSent : cv.email}
+          </button>
           <button type="button" className={styles.actionBtn} onClick={() => back('/card')}>
             {ui.buttons.back}
           </button>
         </div>
+        <p className={`${styles.emailStatus} app-no-print`} role="status">{mail === 'failed' && cv.emailFailed}</p>
       </div>
     </div>
   )

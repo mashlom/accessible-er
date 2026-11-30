@@ -194,7 +194,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  padding: 1.5rem 1.25rem 2rem;
+  padding: 0.75rem 1.25rem 0.5rem;
 }
 .actionBtn {
   flex: 1 1 140px;
@@ -232,4 +232,33 @@
 /* the requests and the suggestions stand apart from the lines above them */
 .staffScreen section {
   margin-top: 1.75rem;
+}
+
+/* sending the card to the ER's mail: the line above, the purple button, what happened below */
+.emailHint {
+  margin: 1.5rem 1.25rem 0;
+  color: #0f0341;
+  font-size: 1rem;
+  line-height: 1.4;
+  text-align: center;
+}
+.actionMain {
+  /* its own row, so the words stay on one line on a phone */
+  flex-basis: 100%;
+  background: #6f4691;
+  color: #fff;
+}
+.actionMain:hover,
+.actionMain:focus-visible {
+  background: #5d3a7c;
+}
+.actionMain:disabled {
+  opacity: 0.8;
+  cursor: default;
+}
+.emailStatus {
+  margin: 0 1.25rem 1.5rem;
+  min-height: 1.4em;
+  color: #b3261e;
+  text-align: center;
 }

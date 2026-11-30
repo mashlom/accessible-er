@@ -23,10 +23,25 @@ export function mailtoTeam(topic: string, body: string): string {
 const escapeHtml = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
+/**
+ * The ER's own address (Laniado), as the mail API knows it: base64 in the `recipient` query parameter. The API sends
+ * only to the addresses it allows (Yonatan, mashlom-cms); without the parameter the mail goes to the team.
+ */
+const ER_RECIPIENT = 'dXltaXVuQGxhbmlhZG8ub3JnLmls'
+
 /** Sends a plain-text message to the team. Rejects when the mail was not accepted. */
-export async function sendToTeam(topic: string, text: string): Promise<void> {
+export function sendToTeam(topic: string, text: string): Promise<void> {
+  return send(MAIL_API, topic, text)
+}
+
+/** Sends a plain-text message to the ER's staff (the care card, so they file it for the next visits). */
+export function sendToEr(topic: string, text: string): Promise<void> {
+  return send(`${MAIL_API}?recipient=${ER_RECIPIENT}`, topic, text)
+}
+
+async function send(url: string, topic: string, text: string): Promise<void> {
   const html = `<div dir="rtl">${escapeHtml(text).replace(/\n/g, '<br>')}</div>`
-  const response = await fetch(MAIL_API, {
+  const response = await fetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ subject: mailSubject(topic), html }),
