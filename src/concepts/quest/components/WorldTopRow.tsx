@@ -10,8 +10,9 @@ import css from '../quest.module.css'
  * house) in one corner, the world choice (four squares) in the middle, the language at the other edge. On the light
  * shop page they are drawn dark.
  */
-export function WorldTopRow({ light }: { light?: boolean }) {
-  const { t } = useI18n()
+/** backTo: the middle button leads back there instead of the world choice (the second map: back to the first) */
+export function WorldTopRow({ light, backTo }: { light?: boolean; backTo?: string }) {
+  const { t, dir } = useI18n()
   const wide = useWide()
   const goBackTo = useGoBackTo()
   return (
@@ -24,15 +25,22 @@ export function WorldTopRow({ light }: { light?: boolean }) {
         </svg>
         {t('ui.shell.home')}
       </a>
-      <button type="button" className={`${css.worldPill} ${css.worldTopMiddle}`} onClick={() => goBackTo(WORLD_SELECT, { absolute: true })}>
-        <svg viewBox="0 0 24 24" aria-hidden className={css.worldPillIcon}>
-          <rect x="4" y="4" width="7" height="7" rx="1.5" />
-          <rect x="13" y="4" width="7" height="7" rx="1.5" />
-          <rect x="4" y="13" width="7" height="7" rx="1.5" />
-          <rect x="13" y="13" width="7" height="7" rx="1.5" />
-        </svg>
-        {t('ui.shell.chooseWorld')}
-      </button>
+{backTo ? (
+        <button type="button" className={`${css.worldPill} ${css.worldTopMiddle}`} onClick={() => goBackTo(backTo)}>
+          <span aria-hidden className={css.worldPillIcon} style={{ display: 'inline-grid', placeItems: 'center' }}>{dir === 'rtl' ? '→' : '←'}</span>
+          {t('ui.buttons.backToMap').replace(/[←→]/g, '').trim()}
+        </button>
+      ) : (
+            <button type="button" className={`${css.worldPill} ${css.worldTopMiddle}`} onClick={() => goBackTo(WORLD_SELECT, { absolute: true })}>
+          <svg viewBox="0 0 24 24" aria-hidden className={css.worldPillIcon}>
+            <rect x="4" y="4" width="7" height="7" rx="1.5" />
+            <rect x="13" y="4" width="7" height="7" rx="1.5" />
+            <rect x="4" y="13" width="7" height="7" rx="1.5" />
+            <rect x="13" y="13" width="7" height="7" rx="1.5" />
+          </svg>
+          {t('ui.shell.chooseWorld')}
+        </button>
+      )}
       <div className={css.worldTopEnd}>
         <LanguagePicker variant={light ? undefined : 'overlay'} />
       </div>

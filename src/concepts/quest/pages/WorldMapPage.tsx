@@ -191,6 +191,8 @@ interface ViewProps {
   portrait: Scene
   landscape: Scene
   items: ViewItem[]
+  /** the top row's middle button leads back here instead of the world choice */
+  backTo?: string
   underSheet?: boolean
   progress: { done: number; total: number }
   /** Number badges on the stations, counting from firstNumber */
@@ -207,7 +209,7 @@ interface ViewProps {
 }
 
 /** The map scene with its top row, progress capsule and parent button; both layouts share it. */
-export function WorldMapView({ portrait, landscape, items, underSheet, progress, numbers, firstNumber = 1, noTitle, starsTotal, headline, intro }: ViewProps) {
+export function WorldMapView({ portrait, landscape, items, underSheet, progress, numbers, firstNumber = 1, noTitle, starsTotal, headline, intro, backTo }: ViewProps) {
   const { t } = useI18n()
   const wide = useWide()
   const mapRef = useRef<HTMLDivElement>(null)
@@ -314,7 +316,7 @@ export function WorldMapView({ portrait, landscape, items, underSheet, progress,
           <div className={css.worldBackdropGrad} aria-hidden />
         </>
       )}
-      <WorldTopRow />
+      <WorldTopRow backTo={backTo} />
       {(starsTotal ?? 0) > 0 && (
         <div
           className={wide ? `${css.worldStarsTotal} ${css.worldStarsTotalWide}` : css.worldStarsTotal}
