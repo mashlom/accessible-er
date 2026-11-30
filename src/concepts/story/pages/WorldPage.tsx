@@ -142,14 +142,23 @@ export function WorldPage() {
         </Link>
       )}
 
-      {/* the second banner of the parent's area: the card for the staff */}
-      <Link to="/card" state={{ from: '/' }} className={`${styles.reasonStrip} ${styles.homeBanner}`}>
-        <span className={styles.reasonStripEmoji} aria-hidden><LineIcon id="card" emoji="🪪" size={22} /></span>
-        <span className={styles.reasonStripText}>
-          {tileText(lang as HomeLang, 'card').name}
-          <span className={styles.reasonStripDesc}>{tileText(lang as HomeLang, 'card').desc}</span>
-        </span>
-      </Link>
+      {/* two buttons in one row: the card for the staff and the chat */}
+      <div className={styles.homePair}>
+        <Link to="/card" state={{ from: '/' }} className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homePairBtn}`}>
+          <span className={styles.reasonStripEmoji} aria-hidden><LineIcon id="card" emoji="🪪" size={22} /></span>
+          <span className={styles.reasonStripText}>
+            {tileText(lang as HomeLang, 'card').name}
+            <span className={styles.reasonStripDesc}>{tileText(lang as HomeLang, 'card').desc}</span>
+          </span>
+        </Link>
+        <button type="button" className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homePairBtn}`} onClick={openHelper}>
+          <span className={styles.reasonStripEmoji} aria-hidden><LineIcon id="talk" emoji="💬" size={22} /></span>
+          <span className={styles.reasonStripText}>
+            {tx.talk.title}
+            <span className={styles.reasonStripDesc}>{tx.talk.desc}</span>
+          </span>
+        </button>
+      </div>
 
       {/* six tiles; the wait times and the map are inside the trail, staying in the hospital inside the end of the trail */}
       <nav className={styles.destGrid}>
@@ -172,15 +181,6 @@ export function WorldPage() {
           )
         })}
       </nav>
-
-      {/* the chat, on its own until Shevi's design of the three areas */}
-      <button type="button" className={`${styles.reasonStrip} ${styles.homeBanner}`} onClick={openHelper}>
-        <span className={styles.reasonStripEmoji} aria-hidden><LineIcon id="talk" emoji="💬" size={22} /></span>
-        <span className={styles.reasonStripText}>
-          {tx.talk.title}
-          <span className={styles.reasonStripDesc}>{tx.talk.desc}</span>
-        </span>
-      </button>
 
       {/* "how was it?" at the end of the page: it is for the end of the visit */}
       <Link to="/feedback" state={{ from: '/' }} className={`${styles.reasonStrip} ${styles.homeBanner}`}>
