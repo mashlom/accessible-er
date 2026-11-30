@@ -13,21 +13,15 @@ import shell from '../story.module.css'
 import styles from '../pages.module.css'
 import { themes } from '../../quest/themes'
 import { LineIcon } from '../../../components/LineIcon'
-import { withoutEmoji } from '../../quest/components/ButtonIcon'
 
 /** The stages of the home, in the design's order; the names and descriptions come from parent/home.json */
 const destinations = [
   { to: '/trail', id: 'trail', emoji: '🛤️', tint: 'var(--s-mint-soft)' },
-  { to: '/wait-times', id: 'wait-times', emoji: '⏱️', tint: 'var(--s-sun-soft)' },
   { to: '/show', id: 'show', emoji: '🎭', tint: 'var(--s-lilac-soft)' },
-  { to: '/card', id: 'card', emoji: '🪪', tint: 'var(--s-coral-soft)' },
-  { to: '/map', id: 'map', emoji: '🗺️', tint: 'var(--s-sea-soft)' },
   { to: '/calm', id: 'calm', emoji: '💗', tint: 'var(--s-coral-soft)' },
   { to: '/distract', id: 'distract', emoji: '🫧', tint: 'var(--s-sea-soft)' },
   { to: '/requests', id: 'requests', emoji: '🙋', tint: 'var(--s-grass-soft)' },
   { to: '/going-home', id: 'going-home', emoji: '🏠', tint: 'var(--s-sun-soft)' },
-  { to: '/going-home?stay=1', id: 'admission', emoji: '🏥', tint: 'var(--s-sun-soft)' },
-  { to: '/feedback', id: 'feedback', emoji: '💬', tint: 'var(--s-sea-soft)' },
 ]
 
 type HomeLang = keyof typeof homeTexts
@@ -51,7 +45,6 @@ const calmTiles = i18nUi as unknown as Record<HomeLang, { tiles: Record<string, 
 /** The home tiles: their names and lines are the app's wording in i18n/ui.json (tiles), in every language */
 function tileText(lang: HomeLang, id: string): Tile {
   // staying in the hospital: the words of the last sheet's answer in the worlds (no line under it yet)
-  if (id === 'admission') return { name: withoutEmoji(calmTiles[lang] && (i18nUi as unknown as Record<HomeLang, { buttons: { admission: string } }>)[lang].buttons.admission), desc: '' }
   const c = calmTiles[lang].tiles[calmTileOf[id]]
   return { name: c?.title ?? '', desc: c?.desc ?? '' }
 }
@@ -149,19 +142,17 @@ export function WorldPage() {
         </Link>
       )}
 
+      {/* the second banner of the parent's area: the card for the staff */}
+      <Link to="/card" state={{ from: '/' }} className={`${styles.reasonStrip} ${styles.homeBanner}`}>
+        <span className={styles.reasonStripEmoji} aria-hidden><LineIcon id="card" emoji="🪪" size={22} /></span>
+        <span className={styles.reasonStripText}>
+          {tileText(lang as HomeLang, 'card').name}
+          <span className={styles.reasonStripDesc}>{tileText(lang as HomeLang, 'card').desc}</span>
+        </span>
+      </Link>
+
+      {/* six tiles; the wait times and the map are inside the trail, staying in the hospital inside the end of the trail */}
       <nav className={styles.destGrid}>
-        <button
-          type="button"
-          className={styles.dest}
-          style={{ '--tint': 'var(--s-sky-soft, #e3f2fb)' } as CSSProperties}
-          onClick={openHelper}
-        >
-          <span className={styles.destBadge} aria-hidden>
-            <LineIcon id="talk" emoji="💬" />
-          </span>
-          <span className={styles.destName}>{tx.talk.title}</span>
-          <span className={styles.destDesc}>{tx.talk.desc}</span>
-        </button>
         {destinations.map((d) => {
           const text = tileText(lang as HomeLang, d.id)
           return (
@@ -173,7 +164,7 @@ export function WorldPage() {
               style={{ '--tint': d.tint } as CSSProperties}
             >
               <span className={styles.destBadge} aria-hidden>
-                <LineIcon id={d.id === 'admission' ? 'tile-admission' : d.id} emoji={d.emoji} />
+                <LineIcon id={d.id} emoji={d.emoji} />
               </span>
               <span className={styles.destName}>{text.name}</span>
               {text.desc && <span className={styles.destDesc}>{text.desc}</span>}
@@ -181,6 +172,24 @@ export function WorldPage() {
           )
         })}
       </nav>
+
+      {/* the chat, on its own until Shevi's design of the three areas */}
+      <button type="button" className={`${styles.reasonStrip} ${styles.homeBanner}`} onClick={openHelper}>
+        <span className={styles.reasonStripEmoji} aria-hidden><LineIcon id="talk" emoji="💬" size={22} /></span>
+        <span className={styles.reasonStripText}>
+          {tx.talk.title}
+          <span className={styles.reasonStripDesc}>{tx.talk.desc}</span>
+        </span>
+      </button>
+
+      {/* "how was it?" at the end of the page: it is for the end of the visit */}
+      <Link to="/feedback" state={{ from: '/' }} className={`${styles.reasonStrip} ${styles.homeBanner}`}>
+        <span className={styles.reasonStripEmoji} aria-hidden><LineIcon id="feedback" emoji="💬" size={22} /></span>
+        <span className={styles.reasonStripText}>
+          {tileText(lang as HomeLang, 'feedback').name}
+          <span className={styles.reasonStripDesc}>{tileText(lang as HomeLang, 'feedback').desc}</span>
+        </span>
+      </Link>
 
       {/* the credits of the animations and the pictures (CC BY 4.0 and the AI disclosure) */}
       <footer className={styles.footNote}>

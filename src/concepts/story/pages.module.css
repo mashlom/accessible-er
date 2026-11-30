@@ -1614,3 +1614,15 @@ button.dest {
   font-weight: 300;
   line-height: 16px;
 }
+
+/* the home's banners (the card, the chat, "how was it?"): the reason strip's look, a gap above, as a button too */
+.home .homeBanner {
+  width: 100%;
+  margin-top: 12px;
+  border: 0;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+/* the map's way in from the trail, under the reason */
+.trailMapLink { margin-top: 12px; align-self: flex-start; }
