@@ -28,7 +28,7 @@ export function StandaloneCardShell({ children }: { children: ReactNode }) {
         </div>
       </header>
       {/* the card pages sit in the parent centre's column, as wide as the home's tiles */}
-      <main id="main" className={styles.column}>{children}</main>
+      <main id="main" tabIndex={-1} className={styles.column}>{children}</main>
     </div>
   )
 }

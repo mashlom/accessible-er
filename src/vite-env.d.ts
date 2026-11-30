@@ -10,12 +10,3 @@ declare module 'lottie-web/build/player/esm/lottie_light.min.js' {
   const lottie: LottiePlayer
   export default lottie
 }
-
-/** @mashlom.me/a11y ships no types: just the part of its API the app calls. */
-declare module '@mashlom.me/a11y' {
-  const MashlomA11y: {
-    init(options?: Record<string, unknown>): void
-    destroy(): void
-  }
-  export default MashlomA11y
-}

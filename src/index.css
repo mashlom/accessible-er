@@ -160,6 +160,11 @@ a {
   border: 0;
 }
 
+/* the main content takes the focus from code only (focusMain): it is not a control, so it draws no ring */
+main[tabindex='-1']:focus {
+  outline: none;
+}
+
 .app-skip-link {
   position: absolute;
   inset-inline-start: var(--space-4);

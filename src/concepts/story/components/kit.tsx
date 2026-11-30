@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react'
+import type { KeyboardEvent, MouseEvent, ReactNode } from 'react'
 import { useBack } from '../../nav'
 import { useI18n } from '../../../hooks/useI18n'
 import styles from '../story.module.css'
@@ -65,20 +65,26 @@ export function Panel({
   title,
   emoji,
   icon,
+  titleId,
+  labelFor,
   children,
 }: {
   title?: string
   emoji?: string
   /** a line icon instead of the emoji, in a lilac square */
   icon?: ReactNode
+  /** an id on the title, for a group inside that the title names (aria-labelledby) */
+  titleId?: string
+  /** the id of the one field the panel holds: the title becomes that field's <label> (still a heading) */
+  labelFor?: string
   children: ReactNode
 }) {
   return (
     <section className={styles.panel}>
       {title && (
-        <h2 className={styles.panelTitle}>
+        <h2 className={styles.panelTitle} id={titleId}>
           {icon ? <span className={styles.panelIcon} aria-hidden>{icon}</span> : emoji && <span aria-hidden>{emoji}</span>}
-          {title}
+          {labelFor ? <label htmlFor={labelFor}>{title}</label> : title}
         </h2>
       )}
       {children}
@@ -94,17 +100,21 @@ export function ChipButton({
   on,
   onClick,
   children,
+  radio,
 }: {
   on: boolean
-  onClick: () => void
+  onClick: (e: MouseEvent<HTMLButtonElement>) => void
   children: ReactNode
+  /** one option of a radio group (useRadioGroup) instead of an on/off toggle */
+  radio?: { role: 'radio'; 'aria-checked': boolean; tabIndex: number; onKeyDown: (e: KeyboardEvent<HTMLElement>) => void }
 }) {
   return (
     <button
       type="button"
       className={`${styles.pchip} ${on ? styles.pchipOn : ''}`}
-      aria-pressed={on}
+      aria-pressed={radio ? undefined : on}
       onClick={onClick}
+      {...radio}
     >
       {children}
     </button>

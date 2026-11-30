@@ -12,7 +12,8 @@
 
   --s-ink: #33455c;
   --s-ink-soft: #5f7186;
-  --s-ink-faint: #8c9bab;
+  /* 5.0:1 on white, 4.55:1 on the darkest paper (--s-paper-2): the faint ink is for text too (WCAG 1.4.3) */
+  --s-ink-faint: #5f7186;
 
   --s-coral: #f4705d;
   --s-coral-dark: #d9503d;

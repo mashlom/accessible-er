@@ -35,7 +35,8 @@
       "map": "To the journey map",
       "worlds": "Choose another world",
       "home": "Home page",
-      "chooseWorld": "Worlds"
+      "chooseWorld": "Worlds",
+      "skipToContent": "Skip to content"
     },
     "text": {
       "starsEarned": "Stars earned",
@@ -438,7 +439,8 @@
       "map": "К карте путешествия",
       "worlds": "Выбрать другой мир",
       "home": "Главная",
-      "chooseWorld": "Выбор мира"
+      "chooseWorld": "Выбор мира",
+      "skipToContent": "Перейти к содержимому"
     },
     "text": {
       "starsEarned": "Заработанные звёзды",
@@ -869,7 +871,8 @@
       "map": "למפת המסע",
       "worlds": "לבחירת עולם אחר",
       "home": "דף הבית",
-      "chooseWorld": "בחירת עולם"
+      "chooseWorld": "בחירת עולם",
+      "skipToContent": "דילוג לתוכן"
     },
     "careView": {
       "hebrewNote": "הכרטיס כתוב בעברית: הצוות קורא אותו בעברית."
