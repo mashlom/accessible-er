@@ -3663,7 +3663,9 @@ path.worldTrailLit {
   box-sizing: border-box;
   border: 2px solid rgba(255, 255, 255, 0.7);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.18);
+  /* white text over the world's picture, whatever is under it: at 55% black even a white sky gives 4.6:1
+     (WCAG 1.4.3); the old 18% white gave about 1.1:1 to 2.5:1 over the worlds' pictures */
+  background: rgba(0, 0, 0, 0.55);
   color: #fff;
   font: inherit;
   font-size: 15px;
@@ -3673,7 +3675,7 @@ path.worldTrailLit {
   text-decoration: none;
   cursor: pointer;
 }
-.worldPill:hover { background: rgba(255, 255, 255, 0.3); }
+.worldPill:hover { background: rgba(0, 0, 0, 0.65); }
 .worldPill:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 
 .worldPillIcon {
