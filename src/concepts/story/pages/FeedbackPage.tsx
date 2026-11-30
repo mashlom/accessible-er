@@ -1,5 +1,5 @@
 import { keyed } from '../../../lib/keyed'
-import { useState } from 'react'
+import { useId, useState } from 'react'
 import { Link } from '../../nav'
 import { Scene, Panel, ChipButton } from '../components/kit'
 import { usePersistentState } from '../../../hooks/usePersistentState'
@@ -62,6 +62,7 @@ export function FeedbackPage() {
   const [diagnosis, setDiagnosis] = useState<string | null>(saved?.diagnosis ?? null)
   const [note, setNote] = useState(saved?.note ?? '')
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'failed'>('idle')
+  const noteId = useId()
 
   // the feedback goes straight to the team's mail (mashlom.me@gmail.com); a copy stays on this device
   async function submit() {
@@ -153,8 +154,10 @@ export function FeedbackPage() {
           </p>
         </Panel>
 
-        <Panel title={tx.notesTitle} emoji="✏️" icon={<LineIcon id="card-else" size={22} />}>
+        {/* the question above the field is its label (WCAG 3.3.2): the placeholder is only an example */}
+        <Panel title={tx.notesTitle} emoji="✏️" icon={<LineIcon id="card-else" size={22} />} labelFor={noteId}>
           <textarea
+            id={noteId}
             className={styles.textarea}
             value={note}
             onChange={(e) => setNote(e.target.value)}

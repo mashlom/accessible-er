@@ -65,20 +65,26 @@ export function Panel({
   title,
   emoji,
   icon,
+  titleId,
+  labelFor,
   children,
 }: {
   title?: string
   emoji?: string
   /** a line icon instead of the emoji, in a lilac square */
   icon?: ReactNode
+  /** an id on the title, for a group inside that the title names (aria-labelledby) */
+  titleId?: string
+  /** the id of the one field the panel holds: the title becomes that field's <label> (still a heading) */
+  labelFor?: string
   children: ReactNode
 }) {
   return (
     <section className={styles.panel}>
       {title && (
-        <h2 className={styles.panelTitle}>
+        <h2 className={styles.panelTitle} id={titleId}>
           {icon ? <span className={styles.panelIcon} aria-hidden>{icon}</span> : emoji && <span aria-hidden>{emoji}</span>}
-          {title}
+          {labelFor ? <label htmlFor={labelFor}>{title}</label> : title}
         </h2>
       )}
       {children}
