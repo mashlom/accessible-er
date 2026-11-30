@@ -14,6 +14,7 @@ import { ReasonPage } from './pages/ReasonPage'
 import { DistractPage } from './pages/DistractPage'
 import { WaitTimesPage } from './pages/WaitTimesPage'
 import { FeedbackPage } from '../story/pages/FeedbackPage'
+import storyStyles from '../story/story.module.css'
 
 /** The screens of one world, under /quest/<world>/…, so every link inside a world stays in that world. */
 function WorldRoutes() {
@@ -32,7 +33,9 @@ function WorldRoutes() {
       <Route path="reason" element={<ReasonPage />} />
       <Route path="wait-times" element={<WaitTimesPage />} />
       <Route path="distract" element={<DistractPage />} />
-      <Route path="feedback" element={<FeedbackPage />} />
+      {/* the home's feedback page, inside the home's theme and look: without them its answer chips had no frame and
+          showed no choice (the meeting of 30.11) */}
+      <Route path="feedback" element={<div className={storyStyles.theme}><div className={`${storyStyles.shell} ${storyStyles.shellHome}`}><FeedbackPage /></div></div>} />
       {/* an address the world doesn't have: its map, not an empty screen */}
       <Route path="*" element={<Navigate to="/map" replace />} />
     </Routes>
