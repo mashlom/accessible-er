@@ -40,6 +40,32 @@ export function suggestionsFor(card: CareCard, lang: Lang): string[] {
 /** Extra classes for the parts of the card, for a screen that shows it its own way. */
 export type CareCardViewClasses = Partial<Record<'rows' | 'row' | 'label' | 'value', string>>
 
+/** The card as plain Hebrew text, as the staff reads it on the screen (for the mail to the ER) */
+export function careCardText(card: CareCard): string {
+  const heTexts = keyed((i18nUi as unknown as Record<'he', { card: CardTexts }>).he, 'i18n/ui').card
+  const rowsHe = heTexts.rows
+  const asks = askTexts('he')
+  const c = card.custom ?? emptyCustom
+  const join = (...parts: (string | undefined)[]) => parts.map((p) => (p ?? '').trim()).filter(Boolean).join(' · ')
+  const heading = careCardHeading(card, 'he')
+  const rows: [string, string][] = [
+    [rowsHe.communication, join(...card.communication, c.communication)],
+    [rowsHe.sensitivities, join(...card.sensitivities, c.sensitivities)],
+    [rowsHe.calming, join(...card.calming, c.calming)],
+    [rowsHe.avoid, join(...card.escalators, ...card.avoid, c.escalators, c.avoid)],
+    [rowsHe.hardMoments, join(...card.hardMoments, c.hardMoments)],
+    [rowsHe.pain, join(...card.pain, c.pain)],
+    [rowsHe.freeNote, card.freeNote.trim()],
+  ]
+  const lines = [heading.title, heading.age, '']
+  for (const [label, value] of rows) if (value) lines.push(`${withoutEmoji(label)}: ${value}`)
+  const asked = (card.asks ?? []).map((id) => `• ${asks[id]}`)
+  if (asked.length) lines.push('', withoutEmoji(asks.title), ...asked)
+  const suggestions = suggestionsFor(card, 'he').map((x) => `• ${x}`)
+  if (suggestions.length) lines.push('', withoutEmoji(heTexts.suggestionsTitle), ...suggestions)
+  return lines.filter((l, i, all) => l !== '' || (i > 0 && all[i - 1] !== '')).join('\n').trim()
+}
+
 export function CareCardView({ classes = {}, lineIcons }: { classes?: CareCardViewClasses; /** Shevi's line icons instead of the emoji (the card in the home's look) */ lineIcons?: boolean }) {
   const cls = (part: keyof CareCardViewClasses) => [css[part], classes[part]].filter(Boolean).join(' ')
   const lang: Lang = 'he'
