@@ -24,12 +24,11 @@ import { StandaloneCardShell } from './components/StandaloneCardShell'
  */
 function useFocusOnNavigate() {
   const { pathname } = useLocation()
-  const first = useRef(true)
+  // the screen the focus was last placed for: the first load (and StrictMode's second run of the effect) is not a change
+  const shown = useRef(pathname)
   useEffect(() => {
-    if (first.current) {
-      first.current = false
-      return
-    }
+    if (shown.current === pathname) return
+    shown.current = pathname
     const id = requestAnimationFrame(() => {
       const active = document.activeElement
       if (active && active !== document.body && active.isConnected) return
@@ -44,13 +43,25 @@ export default function App() {
   useDocumentTitle()
   useFocusOnNavigate()
   // the page's language and direction follow the language on the screen (a screen reader reads Russian as Russian)
-  const { lang, dir } = useI18n()
+  const { lang, dir, t } = useI18n()
   useEffect(() => {
     document.documentElement.lang = lang
     document.documentElement.dir = dir
   }, [lang, dir])
   return (
     <>
+    {/* the first thing on every page (WCAG 2.4.1), seen only when focused. It moves the focus in code: an
+        href of "#main" would replace the hash route */}
+    <a
+      href="#main"
+      className="app-skip-link"
+      onClick={(e) => {
+        e.preventDefault()
+        focusMain()
+      }}
+    >
+      {t('ui.shell.skipToContent')}
+    </a>
     <KeysOverlay />
     <Routes>
       {/* the start of the site is the story home; the old concept menu address falls back to it */}
