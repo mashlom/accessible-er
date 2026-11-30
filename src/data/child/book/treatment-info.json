@@ -65,12 +65,12 @@
       "title": "Заклеивание раны или швы",
       "world": "Врач закрывает рану клеем или швами, и они держат её закрытой, пока она заживает.",
       "what": "Рану закрывают специальным клеем или маленькими швами. Обычно сначала наносят крем, который «усыпляет» это место. Он прохладный. Его закрывают прозрачной наклейкой и немного ждут, до 45 минут, пока место не уснёт. Иногда обезболивать не нужно, и тогда начинают сразу. Клей похож на тот, что знаком по садику или школе, только чистый, и он держит кожу.",
-      "feel": "После крема место онемело, и не больно. Может быть, чувствуется только прикосновение или давление. Когда клей застывает, место может немного нагреться. Можно попросить подуть прохладным воздухом на лицо, и так это меньше чувствуется.",
+      "feel": "После крема место онемело, и не больно. Может быть, чувствуется только прикосновение или давление. Когда клей застывает, место может немного нагреться. Можно попросить подуть прохладным воздухом на ранку, и так это меньше чувствуется.",
       "prepare": "Если нужно, можно заранее попросить обезболивающий крем. Стоит подумать, чем заняться в это время: посмотреть что-нибудь в телефоне, поговорить с мамой или папой или послушать сказку.",
       "canAsk": [
         "Обезболивающее средство для этого места и подождать, пока оно подействует",
         "Держать маму или папу за руку, смотреть что-нибудь в телефоне или слушать сказку",
-        "Попросить подуть прохладным воздухом на лицо, когда клей нагревается",
+        "Попросить подуть прохладным воздухом на ранку, когда клей нагревается",
         "Закрыть это место, чтобы не видеть"
       ]
     }
@@ -141,12 +141,12 @@
       "title": "Glue or stitches for the wound",
       "world": "The doctor closes the wound with glue or stitches, and they keep it closed until it heals.",
       "what": "The wound is closed with special glue or with tiny stitches. Usually a numbing cream is put on first. It feels cool, it is covered with a clear sticker, and you wait a little, up to 45 minutes, until the place goes to sleep. Sometimes no numbing is needed, and then they start right away. The glue is like the one you know from kindergarten or school, only clean, and it holds the skin together.",
-      "feel": "After the cream the place is numb, and it does not hurt. Maybe you only feel touch or pressure. When the glue hardens, the place can get a little warm. You can ask for cool air to be blown on your face, so you feel it less.",
+      "feel": "After the cream the place is numb, and it does not hurt. Maybe you only feel touch or pressure. When the glue hardens, the place can get a little warm. You can ask for cool air to be blown on the cut, so you feel it less.",
       "prepare": "If needed, you can ask for a numbing cream beforehand. Think about what to do meanwhile: look at something on a phone, talk to mum or dad, or listen to a story.",
       "canAsk": [
         "Numbing cream for this place, and wait for it to work",
         "Hold mum's or dad's hand, look at something on a phone or listen to a story",
-        "Ask for cool air on your face when the glue warms up",
+        "Ask for cool air on the cut when the glue warms up",
         "Cover the place so you do not have to see it"
       ]
     }
@@ -217,12 +217,12 @@
       "title": "הדבקת הפצע או תפרים",
       "world": "הרופא סוגר את הפצע בדבק או בתפרים, והם מחזיקים אותו סגור עד שהוא מתרפא.",
       "what": "סוגרים את הפצע בדבק מיוחד או בתפרים קטנים. בדרך כלל קודם מורחים קרם שמרדים את המקום. הוא קריר. מכסים אותו במדבקה שקופה ומחכים קצת, עד 45 דקות, עד שהמקום נרדם. לפעמים לא צריך להרדים, ואז מתחילים ישר. הדבק דומה לדבק שמכירים מהגן או מבית הספר, רק נקי, והוא מחזיק את העור.",
-      "feel": "אחרי הקרם המקום רדום, ולא כואב. אולי מרגישים רק מגע או לחץ. כשהדבק מתקשה, המקום יכול להתחמם קצת. אפשר לבקש שינשפו אוויר קריר על הפנים, וככה מרגישים את זה פחות.",
+      "feel": "אחרי הקרם המקום רדום, ולא כואב. אולי מרגישים רק מגע או לחץ. כשהדבק מתקשה, המקום יכול להתחמם קצת. אפשר לבקש שינשפו אוויר קריר על הפצע, וככה מרגישים את זה פחות.",
       "prepare": "אם צריך, אפשר לבקש קרם משכך כאב מראש. כדאי לחשוב מה לעשות בזמן הזה: להסתכל על משהו בטלפון, לדבר עם אמא או אבא, או להקשיב לסיפור.",
       "canAsk": [
         "קרם משכך כאב למקום הזה, ולחכות שיפעל",
         "להחזיק את היד של אמא או אבא, להסתכל על משהו בטלפון או להקשיב לסיפור",
-        "לבקש אוויר קריר על הפנים כשהדבק מתחמם",
+        "לבקש אוויר קריר על הפצע כשהדבק מתחמם",
         "לכסות את המקום כדי לא לראות אותו"
       ]
     }

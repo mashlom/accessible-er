@@ -1414,6 +1414,8 @@
     "parent/home:goingHome.blocks.4.0",
     "parent/home:goingHome.blocks.4.1",
     "parent/home:reason.aria",
+    "parent/home:reason.title",
+    "parent/home:reasonAsk",
     "parent/home:reasonLabel",
     "parent/paths:abdominal.route.0",
     "parent/paths:abdominal.route.1",
