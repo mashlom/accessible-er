@@ -12,7 +12,6 @@ import { DAY_MS } from '../../../lib/storage'
 import shell from '../story.module.css'
 import styles from '../pages.module.css'
 import { LineIcon } from '../../../components/LineIcon'
-import { withoutEmoji } from '../../quest/components/ButtonIcon'
 
 /**
  * "Our trail" — the visit as a winding trail of stops. The child's own
@@ -176,15 +175,11 @@ export function TrailPage() {
         {tx.note.split(/(?<=\.)\s/).slice(1).join(' ')}
       </p>
 
-      {/* the two ends of the visit, as the last sheet's answers in the worlds: Shevi's house and the red Star of David */}
+      {/* the end of the visit, one button (the meeting of 30.11): going home and staying in the hospital are both inside */}
       <div className={styles.outcomeLinks}>
         <Link to="/going-home" state={{ from: '/trail' }} className={styles.crossLink}>
           <span className={styles.stopIcon} aria-hidden><LineIcon id="going-home" size={22} /></span>
-          {withoutEmoji(t('ui.buttons.discharge'))}
-        </Link>
-        <Link to="/going-home?stay=1" className={styles.crossLink}>
-          <span className={styles.stopIcon} aria-hidden><LineIcon id="tile-admission" size={22} /></span>
-          {withoutEmoji(t('ui.buttons.admission'))}
+          {t('ui.tiles.discharge.title')}
         </Link>
       </div>
     </div>
