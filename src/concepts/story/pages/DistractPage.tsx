@@ -1,3 +1,4 @@
+import { useLocation } from 'react-router-dom'
 import { keyed } from '../../../lib/keyed'
 import { useState } from 'react'
 import { Link } from '../../nav'
@@ -42,6 +43,9 @@ const WATCH_SPEED = 0.6
 
 export function DistractPage() {
   const { lang, dir, t } = useI18n()
+  // opened from another page (not a home tile): a \"back\" to it
+  const from = (useLocation().state as { from?: string } | null)?.from
+  const cameFrom = from && from !== '/' ? from : undefined
   const tx = keyed((i18nUi as unknown as Record<'he' | 'en' | 'ru', { storyDistract: StoryDistractTexts }>)[lang], 'i18n/ui').storyDistract
   const watchables = watchEmojis.map((emoji, i) => ({ emoji, label: t(`ui.text.distractLabels.${i}`) }))
   const [pick, setPick] = useState(watchEmojis[0])
@@ -49,7 +53,7 @@ export function DistractPage() {
 
   return (
     <div dir={dir} lang={lang} className={styles.trailLook} style={{ textAlign: 'start' }}>
-    <Scene title={t('ui.tiles.distract.title')} subtitle={tx.subtitle}>
+    <Scene back={cameFrom} title={t('ui.tiles.distract.title')} subtitle={tx.subtitle}>
       <div style={{ marginBottom: 'var(--space-4)' }}>
         <Bubble>{tx.bubble}</Bubble>
       </div>
