@@ -29,7 +29,7 @@ export function CalmPage({ look }: { look?: 'home' } = {}) {
   const world = useQuestTheme().theme
   const parent = useParentTheme().theme
   const theme = fromWorld ? world : home ? { ...parent, ...HOME_LOOK } : parent
-  const { t } = useI18n()
+  const { t, dir } = useI18n()
   const { goBack, leaveState } = useReturnTo('/map')
   // a sentence shown big on the whole screen, to hold the phone up to the staff
   const [shown, setShown] = useState<string | null>(null)
@@ -107,9 +107,13 @@ export function CalmPage({ look }: { look?: 'home' } = {}) {
       </div>
 
       {shown && createPortal(
-        <button type="button" className={css.calmBig} style={{ color: theme.accent }} onClick={() => setShown(null)} aria-label={t('ui.buttons.close')}>
+        // a tap anywhere still closes it; a visible "back" at the top says so
+        <div className={css.calmBig} style={{ color: theme.accent }} onClick={() => setShown(null)} role="dialog" aria-modal="true">
+          <button type="button" className={css.calmBigBack} onClick={() => setShown(null)} aria-label={t('ui.buttons.back')}>
+            <span aria-hidden>{dir === 'rtl' ? '→' : '←'}</span>
+          </button>
           <span className={css.calmBigText} dir="rtl" lang="he">{shown}</span>
-        </button>,
+        </div>,
         document.body,
       )}
     </div>

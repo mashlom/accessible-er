@@ -3911,6 +3911,23 @@ path.worldTrailLit {
   font: inherit;
   cursor: pointer;
 }
+.calmBigBack {
+  position: absolute;
+  top: max(16px, env(safe-area-inset-top));
+  inset-inline-start: 16px;
+  /* as on the procedure page (Shevi): a bare arrow, no frame; 48px to tap */
+  min-width: 48px;
+  min-height: 48px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--s-ink, #0f0341);
+  font: inherit;
+  font-size: 24px;
+  cursor: pointer;
+}
 .calmBigText {
   max-width: 22ch;
   font-size: clamp(1.8rem, 7vw, 3.2rem);
