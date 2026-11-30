@@ -292,12 +292,12 @@
         "duration": "t10-20",
         "who": "רופא",
         "what": "סוגרים את הפצע בדבק מיוחד או בתפרים קטנים. לרוב שמים קודם חומר קריר שמרדים את המקום, מכסים אותו במדבקה שקופה, ומחכים (עד 45 דקות) עד שהמקום נרדם. במקרים מסוימים אין צורך להרדים. לפעמים עושים לילד גם טשטוש כללי. הדבק דומה לדבק שמכירים מהגן או מבית הספר, רק נקי, והוא מחזיק את העור.",
-        "feel": "כשהמקום רדום לא מרגישים כאב, אולי רק נגיעה או לחץ. כשהדבק מתייבש הוא לפעמים קצת מתחמם, ואז אפשר לנשוף לילד אוויר קר על הפנים.",
+        "feel": "כשהמקום רדום לא מרגישים כאב, אולי רק נגיעה או לחץ. כשהדבק מתייבש הוא לפעמים קצת מתחמם, ואז אפשר לנשוף לילד אוויר קר על הפצע.",
         "prepare": "לבקש מראש חומר שמרדים, אם צריך. לסכם מה עושים בזמן הזה: סרטון בטלפון, שיחה עם ההורים, או סיפור.",
         "adaptations": [
           "לבקש חומר שמרדים את המקום, ולחכות שישפיע",
           "להחזיק יד של אמא או אבא, לראות סרטון בטלפון או לשמוע סיפור",
-          "לבקש מההורה או מהרופא לנשוף אוויר קר על הפנים כשהדבק מתחמם",
+          "לבקש מההורה או מהרופא לנשוף אוויר קר על הפצע כשהדבק מתחמם",
           "לכסות את המקום כדי לא לראות"
         ]
       },
@@ -635,12 +635,12 @@
         "duration": "t10-20",
         "who": "A doctor",
         "what": "The wound is closed with special glue or with small stitches. Usually a numbing medicine is put on first: it feels cool, it is covered with a clear sticker, and then you wait (up to 45 minutes) until the area goes numb. In some cases no numbing is needed. Sometimes the child is also given general sedation. The glue is like the glue children know from kindergarten or school, only clean, and it holds the skin together.",
-        "feel": "When the area is numb there is no pain, maybe just a touch or some pressure. As the glue dries it sometimes warms up a little, and then someone can blow cool air on your child's face.",
+        "feel": "When the area is numb there is no pain, maybe just a touch or some pressure. As the glue dries it sometimes warms up a little, and then someone can blow cool air on the cut.",
         "prepare": "Ask in advance for numbing medicine, if needed. Agree on what to do during this time: a video on the phone, a chat with the parents, or a story.",
         "adaptations": [
           "Ask for numbing medicine for the area and wait for it to work",
           "Hold mum's or dad's hand, watch a video on the phone, or listen to a story",
-          "Ask the parent or the doctor to blow cool air on the face when the glue gets warm",
+          "Ask the parent or the doctor to blow cool air on the cut when the glue gets warm",
           "Cover the area so your child doesn't see it"
         ]
       },
@@ -978,12 +978,12 @@
         "duration": "t10-20",
         "who": "Врач",
         "what": "Рану закрывают специальным клеем или маленькими швами. Обычно сначала наносят обезболивающее средство: оно прохладное, его закрывают прозрачной наклейкой и ждут (до 45 минут), пока место онемеет. В некоторых случаях обезболивать не нужно. Иногда ребёнку также дают общую седацию. Клей похож на тот, что знаком по садику или школе, только чистый, и он держит кожу.",
-        "feel": "Когда место онемело, боли нет, может быть, только прикосновение или давление. Когда клей высыхает, он иногда немного нагревается, и тогда можно подуть ребёнку на лицо прохладным воздухом.",
+        "feel": "Когда место онемело, боли нет, может быть, только прикосновение или давление. Когда клей высыхает, он иногда немного нагревается, и тогда можно подуть ребёнку на ранку прохладным воздухом.",
         "prepare": "Заранее попросить обезболивающее средство, если нужно. Договориться, чем заняться в это время: видео в телефоне, разговор с родителями или сказка.",
         "adaptations": [
           "Попросить обезболивающее средство для этого места и подождать, пока оно подействует",
           "Держать маму или папу за руку, смотреть видео в телефоне или слушать сказку",
-          "Попросить родителя или врача подуть прохладным воздухом на лицо, когда клей нагревается",
+          "Попросить родителя или врача подуть прохладным воздухом на ранку, когда клей нагревается",
           "Закрыть это место, чтобы ребёнок его не видел"
         ]
       },

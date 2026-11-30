@@ -58,8 +58,7 @@
         "label": "מחכים לתוצאות",
         "hint": "המעבדה עובדת",
         "story": "הדגימות נמצאות במעבדה, ואנחנו מחכים לשמוע מה מצאו. גם במיון, אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו.",
-        "done": "התשובות מוכנות!",
-        "choiceHint": ""
+        "done": "התשובות מוכנות!"
       }
     },
     "procedureNarratives": {
@@ -190,7 +189,7 @@
         "מחכים קצת, עד שהמקום \"הולך לישון\", כמו דינוזאור בקן. לפעמים לא צריך להרדים, ואז מתחילים ישר.",
         "החובש סוגר את החתך בדבק (כמו דבק של הגן, רק נקי) או בתפרים קטנים. זה לא כואב.",
         "בזמן הזה אפשר לראות משהו בטלפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-        "אם הדבק מתחמם קצת, עושים לנו רוח קרירה על הפנים. בסוף החובש שם תחבושת נקייה."
+        "אם הדבק מתחמם קצת, עושים לנו רוח קרירה על הפצע. בסוף החובש שם תחבושת נקייה."
       ],
       "cast": [
         "בוחרים אם לשבת או לשכב, ואם אמא או אבא יהיו לידנו.",
@@ -290,8 +289,7 @@
         "label": "Waiting for the Results",
         "hint": "The lab is working",
         "story": "The samples are at the lab, and we wait to hear what they found. In the ER too, after the tests we wait for the answers, and sometimes it takes a while. When there are answers, the doctor will come and tell us.",
-        "done": "The answers are ready!",
-        "choiceHint": ""
+        "done": "The answers are ready!"
       }
     },
     "procedureNarratives": {
@@ -422,7 +420,7 @@
         "We wait a little until the spot “goes to sleep”, like a dinosaur in its nest. Sometimes no numbing is needed, and then they start straight away.",
         "The medic closes the cut with glue (like kindergarten glue, only clean) or with tiny stitches. It doesn't hurt.",
         "Meanwhile we can watch something on the phone, talk with mum and dad, or listen to a story.",
-        "If the glue gets a bit warm, someone makes a cool breeze on our face. At the end the medic puts on a clean bandage."
+        "If the glue gets a bit warm, someone makes a cool breeze on the cut. At the end the medic puts on a clean bandage."
       ],
       "cast": [
         "We choose whether to sit or lie down, and whether mum or dad will be next to us.",
@@ -522,8 +520,7 @@
         "label": "Ждём результатов",
         "hint": "Лаборатория работает",
         "story": "Образцы в лаборатории, и мы ждём, что там нашли. В приёмном покое тоже после анализов мы ждём ответов, и иногда это долго. Когда ответы будут, врач придёт и расскажет нам.",
-        "done": "Ответы готовы!",
-        "choiceHint": ""
+        "done": "Ответы готовы!"
       }
     },
     "procedureNarratives": {
@@ -654,7 +651,7 @@
         "Немного ждём, пока место «уснёт», как динозавр в гнезде. Иногда обезболивать не нужно, и тогда начинают сразу.",
         "Медик закрывает порез клеем (как клей из садика, только чистый) или маленькими швами. Это не больно.",
         "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-        "Если клей немного нагревается, нам на лицо дуют прохладным ветерком. В конце медик накладывает чистую повязку."
+        "Если клей немного нагревается, нам на ранку дуют прохладным ветерком. В конце медик накладывает чистую повязку."
       ],
       "cast": [
         "Выбираем, сидеть или лежать и будет ли рядом мама или папа.",
