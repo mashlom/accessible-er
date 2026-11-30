@@ -2,7 +2,7 @@ import { Link } from '../../nav'
 import { useI18n } from '../../../hooks/useI18n'
 import { useQuestTheme } from '../useQuestTheme'
 import { useQuestProgress } from '../useQuestProgress'
-import { parentProcedure } from '../../../data/parent'
+import { childProcedureTitle, parentProcedure } from '../../../data/parent'
 import { ProcedureLineIcon } from './ProcedureLineIcon'
 import css from '../quest.module.css'
 
@@ -22,7 +22,7 @@ export function WorldProcedureIcons({ ids }: { ids: string[] }) {
           return (
             <Link key={pid} to={`/procedure/${pid}`} className={css.procedureBtn}>
               <span className={css.procedureBtnIcon} aria-hidden><ProcedureLineIcon id={pid} emoji={proc?.emoji} /></span>
-              <span className={css.procedureBtnLabel}>{proc?.title ?? pid}</span>
+              <span className={css.procedureBtnLabel}>{childProcedureTitle(lang, pid) ?? pid}</span>
               {done && <span className={`${css.procedureBtnDone} ${css.worldCoin}`}>{theme.doneEmoji ?? '✓'}</span>}
             </Link>
           )

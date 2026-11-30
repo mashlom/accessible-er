@@ -2,7 +2,7 @@
   "he": {
     "intro": {
       "text": "שלום, אני רוני 👋",
-      "sub": "אני אהיה איתך במיון. נעבור יחד שלב אחרי שלב, בלי למהר. על כל מקום שנגיע אליו אראה לך סרטון קצר. ככה נדע מה מחכה לנו."
+      "sub": "אני אהיה איתך במיון. נעבור יחד שלב אחרי שלב, בלי למהר, וככה נדע מה מחכה לנו."
     },
     "reception": {
       "text": "הגענו. קודם ניגשים לשולחן.",
@@ -60,7 +60,7 @@
   "en": {
     "intro": {
       "text": "Hello, I'm Roni 👋",
-      "sub": "I'll be with you in the emergency room. We'll go step by step together, without rushing. For every place we get to, I'll show you a short video. That way we'll know what is waiting for us."
+      "sub": "I'll be with you in the emergency room. We'll go step by step together, without rushing, and that way we'll know what is waiting for us."
     },
     "reception": {
       "text": "We've arrived. First we go to the desk.",
@@ -118,7 +118,7 @@
   "ru": {
     "intro": {
       "text": "Привет, я Рони! 👋",
-      "sub": "Я буду с тобой в приёмном покое. Мы пройдём всё вместе, шаг за шагом, без спешки. Про каждое место, куда мы придём, я покажу тебе короткое видео. Так мы будем знать, что нас ждёт."
+      "sub": "Я буду с тобой в приёмном покое. Мы пройдём всё вместе, шаг за шагом, без спешки, и так будем знать, что нас ждёт."
     },
     "reception": {
       "text": "Мы пришли. Сначала подходим к столу.",

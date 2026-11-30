@@ -27,12 +27,11 @@
       "parentInfo": "More info for parents",
       "selectProcedures": "Choose the checks",
       "discharge": "🏠 Go home",
-      "admission": "🏥 Continue hospitalization",
+      "admission": "🏥 Stay in the hospital",
       "interesting": "It is interesting"
     },
     "shell": {
       "map": "To the journey map",
-      "menu": "To the concepts menu",
       "worlds": "Choose another world",
       "home": "Home page",
       "chooseWorld": "Worlds"
@@ -43,7 +42,7 @@
       "procedureButtonsHint": "You can tap any button and read about it",
       "worldHeadline": "Your journey starts here",
       "towardsDischarge": "Getting ready to go home",
-      "towardsAdmission": "Getting ready for continued hospitalization",
+      "towardsAdmission": "Getting ready to stay in the hospital",
       "distractLabels": [
         "Rainbow",
         "Drop",
@@ -63,8 +62,7 @@
         "few": "You have {n} coins. Welcome to the shop!",
         "many": "You have {n} coins. Welcome to the shop!",
         "other": "You have {n} coins. Welcome to the shop!"
-      },
-      "draft": "draft — awaiting review"
+      }
     },
     "careView": {
       "hebrewNote": "The card is written in Hebrew: the staff reads it in Hebrew."
@@ -77,7 +75,7 @@
     "circles": {
       "triage-weight": "Weight",
       "triage-temperature": "Temperature",
-      "triage-oxygen": "Saturation",
+      "triage-oxygen": "Oxygen in the blood",
       "triage-pressure": "Blood pressure",
       "tests-blood-test": "Blood test",
       "tests-urine": "Urine test",
@@ -97,7 +95,8 @@
       "book": {
         "what": "What will happen here",
         "feel": "What may be hard",
-        "canAsk": "What can you ask for?"
+        "canAsk": "What can you ask for?",
+        "more": "If you want to know more"
       },
       "adult": {
         "weAreHere": "We are here",
@@ -136,7 +135,6 @@
         "procedurePrompt": "Choose the tests and treatments the doctor asked for",
         "readySentences": "What can you ask the staff for?",
         "reasonHintTop": "This way you can see what to expect today",
-        "reasonTitle": "What brought you here today?",
         "routeNote": "This is just an example. The medical staff decide exactly what will happen.",
         "sensoryTitle": "Sensory load",
         "staffNote": "Nurse or doctor: choose the tests and treatments the doctor ordered",
@@ -250,9 +248,6 @@
         "title": "End of the Journey",
         "desc": "What happens at the end of the visit and going home"
       },
-      "reason": {
-        "title": "Reason for the visit"
-      },
       "feedback": {
         "title": "How was it?",
         "desc": "Tell us how it was, so we can improve"
@@ -268,9 +263,7 @@
       "prepare": "How to get ready",
       "ask": "What you can ask the staff for",
       "distract": "🫧 Open a distraction corner during the procedure",
-      "note": "The order and times may change depending on the team's decision and how busy the ER is.",
-      "videoTitle": "A short video will go here",
-      "videoText": "A real video of {title} from the Laniado ER, or a filmed social story. In the demo this is only a placeholder — the filming has to be done in the department itself."
+      "note": "The order and times may change depending on the team's decision and how busy the ER is."
     },
     "storyCalm": {
       "subtitle": "When your child is overwhelmed, a few small things help. Take a breath — you are doing great work.",
@@ -364,7 +357,7 @@
       "pdfSaving": "⏳ Saving the file…",
       "pdfSaved": "✓ The file was saved to the device (in Downloads)",
       "pdfFailed": "The file could not be saved. You can try again, or use the browser's print and choose \"Save as PDF\".",
-      "sendHint": "To send it to the staff: tap \"Save as PDF\", choose \"Save as PDF\" in the print window, and send the file yourselves. The card is kept on this device only, deleted after 24 hours, and nothing is sent automatically.",
+      "sendHint": "To send it to the staff: tap \"Save as PDF\". In the print window choose \"Save as PDF\" again, then send the file yourselves. The card is kept only on this device, deleted after 24 hours, and nothing is sent on its own.",
       "print": "🖨️ Print"
     },
     "books": {
@@ -376,13 +369,13 @@
     },
     "staffSign": {
       "title": "שילוט כניסה מהירה",
-      "subtitle": "דף זה מיועד לצוות. הדפיסו את הקוד והציבו במזכירות, בטריאז׳ ובחדר ההמתנה — משפחות סורקות ונכנסות, ללא הורדה וללא הרשמה.",
+      "subtitle": "דף זה מיועד לצוות. הדפיסו את הקוד והציבו בקבלה, בעמדת האחות ובחדר ההמתנה — משפחות סורקות ונכנסות, ללא הורדה וללא הרשמה.",
       "talkName": "💬 מה שלומי? · לדבר עם רוני",
       "storyName": "🌈 מה שלומי? · המסע של רוני",
       "generating": "יוצר קוד…",
       "scan": "סרקו עם מצלמת הטלפון · ללא הורדה",
       "print": "הדפסה כשילוט",
-      "demoNote": "בדמו הקוד מצביע על הכתובת הנוכחית של הקונספט. בפריסה אמיתית זה הקוד שיוצב בשילוט במלר״ד."
+      "demoNote": "זה הקוד להצבה בשילוט במיון."
     },
     "worldChoiceParent": {
       "title": "Choose a world and start playing",
@@ -441,7 +434,6 @@
     },
     "shell": {
       "map": "К карте путешествия",
-      "menu": "В меню концепций",
       "worlds": "Выбрать другой мир",
       "home": "Главная",
       "chooseWorld": "Выбор мира"
@@ -472,8 +464,7 @@
         "many": "У тебя есть {n} монет. Добро пожаловать в магазин!",
         "other": "У тебя есть {n} монет. Добро пожаловать в магазин!",
         "two": "У тебя есть {n} монет. Добро пожаловать в магазин!"
-      },
-      "draft": "черновик — ждёт проверки"
+      }
     },
     "careView": {
       "hebrewNote": "Карточка будет написана на иврите: персонал читает её на иврите."
@@ -486,7 +477,7 @@
     "circles": {
       "triage-weight": "Вес",
       "triage-temperature": "Температура",
-      "triage-oxygen": "Сатурация",
+      "triage-oxygen": "Кислород в крови",
       "triage-pressure": "Давление",
       "tests-blood-test": "Анализ крови",
       "tests-urine": "Анализ мочи",
@@ -506,7 +497,8 @@
       "book": {
         "what": "Что здесь будет",
         "feel": "Что может быть трудно",
-        "canAsk": "Что можно попросить?"
+        "canAsk": "Что можно попросить?",
+        "more": "Для тех, кто хочет знать больше"
       },
       "adult": {
         "weAreHere": "Мы здесь",
@@ -545,7 +537,6 @@
         "procedurePrompt": "Выберите обследования и процедуры, которые назначил врач",
         "readySentences": "Что можно попросить у персонала?",
         "reasonHintTop": "Так вы увидите, чего ожидать сегодня",
-        "reasonTitle": "Что привело вас сегодня?",
         "routeNote": "Это только пример. Что именно будет, решает медицинский персонал.",
         "sensoryTitle": "Уровень нагрузки",
         "staffNote": "Медсестра или врач: выберите обследования и процедуры, которые назначил врач",
@@ -659,9 +650,6 @@
         "title": "Завершение пути",
         "desc": "Что происходит в конце визита и при возвращении домой"
       },
-      "reason": {
-        "title": "Причина визита"
-      },
       "feedback": {
         "title": "Как прошло?",
         "desc": "Расскажите, как всё прошло, — чтобы мы стали лучше"
@@ -677,9 +665,7 @@
       "prepare": "Как подготовиться",
       "ask": "Что можно попросить у персонала",
       "distract": "🫧 Открыть уголок отвлечения во время процедуры",
-      "note": "Порядок и время могут меняться по решению команды и из-за загруженности приёмного покоя.",
-      "videoTitle": "Здесь будет короткое видео",
-      "videoText": "Настоящее видео: {title} в приёмном покое Ланиадо или снятая социальная история. В демо здесь только место — съёмку нужно делать в самом отделении."
+      "note": "Порядок и время могут меняться по решению команды и из-за загруженности приёмного покоя."
     },
     "storyCalm": {
       "subtitle": "Когда ребёнок перегружен, помогают несколько маленьких вещей. Сделайте вдох — вы делаете отличную работу.",
@@ -773,7 +759,7 @@
       "pdfSaving": "⏳ Сохраняем файл…",
       "pdfSaved": "✓ Файл сохранён на устройстве (в «Загрузках»)",
       "pdfFailed": "Не удалось сохранить файл. Можно попробовать ещё раз или распечатать через браузер и выбрать «Сохранить как PDF».",
-      "sendHint": "Чтобы отправить персоналу: нажмите «Сохранить как PDF», в окне печати выберите «Сохранить как PDF» и отправьте файл сами. Карточка хранится только на этом устройстве, удаляется через 24 часа, и ничего не отправляется автоматически.",
+      "sendHint": "Чтобы отправить персоналу: нажмите «Сохранить как PDF». В окне печати ещё раз выберите «Сохранить как PDF», а потом отправьте файл сами. Карточка хранится только на этом устройстве, удаляется через 24 часа, и ничего не отправляется само.",
       "print": "🖨️ Печать"
     },
     "books": {
@@ -785,13 +771,13 @@
     },
     "staffSign": {
       "title": "שילוט כניסה מהירה",
-      "subtitle": "דף זה מיועד לצוות. הדפיסו את הקוד והציבו במזכירות, בטריאז׳ ובחדר ההמתנה — משפחות סורקות ונכנסות, ללא הורדה וללא הרשמה.",
+      "subtitle": "דף זה מיועד לצוות. הדפיסו את הקוד והציבו בקבלה, בעמדת האחות ובחדר ההמתנה — משפחות סורקות ונכנסות, ללא הורדה וללא הרשמה.",
       "talkName": "💬 מה שלומי? · לדבר עם רוני",
       "storyName": "🌈 מה שלומי? · המסע של רוני",
       "generating": "יוצר קוד…",
       "scan": "סרקו עם מצלמת הטלפון · ללא הורדה",
       "print": "הדפסה כשילוט",
-      "demoNote": "בדמו הקוד מצביע על הכתובת הנוכחית של הקונספט. בפריסה אמיתית זה הקוד שיוצב בשילוט במלר״ד."
+      "demoNote": "זה הקוד להצבה בשילוט במיון."
     },
     "worldChoiceParent": {
       "title": "Выберите мир и начните играть",
@@ -826,8 +812,8 @@
       },
       "weDidIt": "עשינו את זה! 🎉",
       "procedureButtonsHint": "אפשר ללחוץ על כל כפתור ולקרוא עליו",
-      "towardsDischarge": "לקראת שחרור הביתה",
-      "towardsAdmission": "לקראת המשך אשפוז",
+      "towardsDischarge": "חוזרים הביתה",
+      "towardsAdmission": "נשארים בבית החולים",
       "starsEarned": "כוכבים שהרווחת",
       "worldHeadline": "המסע שלך מתחיל כאן",
       "distractLabels": [
@@ -844,8 +830,7 @@
         "few": "יש לך {n} מטבעות. ברוכים הבאים לחנות!",
         "many": "יש לך {n} מטבעות. ברוכים הבאים לחנות!",
         "other": "יש לך {n} מטבעות. ברוכים הבאים לחנות!"
-      },
-      "draft": "טיוטה — ממתינה לאישור"
+      }
     },
     "buttons": {
       "parentInfo": "מידע נוסף להורה",
@@ -868,8 +853,8 @@
       "edit": "✏️ עריכה →",
       "toShop": "לחנות 🛍️",
       "chooseWorld": "לבחירת עולם →",
-      "discharge": "🏠 שחרור הביתה",
-      "admission": "🏥 המשך אשפוז",
+      "discharge": "🏠 חוזרים הביתה",
+      "admission": "🏥 נשארים בבית החולים",
       "feedback": "איך היה לכם? ספרו לנו →",
       "selectProcedures": "בחירת בדיקות",
       "happyEnd": "סוף טוב",
@@ -879,7 +864,6 @@
     },
     "shell": {
       "map": "למפת המסע",
-      "menu": "לתפריט הקונספטים",
       "worlds": "לבחירת עולם אחר",
       "home": "דף הבית",
       "chooseWorld": "בחירת עולם"
@@ -895,27 +879,28 @@
     "circles": {
       "triage-weight": "משקל",
       "triage-temperature": "חום",
-      "triage-oxygen": "סטורציה",
+      "triage-oxygen": "חמצן בדם",
       "triage-pressure": "לחץ דם",
       "tests-blood-test": "בדיקת דם",
-      "tests-urine": "בדיקת שתן",
+      "tests-urine": "בדיקת פיפי",
       "tests-xray": "רנטגן",
       "tests-ultrasound": "אולטרסאונד",
       "tests-ct": "סי־טי",
       "treatment-iv": "עירוי",
       "treatment-medication": "תרופה",
-      "treatment-inhalation": "אינהלציה",
+      "treatment-inhalation": "מסכת שאיפה",
       "treatment-bandage": "תחבושת",
       "treatment-cast": "גבס",
       "treatment-stitches": "תפרים",
-      "decision-discharge": "שחרור הביתה",
+      "decision-discharge": "חוזרים הביתה",
       "decision-hospital": "שהייה בבית החולים"
     },
     "labels": {
       "book": {
         "what": "מה קורה כאן",
         "feel": "מה עלול להיות קשה",
-        "canAsk": "מה אפשר לבקש?"
+        "canAsk": "מה אפשר לבקש?",
+        "more": "למי שרוצה לדעת עוד"
       },
       "adult": {
         "weAreHere": "אנחנו כאן",
@@ -927,7 +912,7 @@
         "anythingElse": "✏️ עוד משהו שעוזר? (לא חובה)",
         "askStaff": "מה לבקש מהצוות",
         "calmDefault": "רגע, נושמים יחד 💙",
-        "cardHint": "אפשר להכין כרטיס קצר לצוות, ולספר בו מה חשוב לדעת על הילד/ה שלכם.",
+        "cardHint": "אפשר להכין כרטיס קצר לצוות, ולספר בו מה חשוב לדעת עליכם.",
         "cardSubtitle": "סמנו את מה שמתאים — פחות משתי דקות. בסוף יוצא כרטיס קצר וגדול, שאפשר להראות לצוות מהמסך.",
         "childMayFeel": "איך זה עשוי להרגיש",
         "distractAria": "מה רוצים לראות",
@@ -951,10 +936,9 @@
         "privacyA": "🔒 הכל נשמר",
         "privacyB": "במכשיר הזה בלבד",
         "privacyC": ", נמחק אחרי 24 שעות, ולא נשלח לשום מקום.",
-        "procedurePrompt": "בחרו את הבדיקות והטיפולים שהרופא/ה ביקש/ה",
+        "procedurePrompt": "בחרו את הבדיקות והטיפולים שהרופא ביקש",
         "readySentences": "מה אפשר לבקש מהצוות?",
         "reasonHintTop": "כך תוכלו לראות מה צפוי לכם היום",
-        "reasonTitle": "למה באתם היום?",
         "routeNote": "זו רק דוגמה. הצוות הרפואי מחליט מה בדיוק יקרה.",
         "sensoryTitle": "מה לצפות כאן",
         "staffNote": "אחות או רופא: בחרו את הבדיקות והטיפולים שהרופא ביקש",
@@ -988,32 +972,32 @@
         },
         {
           "title": "ציוד או אביזרים לבית",
-          "body": "לפעמים צריך בבית ציוד קטן. למשל, כדי להתקלח בלי להרטיב את הגבס, אפשר לעטוף אותו בניילון. אפשר גם לשאול את הרופא/ה אם יש אביזרים שכדאי לקנות, שיקלו על הילד/ה."
+          "body": "לפעמים צריך בבית ציוד קטן. למשל, כדי להתקלח בלי להרטיב את הגבס, אפשר לעטוף אותו בניילון. אפשר גם לשאול את הרופא אם יש אביזרים שכדאי לקנות, שיקלו על הילד."
         },
         {
-          "title": "מעקב אצל רופא/ת הילדים",
-          "body": "חשוב להמשיך במעקב אצל רופא/ת הילדים, לפי ההמלצות. שם מכירים את הילד/ה, וימשיכו ללוות אתכם גם אחרי הביקור."
+          "title": "מעקב אצל רופא הילדים",
+          "body": "חשוב להמשיך במעקב אצל רופא הילדים, לפי ההמלצות. שם מכירים את הילד, וימשיכו ללוות אתכם גם אחרי הביקור."
         }
       ],
       "admission": [
         {
-          "body": "הצוות החליט שצריך להמשיך את הטיפול בבית החולים. הילד/ה יעבור/תעבור למחלקה, ושם ימשיכו לטפל ולעקוב מקרוב."
+          "body": "הצוות החליט שצריך להמשיך את הטיפול בבית החולים. עוברים למחלקה, ושם ימשיכו לטפל ולעקוב מקרוב."
         },
         {
           "title": "המעבר למחלקה",
-          "body": "אחרי ביקור ארוך, גם המעבר עצמו יכול להיות קשה. כדאי לתת לילד/ה זמן והסברים, ולהמשיך עם מה שעזר עד עכשיו."
+          "body": "אחרי ביקור ארוך, גם המעבר עצמו יכול להיות קשה. כדאי לתת לילד זמן והסברים, ולהמשיך עם מה שעזר עד עכשיו."
         },
         {
-          "title": "בחדר האשפוז",
+          "title": "בחדר במחלקה",
           "body": "במחלקה יש חדר חדש, צוות חדש ומקום לא מוכר. אפשר להביא דברים אהובים מהבית, ולספר לצוות המחלקה מה עזר עד עכשיו."
         },
         {
           "title": "תמיכה משפחתית",
-          "body": "מבוגר מהמשפחה נשאר תמיד ליד הילד/ה. לכל ילד/ה יש מיטה וארונית, ולהורה יש כורסה. במחלקה יש כיתה שאפשר לשחק בה, ללמוד וליצור, ויש גם משחקייה."
+          "body": "מבוגר מהמשפחה נשאר תמיד ליד הילד. לכל ילד יש מיטה וארונית, ולהורה יש כורסה. במחלקה יש כיתה שאפשר לשחק בה, ללמוד וליצור, ויש גם משחקייה."
         },
         {
           "title": "חיבור עם צוות המחלקה",
-          "body": "אנחנו מכינים לצוות המחלקה סיכום קצר של כל מה שעזר, כדי שיוכלו להמשיך לטפל בילד/ה בדרך שמתאימה לו/לה."
+          "body": "אנחנו מכינים לצוות המחלקה סיכום קצר של כל מה שעזר, כדי שיוכלו להמשיך לטפל בילד בדרך שמתאימה לו."
         }
       ]
     },
@@ -1037,7 +1021,7 @@
     },
     "tiles": {
       "card": {
-        "title": "חשוב לדעת על הילד/ה שלי",
+        "title": "חשוב לדעת עלינו",
         "desc": "כרטיס התאמות קצר להצגה לצוות"
       },
       "journey": {
@@ -1068,9 +1052,6 @@
         "title": "סוף השביל",
         "desc": "מה קורה בסיום הביקור והחזרה הביתה"
       },
-      "reason": {
-        "title": "למה הגענו?"
-      },
       "feedback": {
         "title": "איך היה?",
         "desc": "ספרו לנו איך היה — כדי שנשתפר"
@@ -1086,12 +1067,10 @@
       "prepare": "איך מתכוננים",
       "ask": "מה אפשר לבקש מהצוות",
       "distract": "🫧 לפתוח פינת הסחת דעת בזמן הפעולה",
-      "note": "הסדר והזמנים עשויים להשתנות לפי החלטת הצוות והעומס במיון.",
-      "videoTitle": "כאן ייכנס סרטון קצר",
-      "videoText": "סרטון אמיתי של {title} מהמלר״ד בלניאדו, או סיפור חברתי מצולם. בדמו זה שמור מקום בלבד — הצילום צריך להיעשות במחלקה עצמה."
+      "note": "הסדר והזמנים עשויים להשתנות לפי החלטת הצוות והעומס במיון."
     },
     "storyCalm": {
-      "subtitle": "כשהילד/ה מוצף/ת, כמה דברים קטנים עוזרים. קחו נשימה — אתם עושים עבודה נהדרת.",
+      "subtitle": "כשיש הצפה, כמה דברים קטנים עוזרים. קחו נשימה — אתם עושים עבודה נהדרת.",
       "breathe": "אפשר לנשום יחד עם העיגול: כשהוא גדל — שואפים. כשהוא קטן — נושפים.",
       "circle": "נשימה",
       "tipsLabel": "מה עוזר עכשיו",
@@ -1101,7 +1080,7 @@
       "dialog": "משפט מוצג לצוות"
     },
     "storyDistract": {
-      "subtitle": "משהו רגוע להסתכל עליו בזמן בדיקה, דקירה או המתנה ארוכה. הילד/ה בוחר/ת מה לראות.",
+      "subtitle": "משהו רגוע להסתכל עליו בזמן בדיקה, דקירה או המתנה ארוכה. הילד בוחר מה לראות.",
       "bubble": "אפשר להסתכל לכאן במקום על היד. אני נשאר איתכם עד שזה נגמר.",
       "aria": "מה רוצים לראות",
       "note": "אם במכשיר מוגדרת \"הפחתת תנועה\", האנימציות לא יזוזו, והבועות והציור יישארו במקום. אפשר גם פשוט לספור יחד עד עשר, וגם זה עוזר להסיח את הדעת.",
@@ -1109,7 +1088,7 @@
     },
     "storyRequests": {
       "subtitle": "מותר לבקש את כל אלה. הצוות רגיל לבקשות כאלה.",
-      "bubble": "אתם המומחים לילד/ה שלכם. אם משהו יעזור — אפשר פשוט לבקש, גם באמצע.",
+      "bubble": "אתם המומחים לילד שלכם. אם משהו יעזור — אפשר פשוט לבקש, גם באמצע.",
       "note": "לא כל דבר אפשרי בכל רגע: זה תלוי במצב הרפואי, בציוד ובעומס. אבל תמיד שווה לשאול."
     },
     "storyFeedback": {
@@ -1129,12 +1108,12 @@
         "מה אפשר לבקש",
         "השיחה הקצרה"
       ],
-      "diagTitle": "האם הילד/ה מאובחן/ת? (לא חובה, אנונימי)",
+      "diagTitle": "יש אבחנה? (לא חובה, אנונימי)",
       "diag": [
-        "מאובחן/ת",
+        "יש אבחנה",
         "בתהליך אבחון",
         "לא",
-        "מעדיף/ה לא לענות"
+        "מעדיפים לא לענות"
       ],
       "diagNote": "זה עוזר לנו להבין מי משתמש בכלי, ולמי הוא עוזר. אין חובה לענות, והתשובה אנונימית.",
       "notesTitle": "עוד משהו שתרצו לספר? (לא חובה)",
@@ -1155,10 +1134,10 @@
           "roni": "השיחה הקצרה"
         },
         "diag": {
-          "diagnosed": "מאובחן/ת",
+          "diagnosed": "יש אבחנה",
           "inProcess": "בתהליך אבחון",
           "no": "לא",
-          "noAnswer": "מעדיף/ה לא לענות"
+          "noAnswer": "מעדיפים לא לענות"
         },
         "rating": {
           "1": "פחות עזר",
@@ -1182,7 +1161,7 @@
       "pdfSaving": "⏳ שומרים את הקובץ…",
       "pdfSaved": "✓ הקובץ נשמר במכשיר (בתיקיית ההורדות)",
       "pdfFailed": "לא הצלחנו לשמור את הקובץ. אפשר לנסות שוב, או להדפיס מהדפדפן ולבחור \"שמירה כ־PDF\".",
-      "sendHint": "לשליחה לצוות: לחצו \"שמירה כ־PDF\", בחרו \"שמירה כ־PDF\" בחלון ההדפסה, ושִׁלחו את הקובץ בעצמכם. הכרטיס נשמר במכשיר הזה בלבד, נמחק אחרי 24 שעות, ושום דבר לא נשלח אוטומטית.",
+      "sendHint": "לשליחה לצוות: לחצו \"שמירה כ־PDF\". בחלון ההדפסה בחרו שוב \"שמירה כ־PDF\", ואז שלחו את הקובץ בעצמכם. הכרטיס נשמר רק במכשיר הזה, נמחק אחרי 24 שעות, ושום דבר לא נשלח לבד.",
       "print": "🖨️ הדפסה"
     },
     "books": {
@@ -1194,13 +1173,13 @@
     },
     "staffSign": {
       "title": "שילוט כניסה מהירה",
-      "subtitle": "דף זה מיועד לצוות. הדפיסו את הקוד והציבו במזכירות, בטריאז׳ ובחדר ההמתנה — משפחות סורקות ונכנסות, ללא הורדה וללא הרשמה.",
+      "subtitle": "דף זה מיועד לצוות. הדפיסו את הקוד והציבו בקבלה, בעמדת האחות ובחדר ההמתנה — משפחות סורקות ונכנסות, ללא הורדה וללא הרשמה.",
       "talkName": "💬 מה שלומי? · לדבר עם רוני",
       "storyName": "🌈 מה שלומי? · המסע של רוני",
       "generating": "יוצר קוד…",
       "scan": "סרקו עם מצלמת הטלפון · ללא הורדה",
       "print": "הדפסה כשילוט",
-      "demoNote": "בדמו הקוד מצביע על הכתובת הנוכחית של הקונספט. בפריסה אמיתית זה הקוד שיוצב בשילוט במלר״ד."
+      "demoNote": "זה הקוד להצבה בשילוט במיון."
     },
     "worldChoiceParent": {
       "title": "בוחרים עולם ומתחילים לשחק",

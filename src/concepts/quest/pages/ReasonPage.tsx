@@ -3,6 +3,8 @@ import { parentPaths } from '../../../data/parent/paths'
 import { useVisitReason } from '../../../hooks/useVisitReason'
 import { useParentTheme as useQuestTheme } from '../useQuestTheme'
 import { useI18n } from '../../../hooks/useI18n'
+import { keyed } from '../../../lib/keyed'
+import homeTexts from '../../../data/parent/home.json'
 import css from '../quest.module.css'
 
 export function ReasonPage() {
@@ -10,17 +12,18 @@ export function ReasonPage() {
   const { theme } = useQuestTheme()
   const { t, lang } = useI18n()
   const localPath = path && parentPaths(lang).find((p) => p.id === path.id)
+  const reasonTx = keyed(homeTexts[lang], 'parent/home').reason
 
   return (
     <div className={css.stagePage} style={{ '--accent': theme.accent } as React.CSSProperties}>
       <div className={css.stageHero} style={{ background: theme.accentSoft }}>
         <span className={css.stageHeroIcon}>🗺️</span>
-        <h1 style={{ color: theme.accent }}>{t('ui.labels.adult.reasonTitle')}</h1>
+        <h1 style={{ color: theme.accent }}>{reasonTx.title}</h1>
         <p className={css.stageHeroHint}>{t('ui.labels.adult.reasonHintTop')}</p>
       </div>
 
       <div className={css.stageBody}>
-        <div className={css.reasonOptions} role="radiogroup" aria-label={t('ui.tiles.reason.title')}>
+        <div className={css.reasonOptions} role="radiogroup" aria-label={reasonTx.aria}>
           {parentPaths(lang).map((p) => {
             const selected = p.id === reasonId
             return (

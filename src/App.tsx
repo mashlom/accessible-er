@@ -1,4 +1,6 @@
+import { useEffect } from 'react'
 import { Navigate, Route, Routes } from 'react-router-dom'
+import { useI18n } from './hooks/useI18n'
 import { KeysOverlay } from './components/KeysOverlay'
 import { ConceptBase, useHistoryTrail } from './concepts/nav'
 import StoryConcept from './concepts/story/StoryConcept'
@@ -15,6 +17,12 @@ import { StandaloneCardShell } from './components/StandaloneCardShell'
  */
 export default function App() {
   useHistoryTrail()
+  // the page's language and direction follow the language on the screen (a screen reader reads Russian as Russian)
+  const { lang, dir } = useI18n()
+  useEffect(() => {
+    document.documentElement.lang = lang
+    document.documentElement.dir = dir
+  }, [lang, dir])
   return (
     <>
     <KeysOverlay />
