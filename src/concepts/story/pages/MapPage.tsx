@@ -1,3 +1,4 @@
+import { useLocation } from 'react-router-dom'
 import { keyed } from '../../../lib/keyed'
 import type { CSSProperties } from 'react'
 import { Scene, Bubble } from '../components/kit'
@@ -24,10 +25,13 @@ const roomTint: Record<MapArea['load'], string> = {
  */
 export function MapPage() {
   const { lang, dir, t } = useI18n()
+  // opened from another page (not a home tile): a \"back\" to it
+  const from = (useLocation().state as { from?: string } | null)?.from
+  const cameFrom = from && from !== '/' ? from : undefined
   const tx = keyed(homeTexts[lang], 'parent/home').mapPage
   return (
     <div dir={dir} lang={lang} className={styles.trailLook} style={{ textAlign: 'start' }}>
-    <Scene title={t('ui.tiles.map.title')} subtitle={tx.subtitle}>
+    <Scene back={cameFrom} title={t('ui.tiles.map.title')} subtitle={tx.subtitle}>
       <div style={{ marginBottom: 'var(--space-4)' }}>
         <Bubble>{tx.bubble}</Bubble>
       </div>

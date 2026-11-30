@@ -178,7 +178,7 @@ export function TrailPage() {
 
       {/* the two ends of the visit, as the last sheet's answers in the worlds: Shevi's house and the red Star of David */}
       <div className={styles.outcomeLinks}>
-        <Link to="/going-home" className={styles.crossLink}>
+        <Link to="/going-home" state={{ from: '/trail' }} className={styles.crossLink}>
           <span className={styles.stopIcon} aria-hidden><LineIcon id="going-home" size={22} /></span>
           {withoutEmoji(t('ui.buttons.discharge'))}
         </Link>

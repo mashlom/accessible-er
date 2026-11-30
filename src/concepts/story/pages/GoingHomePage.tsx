@@ -1,6 +1,6 @@
 import { keyed } from '../../../lib/keyed'
 import { Link } from '../../nav'
-import { useSearchParams } from 'react-router-dom'
+import { useLocation, useSearchParams } from 'react-router-dom'
 import { withoutEmoji } from '../../quest/components/ButtonIcon'
 import { blocksFor } from '../../quest/pages/CelebratePage'
 import { useI18n } from '../../../hooks/useI18n'
@@ -48,12 +48,15 @@ function StayPage() {
 
 export function GoingHomePage() {
   const { lang, dir, t } = useI18n()
+  // opened from another page (not a home tile): a "back" to it
+  const from = (useLocation().state as { from?: string } | null)?.from
+  const cameFrom = from && from !== '/' ? from : undefined
   const tx = keyed(homeTexts[lang], 'parent/home').goingHome
   const [params] = useSearchParams()
   if (params.has('stay')) return <StayPage />
   return (
     <div dir={dir} lang={lang} className={styles.trailLook} style={{ textAlign: 'start' }}>
-    <Scene title={t('ui.tiles.discharge.title')} subtitle={tx.subtitle}>
+    <Scene back={cameFrom} title={t('ui.tiles.discharge.title')} subtitle={tx.subtitle}>
       <div className={styles.tips}>
         {tx.blocks.map(([rawTitle, body], i) => {
           // the first title is the same as the celebration's first title (one key)
