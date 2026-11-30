@@ -71,6 +71,12 @@ export function TrailPage() {
         </Link>
       )}
 
+      {/* where we are: the map is reached from the trail (not from the home) */}
+      <Link to="/map" state={{ from: '/trail' }} className={`${styles.crossLink} ${styles.trailMapLink}`}>
+        <span className={styles.stopIcon} aria-hidden><LineIcon id="map" size={22} /></span>
+        {t('ui.tiles.map.title')}
+      </Link>
+
       <ol className={styles.trail}>
         {parentJourney(lang).map((stage, i) => {
           const isHere = stage.id === currentId
