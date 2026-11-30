@@ -475,8 +475,8 @@ export function WorldMapPage({ underSheet }: { underSheet?: boolean } = {}) {
   const dayStages = stages.filter((st) => (REQUIRED_STAGES as readonly string[]).includes(st.id))
   const doneStages = dayStages.filter((st) => st.status === 'done').length
 
-  // the day map opens its stations one by one, in their order: a station not reached yet does not open (only the
-  // second map has them all open at once)
+  // the day map's stations are finished one by one, in their order; a station not reached yet can still be looked
+  // at (its sheet has only the way back to the map, no "done" button)
   const items: ViewItem[] = REQUIRED_STAGES.map((id) => {
     const skin = theme.stages[id]
     const data = journey.find((j) => j.id === id)
@@ -488,7 +488,7 @@ export function WorldMapPage({ underSheet }: { underSheet?: boolean } = {}) {
       status,
       image: stationPicture(design, id),
       stars: starsFor(data?.procedureIds, id, doneProcedures),
-      onOpen: status === 'locked' ? undefined : () => navigate(conceptPath(to)),
+      onOpen: () => navigate(conceptPath(to)),
     }
   })
 
