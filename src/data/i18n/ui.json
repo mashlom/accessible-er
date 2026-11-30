@@ -3,6 +3,7 @@
     "buttons": {
       "back": "← Back",
       "backToMap": "← Back to map",
+      "firstMap": "First map",
       "done": "I did it! →",
       "worldDone": "I did it! →",
       "backToStation": "Back to the station →",
@@ -405,6 +406,7 @@
     "buttons": {
       "back": "← Назад",
       "backToMap": "← Назад к карте",
+      "firstMap": "Первая карта",
       "done": "У меня получилось! →",
       "worldDone": "Получилось! →",
       "backToStation": "Назад к станции →",
@@ -842,6 +844,7 @@
       "done": "הצלחתי! ←",
       "chooseTests": "לבחירת הבדיקות ←",
       "backToMap": "חזרה למפה →",
+      "firstMap": "המפה הראשונה",
       "showCardNext": "🪪 הצגת הכרטיס לצוות ←",
       "clear": "ניקוי",
       "distractAnimations": "🎬 אנימציות להסחת דעת →",
