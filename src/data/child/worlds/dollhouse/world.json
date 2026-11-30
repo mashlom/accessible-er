@@ -88,10 +88,10 @@
         "choice": "/worlds/dollhouse/art/station-triage.webp"
       },
       "wait-doctor": {
-        "map": "/worlds/dollhouse/art/station-wait-doctor.webp",
+        "map": "/worlds/dollhouse/art/station-wait-results.webp",
         "sheet": "/worlds/dollhouse/art/scene-wait-doctor.webp",
         "panel": "scene",
-        "choice": "/worlds/dollhouse/art/station-wait-doctor.webp"
+        "choice": "/worlds/dollhouse/art/station-wait-results.webp"
       },
       "doctor": {
         "map": "/worlds/dollhouse/art/station-doctor.webp",
@@ -118,10 +118,10 @@
         "choice": "/worlds/dollhouse/art/station-consult.webp"
       },
       "wait-results": {
-        "map": "/worlds/dollhouse/art/station-wait-results.webp",
+        "map": "/worlds/dollhouse/art/station-wait-doctor.webp",
         "sheet": "/worlds/dollhouse/art/scene-wait-results.webp",
         "panel": "scene",
-        "choice": "/worlds/dollhouse/art/station-wait-results.webp"
+        "choice": "/worlds/dollhouse/art/station-wait-doctor.webp"
       },
       "decision": {
         "map": "/worlds/dollhouse/art/station-decision.webp",
