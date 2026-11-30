@@ -8,6 +8,7 @@ import { StageIcon } from '../../../components/StageIcon'
 import { WorldStageSheet } from '../components/WorldStageSheet'
 import { ParentInfo } from '../components/ParentInfo'
 import { WorldProcedureIcons } from '../components/WorldProcedureIcons'
+import { usePageTitle } from '../../../lib/pageTitle'
 import css from '../quest.module.css'
 
 const LAST_REQUIRED = REQUIRED_STAGES[REQUIRED_STAGES.length - 1]
@@ -35,6 +36,7 @@ export function StagePage() {
 
   const data = parentJourney(lang).find((j) => j.id === id)
   const skin = id ? theme.stages[id] : undefined
+  usePageTitle(skin?.label ?? data?.title)
 
   // designed world: the ending station opened before everything is done: a sheet with only the way back
   if (theme.design && id === 'decision') {

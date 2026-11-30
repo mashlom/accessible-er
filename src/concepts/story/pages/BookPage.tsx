@@ -9,6 +9,7 @@ import i18nUi from '../../../data/i18n/ui.json'
 import { LineIcon } from '../../../components/LineIcon'
 import shell from '../story.module.css'
 import styles from '../pages.module.css'
+import { usePageTitle } from '../../../lib/pageTitle'
 
 /**
  * One procedure for the parent: what it is, what it may feel like, how to get
@@ -19,6 +20,7 @@ export function BookPage() {
   const tx = keyed((i18nUi as unknown as Record<'he' | 'en' | 'ru', { procedurePage: Record<string, string> }>)[lang], 'i18n/ui').procedurePage
   const { id } = useParams()
   const procedure = id ? parentProcedure(lang, id) : undefined
+  usePageTitle(procedure?.title)
 
   if (!procedure) return <Navigate to="/show" replace />
 

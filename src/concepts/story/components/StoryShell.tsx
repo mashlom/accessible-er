@@ -42,7 +42,7 @@ export function StoryShell() {
         </header>
         )}
 
-        <main id="main">
+        <main id="main" tabIndex={-1}>
           <Outlet />
         </main>
 

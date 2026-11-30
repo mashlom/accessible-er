@@ -7,6 +7,7 @@ import { useQuestProgress } from '../useQuestProgress'
 import { useI18n } from '../../../hooks/useI18n'
 import { WorldProcedureDetailSheet, stageRoute } from '../components/WorldProcedureDetailSheet'
 import { ParentInfo } from '../components/ParentInfo'
+import { usePageTitle } from '../../../lib/pageTitle'
 import css from '../quest.module.css'
 
 export function ProcedureDetailPage() {
@@ -25,6 +26,7 @@ export function ProcedureDetailPage() {
     : true // procedure with no parent stage — allow
   const procedure = id ? parentProcedure(lang, id) : undefined
   const [variant, setVariant] = useState(0)
+  usePageTitle(procedure?.title)
 
   useEffect(() => { setVariant(0) }, [id])
 
