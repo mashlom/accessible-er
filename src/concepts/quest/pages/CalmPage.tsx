@@ -1,9 +1,9 @@
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import { createPortal } from 'react-dom'
 import { Link, useGoBackTo } from '../../nav'
 import { lockBodyScroll } from '../../../lib/scrollLock'
 import { useParentTheme, useQuestTheme } from '../useQuestTheme'
-import { useLocation } from 'react-router-dom'
+import { useLocation, useNavigate } from 'react-router-dom'
 import { useReturnTo } from '../useReturnTo'
 import { distressTips, readySentences } from '../../../data/support'
 import { AnimatedIcon } from '../../../components/AnimatedIcon'
@@ -35,8 +35,16 @@ export function CalmPage({ look }: { look?: 'home' } = {}) {
   const theme = fromWorld ? world : home ? { ...parent, ...HOME_LOOK } : parent
   const { t, dir } = useI18n()
   const { goBack, leaveState } = useReturnTo('/map')
-  // a sentence shown big on the whole screen, to hold the phone up to the staff
-  const [shown, setShown] = useState<string | null>(null)
+  // a sentence shown big on the whole screen, to hold the phone up to the staff. Its number is in the address
+  // (?say=2), so the browser's back closes it and returns to the list (Yonatan)
+  const navigate = useNavigate()
+  const sayIndex = Number(new URLSearchParams(location.search).get('say'))
+  const shown = location.search.includes('say=') && readySentences[sayIndex] ? readySentences[sayIndex] : null
+  const setShown = (s: string | null) => {
+    if (s) navigate({ search: `?say=${readySentences.indexOf(s)}` }, { state: location.state })
+    else if (window.history.state?.idx > 0) navigate(-1)
+    else navigate({ search: '' }, { replace: true, state: location.state })
+  }
   useEffect(() => {
     if (!shown) return
     const unlock = lockBodyScroll()
@@ -117,10 +125,14 @@ export function CalmPage({ look }: { look?: 'home' } = {}) {
       {shown && createPortal(
         // a tap anywhere still closes it; a visible "back" at the top says so
         <div className={css.calmBig} style={{ color: theme.accent }} onClick={() => setShown(null)} role="dialog" aria-modal="true">
-          <button type="button" className={css.calmBigBack} onClick={() => setShown(null)} aria-label={t('ui.buttons.back')}>
+          <button type="button" className={css.calmBigBack} onClick={(e) => { e.stopPropagation(); setShown(null) }} aria-label={t('ui.buttons.back')}>
             <span aria-hidden>{dir === 'rtl' ? '→' : '←'}</span>
           </button>
           <span className={css.calmBigText} dir="rtl" lang="he">{shown}</span>
+          {/* a big «חזרה» under the words too: the arrow at the top is small (Yonatan) */}
+          <button type="button" className={css.calmBigBackBig} style={{ borderColor: theme.accent, color: theme.accent }} onClick={(e) => { e.stopPropagation(); setShown(null) }}>
+            {t('ui.buttons.back').replace(/[←→]/g, '').trim()}
+          </button>
         </div>,
         document.body,
       )}

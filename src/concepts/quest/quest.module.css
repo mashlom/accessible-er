@@ -4008,3 +4008,19 @@ path.worldTrailLit {
 .hardNowInSheet svg { width: 20px; height: 20px; }
 .sheetFooter:has(.hardNowInSheet) { flex-direction: row; flex-wrap: nowrap; }
 .sheetFooter:has(.hardNowInSheet) > button { flex: 1 1 0; }
+
+/* the big sentence: a big «חזרה» under it */
+.calmBig { grid-auto-flow: row; align-content: center; gap: 32px; }
+.calmBigBackBig {
+  min-height: 56px;
+  min-width: 200px;
+  padding: 12px 32px;
+  border: 2px solid currentColor;
+  border-radius: 999px;
+  background: #fff;
+  font: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  justify-self: center;
+}
