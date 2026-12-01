@@ -1657,3 +1657,33 @@ button.dest {
 .home .reasonStrip svg {
   filter: brightness(0) invert(1);
 }
+
+/* the home's three buttons (the parent's page, the card, the chat) as the tiles: white, rounded corners, a soft
+   shadow, dark words, the icon dark in a lilac square */
+.home .homeParentBtn,
+.home .homePair .homePairBtn {
+  background: #fff;
+  color: var(--h-ink, #0f0341);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(60, 40, 110, 0.08);
+  font-family: Rubik, var(--font);
+}
+.home .homeParentBtn .reasonStripDesc,
+.home .homePair .homePairBtn .reasonStripDesc {
+  color: var(--h-ink, #0f0341);
+  opacity: 1;
+}
+.home .homePair .homePairBtn .reasonStripText { font-weight: 700; }
+.home .homePair .homePairBtn .reasonStripDesc { font-weight: 400; }
+.home .homePair .homePairBtn .reasonStripEmoji {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: var(--h-lilac, #efe7f6);
+}
+.home .homePair .homePairBtn img,
+.home .homePair .homePairBtn svg { filter: none; }
+.home .homeParentBtn:hover,
+.home .homePair .homePairBtn:hover { background: #fff; transform: translateY(-2px); }
