@@ -3996,4 +3996,15 @@ path.worldTrailLit {
   text-decoration: none;
 }
 /* over the parent's sheet: above it */
-.hardNowInSheet { z-index: 1200; bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 72px); }
+.hardNowInSheet {
+  /* in the parent sheet: beside «סגירה» in one row, the same outlined look, each half the row */
+  flex: 1 1 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-decoration: none;
+}
+.hardNowInSheet svg { width: 20px; height: 20px; }
+.sheetFooter:has(.hardNowInSheet) { flex-direction: row; flex-wrap: nowrap; }
+.sheetFooter:has(.hardNowInSheet) > button { flex: 1 1 0; }
