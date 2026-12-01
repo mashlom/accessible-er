@@ -309,9 +309,10 @@ export function ParentSheet({
         )}
 
         {/* Parent side: close. "It's hard for us" is the heart in the bottom right corner (HardNowButton), as on the map. */}
-        <HardNowButton inSheet />
         {(
           <div className={css.sheetFooter}>
+            {/* the heart first (at the right in Hebrew), on the same line as «סגירה» */}
+            <HardNowButton inSheet />
             <button type="button" className={`${css.worldBtn} ${css.worldBtnBack}`} onClick={onClose}>
               {t('ui.buttons.close')}
             </button>
