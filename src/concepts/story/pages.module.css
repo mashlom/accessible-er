@@ -1651,3 +1651,9 @@ button.dest {
 
 /* the home's big button to the parent's page */
 .home .homeParentBtn { min-height: 88px; margin-top: 28px; font-size: 1.15rem; }
+
+/* line icons on the purple buttons: white (Shevi) */
+.home .reasonStrip img,
+.home .reasonStrip svg {
+  filter: brightness(0) invert(1);
+}
