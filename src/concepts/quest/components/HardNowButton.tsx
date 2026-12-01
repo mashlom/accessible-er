@@ -1,23 +1,46 @@
+import { Link as RouterLink, useLocation } from 'react-router-dom'
 import { Link } from '../../nav'
 import { useI18n } from '../../../hooks/useI18n'
 import { withoutEmoji } from './ButtonIcon'
 import css from '../quest.module.css'
+import homePill from '../../../components/HomePill.module.css'
 
-/**
- * "It's hard for us right now": one button for the whole world (the meeting of 30.11), a heart with its words in the
- * screen's bottom right corner, in the top row's pill look (the accessibility button has the left one). It opens the calm page, and back
- * returns to this map.
- */
+const Heart = ({ className = css.worldPillIcon }: { className?: string }) => (
+  <svg viewBox="0 0 24 24" aria-hidden className={className}>
+    <path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" />
+  </svg>
+)
+
+/** In a world's parent sheet: «קשה לנו כרגע» beside «סגירה», in its outlined look */
 export function HardNowButton({ inSheet }: { inSheet?: boolean } = {}) {
   const { t } = useI18n()
   const here = window.location.hash.replace(/^#/, '').split('?')[0]
   return (
     <Link to="/calm" state={{ from: '/map', fromWorld: true, back: here }} className={inSheet ? `${css.worldBtn} ${css.worldBtnBack} ${css.hardNowInSheet}` : `${css.worldPill} ${css.hardNow}`}>
-      {/* on the map: the top row's pill; in the parent sheet: the look of «סגירה» beside it */}
-      <svg viewBox="0 0 24 24" aria-hidden className={css.worldPillIcon}>
-        <path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" />
-      </svg>
+      <Heart />
       {withoutEmoji(t('ui.buttons.oceanHardNow'))}
     </Link>
+  )
+}
+
+/** Where the corner heart is not shown: the calm page itself, the staff's screens, and a world's sheets (they have their own) */
+const HIDDEN = [/^\/story\/calm$/, /^\/card\/view$/, /^\/story\/settings$/, /^\/quest\/[^/]+\/(stage|procedure|procedures|celebrate|shop)\b/, /^\/quest\/?$/]
+
+/**
+ * "It's hard for us right now" on every screen, in the same place: the bottom right corner (the accessibility button
+ * has the left one), in the worlds' top-row pill look. From a world it opens the calm page in the world's colours;
+ * back returns to the screen it came from.
+ */
+export function CornerHardNow() {
+  const { t } = useI18n()
+  const { pathname } = useLocation()
+  if (HIDDEN.some((re) => re.test(pathname))) return null
+  const world = /^\/quest\/[^/]+\//.test(pathname)
+  return (
+    // the same look as each screen's «דף הבית»: the worlds' dark pill, the parents' pages' white pill
+    <RouterLink to="/story/calm" state={{ from: pathname, fromWorld: world, back: pathname }} className={world ? `${css.worldPill} ${css.hardNow}` : `${homePill.pill} ${css.hardNow}`}>
+      <Heart className={world ? css.worldPillIcon : homePill.icon} />
+      {withoutEmoji(t('ui.buttons.oceanHardNow'))}
+    </RouterLink>
   )
 }
