@@ -1660,7 +1660,6 @@ button.dest {
 
 /* the home's three buttons (the parent's page, the card, the chat) as the tiles: white, rounded corners, a soft
    shadow, dark words, the icon dark in a lilac square */
-.home .homeParentBtn,
 .home .homePair .homePairBtn {
   background: #fff;
   color: var(--h-ink, #0f0341);
@@ -1668,7 +1667,6 @@ button.dest {
   box-shadow: 0 4px 20px rgba(60, 40, 110, 0.08);
   font-family: Rubik, var(--font);
 }
-.home .homeParentBtn .reasonStripDesc,
 .home .homePair .homePairBtn .reasonStripDesc {
   color: var(--h-ink, #0f0341);
   opacity: 1;
@@ -1686,5 +1684,7 @@ button.dest {
 }
 .home .homePair .homePairBtn img,
 .home .homePair .homePairBtn svg { filter: none; }
-.home .homeParentBtn:hover,
 .home .homePair .homePairBtn:hover { background: #fff; transform: translateY(-2px); }
+
+/* the button to the parent's page stays purple (it leads on), with rounded corners like the cards under it */
+.home .homeParentBtn { border-radius: 12px; }
