@@ -5,6 +5,7 @@ import { focusMain } from './lib/focusMain'
 import MashlomA11y from '@mashlom.me/a11y'
 import { useI18n } from './hooks/useI18n'
 import { KeysOverlay } from './components/KeysOverlay'
+import { CornerHardNow } from './concepts/quest/components/HardNowButton'
 import { ConceptBase, useHistoryTrail } from './concepts/nav'
 import StoryConcept from './concepts/story/StoryConcept'
 import TalkConcept from './concepts/talk/TalkConcept'
@@ -72,6 +73,8 @@ export default function App() {
       {t('ui.shell.skipToContent')}
     </a>
     <KeysOverlay />
+    {/* «קשה לנו כרגע» in the bottom right corner of every screen */}
+    <CornerHardNow />
     <Routes>
       {/* the start of the site is the story home; the old concept menu address falls back to it */}
       <Route index element={<Navigate to="/story" replace />} />

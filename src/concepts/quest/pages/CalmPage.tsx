@@ -27,6 +27,8 @@ export function CalmPage({ look }: { look?: 'home' } = {}) {
   const fromWorld = from?.fromWorld === true
   // the home's look only from the home: from a world it keeps the world's look and its "back" to the world
   const home = look === 'home' && !fromWorld
+  // opened from another page than the home (the parent's page, the corner heart): a back arrow to it
+  const cameFrom = (location.state as { from?: string } | null)?.from
   // from a world: back to that world, where the parent was
   const world = useQuestTheme().theme
   const parent = useParentTheme().theme
@@ -45,9 +47,9 @@ export function CalmPage({ look }: { look?: 'home' } = {}) {
 
   return (
     <div className={home ? `${css.stagePage} ${css.cardPageHome}` : css.stagePage}>
-      {/* opened from the parent's page (home look): a back arrow to it */}
-      {home && (location.state as { from?: string } | null)?.from === '/parent' && (
-        <TitleRow fallback="/parent"><span /></TitleRow>
+      {/* opened from another page (home look): a back arrow to it */}
+      {home && cameFrom && cameFrom !== '/' && (
+        <TitleRow fallback={cameFrom}><span /></TitleRow>
       )}
       {/* ── Child zone ── */}
       <div className={css.stageHero} style={{ background: home ? 'transparent' : theme.accentSoft }}>
