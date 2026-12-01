@@ -1,5 +1,6 @@
 import type { KeyboardEvent, MouseEvent, ReactNode } from 'react'
 import { useBack } from '../../nav'
+import { useLocation } from 'react-router-dom'
 import { useI18n } from '../../../hooks/useI18n'
 import styles from '../story.module.css'
 
@@ -45,6 +46,9 @@ export function Scene({
   children: ReactNode
 }) {
   const heading = <h1 className={styles.sceneTitle}>{title}</h1>
+  // opened from the parent's page: back to it (a page opened from the home has the top bar's home pill instead)
+  const from = (useLocation().state as { from?: string } | null)?.from
+  back = back ?? (from === '/parent' ? '/parent' : undefined)
   return (
     <div className={styles.page}>
       <header className={styles.sceneHead}>

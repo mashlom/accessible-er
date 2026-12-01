@@ -10,6 +10,7 @@ import { AnimatedIcon } from '../../../components/AnimatedIcon'
 import { useI18n } from '../../../hooks/useI18n'
 import { LineIcon } from '../../../components/LineIcon'
 import css from '../quest.module.css'
+import { TitleRow } from '../../story/components/kit'
 
 // the tip that links to the distraction page: found by its place in the data, so it works in every language
 const REDUCE_STIMULATION_TIP = distressTips.findIndex((tip) => tip.id === 'less-stimuli')
@@ -43,6 +44,10 @@ export function CalmPage({ look }: { look?: 'home' } = {}) {
 
   return (
     <div className={home ? `${css.stagePage} ${css.cardPageHome}` : css.stagePage}>
+      {/* opened from the parent's page (home look): a back arrow to it */}
+      {home && (location.state as { from?: string } | null)?.from === '/parent' && (
+        <TitleRow fallback="/parent"><span /></TitleRow>
+      )}
       {/* ── Child zone ── */}
       <div className={css.stageHero} style={{ background: home ? 'transparent' : theme.accentSoft }}>
         <AnimatedIcon emoji="😌" size={200} className={`${css.stageHeroImg} ${css.calmBreath}`} />
