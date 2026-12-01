@@ -1,7 +1,7 @@
 import { Route, Routes } from 'react-router-dom'
 import { Navigate } from '../nav'
 import { StoryShell } from './components/StoryShell'
-import { WorldPage } from './pages/WorldPage'
+import { WorldPage, ParentPage } from './pages/WorldPage'
 import { ReasonPage } from './pages/ReasonPage'
 import { TrailPage } from './pages/TrailPage'
 import { ShowPage } from './pages/ShowPage'
@@ -22,6 +22,7 @@ export default function StoryConcept() {
     <Routes>
       <Route element={<StoryShell />}>
         <Route index element={<WorldPage />} />
+        <Route path="parent" element={<ParentPage />} />
         <Route path="reason" element={<ReasonPage />} />
         <Route path="trail" element={<TrailPage />} />
         <Route path="wait-times" element={<WaitTimesPage />} />

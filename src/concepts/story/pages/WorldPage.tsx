@@ -13,6 +13,7 @@ import shell from '../story.module.css'
 import styles from '../pages.module.css'
 import { themes } from '../../quest/themes'
 import { LineIcon } from '../../../components/LineIcon'
+import { TitleRow } from '../components/kit'
 
 /** The stages of the home, in the design's order; the names and descriptions come from parent/home.json */
 const destinations = [
@@ -55,10 +56,8 @@ function tileText(lang: HomeLang, id: string): Tile {
  * activities), then the parent's centre with the tiles of every stage.
  */
 export function WorldPage() {
-  const { path } = useVisitReason()
   const { lang, dir } = useI18n()
   const tx = keyed(homeTexts[lang as HomeLang], 'parent/home') ?? keyed(homeTexts.he, 'parent/home')
-  const reasonLabel = path ? parentPaths(lang as HomeLang).find((p) => p.id === path.id)?.label ?? '' : ''
 
   return (
     <div className={`${shell.page} ${styles.home}`} dir={dir} lang={lang}>
@@ -116,9 +115,57 @@ export function WorldPage() {
         </div>
       </section>
 
-      <div className={styles.sectionHead}>
-        <h2 className={styles.worldLabel}>{tx.parentLabel}</h2>
+      {/* the parent's area is one big button to its own page (the meeting of 30.11, Yonatan); the card and the chat beside it */}
+      <Link to="/parent" state={{ from: '/' }} className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homeBannerAsReason} ${styles.homeParentBtn}`}>
+        <span className={styles.reasonStripText}>
+          {tx.parentLabel}
+          <span className={styles.reasonStripDesc}>{tx.parentDesc}</span>
+        </span>
+      </Link>
+
+      {/* two buttons in one row: the card for the staff and the chat */}
+      <div className={styles.homePair}>
+        <Link to="/card" state={{ from: '/' }} className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homePairBtn}`}>
+          <span className={styles.reasonStripEmoji} aria-hidden><LineIcon id="card" emoji="🪪" size={22} /></span>
+          <span className={styles.reasonStripText}>
+            {tileText(lang as HomeLang, 'card').name}
+            <span className={styles.reasonStripDesc}>{tileText(lang as HomeLang, 'card').desc}</span>
+          </span>
+        </Link>
+        <button type="button" className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homePairBtn}`} onClick={openHelper}>
+          <span className={styles.reasonStripEmoji} aria-hidden><LineIcon id="talk" emoji="💬" size={22} /></span>
+          <span className={styles.reasonStripText}>
+            {tx.talk.title}
+            <span className={styles.reasonStripDesc}>{tx.talk.desc}</span>
+          </span>
+        </button>
       </div>
+
+      {/* the credits of the animations and the pictures (CC BY 4.0 and the AI disclosure) */}
+      <footer className={styles.footNote}>
+        <p>{tx.credits.disclaimer}</p>
+        <details className={styles.footCredits}>
+          <summary>{tx.credits.short}</summary>
+          <p>{tx.credits.animations}</p>
+        </details>
+      </footer>
+    </div>
+  )
+}
+
+/** The parent's page (from the home's big button): why we came, the six tiles and "how was it?" */
+export function ParentPage() {
+  const { path } = useVisitReason()
+  const { lang, dir } = useI18n()
+  const tx = keyed(homeTexts[lang as HomeLang], 'parent/home') ?? keyed(homeTexts.he, 'parent/home')
+  const reasonLabel = path ? parentPaths(lang as HomeLang).find((p) => p.id === path.id)?.label ?? '' : ''
+  return (
+    <div className={`${shell.page} ${styles.home}`} dir={dir} lang={lang}>
+      <header className={styles.sectionHead} style={{ flexDirection: 'column', alignItems: 'stretch' }}>
+        <TitleRow fallback="/">
+          <h1 className={styles.worldLabel} style={{ margin: 0 }}>{tx.parentLabel}</h1>
+        </TitleRow>
+      </header>
       <p className={styles.sectionDesc}>{tx.parentDesc}</p>
       {path ? (
         <div className={styles.reasonStrip}>
@@ -142,24 +189,6 @@ export function WorldPage() {
         </Link>
       )}
 
-      {/* two buttons in one row: the card for the staff and the chat */}
-      <div className={styles.homePair}>
-        <Link to="/card" state={{ from: '/' }} className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homePairBtn}`}>
-          <span className={styles.reasonStripEmoji} aria-hidden><LineIcon id="card" emoji="🪪" size={22} /></span>
-          <span className={styles.reasonStripText}>
-            {tileText(lang as HomeLang, 'card').name}
-            <span className={styles.reasonStripDesc}>{tileText(lang as HomeLang, 'card').desc}</span>
-          </span>
-        </Link>
-        <button type="button" className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homePairBtn}`} onClick={openHelper}>
-          <span className={styles.reasonStripEmoji} aria-hidden><LineIcon id="talk" emoji="💬" size={22} /></span>
-          <span className={styles.reasonStripText}>
-            {tx.talk.title}
-            <span className={styles.reasonStripDesc}>{tx.talk.desc}</span>
-          </span>
-        </button>
-      </div>
-
       {/* six tiles; the wait times and the map are inside the trail, staying in the hospital inside the end of the trail */}
       <nav className={styles.destGrid}>
         {destinations.map((d) => {
@@ -168,7 +197,7 @@ export function WorldPage() {
             <Link
               key={d.to}
               to={d.to}
-              state={{ from: '/' }}
+              state={{ from: '/parent' }}
               className={styles.dest}
               style={{ '--tint': d.tint } as CSSProperties}
             >
@@ -184,21 +213,13 @@ export function WorldPage() {
 
       {/* "how was it?" at the end of the page: it is for the end of the visit */}
       {/* the same look as "why did we come today?": the title and its line, no icon */}
-      <Link to="/feedback" state={{ from: '/' }} className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homeBannerAsReason}`}>
+      <Link to="/feedback" state={{ from: '/parent' }} className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homeBannerAsReason}`}>
         <span className={styles.reasonStripText}>
           {tileText(lang as HomeLang, 'feedback').name}
           <span className={styles.reasonStripDesc}>{tileText(lang as HomeLang, 'feedback').desc}</span>
         </span>
       </Link>
 
-      {/* the credits of the animations and the pictures (CC BY 4.0 and the AI disclosure) */}
-      <footer className={styles.footNote}>
-        <p>{tx.credits.disclaimer}</p>
-        <details className={styles.footCredits}>
-          <summary>{tx.credits.short}</summary>
-          <p>{tx.credits.animations}</p>
-        </details>
-      </footer>
     </div>
   )
 }

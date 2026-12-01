@@ -1,3 +1,4 @@
+import { useLocation } from 'react-router-dom'
 import { keyed } from '../../../lib/keyed'
 import { useI18n } from '../../../hooks/useI18n'
 import { useState } from 'react'
@@ -11,6 +12,7 @@ import { usePersistentState } from '../../../hooks/usePersistentState'
 import { DAY_MS } from '../../../lib/storage'
 import shell from '../story.module.css'
 import styles from '../pages.module.css'
+import { TitleRow } from '../components/kit'
 import { LineIcon } from '../../../components/LineIcon'
 
 /**
@@ -23,6 +25,7 @@ import { LineIcon } from '../../../components/LineIcon'
  * concepts mid-visit keeps their place.
  */
 export function TrailPage() {
+  const fromParent = (useLocation().state as { from?: string } | null)?.from === '/parent'
   const { lang, dir, t } = useI18n()
   const tx = keyed(homeTexts[lang], 'parent/home').trail
   const home = keyed(homeTexts[lang], 'parent/home')
@@ -40,10 +43,16 @@ export function TrailPage() {
   return (
     <div className={`${shell.page} ${styles.trailLook}`} dir={dir} lang={lang}>
       <header className={styles.trailHead}>
-        <h1 className={styles.trailTitle}>
-          {t('ui.tiles.journey.title')}
-          <span className={styles.trailLead}>{tx.lead}</span>
-        </h1>
+        {(() => {
+          const title = (
+            <h1 className={styles.trailTitle}>
+              {t('ui.tiles.journey.title')}
+              <span className={styles.trailLead}>{tx.lead}</span>
+            </h1>
+          )
+          // opened from the parent's page: back to it
+          return fromParent ? <TitleRow fallback="/parent">{title}</TitleRow> : title
+        })()}
         <p className={styles.trailSub}>{tx.together}</p>
         <p className={styles.trailSub}>{tx.subtitle}</p>
       </header>
