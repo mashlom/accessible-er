@@ -20,7 +20,7 @@ export function mailtoTeam(topic: string, body: string): string {
   return `mailto:${TEAM_EMAIL}?subject=${encodeURIComponent(mailSubject(topic))}&body=${encodeURIComponent(body)}`
 }
 
-const escapeHtml = (s: string) =>
+export const escapeHtml = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
 /**
@@ -39,8 +39,16 @@ export function sendToEr(topic: string, text: string): Promise<void> {
   return send(`${MAIL_API}?recipient=${ER_RECIPIENT}`, topic, text)
 }
 
-async function send(url: string, topic: string, text: string): Promise<void> {
-  const html = `<div dir="rtl">${escapeHtml(text).replace(/\n/g, '<br>')}</div>`
+/** Sends a ready HTML mail to the ER's staff (the care card, laid out) */
+export function sendHtmlToEr(topic: string, html: string): Promise<void> {
+  return post(`${MAIL_API}?recipient=${ER_RECIPIENT}`, topic, html)
+}
+
+function send(url: string, topic: string, text: string): Promise<void> {
+  return post(url, topic, `<div dir="rtl">${escapeHtml(text).replace(/\n/g, '<br>')}</div>`)
+}
+
+async function post(url: string, topic: string, html: string): Promise<void> {
   const response = await fetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
