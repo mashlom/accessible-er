@@ -20,12 +20,13 @@ const HOME_LOOK = { accent: '#6f4691', accentSoft: '#efe7f6' }
 
 /** `look="home"`: opened from the home's tile, in the home's look and without "back" (the top bar goes home); the smile stays */
 export function CalmPage({ look }: { look?: 'home' } = {}) {
-  const home = look === 'home'
   // opened from a world: that world's colours; otherwise the parent's turquoise
   const location = useLocation()
   const goBackTo = useGoBackTo()
   const from = location.state as { fromWorld?: boolean; back?: string } | null
   const fromWorld = from?.fromWorld === true
+  // the home's look only from the home: from a world it keeps the world's look and its "back" to the world
+  const home = look === 'home' && !fromWorld
   // from a world: back to that world, where the parent was
   const world = useQuestTheme().theme
   const parent = useParentTheme().theme

@@ -8,6 +8,7 @@ import { useI18n } from '../../../hooks/useI18n'
 import { dotsAlong } from './trails'
 import type { Pt, Scene, Trail, WorldDesign } from '../themes'
 import { WorldTopRow } from '../components/WorldTopRow'
+import { HardNowButton } from '../components/HardNowButton'
 import css from '../quest.module.css'
 
 export type { Pt, Scene, Slot } from '../themes'
@@ -317,6 +318,7 @@ export function WorldMapView({ portrait, landscape, items, underSheet, progress,
         </>
       )}
       <WorldTopRow backTo={backTo} />
+      {!underSheet && <HardNowButton />}
       {(starsTotal ?? 0) > 0 && (
         <div
           className={wide ? `${css.worldStarsTotal} ${css.worldStarsTotalWide}` : css.worldStarsTotal}
