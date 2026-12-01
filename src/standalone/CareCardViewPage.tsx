@@ -5,8 +5,8 @@ import i18nUi from '../data/i18n/ui.json'
 import { DAY_MS } from '../lib/storage'
 import { emptyCard, isCardEmpty, type CareCard } from '../data/careCard'
 import { useState } from 'react'
-import { CareCardView, careCardHeading, careCardText } from '../components/careCard/CareCardView'
-import { sendToEr } from '../lib/mail'
+import { CareCardView, careCardHeading, careCardMailHtml } from '../components/careCard/CareCardView'
+import { sendHtmlToEr } from '../lib/mail'
 import { LineIcon } from '../components/LineIcon'
 import styles from './CareCardViewPage.module.css'
 
@@ -40,7 +40,11 @@ export function CareCardViewPage() {
   const sendMail = async () => {
     setMail('sending')
     try {
-      await sendToEr(cv.emailTopic, careCardText(card))
+      const pad = (n: number) => String(n).padStart(2, '0')
+      const now = new Date()
+      const date = `${pad(now.getDate())}/${pad(now.getMonth() + 1)}/${now.getFullYear()}`
+      const logo = new URL(`${import.meta.env.BASE_URL}mail/laniado-logo.png`, window.location.origin).href
+      await sendHtmlToEr(cv.emailTopic, careCardMailHtml(card, cv.emailFooter.replace('{date}', date), logo))
       setMail('sent')
     } catch (error) {
       console.warn(error)
