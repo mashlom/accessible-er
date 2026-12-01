@@ -1673,7 +1673,8 @@ button.dest {
   color: var(--h-ink, #0f0341);
   opacity: 1;
 }
-.home .homePair .homePairBtn .reasonStripText { font-weight: 700; }
+.home .homePair .homePairBtn .reasonStripText { font-weight: 700; line-height: 1.25; }
+.home .homePair .homePairBtn .reasonStripDesc { display: block; margin-top: 6px; line-height: 1.35; }
 .home .homePair .homePairBtn .reasonStripDesc { font-weight: 400; }
 .home .homePair .homePairBtn .reasonStripEmoji {
   width: 36px;
