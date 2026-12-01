@@ -24,7 +24,7 @@ export function HardNowButton({ inSheet }: { inSheet?: boolean } = {}) {
 }
 
 /** Where the corner heart is not shown: the calm page itself, the staff's screens, and a world's sheets (they have their own) */
-const HIDDEN = [/^\/story\/calm$/, /^\/card\/view$/, /^\/story\/settings$/, /^\/quest\/[^/]+\/(stage|procedure|procedures|celebrate|shop)\b/, /^\/quest\/?$/]
+const HIDDEN = [/^\/story\/calm$/, /^\/card\/view$/, /^\/story\/settings$/, /^\/quest\/[^/]+\/(stage|procedure|procedures|celebrate|shop)\b/]
 
 /**
  * "It's hard for us right now" on every screen, in the same place: the bottom right corner (the accessibility button
