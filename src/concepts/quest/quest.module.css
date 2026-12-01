@@ -3987,34 +3987,13 @@ path.worldTrailLit {
   font-weight: 300;
 }
 
-/* "it's hard for us right now": a white pill with a heart, fixed in the bottom right corner of the world's map */
+/* "it's hard for us right now": the top row's pill (worldPill), fixed in the bottom right corner of the world */
 .hardNow {
   position: fixed;
   z-index: 40;
   right: max(16px, env(safe-area-inset-right, 0px));
   bottom: max(16px, env(safe-area-inset-bottom, 0px));
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 48px;
-  padding: 6px 16px 6px 8px;
-  border-radius: 999px;
-  background: #fff;
-  color: #6f4691;
-  font-family: Rubik, var(--font);
-  font-size: 16px;
-  font-weight: 700;
   text-decoration: none;
-  box-shadow: 0 4px 16px rgba(15, 3, 65, 0.25);
-}
-.hardNow:focus-visible { outline: 3px solid #6f4691; outline-offset: 2px; }
-.hardNowHeart {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: #efe7f6;
 }
 /* over the parent's sheet: above it */
 .hardNowInSheet { z-index: 1200; bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 72px); }
