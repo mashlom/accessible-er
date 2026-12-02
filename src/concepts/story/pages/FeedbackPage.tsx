@@ -11,6 +11,8 @@ import { useI18n } from '../../../hooks/useI18n'
 import i18nUi from '../../../data/i18n/ui.json'
 import { sendToTeam } from '../../../lib/mail'
 import { useRadioGroup } from '../../../hooks/useRadioGroup'
+import { themes } from '../../quest/themes'
+import { worldText } from '../../../data/child/worlds'
 
 type FeedbackTexts = {
   subtitle: string
@@ -18,6 +20,9 @@ type FeedbackTexts = {
   faces: string[]
   helpTitle: string
   help: string[]
+  worldTitle: string
+  worldNone: string
+  worldNoteTitle: string
   diagTitle: string
   diag: string[]
   diagNote: string
@@ -35,20 +40,27 @@ type FeedbackTexts = {
 const HELP_IDS = ['trail', 'tests', 'map', 'calm', 'ask', 'roni'] as const
 const DIAG_IDS = ['diagnosed', 'inProcess', 'no', 'noAnswer'] as const
 const RATINGS = [1, 2, 3] as const
-type TeamWords = { help: Record<string, string>; diag: Record<string, string>; rating: Record<string, string>; unset: string; none: string; topic: string; labels: Record<string, string> }
+// the worlds in the app's order, then "none" (issue #250: which world the child chose, what fit, what was missing)
+const WORLD_IDS = [...themes.map((w) => w.id), 'none']
+type TeamWords = { help: Record<string, string>; diag: Record<string, string>; rating: Record<string, string>; unset: string; none: string; noWorld: string; topic: string; labels: Record<string, string> }
 const team = keyed((i18nUi as unknown as { he: { storyFeedback: { team: TeamWords } } }).he, 'i18n/ui').storyFeedback.team
 
 interface Feedback {
   rating: number | null
   helped: string[]
   diagnosis: string | null
+  world?: string | null
+  worldNote?: string
   note: string
 }
 
-function buildText({ rating, helped, diagnosis, note }: Feedback) {
+function buildText({ rating, helped, diagnosis, world, worldNote, note }: Feedback) {
+  const worldName = world === 'none' ? team.noWorld : world ? worldText(world, 'he')?.name ?? world : team.unset
   return [
     `${team.labels.rating}: ${rating ? team.rating[String(rating)] : team.unset}`,
     `${team.labels.helped}: ${helped.length ? helped.map((id) => team.help[id]).join(', ') : team.none}`,
+    `${team.labels.world}: ${worldName}`,
+    ...(world && world !== 'none' ? [`${team.labels.worldNote}: ${worldNote?.trim() || team.none}`] : []),
     `${team.labels.diagnosis}: ${diagnosis ? team.diag[diagnosis] : team.unset}`,
     `${team.labels.note}: ${note.trim() || team.none}`,
   ].join('\n')
@@ -63,17 +75,22 @@ export function FeedbackPage() {
   const [helped, setHelped] = useState<string[]>(saved?.helped ?? [])
   const [diagnosis, setDiagnosis] = useState<string | null>(saved?.diagnosis ?? null)
   const [note, setNote] = useState(saved?.note ?? '')
+  const [world, setWorld] = useState<string | null>(saved?.world ?? null)
+  const [worldNote, setWorldNote] = useState(saved?.worldNote ?? '')
+  const worldTitleId = useId()
+  const worldNoteId = useId()
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'failed'>('idle')
   const noteId = useId()
   const ratingTitleId = useId()
   const diagTitleId = useId()
   // the two single-choice questions are radio groups (WCAG 4.1.2): arrows move and choose, one Tab stop each
   const ratingRadio = useRadioGroup(RATINGS, rating, setRating, dir)
+  const worldRadio = useRadioGroup(WORLD_IDS, world, setWorld, dir)
   const diagRadio = useRadioGroup(DIAG_IDS, diagnosis as (typeof DIAG_IDS)[number] | null, setDiagnosis, dir)
 
   // the feedback goes straight to the team's mail (mashlom.me@gmail.com); a copy stays on this device
   async function submit() {
-    const feedback = { rating, helped, diagnosis, note }
+    const feedback = { rating, helped, diagnosis, world, worldNote, note }
     setSaved(feedback)
     setStatus('sending')
     try {
@@ -144,6 +161,35 @@ export function FeedbackPage() {
           </div>
         </Panel>
 
+        <Panel title={tx.worldTitle} emoji="🗺️" icon={<LineIcon id="map" size={22} />} titleId={worldTitleId}>
+          <div className={shell.chipRow} role="radiogroup" aria-labelledby={worldTitleId}>
+            {WORLD_IDS.map((id, i) => (
+              <ChipButton
+                key={id}
+                on={world === id}
+                onClick={(e) => setWorld(world === id && e.detail > 0 ? null : id)}
+                radio={worldRadio(i)}
+              >
+                {id === 'none' ? tx.worldNone : worldText(id, lang)?.name ?? id}
+              </ChipButton>
+            ))}
+          </div>
+          {world && world !== 'none' && (
+            <>
+              <label htmlFor={worldNoteId} style={{ display: 'block', marginTop: 12, fontWeight: 600 }}>
+                {tx.worldNoteTitle}
+              </label>
+              <textarea
+                id={worldNoteId}
+                className={styles.textarea}
+                value={worldNote}
+                onChange={(e) => setWorldNote(e.target.value)}
+                rows={2}
+              />
+            </>
+          )}
+        </Panel>
+
         <Panel title={tx.diagTitle} emoji="🧩" icon={<LineIcon id="puzzle" size={22} />} titleId={diagTitleId}>
           <div className={shell.chipRow} role="radiogroup" aria-labelledby={diagTitleId}>
             {DIAG_IDS.map((opt, i) => (
@@ -182,7 +228,7 @@ export function FeedbackPage() {
           type="button"
           className={shell.bigBtn}
           onClick={submit}
-          disabled={status === 'sending' || (rating === null && helped.length === 0 && !note.trim())}
+          disabled={status === 'sending' || (rating === null && helped.length === 0 && !world && !note.trim())}
           aria-busy={status === 'sending'}
         >
           {status === 'sending' ? tx.sending : tx.submit}

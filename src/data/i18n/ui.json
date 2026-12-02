@@ -306,6 +306,9 @@
         "What I can ask for",
         "The short chat"
       ],
+      "worldTitle": "Which world did the child play in?",
+      "worldNone": "We didn't play in any world",
+      "worldNoteTitle": "What fit in the world, and what was missing? (optional)",
       "diagTitle": "Is the child diagnosed? (optional, anonymous)",
       "diag": [
         "Diagnosed",
@@ -348,9 +351,12 @@
           "rating": "דירוג",
           "helped": "מה עזר",
           "diagnosis": "אבחון",
-          "note": "הערה"
+          "note": "הערה",
+          "world": "עולם",
+          "worldNote": "על העולם"
         },
-        "topic": "פידבק"
+        "topic": "פידבק",
+        "noWorld": "לא שיחקו"
       }
     },
     "cardView": {
@@ -710,6 +716,9 @@
         "Что можно попросить",
         "Короткий разговор"
       ],
+      "worldTitle": "В каком мире играл ребёнок?",
+      "worldNone": "Не играли ни в одном мире",
+      "worldNoteTitle": "Что подошло в мире и чего не хватило? (необязательно)",
       "diagTitle": "Есть ли у ребёнка диагноз? (необязательно, анонимно)",
       "diag": [
         "Есть диагноз",
@@ -752,9 +761,12 @@
           "rating": "דירוג",
           "helped": "מה עזר",
           "diagnosis": "אבחון",
-          "note": "הערה"
+          "note": "הערה",
+          "world": "עולם",
+          "worldNote": "על העולם"
         },
-        "topic": "פידבק"
+        "topic": "פידבק",
+        "noWorld": "לא שיחקו"
       }
     },
     "cardView": {
@@ -1114,6 +1126,9 @@
         "מה אפשר לבקש",
         "השיחה הקצרה"
       ],
+      "worldTitle": "באיזה עולם הילד שיחק?",
+      "worldNone": "לא שיחקנו באף עולם",
+      "worldNoteTitle": "מה התאים בעולם, ומה היה חסר? (לא חובה)",
       "diagTitle": "יש אבחנה? (לא חובה, אנונימי)",
       "diag": [
         "יש אבחנה",
@@ -1156,9 +1171,12 @@
           "rating": "דירוג",
           "helped": "מה עזר",
           "diagnosis": "אבחון",
-          "note": "הערה"
+          "note": "הערה",
+          "world": "עולם",
+          "worldNote": "על העולם"
         },
-        "topic": "פידבק"
+        "topic": "פידבק",
+        "noWorld": "לא שיחקו"
       }
     },
     "cardView": {
