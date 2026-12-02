@@ -51,7 +51,7 @@
       "consult": {
         "label": "הינשופה באה לבקר",
         "hint": "הינשופה החכמה באה לעזור",
-        "story": "לפעמים הדובי קורא לינשופה החכמה, שיודעת הרבה על דבר אחד. גם במיון לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא אומר שמשהו רע. פשוט רוצים לדעת עוד.",
+        "story": "לפעמים הדובי קורא לינשופה החכמה, שיודעת הרבה על דבר אחד. השומר מביא לה מכתב מהדובי. גם במיון לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא אומר שמשהו רע. פשוט רוצים לדעת עוד.",
         "done": "הכרנו!"
       },
       "wait-results": {
@@ -282,7 +282,7 @@
       "consult": {
         "label": "The Owl Comes to Visit",
         "hint": "The wise owl comes to help",
-        "story": "Sometimes the teddy bear calls the wise owl, who knows a lot about one thing. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong. They just want to know more.",
+        "story": "Sometimes the teddy bear calls the wise owl, who knows a lot about one thing. The toy soldier brings her a letter from the teddy bear. In the ER too, sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong. They just want to know more.",
         "done": "We met!"
       },
       "wait-results": {
@@ -513,7 +513,7 @@
       "consult": {
         "label": "Сова приходит в гости",
         "hint": "Мудрая сова приходит помочь",
-        "story": "Иногда мишка зовёт мудрую сову, которая много знает об одной вещи. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо. Просто хотят узнать больше.",
+        "story": "Иногда мишка зовёт мудрую сову, которая много знает об одной вещи. Солдатик приносит ей письмо от мишки. В приёмном покое тоже иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо. Просто хотят узнать больше.",
         "done": "Познакомились!"
       },
       "wait-results": {

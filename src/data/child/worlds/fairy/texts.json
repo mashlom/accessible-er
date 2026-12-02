@@ -44,8 +44,8 @@
       },
       "treatment": {
         "label": "שרביט הריפוי",
-        "hint": "הגמד הגנן מטפל במה שצריך",
-        "story": "עם שרביט הריפוי, הגמד הגנן מטפל במה שצריך. גם במיון, אם צריך, נותנים לנו את הטיפול שהרופא המליץ עליו, כמו תרופה, מסכת שאיפה או תחבושת.",
+        "hint": "הארנב הגנן מטפל במה שצריך",
+        "story": "עם שרביט הריפוי, הארנב הגנן מטפל במה שצריך. גם במיון, אם צריך, נותנים לנו את הטיפול שהרופא המליץ עליו, כמו תרופה, מסכת שאיפה או תחבושת.",
         "done": "הטיפול הסתיים!"
       },
       "consult": {
@@ -72,10 +72,10 @@
       "xray": "מראת הגן מצלמת את מה שבתוך הגוף, ולא מרגישים כלום.",
       "ultrasound": "מורחים ג׳ל על העור, ומכשיר קטן מחליק עליו ומראה מה יש בפנים.",
       "ct": "הטבעת הקסומה מצלמת לאט את כל מה שיש בתוך הגוף.",
-      "iv": "דרך הצינורית הרכה שביד, הגמד הגנן נותן לגוף נוזלים שעוזרים לו.",
-      "medication": "הגמד הגנן מביא תרופה שעוזרת לגוף. שותים אותה, או שהיא נכנסת דרך הצינורית.",
+      "iv": "דרך הצינורית הרכה שביד, הארנב הגנן נותן לגוף נוזלים שעוזרים לו.",
+      "medication": "הארנב הגנן מביא תרופה שעוזרת לגוף. שותים אותה, או שהיא נכנסת דרך הצינורית.",
       "inhalation": "דרך מסכה רכה נושמים אדים של תרופה, והם עוזרים לנשום יותר בקלות.",
-      "stitches": "הגמד הגנן סוגר את הפצע בזהירות, בדבק מיוחד או בתפרים קטנים.",
+      "stitches": "הארנב הגנן סוגר את הפצע בזהירות, בדבק מיוחד או בתפרים קטנים.",
       "cast": "הגבס עוטף את היד או הרגל, כמו גולם של פרפר, ושומר על העצם עד שהיא מחלימה.",
       "bandage": "תחבושת רכה עוטפת את הפצע ושומרת עליו עד שהוא מחלים.",
       "waiting-results": "הגביש הקסום בודק את הדגימות שלנו, ומחכים לתשובה."
@@ -168,44 +168,44 @@
       ],
       "iv": [
         "הצינורית הרכה כבר נמצאת ביד. שמו אותה בהתחלה, אז אין עוד דקירה.",
-        "הגמד הגנן מחבר אליה צינור דק, והנוזלים נכנסים לאט.",
+        "הארנב הגנן מחבר אליה צינור דק, והנוזלים נכנסים לאט.",
         "בהתחלה אולי מרגישים קצת קר, ואחר כך כמעט לא מרגישים כלום.",
-        "הגמד מדביק מדבקה בצורת עלה, שמחזיקה את הצינורית במקום."
+        "הארנב מדביק מדבקה בצורת עלה, שמחזיקה את הצינורית במקום."
       ],
       "medication": [
-        "הגמד הגנן מביא תרופה שעוזרת לגוף.",
+        "הארנב הגנן מביא תרופה שעוזרת לגוף.",
         "לפעמים שותים קצת סירופ בטעם פטל מכפית קטנה.",
         "ולפעמים התרופה נכנסת דרך הצינורית הרכה ביד.",
         "אם מותר, אפשר לשתות מים אחרי."
       ],
       "inhalation": [
-        "הגמד הגנן שם על הפנים מסכה רכה עם אוויר קריר.",
+        "הארנב הגנן שם על הפנים מסכה רכה עם אוויר קריר.",
         "לא צריך לנשום חזק. נושמים רגיל, כאילו מריחים פרחים.",
         "לפעמים זה קצת מדגדג באף, ואפשר לבקש שהאוויר ייצא לאט יותר.",
-        "אפשר לראות סרטון או לבקש משקפי מציאות מדומה. כשהנוזל בכוסית נגמר, הגמד מוריד את המסכה, וסיימנו."
+        "אפשר לראות סרטון או לבקש משקפי מציאות מדומה. כשהנוזל בכוסית נגמר, הארנב מוריד את המסכה, וסיימנו."
       ],
       "stitches": [
-        "קודם הגמד מורח חומר קריר שמרדים את המקום, ומכסה אותו במדבקה שקופה.",
+        "קודם הארנב מורח חומר קריר שמרדים את המקום, ומכסה אותו במדבקה שקופה.",
         "מחכים קצת עד שהמקום \"נרדם\", כמו פרח שנסגר בלילה. לפעמים לא צריך להרדים, ואז מתחילים ישר.",
-        "הגמד סוגר את החתך בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים. זה לא כואב.",
+        "הארנב סוגר את החתך בדבק (כמו דבק מהגן, רק נקי) או בתפרים קטנים. זה לא כואב.",
         "בינתיים אפשר לראות משהו בטלפון, לדבר עם אמא ואבא או לשמוע סיפור.",
-        "אם הדבק קצת מתחמם, נושפים לנו אוויר קר על הפצע. בסוף הגמד שם תחבושת נקייה מלמעלה."
+        "אם הדבק קצת מתחמם, נושפים לנו אוויר קר על הפצע. בסוף הארנב שם תחבושת נקייה מלמעלה."
       ],
       "cast": [
         "בוחרים אם לשבת או לשכב, ואם אמא או אבא יהיו לידנו.",
-        "הגמד עוטף את היד או הרגל בשכבות רכות.",
+        "הארנב עוטף את היד או הרגל בשכבות רכות.",
         "עכשיו מחכים בלי לזוז, כמו פרפר בתוך גולם. לא עוצרים באמצע, כדי שהגבס יתאים בדיוק.",
         "הגבס מתקשה לאט ושומר על העצם, וכך היא מחלימה."
       ],
       "bandage": [
-        "הגמד עוטף את המקום בתחבושת רכה.",
+        "הארנב עוטף את המקום בתחבושת רכה.",
         "בעדינות, שכבה על שכבה, כמו עלה סביב ענף.",
-        "בסוף הגמד מדביק אותה, ואפשר להמשיך בשביל של הגן."
+        "בסוף הארנב מדביק אותה, ואפשר להמשיך בשביל של הגן."
       ],
       "waiting-results": [
         "סיימנו את כל הבדיקות. כל הכבוד לנו!",
         "עכשיו מחכים לתשובות בגן. אפשר לשחק, לנוח, לראות סרטון או לבקש משקפי מציאות מדומה.",
-        "הגביש הקסום בודק את הדגימות שלנו. השדון והגמד לא שכחו אותנו.",
+        "הגביש הקסום בודק את הדגימות שלנו. השדון והארנב לא שכחו אותנו.",
         "כשיהיו תשובות, פיית הריפוי תבוא לספר לנו."
       ]
     },
@@ -275,8 +275,8 @@
       },
       "treatment": {
         "label": "Healing Wand",
-        "hint": "The garden gnome treats what needs treating",
-        "story": "With the healing wand, the garden gnome treats what needs treating. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhaler mask or a bandage.",
+        "hint": "The garden bunny treats what needs treating",
+        "story": "With the healing wand, the garden bunny treats what needs treating. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhaler mask or a bandage.",
         "done": "Treatment done!"
       },
       "consult": {
@@ -303,10 +303,10 @@
       "xray": "The garden mirror takes a picture of what is inside the body, and we don't feel anything.",
       "ultrasound": "They spread gel on the skin, and a small device glides over it and shows what is inside.",
       "ct": "The magic ring slowly takes pictures of everything inside the body.",
-      "iv": "Through the soft tube in the hand, the garden gnome gives the body fluids that help it.",
-      "medication": "The garden gnome brings medicine that helps the body. We drink it, or it goes in through the soft tube.",
+      "iv": "Through the soft tube in the hand, the garden bunny gives the body fluids that help it.",
+      "medication": "The garden bunny brings medicine that helps the body. We drink it, or it goes in through the soft tube.",
       "inhalation": "Through a soft mask we breathe in medicine vapour, and it helps us breathe more easily.",
-      "stitches": "The garden gnome carefully closes the wound, with special glue or tiny stitches.",
+      "stitches": "The garden bunny carefully closes the wound, with special glue or tiny stitches.",
       "cast": "The cast wraps the arm or leg, like a butterfly's cocoon, and keeps the bone safe until it heals.",
       "bandage": "A soft bandage wraps the wound and keeps it safe until it heals.",
       "waiting-results": "The magic crystal is checking our samples, and we wait for the answer."
@@ -399,44 +399,44 @@
       ],
       "iv": [
         "The soft tube is already in the hand. It was put there at the start, so there is no new prick.",
-        "The garden gnome connects a thin tube to it, and the fluids go in slowly.",
+        "The garden bunny connects a thin tube to it, and the fluids go in slowly.",
         "At first it may feel a little cold, and then we barely feel anything.",
-        "The gnome puts on a leaf-shaped sticker that holds the tube in place."
+        "The bunny puts on a leaf-shaped sticker that holds the tube in place."
       ],
       "medication": [
-        "The garden gnome brings medicine that helps the body.",
+        "The garden bunny brings medicine that helps the body.",
         "Sometimes we drink a little raspberry syrup from a tiny spoon.",
         "Sometimes the medicine goes in through the soft tube in the hand.",
         "If it is allowed, we can drink some water afterwards."
       ],
       "inhalation": [
-        "The garden gnome puts a soft mask with cool air on the face.",
+        "The garden bunny puts a soft mask with cool air on the face.",
         "We don't need to breathe hard. We just breathe normally, as if smelling flowers.",
         "Sometimes it tickles the nose a little, and we can ask for the air to come out slower.",
-        "We can watch a video or ask for virtual reality glasses. When the liquid in the little cup runs out, the gnome takes the mask off, and we're done."
+        "We can watch a video or ask for virtual reality glasses. When the liquid in the little cup runs out, the bunny takes the mask off, and we're done."
       ],
       "stitches": [
-        "First the gnome puts something cool on the spot to make it sleepy, and covers it with a clear sticker.",
+        "First the bunny puts something cool on the spot to make it sleepy, and covers it with a clear sticker.",
         "We wait a little until the spot “goes to sleep”, like a flower that closes at night. Sometimes no numbing is needed, and then we start right away.",
-        "The gnome closes the cut with glue (like kindergarten glue, only clean) or with tiny stitches. It doesn't hurt.",
+        "The bunny closes the cut with glue (like kindergarten glue, only clean) or with tiny stitches. It doesn't hurt.",
         "Meanwhile we can watch something on the phone, talk with mum and dad, or listen to a story.",
-        "If the glue gets a little warm, someone blows cool air on the cut. At the end the gnome puts a clean bandage on top."
+        "If the glue gets a little warm, someone blows cool air on the cut. At the end the bunny puts a clean bandage on top."
       ],
       "cast": [
         "We choose whether to sit or lie down, and whether mum or dad stays close.",
-        "The gnome wraps the arm or leg in soft layers.",
+        "The bunny wraps the arm or leg in soft layers.",
         "Now we wait without moving, like a butterfly in its cocoon. We don't stop in the middle, so the cast fits just right.",
         "The cast slowly hardens and keeps the bone safe, and that's how it heals."
       ],
       "bandage": [
-        "The gnome wraps the spot in a soft bandage.",
+        "The bunny wraps the spot in a soft bandage.",
         "Gently, layer after layer, like a leaf around a branch.",
-        "At the end the gnome sticks it down, and we can go on along the garden path."
+        "At the end the bunny sticks it down, and we can go on along the garden path."
       ],
       "waiting-results": [
         "We've finished all the checks. Well done!",
         "Now we wait for the answers in the garden. We can play, rest, watch a video or ask for virtual reality glasses.",
-        "The magic crystal is checking our samples. The elf and the gnome haven't forgotten us.",
+        "The magic crystal is checking our samples. The elf and the bunny haven't forgotten us.",
         "When the answers are ready, the healing fairy will come and tell us."
       ]
     },
@@ -506,8 +506,8 @@
       },
       "treatment": {
         "label": "Целебная палочка",
-        "hint": "Гном-садовник лечит то, что нужно",
-        "story": "Целебной палочкой гном-садовник лечит то, что нужно. В приёмном покое тоже, если нужно, нам дают лечение, которое решил врач, — например, лекарство, ингаляцию или повязку.",
+        "hint": "Кролик-садовник лечит то, что нужно",
+        "story": "Целебной палочкой кролик-садовник лечит то, что нужно. В приёмном покое тоже, если нужно, нам дают лечение, которое решил врач, — например, лекарство, ингаляцию или повязку.",
         "done": "Лечение завершено!"
       },
       "consult": {
@@ -534,10 +534,10 @@
       "xray": "Садовое зеркало делает снимок того, что внутри тела, и мы ничего не чувствуем.",
       "ultrasound": "На кожу мажут гель, а маленький прибор скользит по ней и показывает, что внутри.",
       "ct": "Волшебное кольцо медленно снимает всё, что есть внутри тела.",
-      "iv": "Через мягкую трубочку в руке гном-садовник даёт телу жидкость, которая ему помогает.",
-      "medication": "Гном-садовник приносит лекарство, которое помогает телу. Мы его пьём, или оно идёт через мягкую трубочку.",
+      "iv": "Через мягкую трубочку в руке кролик-садовник даёт телу жидкость, которая ему помогает.",
+      "medication": "Кролик-садовник приносит лекарство, которое помогает телу. Мы его пьём, или оно идёт через мягкую трубочку.",
       "inhalation": "Через мягкую маску мы дышим прохладным облачком с лекарством, и оно помогает дышать легче.",
-      "stitches": "Гном-садовник аккуратно закрывает рану особым клеем или маленькими стежками.",
+      "stitches": "Кролик-садовник аккуратно закрывает рану особым клеем или маленькими стежками.",
       "cast": "Гипс обхватывает руку или ногу, как кокон бабочки, и бережёт кость, пока она не заживёт.",
       "bandage": "Мягкая повязка обхватывает рану и бережёт её, пока она не заживёт.",
       "waiting-results": "Волшебный кристалл проверяет наши образцы, и мы ждём результатов."
@@ -630,44 +630,44 @@
       ],
       "iv": [
         "Мягкая трубочка уже стоит в руке. Её поставили в самом начале, поэтому нового укола не будет.",
-        "Гном-садовник подсоединяет к ней тонкую трубку, и жидкость понемногу поступает.",
+        "Кролик-садовник подсоединяет к ней тонкую трубку, и жидкость понемногу поступает.",
         "Сначала может быть немного холодно, а потом почти ничего не чувствуется.",
-        "Гном приклеивает наклейку-листик, которая держит трубочку на месте."
+        "Кролик приклеивает наклейку-листик, которая держит трубочку на месте."
       ],
       "medication": [
-        "Гном-садовник приносит лекарство, которое помогает телу.",
+        "Кролик-садовник приносит лекарство, которое помогает телу.",
         "Иногда пьём немного малинового сиропа из маленькой ложечки.",
         "Иногда лекарство идёт через мягкую трубочку в руке.",
         "Если разрешат, потом можно попить воды."
       ],
       "inhalation": [
-        "Гном-садовник надевает на лицо мягкую маску, из которой идёт прохладное облачко с лекарством.",
+        "Кролик-садовник надевает на лицо мягкую маску, из которой идёт прохладное облачко с лекарством.",
         "Не нужно дышать сильно. Просто дышим как обычно, как будто нюхаем цветы.",
         "Иногда немного щекочет в носу, и можно попросить, чтобы воздух шёл медленнее.",
-        "Можно посмотреть мультик или попросить очки виртуальной реальности. Когда жидкость в стаканчике закончится, гном снимает маску, и готово."
+        "Можно посмотреть мультик или попросить очки виртуальной реальности. Когда жидкость в стаканчике закончится, кролик снимает маску, и готово."
       ],
       "stitches": [
-        "Сначала гном мажет прохладное средство, от которого место засыпает, и закрывает его прозрачной наклейкой.",
+        "Сначала кролик мажет прохладное средство, от которого место засыпает, и закрывает его прозрачной наклейкой.",
         "Немного ждём, пока место «уснёт», как цветок, который закрывается на ночь. Иногда обезболивать не нужно, и тогда начинают сразу.",
-        "Гном закрывает порез клеем (как клей из садика, только чистый) или маленькими стежками. Это не больно.",
+        "Кролик закрывает порез клеем (как клей из садика, только чистый) или маленькими стежками. Это не больно.",
         "В это время можно смотреть что-нибудь в телефоне, разговаривать с мамой и папой или слушать сказку.",
-        "Если клей немного нагревается, нам дуют на ранку прохладным воздухом. В конце гном накладывает сверху чистую повязку."
+        "Если клей немного нагревается, нам дуют на ранку прохладным воздухом. В конце кролик накладывает сверху чистую повязку."
       ],
       "cast": [
         "Выбираем, сидеть или лежать, и будут ли мама или папа рядом.",
-        "Гном обматывает руку или ногу мягкими слоями.",
+        "Кролик обматывает руку или ногу мягкими слоями.",
         "Теперь ждём не двигаясь, как бабочка в коконе. Посередине не останавливаемся, чтобы гипс подошёл точно.",
         "Гипс медленно твердеет и бережёт кость, и так она заживает."
       ],
       "bandage": [
-        "Гном обматывает это место мягким бинтом.",
+        "Кролик обматывает это место мягким бинтом.",
         "Обматывает бережно, слой за слоем, как листик вокруг ветки.",
-        "В конце гном закрепляет повязку, и можно идти дальше по дорожке сада."
+        "В конце кролик закрепляет повязку, и можно идти дальше по дорожке сада."
       ],
       "waiting-results": [
         "Мы закончили все проверки. Молодцы!",
         "Теперь ждём результатов в саду. Можно поиграть, отдохнуть, посмотреть мультик или попросить очки виртуальной реальности.",
-        "Волшебный кристалл проверяет наши образцы. Эльф и гном про нас не забыли.",
+        "Волшебный кристалл проверяет наши образцы. Эльф и кролик про нас не забыли.",
         "Когда будут результаты, фея-целительница придёт и расскажет нам."
       ]
     },
