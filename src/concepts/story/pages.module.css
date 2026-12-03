@@ -1693,3 +1693,22 @@ button.dest {
 .trailCompact { gap: 8px; }
 .trailCompact .stopHead { cursor: default; min-height: 48px; padding: 8px 12px; }
 .trailCompact .stopTitle a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* "Our trail": the reason on top, quiet (rarely changed); the text under the title as large as the body (issue #250 follow-up) */
+.trailLook .trailReason {
+  background: #f4effa;
+  color: var(--h-ink, #2b1f3a);
+  border-radius: 12px;
+  margin: 0 0 var(--space-3);
+  padding: 6px 8px 6px 12px;
+  padding-inline: 12px 8px;
+  font-size: 14px;
+}
+.trailLook .trailReason .reasonStripText { font-size: 14px; }
+.trailLook .trailReason .reasonStripLabel { color: var(--h-text, #6f6573); }
+.trailLook .trailReason .reasonStripChange { border-color: #d9cce8; color: var(--h-purple); padding: 0.3rem 0.8rem; font-size: 14px; }
+.trailLook .trailReason .reasonStripDesc { color: var(--h-text, #6f6573); }
+.trailLook .trailSub { font-size: 16px; font-weight: 400; line-height: 1.45; }
+.trailLook .trailSub { color: var(--h-text); }
+.trailLook .trailReason .reasonStripEmoji svg { stroke: var(--h-purple); }
+.trailLook .trailReason .reasonStripEmoji img { filter: none; }
