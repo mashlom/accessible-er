@@ -45,6 +45,30 @@ export function TrailPage() {
 
   return (
     <div className={`${shell.page} ${styles.trailLook}`} dir={dir} lang={lang}>
+      {/* the reason sits on top and quiet: it is rarely changed */}
+      {path ? (
+        <div className={`${styles.reasonStrip} ${styles.trailReason}`}>
+          <span className={styles.reasonStripEmoji} aria-hidden>
+            <LineIcon id={`reason-${path.id}`} emoji={path.emoji} size={22} />
+          </span>
+          {/* one line, as in Shevi's design: "we came today because of" and the reason in bold */}
+          <span className={styles.reasonStripText}>
+            <span className={styles.reasonStripLabel}>{home.reasonLabel}</span>{' '}
+            <strong>{path.label}</strong>
+          </span>
+          <Link to="/reason" className={styles.reasonStripChange}>
+            {home.reasonChange}
+          </Link>
+        </div>
+      ) : (
+        <Link to="/reason" className={`${styles.reasonStrip} ${styles.trailReason}`}>
+          <span className={styles.reasonStripText}>
+            {home.reason.title}
+            <span className={styles.reasonStripDesc}>{home.reason.desc}</span>
+          </span>
+        </Link>
+      )}
+
       <header className={styles.trailHead}>
         {(() => {
           const title = (
@@ -59,28 +83,6 @@ export function TrailPage() {
         <p className={styles.trailSub}>{tx.together}</p>
         <p className={styles.trailSub}>{tx.subtitle}</p>
       </header>
-      {path ? (
-        <div className={styles.reasonStrip}>
-          <span className={styles.reasonStripEmoji} aria-hidden>
-            <LineIcon id={`reason-${path.id}`} emoji={path.emoji} size={22} />
-          </span>
-          {/* one line, as in Shevi's design: "we came today because of" and the reason in bold */}
-          <span className={styles.reasonStripText}>
-            <span className={styles.reasonStripLabel}>{home.reasonLabel}</span>{' '}
-            <strong>{path.label}</strong>
-          </span>
-          <Link to="/reason" className={styles.reasonStripChange}>
-            {home.reasonChange}
-          </Link>
-        </div>
-      ) : (
-        <Link to="/reason" className={styles.reasonStrip}>
-          <span className={styles.reasonStripText}>
-            {home.reason.title}
-            <span className={styles.reasonStripDesc}>{home.reason.desc}</span>
-          </span>
-        </Link>
-      )}
 
       {/* where we are: the map is reached from the trail (not from the home) */}
       <Link to="/map" state={{ from: '/trail' }} className={`${styles.crossLink} ${styles.trailMapLink}`}>
