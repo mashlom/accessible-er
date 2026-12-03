@@ -72,14 +72,14 @@ export function WorldPage() {
         <h1 className={styles.homeTitle}>{tx.title}</h1>
       </header>
 
-      <section className={styles.homeSection} aria-labelledby="child-world">
-        <div className={styles.sectionHead}>
-          <h2 id="child-world" className={styles.worldLabel}>{tx.childLabel}</h2>
-        </div>
-        <p className={styles.sectionDesc}>{tx.childDesc}</p>
+      <section className={styles.homeSection}>
         <div className={styles.childCards}>
-          {/* one big button: the words on one side, the six worlds, small, on the other */}
-          <a href="#/quest" className={`${styles.childCard} ${styles.childCardWorlds}`} aria-label={tx.start.journey}>
+          {/* one big button: its title and line (the same level as the parent's button below), then the six worlds */}
+          <a href="#/quest" className={`${styles.childCard} ${styles.childCardWorlds}`}>
+            <span className={styles.homeBtnTitle}>
+              {tx.childLabel}
+              <span className={styles.homeBtnDesc}>{tx.childDesc}</span>
+            </span>
             <span className={styles.childCardJourney}>{tx.start.journey}</span>
             <span className={styles.childWorldThumbs} aria-hidden>
               {themes.filter((theme) => theme.id !== 'knight').map((theme) => (
@@ -117,9 +117,9 @@ export function WorldPage() {
 
       {/* the parent's area is one big button to its own page (the meeting of 30.11, Yonatan); the card and the chat beside it */}
       <Link to="/parent" state={{ from: '/' }} className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homeBannerAsReason} ${styles.homeParentBtn}`}>
-        <span className={styles.reasonStripText}>
+        <span className={`${styles.reasonStripText} ${styles.homeBtnTitle}`}>
           {tx.parentLabel}
-          <span className={styles.reasonStripDesc}>{tx.parentDesc}</span>
+          <span className={`${styles.reasonStripDesc} ${styles.homeBtnDesc}`}>{tx.parentDesc}</span>
         </span>
       </Link>
 

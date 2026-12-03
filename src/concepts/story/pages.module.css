@@ -1730,3 +1730,9 @@ button.dest {
 .trailLook .crossLink, .trailLook .face, .trailLook [class*="pchip"], .trailLook [class*="bubble"],
 .home .sectionDesc, .home .childCardJourney, .home .reasonStripText { font-size: 16px; }
 .trailLook .worldLabel, .home h1.worldLabel { font-size: 32px; }
+
+/* the home: the child's world and the parent's centre are two buttons of one level, each with its title and line */
+.home .homeBtnTitle { display: block; font-size: 20px; font-weight: 700; line-height: 1.25; }
+.home .homeBtnDesc { display: block; margin-top: 4px; font-size: 16px; font-weight: 400; line-height: 1.4; }
+.home .childCardWorlds .homeBtnTitle { color: var(--h-ink); }
+.home .childCardWorlds .homeBtnDesc { color: var(--h-text); }
