@@ -14,6 +14,7 @@ import shell from '../story.module.css'
 import styles from '../pages.module.css'
 import { TitleRow } from '../components/kit'
 import { LineIcon } from '../../../components/LineIcon'
+import { SensoryBar } from '../../../components/SensoryBar'
 
 /**
  * "Our trail" — the visit as a winding trail of stops. The child's own
@@ -124,6 +125,8 @@ export function TrailPage() {
                 {isOpen && (
                   <div className={styles.stopDetail}>
                     <p className={styles.stopMeaning}>{stage.meaning}</p>
+                    {/* the same sensory card as the parent's sheet in the worlds (issue #250) */}
+                    {stage.sensory && <SensoryBar sensory={stage.sensory} ocean />}
                     <div className={styles.detailBox}>
                       <h3 className={styles.detailLabel}>{t('ui.labels.adult.whatHappens')}</h3>
                       <p>{stage.whatHappens}</p>
