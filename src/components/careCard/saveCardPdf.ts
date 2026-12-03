@@ -20,7 +20,7 @@ export async function saveCardPdf(node: HTMLElement, fileName: string) {
 }
 
 /**
- * The page's web font (Assistant, from Google Fonts) with its files inlined:
+ * The page's web font (Rubik, from Google Fonts) with its files inlined:
  * the browser does not let the picture read a stylesheet from another site,
  * and without it the card would come out in a fallback font.
  */
