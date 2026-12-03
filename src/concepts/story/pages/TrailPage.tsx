@@ -30,6 +30,8 @@ export function TrailPage() {
   const { lang, dir, t } = useI18n()
   const tx = keyed(homeTexts[lang], 'parent/home').trail
   const home = keyed(homeTexts[lang], 'parent/home')
+  // waiting (until we are called) or duration (of the step itself), as the old times page said (issue #250)
+  const kindLabel = (kind?: string) => (kind === 'duration' ? home.wait.duration : home.wait.wait).replace(/^\S+\s/, '')
   const { reasonId } = useVisitReason()
   const path = reasonId ? parentPaths(lang).find((p) => p.id === reasonId) : undefined
   const [currentId, setCurrentId] = usePersistentState<string | null>(
@@ -116,7 +118,7 @@ export function TrailPage() {
                     {/* closed, the estimated time sits under the name; opened, it moves to the card's foot */}
                     {!isOpen && stage.waitRange && (
                       <span className={styles.stopTimeLine}>
-                        <img src={`${import.meta.env.BASE_URL}icons/hourglass.svg`} alt="" aria-hidden width={16} height={16} /> {stage.waitRange}
+                        <img src={`${import.meta.env.BASE_URL}icons/hourglass.svg`} alt="" aria-hidden width={16} height={16} /> {kindLabel(stage.waitKind)}: {stage.waitRange}
                       </span>
                     )}
                   </span>
@@ -161,7 +163,7 @@ export function TrailPage() {
                     <div className={styles.stopFoot}>
                       {stage.waitRange ? (
                         <span className={styles.stopWait}>
-                          <img src={`${import.meta.env.BASE_URL}icons/hourglass.svg`} alt="" aria-hidden width={16} height={16} /> {stage.waitRange}
+                          <img src={`${import.meta.env.BASE_URL}icons/hourglass.svg`} alt="" aria-hidden width={16} height={16} /> {kindLabel(stage.waitKind)}: {stage.waitRange}
                         </span>
                       ) : <span />}
                       <button
