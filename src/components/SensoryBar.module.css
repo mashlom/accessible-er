@@ -1,4 +1,5 @@
 .bar {
+  container-type: inline-size;
   padding: 1rem 1.25rem;
   background: #f7f3ee;
   border-top: 1px solid #e8e0d4;
@@ -15,8 +16,8 @@
 
 .channels {
   display: grid;
-  /* two columns when there is room; one in a narrow card (the trail's opened station) */
-  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  /* two by two in a narrow card; one row of four when the card is wide */
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.6rem 1rem;
 }
 
@@ -73,4 +74,15 @@
 .lilac {
   background: #f6f2fa;
   border-top-color: #ebe4f2;
+}
+
+@container (min-width: 34rem) {
+  .channels { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+/* a narrow card (the trail's opened station): smaller dots so two columns fit */
+@container (max-width: 17rem) {
+  .channel { gap: 0.3rem; }
+  .channelLabel { min-width: 0; font-size: 0.8rem; }
+  .dots { gap: 2px; }
+  .dot { width: 8px; height: 8px; }
 }
