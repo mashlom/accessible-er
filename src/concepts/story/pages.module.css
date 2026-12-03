@@ -1713,8 +1713,8 @@ button.dest {
 .trailLook .trailReason .reasonStripEmoji svg { stroke: var(--h-purple); }
 .trailLook .trailReason .reasonStripEmoji img { filter: none; }
 
-/* ---- one type system in the parent pages, as in Shevi's design: Rubik everywhere (it also has Cyrillic, which
-   Assistant lacks); page title 32, names and buttons 16 bold, text 16, secondary text 15, never smaller ---- */
+/* ---- one type system in the parent pages, as in Shevi's design: Rubik everywhere (the app's font since Assistant, which had no Cyrillic, was dropped);
+   page title 32, names and buttons 16 bold, text 16, secondary text 15, never smaller ---- */
 .trailLook, .trailLook *, .home, .home * { font-family: Rubik, var(--font); }
 .trailLook p, .trailLook li, .home p, .home li,
 .detailBox p, .detailBox li, .trailLook .stopMeaning { font-size: 16px; font-weight: 400; line-height: 1.5; }
