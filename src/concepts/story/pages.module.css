@@ -1647,7 +1647,7 @@ button.dest {
 .home .homePair + .destGrid { margin-top: 12px; }
 
 /* "how was it?" in the look of "why did we come today?": centred, the title bold */
-.home .homeBannerAsReason { text-align: center; font-weight: 700; }
+.home .homeBannerAsReason { text-align: start; justify-content: flex-start; font-weight: 700; }
 
 /* the home's big button to the parent's page */
 .home .homeParentBtn { min-height: 88px; margin-top: 28px; font-size: 1.15rem; }

@@ -78,7 +78,6 @@ export function WorldPage() {
           <a href="#/quest" className={`${styles.childCard} ${styles.childCardWorlds}`}>
             <span className={styles.homeBtnTitle}>
               {tx.childLabel}
-              <span className={styles.homeBtnDesc}>{tx.childDesc}</span>
             </span>
             <span className={styles.childCardJourney}>{tx.start.journey}</span>
             <span className={styles.childWorldThumbs} aria-hidden>
