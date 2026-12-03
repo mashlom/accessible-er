@@ -235,7 +235,7 @@
         "desc": "Getting ready for tests and treatments, step by step"
       },
       "map": {
-        "title": "Where are we?",
+        "title": "ER map",
         "desc": "A simple map of the emergency room, with quiet places"
       },
       "calm": {
@@ -645,7 +645,7 @@
         "desc": "Подготовка к обследованиям и процедурам, шаг за шагом"
       },
       "map": {
-        "title": "Где мы?",
+        "title": "Карта приёмного покоя",
         "desc": "Простая карта приёмного покоя, с тихими местами"
       },
       "calm": {
@@ -1055,7 +1055,7 @@
         "desc": "הכנה לבדיקות ולטיפולים, שלב אחרי שלב"
       },
       "map": {
-        "title": "איפה אנחנו?",
+        "title": "מפת המיון",
         "desc": "מפה פשוטה של המיון, כולל מקומות שקטים"
       },
       "calm": {

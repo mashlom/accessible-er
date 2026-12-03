@@ -42,7 +42,8 @@
       "hereOn": "📍 אנחנו כאן — לביטול",
       "note": "הזמנים הם רק הערכה. הסדר והזמנים יכולים להשתנות לפי החלטת הצוות והעומס במיון.",
       "crossLink": "🏠 מה קורה בסוף הביקור, בדרך הביתה",
-      "lead": "איפה אנחנו עכשיו ומה הלאה"
+      "lead": "איפה אנחנו עכשיו ומה הלאה",
+      "mapSub": "רעש, אור, ריח ואנשים בכל אזור"
     },
     "show": {
       "likely": "כנראה נפגוש את אלה היום",
@@ -140,7 +141,8 @@
       "hereOn": "📍 We are here — tap to undo",
       "note": "The times are only an estimate. The order and times can change depending on the team's decision and how busy the ER is.",
       "crossLink": "🏠 What happens at the end of the visit, on the way home",
-      "lead": "Where we are now and what comes next"
+      "lead": "Where we are now and what comes next",
+      "mapSub": "Noise, light, smell and people in each area"
     },
     "show": {
       "likely": "We will probably meet these today",
@@ -238,7 +240,8 @@
       "hereOn": "📍 Мы здесь — отменить",
       "note": "Время указано примерно. Порядок и время могут меняться по решению персонала и в зависимости от загруженности приёмного покоя.",
       "crossLink": "🏠 Что происходит в конце визита, по дороге домой",
-      "lead": "Где мы сейчас и что дальше"
+      "lead": "Где мы сейчас и что дальше",
+      "mapSub": "Шум, свет, запах и люди в каждой зоне"
     },
     "show": {
       "likely": "Скорее всего, сегодня понадобится",
