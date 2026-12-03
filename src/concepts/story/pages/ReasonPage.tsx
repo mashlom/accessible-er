@@ -1,5 +1,4 @@
 import { keyed } from '../../../lib/keyed'
-import { Fragment } from 'react'
 import { Link } from '../../nav'
 import { Scene, Panel, Note } from '../components/kit'
 import { parentPaths } from '../../../data/parent/paths'
@@ -51,27 +50,28 @@ export function ReasonPage() {
       {path && (
         <div className={shell.stack} style={{ marginTop: 'var(--space-4)' }}>
           <Panel title={tx.routeHeading} emoji={path.emoji} icon={<LineIcon id="trail" size={22} />}>
-            <div className={styles.stones}>
-              {path.route.map((stop, i) => (
-                <Fragment key={i}>
-                  {i > 0 && (
-                    <span className={styles.stoneArrow} aria-hidden>
-                      ←
-                    </span>
-                  )}
-                  <span
-                    className={`${styles.stone} ${stop.optional ? styles.stoneOptional : ''}`}
-                  >
-                    {stop.procedureId ? (
-                      <Link to={`/show/${stop.procedureId}`}>{stop.title}</Link>
-                    ) : (
-                      stop.title
-                    )}
-                    {stop.optional && <span aria-hidden>{tx.optional}</span>}
-                  </span>
-                </Fragment>
-              ))}
-            </div>
+            {/* the same numbered cards as "Our trail", compact (issue #250: one look in both places) */}
+            <ol className={`${styles.trail} ${styles.trailCompact}`}>
+              {path.route.map((stop, i) => {
+                const icon = stop.stageId ? `stage-${stop.stageId}` : stop.procedureId ? 'stage-tests' : 'stage-decision'
+                return (
+                  <li key={i} className={styles.stop}>
+                    <div className={styles.stopCard}>
+                      <div className={styles.stopHead}>
+                        <span className={styles.stopDot} aria-hidden>{i + 1}</span>
+                        <span className={styles.stopIcon} aria-hidden><LineIcon id={icon} size={22} /></span>
+                        <span className={styles.stopTitleBox}>
+                          <span className={styles.stopTitle}>
+                            {stop.procedureId ? <Link to={`/show/${stop.procedureId}`}>{stop.title}</Link> : stop.title}
+                          </span>
+                          {stop.optional && <span className={styles.stopTimeLine}>{tx.optional.replace(/^\s*·\s*/, '')}</span>}
+                        </span>
+                      </div>
+                    </div>
+                  </li>
+                )
+              })}
+            </ol>
             <div style={{ marginTop: 'var(--space-3)' }}>
               <Note>
                 {tx.note}

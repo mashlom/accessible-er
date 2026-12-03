@@ -1688,3 +1688,8 @@ button.dest {
 
 /* the button to the parent's page stays purple (it leads on), with rounded corners like the cards under it */
 .home .homeParentBtn { border-radius: 12px; }
+
+/* "Why we came today": the route in the trail's cards, smaller and not clickable (issue #250) */
+.trailCompact { gap: 8px; }
+.trailCompact .stopHead { cursor: default; min-height: 48px; padding: 8px 12px; }
+.trailCompact .stopTitle a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
