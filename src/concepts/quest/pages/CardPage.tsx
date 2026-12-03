@@ -10,6 +10,7 @@ import { saveCardPdf } from '../../../components/careCard/saveCardPdf'
 import { emptyCard, type CareCard } from '../../../data/careCard'
 import { readStored } from '../../../lib/storage'
 import css from '../quest.module.css'
+import { TitleRow } from '../../story/components/kit'
 
 /** "Save as PDF" is hidden for now (the card is shown to the staff from the screen); true brings it back */
 const SHOW_PDF_BUTTON = false
@@ -43,9 +44,13 @@ export function CardPage({ look }: { look?: 'home' } = {}) {
       <div className={css.stageHero} style={{ background: home ? 'transparent' : theme.accentSoft, ...(lang === 'he' ? {} : { alignItems: 'flex-start', textAlign: 'start' }) }}>
         {/* the home's other pages have no picture over the title either */}
         {!home && <span className={css.stageHeroIcon}>🪪</span>}
-        <h1 style={{ color: home ? '#173b4d' : theme.accent }}>
-          {t('ui.tiles.card.title')}
-        </h1>
+        {home ? (
+          <TitleRow fallback="/story">
+            <h1 style={{ color: '#173b4d' }}>{t('ui.tiles.card.title')}</h1>
+          </TitleRow>
+        ) : (
+          <h1 style={{ color: theme.accent }}>{t('ui.tiles.card.title')}</h1>
+        )}
         {/* the card is the same on every page and in every world: the same heading as the parent's card page */}
         <p className={css.stageHeroHint}>{t('ui.labels.adult.cardSubtitle')}</p>
         {!home && (
