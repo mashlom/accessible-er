@@ -34,7 +34,7 @@
 }
 
 .channelLabel {
-  font-size: 0.85rem;
+  font-size: 15px;
   color: #555;
   flex-shrink: 0;
   min-width: 2.5rem;
@@ -82,7 +82,7 @@
 /* a narrow card (the trail's opened station): smaller dots so two columns fit */
 @container (max-width: 17rem) {
   .channel { gap: 0.3rem; }
-  .channelLabel { min-width: 0; font-size: 0.8rem; }
+  .channelLabel { min-width: 0; }
   .dots { gap: 2px; }
   .dot { width: 8px; height: 8px; }
 }

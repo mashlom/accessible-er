@@ -1713,13 +1713,20 @@ button.dest {
 .trailLook .trailReason .reasonStripEmoji svg { stroke: var(--h-purple); }
 .trailLook .trailReason .reasonStripEmoji img { filter: none; }
 
-/* ---- one type system in the parent pages: Rubik for titles, names and buttons; Assistant (the app's font) for
-   running text, 16px on a roomy line, as on the map page ---- */
-.trailLook .trailSub { font-family: var(--font); font-size: 17px; font-weight: 400; line-height: 1.6; }
-.trailLook .stopDetail { font-family: var(--font); }
-.trailLook .detailLabel { font-family: Rubik, var(--font); }
-.detailBox p,
-.detailBox li,
-.trailLook .stopMeaning { line-height: 1.6; }
-.trailLook .trailNote { font-family: var(--font); font-size: 16px; font-weight: 400; line-height: 1.5; }
-.trailLook .stopTimeLine { font-family: var(--font); font-size: 15px; font-weight: 400; }
+/* ---- one type system in the parent pages, as in Shevi's design: Rubik everywhere (it also has Cyrillic, which
+   Assistant lacks); page title 32, names and buttons 16 bold, text 16, secondary text 15, never smaller ---- */
+.trailLook, .trailLook *, .home, .home * { font-family: Rubik, var(--font); }
+.trailLook p, .trailLook li, .home p, .home li,
+.detailBox p, .detailBox li, .trailLook .stopMeaning { font-size: 16px; font-weight: 400; line-height: 1.5; }
+.trailLook .trailSub { font-size: 16px; font-weight: 400; line-height: 1.5; }
+.trailLook .trailNote { font-size: 16px; font-weight: 400; line-height: 1.5; }
+.trailLook .stopTimeLine, .trailLook .stopWait, .trailLook .reasonBlurb, .trailLook .reasonStripDesc,
+.home .destDesc, .home .reasonStripDesc, .trailLook .destDesc { font-size: 15px; font-weight: 400; line-height: 1.4; }
+/* the scale, continued: what still had its own size */
+.trailLook .trailReason, .trailLook .trailReason .reasonStripText, .trailLook .trailReason .reasonStripLabel,
+.trailLook .trailReason .reasonStripChange, .trailLook .trailReason strong,
+.trailLook .loadBadge, .trailLook .showMeta, .trailLook .reasonStripLabel, .home .reasonStripLabel { font-size: 15px; }
+.trailLook .sectionLabel { font-size: 16px; font-weight: 700; }
+.trailLook .crossLink, .trailLook .face, .trailLook [class*="pchip"], .trailLook [class*="bubble"],
+.home .sectionDesc, .home .childCardJourney, .home .reasonStripText { font-size: 16px; }
+.trailLook .worldLabel, .home h1.worldLabel { font-size: 32px; }
