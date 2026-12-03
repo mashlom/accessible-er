@@ -1712,3 +1712,14 @@ button.dest {
 .trailLook .trailSub { color: var(--h-text); }
 .trailLook .trailReason .reasonStripEmoji svg { stroke: var(--h-purple); }
 .trailLook .trailReason .reasonStripEmoji img { filter: none; }
+
+/* ---- one type system in the parent pages: Rubik for titles, names and buttons; Assistant (the app's font) for
+   running text, 16px on a roomy line, as on the map page ---- */
+.trailLook .trailSub { font-family: var(--font); font-size: 17px; font-weight: 400; line-height: 1.6; }
+.trailLook .stopDetail { font-family: var(--font); }
+.trailLook .detailLabel { font-family: Rubik, var(--font); }
+.detailBox p,
+.detailBox li,
+.trailLook .stopMeaning { line-height: 1.6; }
+.trailLook .trailNote { font-family: var(--font); font-size: 16px; font-weight: 400; line-height: 1.5; }
+.trailLook .stopTimeLine { font-family: var(--font); font-size: 15px; font-weight: 400; }
