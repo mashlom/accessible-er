@@ -470,7 +470,7 @@
       "weight": {
         "title": "Weighing",
         "what": "Your child steps onto a scale and stands still on it for a moment. The scale shows how much they weigh. No needle.",
-        "feel": "It doesn't hurt. Your child just needs to stand still on the scale for a moment.",
+        "feel": "Doesn't hurt. No touch. It doesn't hurt. Your child just needs to stand still on the scale for a moment.",
         "prepare": "Practise standing still for a moment, like a statue. Step on the scale yourself first, to show how.",
         "adaptations": [
           "The parent steps on the scale first, to show how",
@@ -481,7 +481,7 @@
       "temperature": {
         "title": "Temperature check",
         "what": "We take the temperature. A small plastic thermometer with a wire goes in the mouth, and the mouth stays closed tight for a moment — as if there's a sweet inside. Sometimes it's measured under the armpit.",
-        "feel": "It doesn't hurt. Your child just keeps their mouth closed for a moment, or holds their arm against their body if it is measured under the armpit.",
+        "feel": "Doesn't hurt. Touch: a thermometer in the mouth or under the arm. It doesn't hurt. Your child just keeps their mouth closed for a moment, or holds their arm against their body if it is measured under the armpit.",
         "prepare": "Practise closing the mouth tight for a few seconds, as if there's a sweet inside, or pressing an arm against the body.",
         "adaptations": [
           "Choose between measuring in the mouth or under the armpit",
@@ -492,7 +492,7 @@
       "saturation": {
         "title": "Measuring saturation (oxygen in the blood)",
         "what": "A small, soft clip goes on the finger. A little red light checks how much oxygen there is in the blood. There is no needle.",
-        "feel": "A gentle squeeze on the finger. It doesn't hurt.",
+        "feel": "Doesn't hurt. Touch: a small clip on the finger. A gentle squeeze on the finger. It doesn't hurt.",
         "prepare": "Call it a “clip with a magic light”, and show your child how it lights up red.",
         "adaptations": [
           "If needed, move to a different finger",
@@ -503,7 +503,7 @@
       "blood-pressure": {
         "title": "Blood pressure check",
         "what": "A soft cuff inflates around the arm, like armbands in a swimming pool. It squeezes a little, then lets go by itself.",
-        "feel": "The cuff squeezes the arm for a few seconds, then lets go.",
+        "feel": "Doesn't hurt, just squeezes a little. Touch: a cuff on the arm. The cuff squeezes the arm for a few seconds, then lets go.",
         "prepare": "Say: “The cuff puffs up like pool armbands, hugs your arm tight for a moment, and then lets go.”",
         "adaptations": [
           "Show first on the parent's arm how the cuff fills with air",
@@ -528,7 +528,7 @@
         "duration": "t2-5",
         "who": "A nurse or a lab technician",
         "what": "A little blood is taken from the arm, usually with a thin needle. Before that, a cream that dulls the feeling can be put on.",
-        "feel": "A short prick, like a small pinch. First a rubber band goes around the arm and presses a little, so the vein is easier to find.",
+        "feel": "Hurts a little for a moment. Touch: a band on the arm and a poke. A short prick, like a small pinch. First a rubber band goes around the arm and presses a little, so the vein is easier to find.",
         "prepare": "Ask for numbing cream in advance. Agree with your child where they will look instead of at the arm: a video, you, or virtual reality (VR) glasses.",
         "adaptations": [
           "Ask for numbing cream and wait for it to work",
@@ -544,7 +544,7 @@
         "duration": "At your own pace",
         "who": "The parent helps, the nurse explains",
         "what": "A little urine is collected in a small cup, in the toilet. There is no needle and no pain.",
-        "feel": "Just like a normal pee, only into a cup.",
+        "feel": "Doesn't hurt. No touch. Just like a normal pee, only into a cup.",
         "prepare": "Explain that it's like going to the toilet, only you do a little wee into a cup.",
         "adaptations": [
           "No rushing",
@@ -557,7 +557,7 @@
         "duration": "t5-10",
         "who": "An X-ray technician",
         "what": "A big machine takes a picture of the bones. Your child needs to stand or lie down for a moment without moving. Sometimes a heavy apron is put on the body to protect it, and sometimes also a collar that protects the neck.",
-        "feel": "It doesn't hurt, and you don't feel anything. The apron is a bit heavy, and the machine may move and make a soft noise.",
+        "feel": "Doesn't hurt. A little touch: help to place the body. It doesn't hurt, and you don't feel anything. The apron is a bit heavy, and the machine may move and make a soft noise.",
         "prepare": "Show a picture of the room in advance, and explain that they may put a heavy apron on. Practise being a “statue”: standing without moving for a few seconds.",
         "adaptations": [
           "Ask to go in and see the room beforehand",
@@ -571,7 +571,7 @@
         "duration": "t10-20",
         "who": "A doctor or a technician",
         "what": "Cold gel is spread on the skin and a smooth device is moved over it. A picture of the inside of the tummy shows up on a screen. Sometimes the device needs to press a little to see well.",
-        "feel": "The gel is a bit cold and wet, and the device glides over the skin. When it presses, it sometimes tickles and sometimes hurts a little. If it bothers your child, you can ask to stop for a moment.",
+        "feel": "Usually doesn't hurt. Touch: gel and a device sliding on the skin. The gel is a bit cold and wet, and the device glides over the skin. When it presses, it sometimes tickles and sometimes hurts a little. If it bothers your child, you can ask to stop for a moment.",
         "prepare": "Tell your child that the gel is cold and that sometimes the device presses a little. You can bring something comforting to hold, and agree in advance how to say “wait, I need a break”.",
         "adaptations": [
           "Ask to warm up the gel a little",
@@ -585,7 +585,7 @@
         "duration": "t10-15",
         "who": "An imaging technician",
         "what": "A CT scan is a special scan that takes many pictures of the body. Your child lies on a bed that slowly slides into a big ring. They need to lie quietly without moving.",
-        "feel": "It doesn't hurt. The machine makes noise, and the bed moves slowly.",
+        "feel": "Doesn't hurt. A little touch: help to lie right on the bed. It doesn't hurt. The machine makes noise, and the bed moves slowly.",
         "prepare": "Show a video of the machine in advance and practise lying still. You can bring headphones that reduce noise.",
         "adaptations": [
           "Ask for headphones or earplugs",
@@ -597,7 +597,7 @@
         "title": "IV line (fluids)",
         "duration": "Connecting the drip takes a few minutes",
         "what": "The soft tube is already in the arm: it is put in once, at the start, so there is no extra prick. A line is connected to it, and fluids or medicine are given through it.",
-        "feel": "When the fluids go in, it sometimes feels a little cold at first. After a moment that passes, and your child hardly feels anything.",
+        "feel": "Doesn't hurt, the soft tube is already in. Touch: a line is connected to it. When the fluids go in, it sometimes feels a little cold at first. After a moment that passes, and your child hardly feels anything.",
         "prepare": "Explain that the tube is already in the arm and there is no new prick — a line is just connected to it. Agree on a distraction in advance.",
         "adaptations": [
           "A short explanation before the line is connected",
@@ -609,7 +609,7 @@
         "title": "Medicine",
         "duration": "A few minutes",
         "what": "Your child is given medicine: sometimes a syrup to drink, and sometimes through the IV line. The medicine helps the body feel better.",
-        "feel": "The syrup tastes of raspberry. Through the drip, your child hardly feels anything.",
+        "feel": "Doesn't hurt. No touch, if it's a syrup. The syrup tastes of raspberry. Through the drip, your child hardly feels anything.",
         "prepare": "Check with the staff whether your child may drink, or needs to stay fasting. You can tell your child in advance that the syrup is raspberry flavoured.",
         "adaptations": [
           "Check with the staff whether drinking is allowed, or your child needs to stay fasting",
@@ -621,7 +621,7 @@
         "title": "Inhalation (nebulizer)",
         "duration": "t5-10",
         "what": "There’s no need to breathe hard. A soft mask that gives out cool air with medicine is placed on the face, and your child simply breathes normally. When the liquid in the little cup is used up, the mask comes off. It helps with breathing.",
-        "feel": "Moist, cool air on the face, and sometimes it tickles the eyes a little. The machine makes a small noise.",
+        "feel": "Doesn't hurt. Touch: a soft mask on the face. Moist, cool air on the face, and sometimes it tickles the eyes a little. The machine makes a small noise.",
         "prepare": "Show the mask in advance and let your child smell it. Explain that there’s no need to breathe hard — just keep the mask on the face and breathe normally until the liquid in the cup is used up.",
         "adaptations": [
           "Your child holds the mask together with the parent",
@@ -635,7 +635,7 @@
         "duration": "t10-20",
         "who": "A doctor",
         "what": "The wound is closed with special glue or with small stitches. Usually a numbing medicine is put on first: it feels cool, it is covered with a clear sticker, and then you wait (up to 45 minutes) until the area goes numb. In some cases no numbing is needed. Sometimes the child is also given general sedation. The glue is like the glue children know from kindergarten or school, only clean, and it holds the skin together.",
-        "feel": "When the area is numb there is no pain, maybe just a touch or some pressure. As the glue dries it sometimes warms up a little, and then someone can blow cool air on the cut.",
+        "feel": "Hurts only at the start, while the spot is numbed. Touch: at the wound. When the area is numb there is no pain, maybe just a touch or some pressure. As the glue dries it sometimes warms up a little, and then someone can blow cool air on the cut.",
         "prepare": "Ask in advance for numbing medicine, if needed. Agree on what to do during this time: a video on the phone, a chat with the parents, or a story.",
         "adaptations": [
           "Ask for numbing medicine for the area and wait for it to work",
@@ -649,7 +649,7 @@
         "duration": "t15-25",
         "who": "A doctor or a cast technician",
         "what": "The arm or leg is wrapped in a soft material that hardens and holds the bone in place so it can heal. Once the wrapping starts, it can't be stopped, because the cast hardens and has to fit the body exactly. So your child waits patiently until the doctor is finished.",
-        "feel": "The cast may feel warm for a moment as it hardens, and then it becomes firm and a little heavy.",
+        "feel": "Doesn't hurt. Touch: the arm or leg is wrapped. The cast may feel warm for a moment as it hardens, and then it becomes firm and a little heavy.",
         "prepare": "Explain that the cast protects the bone and helps it heal. You can choose in advance whether your child sits or lies down, and whether the parent will be next to them. Good to know: once it's started, it doesn't stop in the middle.",
         "adaptations": [
           "Choose whether to sit or lie down",
@@ -662,7 +662,7 @@
         "duration": "t5",
         "who": "A nurse or a doctor",
         "what": "The area is wrapped in a clean, soft bandage to protect it.",
-        "feel": "A soft, wrapped feeling. Usually pleasant and painless.",
+        "feel": "Doesn't hurt. Touch: wrapped in a soft bandage. A soft, wrapped feeling. Usually pleasant and painless.",
         "prepare": "Show the bandage and let your child touch it. You can choose where to start.",
         "adaptations": [
           "Wrap slowly",
@@ -813,7 +813,7 @@
       "weight": {
         "title": "Взвешивание",
         "what": "Ребёнок встаёт на весы и минутку стоит на них не двигаясь. Весы показывают, сколько ребёнок весит. Без иглы.",
-        "feel": "Не больно. Нужно только минутку спокойно постоять на весах.",
+        "feel": "Не больно. Без прикосновений. Не больно. Нужно только минутку спокойно постоять на весах.",
         "prepare": "Потренируйтесь стоять минутку не двигаясь, как статуя. Сначала встаньте на весы сами, чтобы показать.",
         "adaptations": [
           "Сначала на весы встаёт родитель, чтобы показать",
@@ -824,7 +824,7 @@
       "temperature": {
         "title": "Измерение температуры",
         "what": "Измеряем температуру. В рот кладут маленький пластиковый градусник с проводком и ненадолго крепко закрывают рот — как будто там конфета. Иногда температуру измеряют под мышкой.",
-        "feel": "Не больно. Нужно только ненадолго держать рот закрытым или прижать руку к телу, если измеряют под мышкой.",
+        "feel": "Не больно. Прикосновение: градусник во рту или под мышкой. Не больно. Нужно только ненадолго держать рот закрытым или прижать руку к телу, если измеряют под мышкой.",
         "prepare": "Потренируйтесь несколько секунд крепко держать рот закрытым, как будто там конфета, или прижимать руку к телу.",
         "adaptations": [
           "Выбрать, измерять во рту или под мышкой",
@@ -835,7 +835,7 @@
       "saturation": {
         "title": "Измерение сатурации (кислород в крови)",
         "what": "На палец надевают маленькую мягкую прищепку. Маленький красный огонёк проверяет, сколько кислорода в крови. Иглы нет.",
-        "feel": "Лёгкое нажатие на палец. Не больно.",
+        "feel": "Не больно. Прикосновение: маленькая прищепка на пальце. Лёгкое нажатие на палец. Не больно.",
         "prepare": "Назовите её «прищепкой с волшебным огоньком» и покажите ребёнку, как она загорается красным.",
         "adaptations": [
           "Если нужно, перейти на другой палец",
@@ -846,7 +846,7 @@
       "blood-pressure": {
         "title": "Измерение давления",
         "what": "Мягкая манжета надувается на руке, как нарукавники в бассейне. Она немного сжимает руку, а потом сама отпускает.",
-        "feel": "Манжета несколько секунд сжимает руку, а потом отпускает.",
+        "feel": "Не больно, только немного сжимает. Прикосновение: манжета на руке. Манжета несколько секунд сжимает руку, а потом отпускает.",
         "prepare": "Скажите: «Манжета надувается, как нарукавники в бассейне, крепко обнимает руку на минутку, а потом отпускает».",
         "adaptations": [
           "Сначала показать на руке родителя, как надувается манжета",
@@ -871,7 +871,7 @@
         "duration": "t2-5",
         "who": "Медсестра, медбрат или лаборант",
         "what": "Из руки берут немного крови, обычно тонкой иглой. Перед этим можно нанести крем, который уменьшает ощущения.",
-        "feel": "Короткий укол, как маленький щипок. Сначала на руку надевают жгут, он немного давит, чтобы легче было найти вену.",
+        "feel": "Немного больно на секунду. Прикосновение: резинка на руке и укол. Короткий укол, как маленький щипок. Сначала на руку надевают жгут, он немного давит, чтобы легче было найти вену.",
         "prepare": "Заранее попросить обезболивающий крем. Договориться с ребёнком, куда смотреть вместо руки: на видео, на родителя или в очки виртуальной реальности.",
         "adaptations": [
           "Попросить обезболивающий крем и подождать, пока он подействует",
@@ -887,7 +887,7 @@
         "duration": "В своём темпе",
         "who": "Родитель помогает, медсестра или медбрат объясняет",
         "what": "Немного мочи собирают в маленький стаканчик, в туалете. Нет ни иглы, ни боли.",
-        "feel": "Точно как обычно пописать, только в стаканчик.",
+        "feel": "Не больно. Без прикосновений. Точно как обычно пописать, только в стаканчик.",
         "prepare": "Объяснить, что это как сходить в туалет, только немного пописать в стаканчик.",
         "adaptations": [
           "Не торопиться",
@@ -900,7 +900,7 @@
         "duration": "t5-10",
         "who": "Рентген-лаборант",
         "what": "Большой аппарат делает снимок костей. Нужно минутку постоять или полежать, не двигаясь. Иногда на тело кладут тяжёлый защитный фартук, а иногда ещё и воротник, который защищает шею.",
-        "feel": "Не больно, и ничего не чувствуется. Фартук немного тяжёлый, а аппарат может двигаться и тихо шуметь.",
+        "feel": "Не больно. Немного прикосновений: помогают правильно положить тело. Не больно, и ничего не чувствуется. Фартук немного тяжёлый, а аппарат может двигаться и тихо шуметь.",
         "prepare": "Заранее показать фотографию кабинета и объяснить, что, возможно, наденут тяжёлый фартук. Потренироваться быть «статуей»: постоять несколько секунд не двигаясь.",
         "adaptations": [
           "Попросить заранее зайти и посмотреть кабинет",
@@ -914,7 +914,7 @@
         "duration": "t10-20",
         "who": "Врач или лаборант",
         "what": "На кожу наносят холодный гель и водят по ней гладким датчиком. На экране видна картинка живота изнутри. Иногда нужно немного надавить датчиком, чтобы хорошо рассмотреть.",
-        "feel": "Гель немного холодный и мокрый, а датчик скользит по коже. Когда надавливают, иногда щекотно, а иногда немного больно. Если это мешает, можно попросить ненадолго остановиться.",
+        "feel": "Обычно не больно. Прикосновение: гель и прибор, который скользит по коже. Гель немного холодный и мокрый, а датчик скользит по коже. Когда надавливают, иногда щекотно, а иногда немного больно. Если это мешает, можно попросить ненадолго остановиться.",
         "prepare": "Рассказать, что гель холодный и что иногда немного надавливают. Можно взять что-то успокаивающее, чтобы держать в руках, и заранее договориться, как сказать «подождите, мне нужен перерыв».",
         "adaptations": [
           "Попросить немного подогреть гель",
@@ -928,7 +928,7 @@
         "duration": "t10-15",
         "who": "Лаборант кабинета КТ",
         "what": "КТ — это особый снимок, который делает много фотографий тела. Ребёнок лежит на кушетке, которая медленно заезжает в большое кольцо. Нужно лежать тихо и не двигаться.",
-        "feel": "Не больно. Аппарат шумит, а кушетка медленно двигается.",
+        "feel": "Не больно. Немного прикосновений: помогают правильно лечь. Не больно. Аппарат шумит, а кушетка медленно двигается.",
         "prepare": "Заранее показать видео аппарата и потренироваться лежать тихо. Можно взять наушники, которые приглушают шум.",
         "adaptations": [
           "Попросить наушники или беруши",
@@ -940,7 +940,7 @@
         "title": "Капельница (катетер)",
         "duration": "Подключение капельницы занимает несколько минут",
         "what": "Мягкая трубочка (катетер) уже стоит в руке: её ставят один раз, в начале, поэтому нового укола нет. К ней подключают трубку, и через неё дают жидкость или лекарство.",
-        "feel": "Когда жидкость начинает поступать, иногда сначала немного холодно. Через минутку это проходит, и почти ничего не чувствуется.",
+        "feel": "Не больно, трубочка уже в руке. Прикосновение: к ней подсоединяют трубку. Когда жидкость начинает поступать, иногда сначала немного холодно. Через минутку это проходит, и почти ничего не чувствуется.",
         "prepare": "Объяснить, что трубочка уже в руке и нового укола не будет — к ней просто подключают трубку. Заранее договориться, чем отвлечься.",
         "adaptations": [
           "Короткое объяснение перед тем, как подключат трубку",
@@ -952,7 +952,7 @@
         "title": "Лекарства",
         "duration": "Несколько минут",
         "what": "Дают лекарство: иногда сироп, чтобы выпить, а иногда через капельницу. Лекарство помогает телу почувствовать себя лучше.",
-        "feel": "Сироп со вкусом малины. Через капельницу почти ничего не чувствуется.",
+        "feel": "Не больно. Без прикосновений, если это сироп. Сироп со вкусом малины. Через капельницу почти ничего не чувствуется.",
         "prepare": "Уточнить у персонала, можно ли ребёнку пить или нужно оставаться натощак. Можно заранее сказать ребёнку, что сироп малиновый.",
         "adaptations": [
           "Уточнить у персонала, можно ли пить или нужно оставаться натощак",
@@ -964,7 +964,7 @@
         "title": "Ингаляция",
         "duration": "t5-10",
         "what": "Не нужно дышать с силой. На лицо надевают мягкую маску, из которой идёт прохладный воздух с лекарством, и ребёнок просто дышит как обычно. Когда жидкость в стаканчике заканчивается, маску снимают. Это помогает дыханию.",
-        "feel": "На лице ощущается влажный прохладный воздух, и иногда он немного щекочет глаза. Аппарат тихо шумит.",
+        "feel": "Не больно. Прикосновение: мягкая маска на лице. На лице ощущается влажный прохладный воздух, и иногда он немного щекочет глаза. Аппарат тихо шумит.",
         "prepare": "Заранее показать маску, дать её понюхать. Объяснить, что не нужно дышать с силой — только держать маску на лице и дышать как обычно, пока жидкость в стаканчике не закончится.",
         "adaptations": [
           "Держать маску вместе с родителем",
@@ -978,7 +978,7 @@
         "duration": "t10-20",
         "who": "Врач",
         "what": "Рану закрывают специальным клеем или маленькими швами. Обычно сначала наносят обезболивающее средство: оно прохладное, его закрывают прозрачной наклейкой и ждут (до 45 минут), пока место онемеет. В некоторых случаях обезболивать не нужно. Иногда ребёнку также дают общую седацию. Клей похож на тот, что знаком по садику или школе, только чистый, и он держит кожу.",
-        "feel": "Когда место онемело, боли нет, может быть, только прикосновение или давление. Когда клей высыхает, он иногда немного нагревается, и тогда можно подуть ребёнку на ранку прохладным воздухом.",
+        "feel": "Больно только в начале, пока место обезболивают. Прикосновение: на месте ранки. Когда место онемело, боли нет, может быть, только прикосновение или давление. Когда клей высыхает, он иногда немного нагревается, и тогда можно подуть ребёнку на ранку прохладным воздухом.",
         "prepare": "Заранее попросить обезболивающее средство, если нужно. Договориться, чем заняться в это время: видео в телефоне, разговор с родителями или сказка.",
         "adaptations": [
           "Попросить обезболивающее средство для этого места и подождать, пока оно подействует",
@@ -992,7 +992,7 @@
         "duration": "t15-25",
         "who": "Врач или гипсовый техник",
         "what": "Руку или ногу обматывают мягким материалом, который затвердевает и держит кость на месте, чтобы она зажила. Когда начали обматывать, остановиться уже нельзя: гипс застывает и должен точно подойти по форме тела. Поэтому нужно терпеливо подождать, пока врач закончит.",
-        "feel": "Когда гипс застывает, он может ненадолго стать тёплым, а потом становится твёрдым и немного тяжёлым.",
+        "feel": "Не больно. Прикосновение: руку или ногу обматывают. Когда гипс застывает, он может ненадолго стать тёплым, а потом становится твёрдым и немного тяжёлым.",
         "prepare": "Объяснить, что гипс защищает кость и помогает ей зажить. Можно заранее выбрать, сидеть или лежать и будет ли родитель рядом. Важно знать: когда начали, посередине не останавливаются.",
         "adaptations": [
           "Выбрать, сидеть или лежать",
@@ -1005,7 +1005,7 @@
         "duration": "t5",
         "who": "Медсестра, медбрат или врач",
         "what": "Место обматывают чистой мягкой повязкой, чтобы его защитить.",
-        "feel": "Ощущение мягкого обёртывания. Обычно приятно и не больно.",
+        "feel": "Не больно. Прикосновение: обматывают мягким бинтом. Ощущение мягкого обёртывания. Обычно приятно и не больно.",
         "prepare": "Показать бинт, дать потрогать. Можно выбрать, с какого места начать.",
         "adaptations": [
           "Бинтовать медленно",
