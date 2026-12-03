@@ -2,7 +2,7 @@
   "ru": {
     "blood-test": {
       "title": "Анализ крови",
-      "what": "Немного крови берут из пальца или из руки тонкой иголкой. Это быстро.",
+      "what": "Немного крови берут из пальца или из руки тонкой иголкой. Сам укол короткий.",
       "feel": "Чувствуется один укол, и немного щиплет. Потом место прижимают ваткой.",
       "prepare": "Можно попросить, чтобы сказали перед иголкой, посмотреть на что-то другое или попросить очки виртуальной реальности."
     },
@@ -34,7 +34,7 @@
   "en": {
     "blood-test": {
       "title": "Blood test",
-      "what": "A little blood is taken from a finger or the arm, with a thin needle. It is quick.",
+      "what": "A little blood is taken from a finger or the arm, with a thin needle. The poke itself is short.",
       "feel": "You feel one prick and a little sting. Then the spot is pressed with cotton wool.",
       "prepare": "You can ask them to tell you before the needle, look at something else, or ask for virtual reality glasses."
     },

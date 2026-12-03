@@ -72,7 +72,7 @@
     },
     "triage": {
       "text": "A nurse comes to check us.",
-      "sub": "She'll measure your temperature and pulse, and we'll step on the scale. It's quick and doesn't hurt. I'm with you."
+      "sub": "She'll measure your temperature and pulse, and we'll step on the scale. It doesn't hurt. I'm with you."
     },
     "wait-doctor": {
       "text": "We wait for the doctor.",
@@ -130,7 +130,7 @@
     },
     "triage": {
       "text": "К нам пришла медсестра.",
-      "sub": "Она измерит температуру и пульс, и мы встанем на весы. Это быстро и не больно. Я с тобой."
+      "sub": "Она измерит температуру и пульс, и мы встанем на весы. Это не больно. Я с тобой."
     },
     "wait-doctor": {
       "text": "Мы ждём врача.",
