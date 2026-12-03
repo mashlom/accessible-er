@@ -85,7 +85,10 @@ export function TrailPage() {
       {/* where we are: the map is reached from the trail (not from the home) */}
       <Link to="/map" state={{ from: '/trail' }} className={`${styles.crossLink} ${styles.trailMapLink}`}>
         <span className={styles.stopIcon} aria-hidden><LineIcon id="map" size={22} /></span>
-        {t('ui.tiles.map.title')}
+        <span className={styles.stopTitleBox}>
+          <span className={styles.stopTitle}>{t('ui.tiles.map.title')}</span>
+          <span className={styles.stopTimeLine}>{tx.mapSub}</span>
+        </span>
       </Link>
 
       <ol className={styles.trail}>
