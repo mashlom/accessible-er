@@ -10,7 +10,7 @@ import styles from '../story.module.css'
  * in the middle. Back goes through the history, or to `fallback` when the
  * screen was opened straight from a link.
  */
-/** "back" as a bare arrow without a frame, on every page (Shevi); the label stays for screen readers. iconBack={false}: the old pill with the word */
+/** "back" as an arrow in a round outlined button, on every page; the label stays for screen readers. iconBack={false}: the old pill with the word */
 export function TitleRow({ fallback = '/', iconBack = true, children }: { fallback?: string; iconBack?: boolean; children: ReactNode }) {
   const back = useBack()
   const { t, dir } = useI18n()
