@@ -159,8 +159,8 @@
       },
       "blood-pressure": {
         "title": "מדידת לחץ דם",
-        "what": "יש מגע: שרוול רך מתנפח על הזרוע, כמו מצופים בבריכה. הוא לוחץ קצת, ואז משתחרר לבד.",
-        "feel": "לא כואב, רק לוחץ קצת.",
+        "what": "שרוול רך מתנפח על הזרוע, כמו מצופים בבריכה. הוא לוחץ קצת, ואז משתחרר לבד.",
+        "feel": "לא כואב, רק לוחץ קצת. יש מגע: שרוול על הזרוע.",
         "prepare": "תגידו: \"השרוול מתנפח כמו מצופים בבריכה, מחבק את היד חזק לרגע, ואז משחרר\".",
         "adaptations": [
           "להראות קודם על היד של ההורה איך השרוול מתנפח",
@@ -502,8 +502,8 @@
       },
       "blood-pressure": {
         "title": "Blood pressure check",
-        "what": "Touch: a soft cuff inflates around the arm, like armbands in a swimming pool. It squeezes a little, then lets go by itself.",
-        "feel": "Doesn't hurt, just squeezes a little.",
+        "what": "A soft cuff inflates around the arm, like armbands in a swimming pool. It squeezes a little, then lets go by itself.",
+        "feel": "Doesn't hurt, just squeezes a little. Touch: a cuff on the arm.",
         "prepare": "Say: “The cuff puffs up like pool armbands, hugs your arm tight for a moment, and then lets go.”",
         "adaptations": [
           "Show first on the parent's arm how the cuff fills with air",
@@ -845,8 +845,8 @@
       },
       "blood-pressure": {
         "title": "Измерение давления",
-        "what": "Прикосновение: мягкая манжета надувается на руке, как нарукавники в бассейне. Она немного сжимает руку, а потом сама отпускает.",
-        "feel": "Не больно, только немного сжимает.",
+        "what": "Мягкая манжета надувается на руке, как нарукавники в бассейне. Она немного сжимает руку, а потом сама отпускает.",
+        "feel": "Не больно, только немного сжимает. Прикосновение: манжета на руке.",
         "prepare": "Скажите: «Манжета надувается, как нарукавники в бассейне, крепко обнимает руку на минутку, а потом отпускает».",
         "adaptations": [
           "Сначала показать на руке родителя, как надувается манжета",
