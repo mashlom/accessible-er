@@ -1,3 +1,4 @@
+import { stationType } from '../stationTypes'
 import { keyed } from '../../../lib/keyed'
 import { Link } from '../../nav'
 import { Scene, Panel, Note } from '../components/kit'
@@ -59,10 +60,10 @@ export function ReasonPage() {
                     <div className={styles.stopCard}>
                       <div className={styles.stopHead}>
                         <span className={styles.stopDot} aria-hidden>{i + 1}</span>
-                        <span className={styles.stopIcon} aria-hidden><LineIcon id={icon} size={22} /></span>
+                        <span className={styles.stopIcon} data-type={stop.stageId ? stationType[stop.stageId] : stop.procedureId ? 'tests' : undefined} aria-hidden><LineIcon id={icon} size={22} /></span>
                         <span className={styles.stopTitleBox}>
                           <span className={styles.stopTitle}>
-                            {stop.procedureId ? <Link to={`/show/${stop.procedureId}`}>{stop.title}</Link> : stop.title}
+                            {`${i + 1}. `}{stop.procedureId ? <Link to={`/show/${stop.procedureId}`}>{stop.title}</Link> : stop.title}
                           </span>
                           {stop.optional && <span className={styles.stopTimeLine}>{tx.optional.replace(/^\s*·\s*/, '')}</span>}
                         </span>

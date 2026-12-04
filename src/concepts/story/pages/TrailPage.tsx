@@ -1,3 +1,4 @@
+import { stationType } from '../stationTypes'
 import { useLocation } from 'react-router-dom'
 import { keyed } from '../../../lib/keyed'
 import { useI18n } from '../../../hooks/useI18n'
@@ -115,7 +116,7 @@ export function TrailPage() {
                   >
                     {isDone ? '✓' : i + 1}
                   </span>
-                  <span className={styles.stopIcon} aria-hidden>
+                  <span className={styles.stopIcon} data-type={stationType[stage.id]} aria-hidden>
                     <LineIcon id={`stage-${stage.id}`} emoji={stage.emoji} size={22} />
                   </span>
                   <span className={styles.stopTitleBox}>
