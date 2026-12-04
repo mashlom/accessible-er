@@ -3986,6 +3986,9 @@ path.worldTrailLit {
   font-family: Rubik, var(--font);
   font-weight: 300;
 }
+/* the trail's procedure sheet (Shevi's "בדיקת דם"): the who and the time as grey pills side by side, at the start */
+.sheetWaitChips { flex-wrap: wrap; justify-content: flex-start; gap: 8px; margin: 0; }
+.sheetWaitChips span { padding: 4px 12px; border-radius: 999px; background: #f2f0f4; color: #4b4458; font-size: 14px; font-weight: 400; }
 
 /* "it's hard for us right now": the top row's pill (worldPill), fixed in the bottom right corner of the world */
 .hardNow {

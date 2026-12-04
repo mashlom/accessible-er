@@ -325,7 +325,7 @@ export function ParentSheet({
 
 /** One procedure's details for the parent, shown inside the parent sheet (slides in from the "forward" side) */
 /** withHead: false where the page above already titles the procedure */
-export function ProcedurePanel({ pid, onBack, withHead = true, look }: { pid: string; onBack?: () => void; withHead?: boolean; /** the parent's own procedure page (from the home): white cards with line icons */ look?: 'home' }) {
+export function ProcedurePanel({ pid, onBack, withHead = true, look, chips }: { pid: string; onBack?: () => void; withHead?: boolean; /** the parent's own procedure page (from the home): white cards with line icons */ look?: 'home'; /** the who and the time as pills in one row (the trail's procedure sheet, Shevi) */ chips?: boolean }) {
   const home = look === 'home'
   const card = home ? `${css.sheetCard} ${css.cardSectionHome}` : css.sheetCard
   // a part's heading, with its line icon in the home's look
@@ -363,7 +363,7 @@ export function ProcedurePanel({ pid, onBack, withHead = true, look }: { pid: st
       )}
 
       {(proc.who || proc.duration) && (
-        <p className={home ? `${css.sheetWait} ${css.sheetWaitIcons}` : css.sheetWait}>
+        <p className={home ? `${css.sheetWait} ${css.sheetWaitIcons} ${chips ? css.sheetWaitChips : ''}` : css.sheetWait}>
           {proc.who && <span>{home ? <LineIcon id="request-1" size={16} /> : '👤'} {proc.who}</span>}
           {!home && proc.who && proc.duration && <span> · </span>}
           {proc.duration && <span>{home ? <><LineIcon id="wait-times" size={16} /> {withoutEmoji(t('ui.labels.adult.estimated'))}</> : t('ui.labels.adult.estimated')} {proc.duration}</span>}

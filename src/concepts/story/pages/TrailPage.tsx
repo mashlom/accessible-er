@@ -2,7 +2,10 @@ import { stationType } from '../stationTypes'
 import { useLocation } from 'react-router-dom'
 import { keyed } from '../../../lib/keyed'
 import { useI18n } from '../../../hooks/useI18n'
-import { useState } from 'react'
+import { useCallback, useState } from 'react'
+import { useParams } from 'react-router-dom'
+import { useGoBackTo } from '../../nav'
+import { ProcedureSheet } from '../components/ProcedureSheet'
 import { Link } from '../../nav'
 import { getStageIndex } from '../../../data/journey'
 import { parentJourney, parentProcedure } from '../../../data/parent'
@@ -40,6 +43,10 @@ export function TrailPage() {
     null,
     DAY_MS,
   )
+  // a procedure opened from a station: a sheet over the trail (#/trail/<procedure>), closed back to the trail
+  const { pid: sheetPid } = useParams()
+  const goBackTo = useGoBackTo()
+  const closeSheet = useCallback(() => goBackTo('/trail'), [goBackTo])
   const [openId, setOpenId] = useState<string | null>(currentId ?? parentJourney(lang)[0].id)
 
   const currentIndex = currentId ? getStageIndex(currentId) : -1
@@ -170,7 +177,7 @@ export function TrailPage() {
                           const p = parentProcedure(lang, pid)
                           if (!p) return null
                           return (
-                            <Link key={pid} to={`/show/${pid}`} className={styles.prepLink}>
+                            <Link key={pid} to={`/trail/${pid}`} className={styles.prepLink}>
                               {p.title}
                             </Link>
                           )
@@ -214,6 +221,7 @@ export function TrailPage() {
           {t('ui.tiles.discharge.title')}
         </Link>
       </div>
+      {sheetPid && <ProcedureSheet pid={sheetPid} onClose={closeSheet} />}
     </div>
   )
 }
