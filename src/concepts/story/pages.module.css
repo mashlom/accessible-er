@@ -1869,3 +1869,4 @@ button.dest {
 .procSheetHandle span { width: 48px; height: 5px; border-radius: 3px; background: #cfcfcf; }
 .procSheetHandle:focus-visible { outline: none; }
 .procSheetHandle:focus-visible span { box-shadow: 0 0 0 3px #0a6b8a; }
+.procSheetIcon { flex: none; display: inline-grid; place-items: center; line-height: 1; }
