@@ -1696,24 +1696,24 @@ button.dest {
 
 /* "Our trail": the reason on top, quiet (rarely changed); the text under the title as large as the body (issue #250 follow-up) */
 .reasonStrip.trailReason {
-  /* peach, as the note box in Shevi's "זמנים משוערים" */
-  background: #fdeee2;
-  border: 1px solid #f6d2b5;
-  color: var(--h-ink, #2b1f3a);
-  border-radius: 12px;
+  /* Shevi's purple pill ("ספרו לי מה מביא אתכם היום?" in מסך בית), the same on every screen */
+  background: var(--h-purple, #6f4691);
+  border: none;
+  color: #fff;
+  border-radius: 999px;
   margin: 0 0 var(--space-3);
   padding: 6px 8px 6px 12px;
   padding-inline: 12px 8px;
   font-size: 14px;
 }
 .reasonStrip.trailReason .reasonStripText { font-size: 14px; }
-.reasonStrip.trailReason .reasonStripLabel { color: var(--h-text, #6f6573); }
-.reasonStrip.trailReason .reasonStripChange { border-color: #f0c39f; background: #fff; color: var(--h-purple); padding: 0.3rem 0.8rem; font-size: 14px; }
-.reasonStrip.trailReason .reasonStripDesc { color: var(--h-text, #6f6573); }
+.reasonStrip.trailReason .reasonStripLabel { color: rgba(255, 255, 255, 0.8); }
+.reasonStrip.trailReason .reasonStripChange { border-color: #fff; background: #fff; color: var(--h-purple); padding: 0.3rem 0.8rem; font-size: 14px; }
+.reasonStrip.trailReason .reasonStripDesc { color: rgba(255, 255, 255, 0.85); }
 .trailLook .trailSub { font-size: 16px; font-weight: 400; line-height: 1.45; }
 .trailLook .trailSub { color: var(--h-text); }
-.reasonStrip.trailReason .reasonStripEmoji svg { stroke: var(--h-purple); }
-.reasonStrip.trailReason .reasonStripEmoji img { filter: none; }
+.reasonStrip.trailReason .reasonStripEmoji svg { stroke: #fff; }
+.reasonStrip.trailReason .reasonStripEmoji img { filter: brightness(0) invert(1); }
 
 /* ---- one type system in the parent pages, as in Shevi's design: Rubik everywhere (the app's font since Assistant, which had no Cyrillic, was dropped);
    page title 32, names and buttons 16 bold, text 16, secondary text 15, never smaller ---- */
@@ -1804,6 +1804,5 @@ button.dest {
 .typeDot[data-type='assess'] { box-shadow: inset 0 0 0 1px #b3a9db; }
 .typeDot[data-type='tests'] { box-shadow: inset 0 0 0 1px #087e8b; }
 /* the reason strip is one on every screen (the trail's peach): the home's purple-button rules don't apply to it */
-.home .reasonStrip.trailReason { justify-content: flex-start; text-align: start; border-radius: 12px; padding: 6px 8px 6px 12px; padding-inline: 12px 8px; }
-.home .reasonStrip.trailReason img,
+.home .reasonStrip.trailReason { justify-content: flex-start; text-align: start; border-radius: 999px; padding: 6px 8px 6px 12px; padding-inline: 12px 8px; }
 .home .reasonStrip.trailReason svg { filter: none; }
