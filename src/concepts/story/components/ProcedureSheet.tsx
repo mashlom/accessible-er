@@ -40,12 +40,16 @@ export function ProcedureSheet({ pid, onClose }: { pid: string; onClose: () => v
         aria-label={proc.title}
         onClick={(e) => e.stopPropagation()}
       >
+        {/* the same bar as the children's worlds' sheets: a tap closes the sheet */}
+        <button type="button" className={styles.procSheetHandle} onClick={onClose} aria-label={t('ui.buttons.close')}>
+          <span />
+        </button>
         <header className={styles.procSheetHead}>
           <h2 className={styles.procSheetTitle}>
             <LineIcon id={proc.id} emoji={proc.emoji} size={22} />
             {proc.title}
           </h2>
-          <button type="button" className={styles.procSheetBack} onClick={onClose} aria-label={back} autoFocus>
+          <button type="button" className={styles.procSheetBack} onClick={onClose} aria-label={back}>
             <span aria-hidden>{dir === 'rtl' ? '←' : '→'}</span>
           </button>
         </header>
