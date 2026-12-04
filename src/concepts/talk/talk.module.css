@@ -500,3 +500,6 @@
 .light .answerRow .answer > span[aria-hidden] { display: none; }
 .light .quietRow { justify-content: flex-start; }
 .light .quietRow .answer { flex: 0 1 auto; border-radius: 999px; padding: 6px 18px; border-width: 1.5px; font-size: 16px; }
+/* the answers are the family's side of the talk: at the right edge in every language */
+.light .app[dir='ltr'] .answerRow,
+.light .app[dir='ltr'] .quietRow { justify-content: flex-end; }
