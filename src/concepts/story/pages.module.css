@@ -326,7 +326,7 @@
 }
 .trailSub {
   margin: 8px auto 0;
-  max-width: 44ch;
+  max-width: none; /* the whole width: on a computer 44ch was narrow and tall */
   color: #526570;
   font-size: 1rem;
 }
