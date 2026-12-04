@@ -119,7 +119,10 @@ export function TrailPage() {
                     <LineIcon id={`stage-${stage.id}`} emoji={stage.emoji} size={22} />
                   </span>
                   <span className={styles.stopTitleBox}>
-                    <span className={styles.stopTitle}>{stage.title}</span>
+                    {/* as in Shevi's "זמנים משוערים": the number in the name, a tick for a passed station */}
+                    <span className={styles.stopTitle}>
+                      <span className={isDone ? styles.stopNumDone : undefined}>{isDone ? '✓' : `${i + 1}.`}</span> {stage.title}
+                    </span>
                     {/* closed, the estimated time sits under the name; opened, it moves to the card's foot */}
                     {!isOpen && stage.waitRange && (
                       <span className={styles.stopTimeLine}>
