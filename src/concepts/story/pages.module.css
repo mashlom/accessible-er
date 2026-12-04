@@ -1817,3 +1817,16 @@ button.dest {
 .home .homePair .homePairBtn .reasonStripEmoji svg { stroke: var(--h-purple); }
 /* an icon drawn as a black picture: tinted to the same purple (#6f4691) */
 .home .homePair .homePairBtn .reasonStripEmoji img { filter: invert(29%) sepia(43%) saturate(1071%) hue-rotate(237deg) brightness(91%) contrast(88%); }
+/* the place's name in one short line, as in Shevi's header, in every language */
+.home .homeTopLine > .homeEyebrow { font-size: 13px; line-height: 1.3; text-align: end; }
+.home .homeTopLine { grid-template-columns: auto 1fr; }
+.home .homeTopLine > .homeEyebrow { grid-column: 2; }
+/* the parent's centre as the child's world: a white card with the same shadow, navy title, grey line */
+.home .reasonStrip.homeParentBtn {
+  background: #fff;
+  color: var(--h-ink);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(60, 40, 110, 0.08);
+}
+.home .homeParentBtn .homeBtnTitle { color: var(--h-ink); }
+.home .homeParentBtn .homeBtnDesc { color: var(--h-text); }
