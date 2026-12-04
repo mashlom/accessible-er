@@ -18,30 +18,20 @@ import styles from '../pages.module.css'
 const emojis = ['📝', '🚪', '🏠', '🧰', '🩺']
 
 /** Staying in the hospital: the same texts as the last sheet's "continue hospitalization" in the worlds */
-function StayPage() {
-  const { lang, dir, t } = useI18n()
+function StayTips() {
+  const { lang } = useI18n()
   const blocks = blocksFor(lang, 'admission')
   return (
-    <div dir={dir} lang={lang} className={styles.trailLook} style={{ textAlign: 'start' }}>
-    <Scene title={withoutEmoji(t('ui.buttons.admission'))} back="/trail">
-      <div className={styles.tips}>
-        {blocks.map((b, i) => (
-          <div key={b.title} className={styles.tip}>
-            <span className={styles.tipEmoji} aria-hidden><LineIcon id={`end-admission-${i}`} emoji={b.emoji} size={22} /></span>
-            <div>
-              {b.title && <h2 className={styles.tipTitle}>{b.title}</h2>}
-              <p className={styles.tipBody}>{b.body}</p>
-            </div>
+    <div className={styles.tips}>
+      {blocks.map((b, i) => (
+        <div key={b.title} className={styles.tip}>
+          <span className={styles.tipEmoji} aria-hidden><LineIcon id={`end-admission-${i}`} emoji={b.emoji} size={22} /></span>
+          <div>
+            {b.title && <h2 className={styles.tipTitle}>{b.title}</h2>}
+            <p className={styles.tipBody}>{b.body}</p>
           </div>
-        ))}
-      </div>
-
-      {/* the other end of the visit */}
-      <Link to="/going-home" className={`${styles.crossLink} ${styles.endLink}`}>
-        <span className={styles.stopIcon} aria-hidden><LineIcon id="going-home" size={22} /></span>
-        {withoutEmoji(t('ui.buttons.discharge'))}
-      </Link>
-    </Scene>
+        </div>
+      ))}
     </div>
   )
 }
@@ -52,11 +42,31 @@ export function GoingHomePage() {
   const from = (useLocation().state as { from?: string } | null)?.from
   const cameFrom = from && from !== '/' ? from : undefined
   const tx = keyed(homeTexts[lang], 'parent/home').goingHome
-  const [params] = useSearchParams()
-  if (params.has('stay')) return <StayPage />
+  const [params, setParams] = useSearchParams()
+  const stay = params.has('stay')
+  // the two ends of the visit are two equal tabs; the choice is in the address (?stay=1), replaced, not pushed
+  const pick = (toStay: boolean) => setParams(toStay ? { stay: '1' } : {}, { replace: true, state: { from } })
   return (
     <div dir={dir} lang={lang} className={styles.trailLook} style={{ textAlign: 'start' }}>
-    <Scene back={cameFrom} title={t('ui.tiles.discharge.title')} subtitle={tx.subtitle}>
+    <Scene back={cameFrom} title={t('ui.tiles.discharge.title')}>
+      <div className={styles.endTabs} role="tablist">
+        {([false, true] as const).map((isStay) => (
+          <button
+            key={String(isStay)}
+            type="button"
+            role="tab"
+            aria-selected={stay === isStay}
+            className={styles.endTab}
+            onClick={() => pick(isStay)}
+          >
+            <LineIcon id={isStay ? 'tile-admission' : 'going-home'} size={22} />
+            {withoutEmoji(t(isStay ? 'ui.buttons.admission' : 'ui.buttons.discharge'))}
+          </button>
+        ))}
+      </div>
+
+      {stay ? <StayTips /> : (<>
+      <p className={styles.trailSub}>{tx.subtitle}</p>
       <div className={styles.tips}>
         {tx.blocks.map(([rawTitle, body], i) => {
           // the first title is the same as the celebration's first title (one key)
@@ -100,11 +110,7 @@ export function GoingHomePage() {
         </Link>
       </div>
 
-      {/* the other end of the visit: staying in the hospital */}
-      <Link to="/going-home?stay=1" className={`${styles.crossLink} ${styles.endLink}`}>
-        <span className={styles.stopIcon} aria-hidden><LineIcon id="tile-admission" size={22} /></span>
-        {withoutEmoji(t('ui.buttons.admission'))}
-      </Link>
+      </>)}
     </Scene>
     </div>
   )

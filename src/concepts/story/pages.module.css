@@ -1894,3 +1894,8 @@ button.dest {
 /* a card of the tips that opens something (the Laniado leaflets): the same card, a link */
 .tipLink { color: inherit; text-decoration: none; cursor: pointer; }
 .tipLink:focus-visible { outline: 3px solid var(--h-purple, #6f4691); outline-offset: 2px; }
+/* the end of the trail: going home and staying, two equal tabs at the top */
+.endTabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin: 0 0 16px; border-radius: 999px; background: var(--h-lilac, #efe7f6); }
+.endTab { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 6px 8px; line-height: 1.2; border: 0; border-radius: 999px; background: transparent; color: var(--h-ink, #0f0341); font: inherit; font-family: Rubik, var(--font); font-size: 16px; font-weight: 400; cursor: pointer; }
+.endTab[aria-selected='true'] { background: var(--h-purple, #6f4691); color: #fff; font-weight: 700; }
+.endTab:focus-visible { outline: 3px solid var(--h-ink, #0f0341); outline-offset: 2px; }
