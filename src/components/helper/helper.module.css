@@ -62,3 +62,9 @@
     border-radius: 28px 0 0 28px;
   }
 }
+
+/* no grab bar on top, as in Shevi's design: the sheet closes by a tap outside it or Escape; the close button stays
+   for the keyboard and screen readers, out of sight until it gets the focus */
+.handle { position: absolute; top: 4px; inset-inline: 0; margin-inline: auto; width: 72px; height: 24px; z-index: 1; }
+.handle span { opacity: 0; }
+.handle:focus-visible span { opacity: 1; }
