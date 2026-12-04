@@ -24,7 +24,7 @@ export default function StoryConcept() {
         <Route index element={<WorldPage />} />
         <Route path="parent" element={<ParentPage />} />
         <Route path="reason" element={<ReasonPage />} />
-        <Route path="trail" element={<TrailPage />} />
+        <Route path="trail/:pid?" element={<TrailPage />} />
         <Route path="wait-times" element={<WaitTimesPage />} />
         <Route path="show" element={<ShowPage />} />
         <Route path="show/:id" element={<BookPage />} />
