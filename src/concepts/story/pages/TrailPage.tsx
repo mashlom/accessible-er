@@ -94,6 +94,15 @@ export function TrailPage() {
         </span>
       </Link>
 
+      {/* what the circles' colours mean (Rotem's station types) */}
+      <ul className={styles.typeLegend}>
+        {(['admin', 'assess', 'doctor', 'tests'] as const).map((k) => (
+          <li key={k}>
+            <span className={styles.typeDot} data-type={k} aria-hidden />
+            {tx.types[k]}
+          </li>
+        ))}
+      </ul>
       <ol className={styles.trail}>
         {parentJourney(lang).map((stage, i) => {
           const isHere = stage.id === currentId
