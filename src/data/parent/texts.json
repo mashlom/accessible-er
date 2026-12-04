@@ -127,7 +127,7 @@
       "weight": {
         "title": "שקילה",
         "what": "עולים על משקל ועומדים עליו רגע בלי לזוז. המשקל מראה כמה הילד שוקל. אין מחט.",
-        "feel": "לא כואב. בלי מגע. לא כואב. רק צריך לעמוד רגע בשקט על המשקל.",
+        "feel": "לא כואב. בלי מגע. רק צריך לעמוד רגע בשקט על המשקל.",
         "prepare": "תרגלו לעמוד רגע בלי לזוז, כמו פסל. תעלו קודם אתם על המשקל, כדי להראות.",
         "adaptations": [
           "שההורה יעלה קודם על המשקל, כדי להראות",
@@ -138,7 +138,7 @@
       "temperature": {
         "title": "מדידת חום",
         "what": "מודדים חום. שמים בפה מדחום קטן מפלסטיק, עם חוט, וסוגרים את הפה חזק לרגע — כאילו יש בו סוכריה. לפעמים מודדים מתחת לבית השחי.",
-        "feel": "לא כואב. יש מגע: מדחום בפה או מתחת לבית השחי. לא כואב. רק צריך להחזיק את הפה סגור לרגע, או להצמיד את היד לגוף אם מודדים בבית השחי.",
+        "feel": "לא כואב. יש מגע: מדחום בפה או מתחת לבית השחי. רק צריך להחזיק את הפה סגור לרגע, או להצמיד את היד לגוף אם מודדים בבית השחי.",
         "prepare": "תרגלו לסגור את הפה חזק לכמה שניות, כאילו יש סוכריה בפנים, או להצמיד יד לגוף.",
         "adaptations": [
           "לבחור אם למדוד בפה או מתחת לבית השחי",
@@ -149,7 +149,7 @@
       "saturation": {
         "title": "מדידת חמצן בדם (סטורציה)",
         "what": "שמים אטב קטן ורך על האצבע. אור אדום קטן בודק כמה חמצן יש בדם. אין מחט.",
-        "feel": "לא כואב. יש מגע: אטב קטן על האצבע. לחיצה עדינה על האצבע. לא כואב.",
+        "feel": "לא כואב. יש מגע: אטב קטן על האצבע. לחיצה עדינה על האצבע.",
         "prepare": "תקראו לו \"אטב עם אור קסם\", ותראו לילד שהוא נדלק באדום.",
         "adaptations": [
           "אם צריך, לעבור לאצבע אחרת",
@@ -242,7 +242,7 @@
         "duration": "t10-15",
         "who": "טכנאי דימות",
         "what": "סי־טי הוא צילום מיוחד שמצלם הרבה תמונות של הגוף. שוכבים על מיטה שנכנסת לאט לתוך טבעת גדולה. צריך לשכב בשקט בלי לזוז.",
-        "feel": "לא כואב. מעט מגע: עוזרים לשכב נכון על המיטה. לא כואב. המכונה משמיעה רעש, והמיטה זזה לאט.",
+        "feel": "לא כואב. מעט מגע: עוזרים לשכב נכון על המיטה. המכונה משמיעה רעש, והמיטה זזה לאט.",
         "prepare": "להראות מראש סרטון של המכונה ולתרגל לשכב בשקט. אפשר להביא אוזניות שמפחיתות רעש.",
         "adaptations": [
           "לבקש אוזניות או אטמי אוזניים",
@@ -470,7 +470,7 @@
       "weight": {
         "title": "Weighing",
         "what": "Your child steps onto a scale and stands still on it for a moment. The scale shows how much they weigh. No needle.",
-        "feel": "Doesn't hurt. No touch. It doesn't hurt. Your child just needs to stand still on the scale for a moment.",
+        "feel": "Doesn't hurt. No touch. Your child just needs to stand still on the scale for a moment.",
         "prepare": "Practise standing still for a moment, like a statue. Step on the scale yourself first, to show how.",
         "adaptations": [
           "The parent steps on the scale first, to show how",
@@ -481,7 +481,7 @@
       "temperature": {
         "title": "Temperature check",
         "what": "We take the temperature. A small plastic thermometer with a wire goes in the mouth, and the mouth stays closed tight for a moment — as if there's a sweet inside. Sometimes it's measured under the armpit.",
-        "feel": "Doesn't hurt. Touch: a thermometer in the mouth or under the arm. It doesn't hurt. Your child just keeps their mouth closed for a moment, or holds their arm against their body if it is measured under the armpit.",
+        "feel": "Doesn't hurt. Touch: a thermometer in the mouth or under the arm. Your child just keeps their mouth closed for a moment, or holds their arm against their body if it is measured under the armpit.",
         "prepare": "Practise closing the mouth tight for a few seconds, as if there's a sweet inside, or pressing an arm against the body.",
         "adaptations": [
           "Choose between measuring in the mouth or under the armpit",
@@ -492,7 +492,7 @@
       "saturation": {
         "title": "Measuring saturation (oxygen in the blood)",
         "what": "A small, soft clip goes on the finger. A little red light checks how much oxygen there is in the blood. There is no needle.",
-        "feel": "Doesn't hurt. Touch: a small clip on the finger. A gentle squeeze on the finger. It doesn't hurt.",
+        "feel": "Doesn't hurt. Touch: a small clip on the finger. A gentle squeeze on the finger.",
         "prepare": "Call it a “clip with a magic light”, and show your child how it lights up red.",
         "adaptations": [
           "If needed, move to a different finger",
@@ -585,7 +585,7 @@
         "duration": "t10-15",
         "who": "An imaging technician",
         "what": "A CT scan is a special scan that takes many pictures of the body. Your child lies on a bed that slowly slides into a big ring. They need to lie quietly without moving.",
-        "feel": "Doesn't hurt. A little touch: help to lie right on the bed. It doesn't hurt. The machine makes noise, and the bed moves slowly.",
+        "feel": "Doesn't hurt. A little touch: help to lie right on the bed. The machine makes noise, and the bed moves slowly.",
         "prepare": "Show a video of the machine in advance and practise lying still. You can bring headphones that reduce noise.",
         "adaptations": [
           "Ask for headphones or earplugs",
@@ -813,7 +813,7 @@
       "weight": {
         "title": "Взвешивание",
         "what": "Ребёнок встаёт на весы и минутку стоит на них не двигаясь. Весы показывают, сколько ребёнок весит. Без иглы.",
-        "feel": "Не больно. Без прикосновений. Не больно. Нужно только минутку спокойно постоять на весах.",
+        "feel": "Не больно. Без прикосновений. Нужно только минутку спокойно постоять на весах.",
         "prepare": "Потренируйтесь стоять минутку не двигаясь, как статуя. Сначала встаньте на весы сами, чтобы показать.",
         "adaptations": [
           "Сначала на весы встаёт родитель, чтобы показать",
@@ -824,7 +824,7 @@
       "temperature": {
         "title": "Измерение температуры",
         "what": "Измеряем температуру. В рот кладут маленький пластиковый градусник с проводком и ненадолго крепко закрывают рот — как будто там конфета. Иногда температуру измеряют под мышкой.",
-        "feel": "Не больно. Прикосновение: градусник во рту или под мышкой. Не больно. Нужно только ненадолго держать рот закрытым или прижать руку к телу, если измеряют под мышкой.",
+        "feel": "Не больно. Прикосновение: градусник во рту или под мышкой. Нужно только ненадолго держать рот закрытым или прижать руку к телу, если измеряют под мышкой.",
         "prepare": "Потренируйтесь несколько секунд крепко держать рот закрытым, как будто там конфета, или прижимать руку к телу.",
         "adaptations": [
           "Выбрать, измерять во рту или под мышкой",
@@ -835,7 +835,7 @@
       "saturation": {
         "title": "Измерение сатурации (кислород в крови)",
         "what": "На палец надевают маленькую мягкую прищепку. Маленький красный огонёк проверяет, сколько кислорода в крови. Иглы нет.",
-        "feel": "Не больно. Прикосновение: маленькая прищепка на пальце. Лёгкое нажатие на палец. Не больно.",
+        "feel": "Не больно. Прикосновение: маленькая прищепка на пальце. Лёгкое нажатие на палец.",
         "prepare": "Назовите её «прищепкой с волшебным огоньком» и покажите ребёнку, как она загорается красным.",
         "adaptations": [
           "Если нужно, перейти на другой палец",
@@ -928,7 +928,7 @@
         "duration": "t10-15",
         "who": "Лаборант кабинета КТ",
         "what": "КТ — это особый снимок, который делает много фотографий тела. Ребёнок лежит на кушетке, которая медленно заезжает в большое кольцо. Нужно лежать тихо и не двигаться.",
-        "feel": "Не больно. Немного прикосновений: помогают правильно лечь. Не больно. Аппарат шумит, а кушетка медленно двигается.",
+        "feel": "Не больно. Немного прикосновений: помогают правильно лечь. Аппарат шумит, а кушетка медленно двигается.",
         "prepare": "Заранее показать видео аппарата и потренироваться лежать тихо. Можно взять наушники, которые приглушают шум.",
         "adaptations": [
           "Попросить наушники или беруши",
