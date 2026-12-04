@@ -495,8 +495,8 @@
 .light .msg { font-size: 16px; line-height: 1.5; padding: 8px 14px; color: var(--t-ink); }
 .light .msgMine { color: #fff; }
 .light .answers { border-top-color: #ddd3ea; padding: 16px; }
-.light .answerRow { justify-content: center; column-gap: 12px; }
+.light .answerRow { justify-content: flex-start; column-gap: 12px; }
 .light .answerRow .answer { border-radius: 999px; padding: 8px 16px; font-size: 16px; font-weight: 700; line-height: 18px; }
 .light .answerRow .answer > span[aria-hidden] { display: none; }
-.light .quietRow { justify-content: center; }
+.light .quietRow { justify-content: flex-start; }
 .light .quietRow .answer { flex: 0 1 auto; border-radius: 999px; padding: 6px 18px; border-width: 1.5px; font-size: 16px; }
