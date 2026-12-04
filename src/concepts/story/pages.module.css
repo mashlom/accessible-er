@@ -1870,3 +1870,12 @@ button.dest {
 .procSheetHandle:focus-visible { outline: none; }
 .procSheetHandle:focus-visible span { box-shadow: 0 0 0 3px #0a6b8a; }
 .procSheetIcon { flex: none; display: inline-grid; place-items: center; line-height: 1; }
+/* the reason strip as in Shevi's mockup: one line "באנו היום בגלל <reason in bold>" in white, a white "change" pill
+   with dark words, the same on the trail and on the parent's page */
+.reasonStrip.trailReason { min-height: 56px; padding: 8px 12px 8px 20px; padding-inline: 20px 12px; gap: 12px; }
+.reasonStrip.trailReason .reasonStripText { display: block; font-size: 16px; line-height: 1.35; color: #fff; }
+.reasonStrip.trailReason .reasonStripLabel { display: inline; color: #fff; font-size: 16px; }
+.reasonStrip.trailReason strong { font-size: 16px; font-weight: 700; }
+.reasonStrip.trailReason .reasonStripChange { margin-inline-start: auto; color: var(--h-ink, #0f0341); font-size: 16px; padding: 8px 20px; }
+.reasonStrip.trailReason .reasonStripText,
+.reasonStrip.trailReason .reasonStripLabel { font-weight: 400; }
