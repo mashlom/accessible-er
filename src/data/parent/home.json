@@ -42,13 +42,19 @@
     },
     "trail": {
       "together": "כאן אפשר להכיר את שלבי הביקור ולהתכונן אליהם יחד.",
-      "subtitle": "כל עיגול הוא תחנה בביקור. לוחצים על תחנה כדי לראות מה קורה בה, מה עלול להיות קשה, ומה אפשר לבקש.",
+      "subtitle": "כל כרטיס הוא תחנה בביקור. לוחצים על תחנה כדי לראות מה קורה בה, מה עלול להיות קשה, ומה אפשר לבקש.",
       "hereSuffix": " — אנחנו כאן",
       "hereOn": "📍 אנחנו כאן — לביטול",
       "note": "הזמנים הם רק הערכה. הסדר והזמנים יכולים להשתנות לפי החלטת הצוות והעומס במיון.",
       "crossLink": "🏠 מה קורה בסוף הביקור, בדרך הביתה",
       "lead": "איפה אנחנו עכשיו ומה הלאה",
-      "mapSub": "רעש, אור, ריח ואנשים בכל אזור"
+      "mapSub": "רעש, אור, ריח ואנשים בכל אזור",
+      "types": {
+        "admin": "רישום",
+        "assess": "הערכה ראשונית",
+        "doctor": "רופאים",
+        "tests": "בדיקות"
+      }
     },
     "show": {
       "likely": "כנראה נפגוש את אלה היום",
@@ -146,13 +152,19 @@
     },
     "trail": {
       "together": "Here you can get to know the stages of the visit and prepare for them together.",
-      "subtitle": "Each circle is a stop of the visit. Tap a stop to see what happens there, what may be hard, and what you can ask for.",
+      "subtitle": "Each card is a stop of the visit. Tap a stop to see what happens there, what may be hard, and what you can ask for.",
       "hereSuffix": " — we are here",
       "hereOn": "📍 We are here — tap to undo",
       "note": "The times are only an estimate. The order and times can change depending on the team's decision and how busy the ER is.",
       "crossLink": "🏠 What happens at the end of the visit, on the way home",
       "lead": "Where we are now and what comes next",
-      "mapSub": "Noise, light, smell and people in each area"
+      "mapSub": "Noise, light, smell and people in each area",
+      "types": {
+        "admin": "Registration",
+        "assess": "Initial assessment",
+        "doctor": "Doctors",
+        "tests": "Tests"
+      }
     },
     "show": {
       "likely": "We will probably meet these today",
@@ -250,13 +262,19 @@
     },
     "trail": {
       "together": "Здесь можно познакомиться с этапами визита и вместе к ним подготовиться.",
-      "subtitle": "Каждый кружок — это этап визита. Нажмите на этап, чтобы увидеть, что там происходит, что может быть трудно и что можно попросить.",
+      "subtitle": "Каждая карточка — это этап визита. Нажмите на этап, чтобы увидеть, что там происходит, что может быть трудно и что можно попросить.",
       "hereSuffix": " — мы здесь",
       "hereOn": "📍 Мы здесь — отменить",
       "note": "Время указано примерно. Порядок и время могут меняться по решению персонала и в зависимости от загруженности приёмного покоя.",
       "crossLink": "🏠 Что происходит в конце визита, по дороге домой",
       "lead": "Где мы сейчас и что дальше",
-      "mapSub": "Шум, свет, запах и люди в каждой зоне"
+      "mapSub": "Шум, свет, запах и люди в каждой зоне",
+      "types": {
+        "admin": "Оформление",
+        "assess": "Первичная оценка",
+        "doctor": "Врачи",
+        "tests": "Анализы и обследования"
+      }
     },
     "show": {
       "likely": "Скорее всего, сегодня понадобится",
