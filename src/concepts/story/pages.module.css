@@ -1696,7 +1696,9 @@ button.dest {
 
 /* "Our trail": the reason on top, quiet (rarely changed); the text under the title as large as the body (issue #250 follow-up) */
 .trailLook .trailReason {
-  background: #f4effa;
+  /* peach, as the note box in Shevi's "זמנים משוערים" */
+  background: #fdeee2;
+  border: 1px solid #f6d2b5;
   color: var(--h-ink, #2b1f3a);
   border-radius: 12px;
   margin: 0 0 var(--space-3);
@@ -1706,7 +1708,7 @@ button.dest {
 }
 .trailLook .trailReason .reasonStripText { font-size: 14px; }
 .trailLook .trailReason .reasonStripLabel { color: var(--h-text, #6f6573); }
-.trailLook .trailReason .reasonStripChange { border-color: #d9cce8; color: var(--h-purple); padding: 0.3rem 0.8rem; font-size: 14px; }
+.trailLook .trailReason .reasonStripChange { border-color: #f0c39f; background: #fff; color: var(--h-purple); padding: 0.3rem 0.8rem; font-size: 14px; }
 .trailLook .trailReason .reasonStripDesc { color: var(--h-text, #6f6573); }
 .trailLook .trailSub { font-size: 16px; font-weight: 400; line-height: 1.45; }
 .trailLook .trailSub { color: var(--h-text); }
