@@ -2,6 +2,11 @@
   "he": {
     "eyebrow": "מלר״ד ילדים • לניאדו",
     "title": "מה שלומי?",
+    "welcome": {
+      "title": "היי, טוב שבאתם!",
+      "text": "אנחנו כאן כדי לעזור לכם להכיר את המיון, להבין מה הולך לקרות ולגלות מה מחכה לכם בכל שלב. לאט לאט, צעד אחר צעד – נעבור את זה יחד.",
+      "start": "בואו נתחיל"
+    },
     "childLabel": "עולם הילד",
     "childDesc": "לילדים: משחקים וסיפורים להיכרות עם הביקור במיון.",
     "start": {
@@ -101,6 +106,11 @@
   "en": {
     "eyebrow": "Children's ER • Laniado",
     "title": "How are you?",
+    "welcome": {
+      "title": "Hi! We're glad you're here!",
+      "text": "We're here to help you get to know the ER, understand what's going to happen and find out what's waiting for you at each step. Slowly, step by step, we'll get through this together.",
+      "start": "Let's start"
+    },
     "childLabel": "The child's world",
     "childDesc": "For children: games and stories to get to know the ER visit.",
     "start": {
@@ -200,6 +210,11 @@
   "ru": {
     "eyebrow": "Детский приёмный покой • Ланиадо",
     "title": "Как вы?",
+    "welcome": {
+      "title": "Привет! Хорошо, что вы здесь!",
+      "text": "Мы здесь, чтобы помочь вам познакомиться с приёмным покоем, понять, что будет происходить, и узнать, что ждёт вас на каждом этапе. Потихоньку, шаг за шагом, мы пройдём это вместе.",
+      "start": "Начнём"
+    },
     "childLabel": "Мир ребёнка",
     "childDesc": "Детям: игры и истории, чтобы познакомиться с визитом в приёмный покой.",
     "start": {
