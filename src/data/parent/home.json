@@ -137,7 +137,7 @@
     "parentLabel": "Parent centre",
     "parentDesc": "For parents: information and guidance before and during the ER visit, step by step.",
     "reasonAsk": "Why did you come today?",
-    "reasonLabel": "Reason for the visit",
+    "reasonLabel": "Reason for the visit:",
     "reasonChange": "Change",
     "reason": {
       "title": "Why did we come today?",
@@ -247,7 +247,7 @@
     "parentLabel": "Центр для родителей",
     "parentDesc": "Родителям: информация и подсказки перед визитом в приёмный покой и во время него, шаг за шагом.",
     "reasonAsk": "Почему вы пришли сегодня?",
-    "reasonLabel": "Причина визита",
+    "reasonLabel": "Причина визита:",
     "reasonChange": "Изменить",
     "reason": {
       "title": "Почему вы пришли сегодня?",
