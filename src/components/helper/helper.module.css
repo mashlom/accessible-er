@@ -36,14 +36,15 @@
   display: grid;
   place-items: center;
   width: 100%;
-  height: 32px;
+  /* the same bar as the children's worlds' sheets: 48×5, light grey, in a 28px row */
+  height: 28px;
   padding: 0;
   border: none;
   background: transparent;
   cursor: pointer;
 }
 .handle span {
-  width: 56px;
+  width: 48px;
   height: 5px;
   border-radius: 3px;
   background: #cfcfcf;
@@ -63,8 +64,3 @@
   }
 }
 
-/* no grab bar on top, as in Shevi's design: the sheet closes by a tap outside it or Escape; the close button stays
-   for the keyboard and screen readers, out of sight until it gets the focus */
-.handle { position: absolute; top: 4px; inset-inline: 0; margin-inline: auto; width: 72px; height: 24px; z-index: 1; }
-.handle span { opacity: 0; }
-.handle:focus-visible span { opacity: 1; }

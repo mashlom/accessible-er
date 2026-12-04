@@ -1845,7 +1845,7 @@ button.dest {
 }
 .procSheetHead {
   flex: none; display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  padding: 16px 16px 8px;
+  padding: 0 16px 8px;
 }
 .procSheetTitle { margin: 0; display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 700; color: var(--h-ink, #0f0341); }
 .procSheetTitle svg { stroke: var(--h-purple, #6f4691); }
@@ -1860,3 +1860,11 @@ button.dest {
   .procSheetVeil { justify-content: flex-end; align-items: stretch; }
   .procSheet { width: clamp(380px, 42vw, 640px); max-height: none; height: 100dvh; border-radius: 24px 0 0 24px; }
 }
+/* the sheets' bar on top, as in the children's worlds: 48×5, light grey, in a 28px row */
+.procSheetHandle {
+  flex: none; display: grid; place-items: center; width: 100%; height: 28px;
+  padding: 0; border: none; background: transparent; cursor: pointer;
+}
+.procSheetHandle span { width: 48px; height: 5px; border-radius: 3px; background: #cfcfcf; }
+.procSheetHandle:focus-visible { outline: none; }
+.procSheetHandle:focus-visible span { box-shadow: 0 0 0 3px #0a6b8a; }
