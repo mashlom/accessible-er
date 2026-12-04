@@ -69,9 +69,9 @@ export function TrailPage() {
           </Link>
         </div>
       ) : (
-        <Link to="/reason" className={`${styles.reasonStrip} ${styles.trailReason}`}>
+        <Link to="/reason" className={`${styles.reasonStrip} ${styles.trailReason} ${styles.feedbackStrip}`}>
           <span className={styles.reasonStripText}>
-            {home.reason.title}
+            <strong>{home.reason.title}</strong>{' '}
             <span className={styles.reasonStripDesc}>{home.reason.desc}</span>
           </span>
         </Link>

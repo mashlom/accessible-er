@@ -216,9 +216,10 @@ export function ParentPage() {
           </Link>
         </div>
       ) : (
-        <Link to="/reason" className={`${styles.reasonStrip} ${styles.trailReason}`}>
+        <Link to="/reason" className={`${styles.reasonStrip} ${styles.trailReason} ${styles.feedbackStrip}`}>
+          {/* one line, as "how was it?": the question in bold, its line after it */}
           <span className={styles.reasonStripText}>
-            {tx.reason.title}
+            <strong>{tx.reason.title}</strong>{' '}
             <span className={styles.reasonStripDesc}>{tx.reason.desc}</span>
           </span>
         </Link>
