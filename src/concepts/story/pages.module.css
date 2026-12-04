@@ -1785,3 +1785,10 @@ button.dest {
 }
 .trailLook .stopTitleBox { order: 1; }
 .stopNumDone { color: var(--h-purple); }
+/* Rotem's station types by the circle's colour, from Shevi's palette: peach (paperwork), lavender (the nurse's
+   assessment), purple (the doctor), mint and teal (tests); the end of the visit stays lilac */
+.trailLook .stopHead .stopIcon[data-type='admin'] { background: #f6d5b6; color: #8a4b12; }
+.trailLook .stopHead .stopIcon[data-type='assess'] { background: #dcd6ef; color: #0f0341; }
+.trailLook .stopHead .stopIcon[data-type='doctor'] { background: #6f4691; color: #fff; }
+.trailLook .stopHead .stopIcon[data-type='tests'] { background: #ddf3ee; color: #087e8b; }
+.trailLook .stopHead .stopTitle { display: block; }
