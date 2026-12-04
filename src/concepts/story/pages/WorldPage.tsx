@@ -248,9 +248,10 @@ export function ParentPage() {
 
       {/* "how was it?" at the end of the page: it is for the end of the visit */}
       {/* the same look as "why did we come today?": the title and its line, no icon */}
-      <Link to="/feedback" state={{ from: '/parent' }} className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homeBannerAsReason}`}>
+      <Link to="/feedback" state={{ from: '/parent' }} className={`${styles.reasonStrip} ${styles.homeBanner} ${styles.homeBannerAsReason} ${styles.feedbackStrip}`}>
+        {/* one line, as the reason strip: the name in bold, its line after it */}
         <span className={styles.reasonStripText}>
-          {tileText(lang as HomeLang, 'feedback').name}
+          <strong>{tileText(lang as HomeLang, 'feedback').name}</strong>{' '}
           <span className={styles.reasonStripDesc}>{tileText(lang as HomeLang, 'feedback').desc}</span>
         </span>
       </Link>
