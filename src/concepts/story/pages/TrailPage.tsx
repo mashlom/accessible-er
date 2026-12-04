@@ -92,14 +92,6 @@ export function TrailPage() {
         <p className={styles.trailSub}>{tx.subtitle}</p>
       </header>
 
-      {/* where we are: the map is reached from the trail (not from the home) */}
-      <Link to="/map" state={{ from: '/trail' }} className={`${styles.crossLink} ${styles.trailMapLink}`}>
-        <span className={styles.stopIcon} aria-hidden><LineIcon id="map" size={22} /></span>
-        <span className={styles.stopTitleBox}>
-          <span className={styles.stopTitle}>{t('ui.tiles.map.title')}</span>
-          <span className={styles.stopTimeLine}>{tx.mapSub}</span>
-        </span>
-      </Link>
 
       {/* what the circles' colours mean (Rotem's station types) */}
       <ul className={styles.typeLegend}>
