@@ -1761,3 +1761,25 @@ button.dest {
   .welcomeArt { height: min(70dvh, 260px); }
   .welcomeText { margin-bottom: 20px; }
 }
+
+/* ---- the station as in Shevi's "זמנים משוערים" (Figma "השביל שלנו- חדש"): separate white cards, the number in the
+   name, the icon in a lilac circle at the far side, the time under the name; no circles and no line ---- */
+.trailLook .trail::before,
+.trailLook .stop::after,
+.trailLook .stopHead .stopDot { display: none; }
+.trailLook .stopCard { border: none; border-radius: 16px; box-shadow: 0 2px 12px rgba(60, 40, 110, 0.08); }
+.trailLook .stopCardHere { box-shadow: 0 0 0 2px var(--h-purple), 0 2px 12px rgba(60, 40, 110, 0.08); }
+.trailLook .stopHead .stopIcon {
+  order: 2;
+  margin-inline-start: auto;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #efe7f6;
+  color: var(--h-purple);
+}
+.trailLook .stopTitleBox { order: 1; }
+.stopNumDone { color: var(--h-purple); }
