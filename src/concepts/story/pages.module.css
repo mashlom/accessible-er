@@ -1806,3 +1806,14 @@ button.dest {
 /* the reason strip is one on every screen (the trail's peach): the home's purple-button rules don't apply to it */
 .home .reasonStrip.trailReason { justify-content: flex-start; text-align: start; border-radius: 999px; padding: 6px 8px 6px 12px; padding-inline: 12px 8px; }
 .home .reasonStrip.trailReason svg { filter: none; }
+/* ---- the home in the style of Shevi's מסך בית (Figma 6350-4309), its content unchanged: the title on white without
+   the cream blob, navy title, grey lines under the names, the cards' icons plain purple line icons ---- */
+.home .homeTitle::before { display: none; }
+.home .homeTitle { color: var(--h-ink); padding: 0; margin: 24px auto 8px; }
+.home .childCardJourney,
+.home .homePair .homePairBtn .reasonStripDesc { color: var(--h-text); }
+.home .homePair .homePairBtn .reasonStripText { color: var(--h-ink); }
+.home .homePair .homePairBtn .reasonStripEmoji { background: none; width: auto; height: auto; color: var(--h-purple); }
+.home .homePair .homePairBtn .reasonStripEmoji svg { stroke: var(--h-purple); }
+/* an icon drawn as a black picture: tinted to the same purple (#6f4691) */
+.home .homePair .homePairBtn .reasonStripEmoji img { filter: invert(29%) sepia(43%) saturate(1071%) hue-rotate(237deg) brightness(91%) contrast(88%); }
