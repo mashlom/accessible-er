@@ -19,7 +19,8 @@ import { TitleRow } from '../components/kit'
 const destinations = [
   { to: '/trail', id: 'trail', emoji: '🛤️', tint: 'var(--s-mint-soft)' },
   { to: '/show', id: 'show', emoji: '🎭', tint: 'var(--s-lilac-soft)' },
-  { to: '/calm', id: 'calm', emoji: '💗', tint: 'var(--s-coral-soft)' },
+  // the map instead of "when it's hard": that one is the floating "קשה לנו כרגע" on every screen
+  { to: '/map', id: 'map', emoji: '🗺️', tint: 'var(--s-coral-soft)' },
   { to: '/distract', id: 'distract', emoji: '🫧', tint: 'var(--s-sea-soft)' },
   { to: '/requests', id: 'requests', emoji: '🙋', tint: 'var(--s-grass-soft)' },
   { to: '/going-home', id: 'going-home', emoji: '🏠', tint: 'var(--s-sun-soft)' },
