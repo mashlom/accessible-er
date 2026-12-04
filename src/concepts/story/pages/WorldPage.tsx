@@ -1,6 +1,6 @@
 import { keyed } from '../../../lib/keyed'
 import { isTestMode } from '../../../lib/testMode'
-import type { CSSProperties } from 'react'
+import { useState, type CSSProperties } from 'react'
 import { Link } from '../../nav'
 import { openHelper } from '../../../components/helper/helperStore'
 import { LanguagePicker } from '../../../components/LanguagePicker'
@@ -55,9 +55,37 @@ function tileText(lang: HomeLang, id: string): Tile {
  * language choice, the child's world (one big start button, two shared
  * activities), then the parent's centre with the tiles of every stage.
  */
+/** The welcome shows once per opening of the app (a load of the page), not on every way back to the home */
+let welcomedThisLoad = false
+
 export function WorldPage() {
   const { lang, dir } = useI18n()
   const tx = keyed(homeTexts[lang as HomeLang], 'parent/home') ?? keyed(homeTexts.he, 'parent/home')
+  const [welcome, setWelcome] = useState(!welcomedThisLoad)
+
+  if (welcome) {
+    return (
+      <div className={`${shell.page} ${styles.home} ${styles.welcome}`} dir={dir} lang={lang}>
+        <div className={styles.homeTopLine}>
+          <div className={styles.homeLang}>
+            <LanguagePicker align="start" />
+          </div>
+        </div>
+        <img src={`${import.meta.env.BASE_URL}welcome/hospital.png`} alt="" className={styles.welcomeArt} />
+        <div className={styles.welcomeBody}>
+        <h1 className={styles.welcomeTitle}>{tx.welcome.title}</h1>
+        <p className={styles.welcomeText}>{tx.welcome.text}</p>
+        <button
+          type="button"
+          className={styles.welcomeStart}
+          onClick={() => { welcomedThisLoad = true; setWelcome(false); window.scrollTo(0, 0) }}
+        >
+          {tx.welcome.start}
+        </button>
+        </div>
+      </div>
+    )
+  }
 
   return (
     <div className={`${shell.page} ${styles.home}`} dir={dir} lang={lang}>
