@@ -46,7 +46,8 @@ export function ProcedureSheet({ pid, onClose }: { pid: string; onClose: () => v
         </button>
         <header className={styles.procSheetHead}>
           <h2 className={styles.procSheetTitle}>
-            <LineIcon id={proc.id} emoji={proc.emoji} size={22} />
+            {/* in its own box, so the gap holds also when the icon falls back to an emoji (the weight's scales) */}
+            <span className={styles.procSheetIcon} aria-hidden><LineIcon id={proc.id} emoji={proc.emoji} size={22} /></span>
             {proc.title}
           </h2>
           <button type="button" className={styles.procSheetBack} onClick={onClose} aria-label={back}>
