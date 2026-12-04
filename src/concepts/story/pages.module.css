@@ -1879,3 +1879,9 @@ button.dest {
 .reasonStrip.trailReason .reasonStripChange { margin-inline-start: auto; color: var(--h-ink, #0f0341); font-size: 16px; padding: 8px 20px; }
 .reasonStrip.trailReason .reasonStripText,
 .reasonStrip.trailReason .reasonStripLabel { font-weight: 400; }
+/* the change pill as small as in the mockup: low and narrow, so the strip stays a slim line */
+.reasonStrip.trailReason { min-height: 48px; padding-block: 6px; }
+.reasonStrip.trailReason .reasonStripChange { padding: 4px 16px; font-size: 14px; line-height: 20px; min-height: 0; }
+/* the small pill keeps a 48px tap area with an invisible frame around it */
+.reasonStrip.trailReason .reasonStripChange { position: relative; }
+.reasonStrip.trailReason .reasonStripChange::before { content: ''; position: absolute; inset: -10px -4px; }
