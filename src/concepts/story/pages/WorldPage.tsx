@@ -55,8 +55,14 @@ function tileText(lang: HomeLang, id: string): Tile {
  * language choice, the child's world (one big start button, two shared
  * activities), then the parent's centre with the tiles of every stage.
  */
-/** The welcome shows once per opening of the app (a load of the page), not on every way back to the home */
-let welcomedThisLoad = false
+/**
+ * The welcome shows once per opening of the app, and only when the app opens on the home: coming back to the home
+ * ("דף הבית", back) never shows it, and neither does a home reached after opening the app on another page.
+ */
+const isHomeHash = () => /^#?\/?(story\/?)?$/.test(window.location.hash)
+let welcomedThisLoad = !isHomeHash()
+// leaving the home in any way (the floating "קשה לנו כרגע" too) means the welcome is done
+window.addEventListener('hashchange', () => { if (!isHomeHash()) welcomedThisLoad = true })
 
 export function WorldPage() {
   const { lang, dir } = useI18n()
