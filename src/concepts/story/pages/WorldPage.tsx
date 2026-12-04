@@ -201,20 +201,21 @@ export function ParentPage() {
       </header>
       <p className={styles.sectionDesc}>{tx.parentDesc}</p>
       {path ? (
-        <div className={styles.reasonStrip}>
+        <div className={`${styles.reasonStrip} ${styles.trailReason}`}>
           <span className={styles.reasonStripEmoji} aria-hidden>
-            {path.emoji}
+            <LineIcon id={`reason-${path.id}`} emoji={path.emoji} size={22} />
           </span>
+          {/* the same strip as on "Our trail": one colour for the reason on every screen */}
           <span className={styles.reasonStripText}>
-            <span className={styles.reasonStripLabel}>{tx.reasonLabel}</span>
-            {reasonLabel}
+            <span className={styles.reasonStripLabel}>{tx.reasonLabel}</span>{' '}
+            <strong>{reasonLabel}</strong>
           </span>
           <Link to="/reason" className={styles.reasonStripChange}>
             {tx.reasonChange}
           </Link>
         </div>
       ) : (
-        <Link to="/reason" className={styles.reasonStrip}>
+        <Link to="/reason" className={`${styles.reasonStrip} ${styles.trailReason}`}>
           <span className={styles.reasonStripText}>
             {tx.reason.title}
             <span className={styles.reasonStripDesc}>{tx.reason.desc}</span>
