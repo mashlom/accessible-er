@@ -489,3 +489,14 @@
 .light .answerRow .answer::before { inset: -8px 0; }
 /* 16px between the purple rows: their 48px tap areas meet without overlapping */
 .light .answerRow { row-gap: 16px; }
+
+/* ---- the chat with Roni as in Shevi's "בואו נדבר" (Figma 6353-4579): Roni's own avatar kept; the answers round
+   purple pills side by side in the middle, without pictures; the quiet ones round outlined pills; larger words ---- */
+.light .msg { font-size: 16px; line-height: 1.5; padding: 8px 14px; color: var(--t-ink); }
+.light .msgMine { color: #fff; }
+.light .answers { border-top-color: #ddd3ea; padding: 16px; }
+.light .answerRow { justify-content: center; column-gap: 12px; }
+.light .answerRow .answer { border-radius: 999px; padding: 8px 16px; font-size: 16px; font-weight: 700; line-height: 18px; }
+.light .answerRow .answer > span[aria-hidden] { display: none; }
+.light .quietRow { justify-content: center; }
+.light .quietRow .answer { flex: 0 1 auto; border-radius: 999px; padding: 6px 18px; border-width: 1.5px; font-size: 16px; }
