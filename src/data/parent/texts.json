@@ -15,7 +15,7 @@
       "wait-before-triage": {
         "title": "המתנה לאחות",
         "meaning": "אחרי הקבלה ממתינים בחדר ההמתנה, עד שהאחות קוראת לכם.",
-        "whatHappens": "ממתינים בחדר ההמתנה. יכול להיות צפוף ורועש, עם הרבה אנשים וילדים מסביב. זה זמן טוב לספר לילד מה יקרה אצל האחות.",
+        "whatHappens": "ממתינים בחדר ההמתנה. יכול להיות צפוף ורועש, עם הרבה מבוגרים וילדים מסביב. זה זמן טוב לספר לילד מה יקרה אצל האחות.",
         "challenge": "צפוף ורועש, ולא יודעים כמה זמן נחכה. כשיש מסביב כל כך הרבה גירויים, קשה למשוך את תשומת הלב של הילד.",
         "canAsk": [
           "מקום שקט יותר, או פחות צפוף",
@@ -358,7 +358,7 @@
       "wait-before-triage": {
         "title": "Waiting for the nurse",
         "meaning": "After check-in you wait in the waiting room until the nurse calls you.",
-        "whatHappens": "You wait in the waiting room. It can be crowded and noisy, with lots of people and children around. This is a good time to tell your child what will happen with the nurse.",
+        "whatHappens": "You wait in the waiting room. It can be crowded and noisy, with lots of adults and children around. This is a good time to tell your child what will happen with the nurse.",
         "challenge": "Crowded and noisy, and you don't know how long you'll wait. With so much going on around, it's hard to get your child's attention.",
         "canAsk": [
           "A quieter or less crowded place",
@@ -714,7 +714,7 @@
       "triage": {
         "title": "Осмотр у медсестры",
         "meaning": "Медсестра проверяет, как себя чувствует ребёнок, и делает несколько измерений. Потом вы ждёте врача.",
-        "whatHappens": "Медсестра взвешивает ребёнка, измеряет температуру, пульс, давление и сатурацию (кислород в крови) и задаёт несколько коротких вопросов. Во время измерений она касается руки, пальца или предплечья и использует градусник, маленькую прищепку на палец и манжету для давления.",
+        "whatHappens": "Медсестра взвешивает ребёнка, измеряет его температуру, пульс, давление и сатурацию (уровень кислорода в крови). Она задаёт несколько коротких вопросов. Во время измерений медсестра касается руки, пальца или предплечья. Она использует градусник, маленькую прищепку на палец и манжету для измерения давления.",
         "challenge": "Несколько измерений подряд: чужой человек близко и много раз касается ребёнка. Новые приборы и новые ощущения.",
         "canAsk": [
           "Коротко объяснять перед каждым измерением",

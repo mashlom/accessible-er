@@ -11,7 +11,7 @@
     },
     "wait-before-triage": {
       "meaning": "После регистратуры мы ждём в зале ожидания, пока медсестра нас позовёт.",
-      "whatHappens": "Мы сидим и ждём. Вокруг может быть тесно и шумно, много людей и детей. Это хорошее время, чтобы подготовиться к тому, что будет у медсестры.",
+      "whatHappens": "Мы сидим и ждём. Вокруг может быть тесно и шумно, много взрослых и детей. Это хорошее время, чтобы подготовиться к тому, что будет у медсестры.",
       "challenge": "Тесно и шумно, и непонятно, сколько ждать.",
       "canAsk": [
         "Место, где тише и меньше людей",
@@ -110,7 +110,7 @@
     },
     "wait-before-triage": {
       "meaning": "After the desk we wait in the waiting room until the nurse calls us.",
-      "whatHappens": "We sit and wait. It can be crowded and noisy, with lots of people and children. It is a good time to get ready for what the nurse will do.",
+      "whatHappens": "We sit and wait. It can be crowded and noisy, with lots of adults and children. It is a good time to get ready for what the nurse will do.",
       "challenge": "Crowded and noisy, and it is not clear how long the wait will be.",
       "canAsk": [
         "A place that is quieter and less busy",
@@ -209,7 +209,7 @@
     },
     "wait-before-triage": {
       "meaning": "אחרי הדלפק מחכים בחדר ההמתנה, עד שהאחות קוראת לנו.",
-      "whatHappens": "יושבים ומחכים. יכול להיות צפוף ורועש, עם הרבה אנשים וילדים. זה זמן טוב להתכונן למה שהאחות תעשה.",
+      "whatHappens": "יושבים ומחכים. יכול להיות צפוף ורועש, עם הרבה מבוגרים וילדים. זה זמן טוב להתכונן למה שהאחות תעשה.",
       "challenge": "צפוף ורועש, ולא ברור כמה זמן מחכים.",
       "canAsk": [
         "מקום שקט יותר ופחות צפוף",
