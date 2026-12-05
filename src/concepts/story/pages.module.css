@@ -1518,7 +1518,7 @@ button.dest {
   line-height: 16px;
   color: var(--h-ink, #0f0341);
 }
-.trailLook .askList { margin: 0; padding: 0; list-style: none; color: var(--h-ink, #0f0341); }
+.trailLook .askList { margin: 0; padding: 0; padding-inline-start: 1.25em; list-style: disc; color: var(--h-ink, #0f0341); }
 .trailLook .prepRow { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
 .trailLook .prepLink {
   display: inline-flex;
