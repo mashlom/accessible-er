@@ -1198,7 +1198,8 @@ button.dest {
   position: absolute;
   z-index: -1;
   top: -160px;
-  bottom: 0;
+  /* to the bottom of the screen too when the page is shorter than it, so the glows are not cut */
+  height: max(calc(100% + 160px), calc(100dvh + 100px));
   left: 50%;
   width: min(1100px, 200vw);
   transform: translateX(-50%);
