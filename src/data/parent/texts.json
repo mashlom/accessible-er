@@ -164,8 +164,8 @@
         "prepare": "תגידו: \"השרוול מתנפח כמו מצופים בבריכה, מחבק את היד חזק לרגע, ואז משחרר\".",
         "adaptations": [
           "להראות קודם על היד של ההורה איך השרוול מתנפח",
-          "לספור יחד עד שזה נגמר",
-          "לבחור יד ימין או שמאל"
+          "לבחור יד ימין או שמאל",
+          "לספור יחד עד שזה נגמר"
         ]
       },
       "doctor-exam": {
@@ -507,8 +507,8 @@
         "prepare": "Say: “The cuff puffs up like pool armbands, hugs your arm tight for a moment, and then lets go.”",
         "adaptations": [
           "Show first on the parent's arm how the cuff fills with air",
-          "Count together until it's over",
-          "Choose the right or the left arm"
+          "Choose the right or the left arm",
+          "Count together until it's over"
         ]
       },
       "doctor-exam": {
@@ -850,8 +850,8 @@
         "prepare": "Скажите: «Манжета надувается, как нарукавники в бассейне, крепко обнимает руку на минутку, а потом отпускает».",
         "adaptations": [
           "Сначала показать на руке родителя, как надувается манжета",
-          "Вместе считать, пока не закончится",
-          "Выбрать правую или левую руку"
+          "Выбрать правую или левую руку",
+          "Вместе считать, пока не закончится измерение"
         ]
       },
       "doctor-exam": {
