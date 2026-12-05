@@ -1239,7 +1239,7 @@ button.dest {
 }
 .trailLook .stopWait { background: var(--h-lilac); color: var(--h-ink); }
 .trailLook .stopMeaning,
-.trailLook .askList { color: var(--h-text); }
+.trailLook .askList { color: var(--h-ink); }
 .trailLook .detailRow { color: var(--h-ink); }
 .trailLook .stopDetail { border-top-color: #ebe4f2; }
 .trailLook .prepLink { background: var(--h-lilac); color: var(--h-ink); }
@@ -1518,7 +1518,7 @@ button.dest {
   line-height: 16px;
   color: var(--h-ink, #0f0341);
 }
-.trailLook .askList { margin: 0; padding: 0; list-style: none; color: var(--h-text, #6f6573); }
+.trailLook .askList { margin: 0; padding: 0; list-style: none; color: var(--h-ink, #0f0341); }
 .trailLook .prepRow { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
 .trailLook .prepLink {
   display: inline-flex;
