@@ -152,9 +152,9 @@
         "feel": "לא כואב. יש מגע: אטב קטן על האצבע. לחיצה עדינה על האצבע.",
         "prepare": "תקראו לו \"אטב עם אור קסם\", ותראו לילד שהוא נדלק באדום.",
         "adaptations": [
-          "אם צריך, לעבור לאצבע אחרת",
           "לשים קודם על האצבע של ההורה, כדי להראות",
-          "לתת לילד להסתכל על האור כמה שניות, בשקט"
+          "לתת לילד להסתכל על האור כמה שניות, בשקט",
+          "אם צריך, לעבור לאצבע אחרת"
         ]
       },
       "blood-pressure": {
@@ -495,9 +495,9 @@
         "feel": "Doesn't hurt. Touch: a small clip on the finger. A gentle squeeze on the finger.",
         "prepare": "Call it a “clip with a magic light”, and show your child how it lights up red.",
         "adaptations": [
-          "If needed, move to a different finger",
           "Put it on the parent's finger first, to show",
-          "Let your child look at the light for a few seconds, calmly"
+          "Let your child look at the light for a few seconds, calmly",
+          "If needed, move to a different finger"
         ]
       },
       "blood-pressure": {
