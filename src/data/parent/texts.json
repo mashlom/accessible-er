@@ -188,12 +188,12 @@
         "feel": "כואב קצת לרגע. יש מגע: גומייה על הזרוע ודקירה. דקירה קצרה, כמו צביטה קטנה. לפני כן שמים על הזרוע גומייה שלוחצת קצת, כדי שיהיה קל יותר למצוא את הווריד.",
         "prepare": "לבקש מראש משחה שמרדימה את העור. לסכם עם הילד על מה מסתכלים במקום על היד: סרטון, ההורה, או משקפי מציאות מדומה.",
         "adaptations": [
+          "חדר שקט לפני ואחרי",
+          "לשבת על הברכיים של ההורה",
+          "שרק אדם אחד ידבר ויוביל",
           "לבקש משחה שמרדימה את העור, ולחכות שתשפיע",
           "הסחת דעת: סרטון, בועות, ספירה",
-          "משקפי מציאות מדומה",
-          "שרק אדם אחד ידבר ויוביל",
-          "לשבת על הברכיים של ההורה",
-          "חדר שקט לפני ואחרי"
+          "משקפי מציאות מדומה"
         ]
       },
       "urine": {
@@ -531,12 +531,12 @@
         "feel": "Hurts a little for a moment. Touch: a band on the arm and a poke. A short prick, like a small pinch. First a rubber band goes around the arm and presses a little, so the vein is easier to find.",
         "prepare": "Ask for numbing cream in advance. Agree with your child where they will look instead of at the arm: a video, you, or virtual reality (VR) glasses.",
         "adaptations": [
+          "A quiet room before and after",
+          "Your child sits on the parent's lap",
+          "Only one person talks and leads",
           "Ask for numbing cream and wait for it to work",
           "Distraction: a video, bubbles, counting",
-          "Virtual reality (VR) glasses",
-          "Only one person talks and leads",
-          "Your child sits on the parent's lap",
-          "A quiet room before and after"
+          "Virtual reality (VR) glasses"
         ]
       },
       "urine": {
@@ -874,12 +874,12 @@
         "feel": "Немного больно на секунду. Прикосновение: резинка на руке и укол. Короткий укол, как маленький щипок. Сначала на руку надевают жгут, он немного давит, чтобы легче было найти вену.",
         "prepare": "Заранее попросить обезболивающий крем. Договориться с ребёнком, куда смотреть вместо руки: на видео, на родителя или в очки виртуальной реальности.",
         "adaptations": [
-          "Попросить обезболивающий крем и подождать, пока он подействует",
-          "Отвлечение: видео, мыльные пузыри, счёт",
-          "Очки виртуальной реальности",
-          "Только один человек для разговора и обследования",
+          "Тихая комната до и после",
           "Сидеть на коленях у родителя",
-          "Тихая комната до и после"
+          "Только один человек для разговора и обследования",
+          "Нанести обезболивающий крем и подождать, пока он подействует",
+          "Отвлечение: видео, мыльные пузыри, счёт",
+          "Очки виртуальной реальности"
         ]
       },
       "urine": {
