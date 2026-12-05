@@ -1407,6 +1407,7 @@
     "i18n/ui:circles.treatment-inhalation",
     "i18n/ui:circles.treatment-iv",
     "i18n/ui:circles.treatment-medication",
+    "i18n/ui:labels.adult.askStaff",
     "i18n/ui:labels.adult.calmDefault",
     "i18n/ui:labels.adult.challenge",
     "i18n/ui:labels.adult.readySentences",
