@@ -1408,6 +1408,8 @@
     "i18n/ui:circles.treatment-medication",
     "i18n/ui:labels.adult.calmDefault",
     "i18n/ui:labels.adult.challenge",
+    "i18n/ui:labels.adult.whatActuallyHappens",
+    "i18n/ui:labels.adult.whatHappens",
     "i18n/ui:labels.book.feel",
     "i18n/ui:storyFeedback.help.2",
     "i18n/ui:storyFeedback.help.4",
