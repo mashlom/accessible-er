@@ -121,7 +121,7 @@ export function useStageProcedures(stageId: string, options: { withInserts?: boo
             <p>{info.prepare}</p>
             {info.canAsk && info.canAsk.length > 0 && (
               <>
-                <h3 className={css.sheetLabel}>{t('ui.labels.book.canAsk')}</h3>
+                <h3 className={css.sheetLabel}>{t('ui.tiles.requests.title')}</h3>
                 <ul className={css.sheetList}>
                   {info.canAsk.map((a) => (
                     <li key={a}>{a}</li>

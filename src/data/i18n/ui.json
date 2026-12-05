@@ -97,7 +97,6 @@
       "book": {
         "what": "What will happen here",
         "feel": "What may be hard",
-        "canAsk": "What can you ask for?",
         "more": "If you want to know more"
       },
       "adult": {
@@ -108,7 +107,6 @@
         "aboutMyChild": "What's important to know about my child",
         "age": "Age",
         "anythingElse": "✏️ Anything else that helps? (optional)",
-        "askStaff": "What to ask the staff",
         "calmDefault": "A moment — let's breathe together 💙",
         "cardHint": "You can make a short card for the staff and tell them what's important to know about your child.",
         "cardSubtitle": "Tick what fits — less than two minutes. At the end you get a short, large card, which you can show the staff on the screen.",
@@ -135,7 +133,6 @@
         "privacyB": "on this device only",
         "privacyC": ", deleted after 24 hours, and never sent anywhere.",
         "procedurePrompt": "Choose the tests and treatments the doctor asked for",
-        "readySentences": "What can you ask the staff for?",
         "reasonHintTop": "This way you can see what to expect today",
         "routeNote": "This is just an example. The medical staff decide exactly what will happen.",
         "sensoryTitle": "Sensory load",
@@ -243,7 +240,7 @@
         "desc": "Short tips for the parent, for hard moments"
       },
       "requests": {
-        "title": "What can I ask for?",
+        "title": "What can you ask for",
         "desc": "Adaptations you can ask the staff for"
       },
       "discharge": {
@@ -263,7 +260,6 @@
       "what": "What happens",
       "feel": "What it may feel like",
       "prepare": "How to get ready",
-      "ask": "What you can ask the staff for",
       "distract": "🫧 Open a distraction corner during the procedure",
       "note": "The order and times may change depending on the team's decision and how busy the ER is."
     },
@@ -507,7 +503,6 @@
       "book": {
         "what": "Что здесь будет",
         "feel": "Что может быть трудно",
-        "canAsk": "О чём можно попросить",
         "more": "Для тех, кто хочет знать больше"
       },
       "adult": {
@@ -518,7 +513,6 @@
         "aboutMyChild": "Что важно знать о моём ребёнке",
         "age": "Возраст",
         "anythingElse": "✏️ Что-то ещё, что помогает? (необязательно)",
-        "askStaff": "О чём можно попросить",
         "calmDefault": "Минутку — дышим вместе 💙",
         "cardHint": "Можно подготовить для персонала короткую карточку и рассказать в ней, что важно знать о вашем ребёнке.",
         "cardSubtitle": "Отметьте подходящее — это займёт меньше двух минут. В конце получится короткая крупная карточка, которую можно показать персоналу с экрана.",
@@ -545,7 +539,6 @@
         "privacyB": "только на этом устройстве",
         "privacyC": ", удаляется через 24 часа и никуда не отправляется.",
         "procedurePrompt": "Выберите обследования и процедуры, которые назначил врач",
-        "readySentences": "О чём можно попросить",
         "reasonHintTop": "Так вы увидите, чего ожидать сегодня",
         "routeNote": "Это только пример. Что именно будет, решает медицинский персонал.",
         "sensoryTitle": "Уровень нагрузки",
@@ -673,7 +666,6 @@
       "what": "Что происходит",
       "feel": "Что может почувствовать ребёнок?",
       "prepare": "Как подготовиться",
-      "ask": "О чём можно попросить",
       "distract": "🫧 Открыть уголок отвлечения во время процедуры",
       "note": "Порядок и время могут меняться по решению команды и из-за загруженности приёмного покоя."
     },
@@ -917,7 +909,6 @@
       "book": {
         "what": "מה קורה כאן",
         "feel": "מה עלול להיות קשה",
-        "canAsk": "מה אפשר לבקש?",
         "more": "למי שרוצה לדעת עוד"
       },
       "adult": {
@@ -928,7 +919,6 @@
         "aboutMyChild": "מה חשוב לדעת עלינו",
         "age": "גיל",
         "anythingElse": "✏️ עוד משהו שעוזר? (לא חובה)",
-        "askStaff": "מה לבקש מהצוות",
         "calmDefault": "רגע, נושמים יחד 💙",
         "cardHint": "אפשר להכין כרטיס קצר לצוות, ולספר בו מה חשוב לדעת עליכם.",
         "cardSubtitle": "סמנו את מה שמתאים — פחות משתי דקות. בסוף יוצא כרטיס קצר וגדול, שאפשר להראות לצוות מהמסך.",
@@ -955,7 +945,6 @@
         "privacyB": "במכשיר הזה בלבד",
         "privacyC": ", נמחק אחרי 24 שעות, ולא נשלח לשום מקום.",
         "procedurePrompt": "בחרו את הבדיקות והטיפולים שהרופא ביקש",
-        "readySentences": "מה אפשר לבקש מהצוות?",
         "reasonHintTop": "כך תוכלו לראות מה צפוי לכם היום",
         "routeNote": "זו רק דוגמה. הצוות הרפואי מחליט מה בדיוק יקרה.",
         "sensoryTitle": "מה לצפות כאן",
@@ -1063,7 +1052,7 @@
         "desc": "טיפים קצרים להורה, לרגעים קשים"
       },
       "requests": {
-        "title": "מה אפשר לבקש?",
+        "title": "מה אפשר לבקש",
         "desc": "התאמות שאפשר לבקש מהצוות"
       },
       "discharge": {
@@ -1083,7 +1072,6 @@
       "what": "מה קורה",
       "feel": "מה אפשר להרגיש",
       "prepare": "איך מתכוננים",
-      "ask": "מה אפשר לבקש מהצוות",
       "distract": "🫧 לפתוח פינת הסחת דעת בזמן הפעולה",
       "note": "הסדר והזמנים עשויים להשתנות לפי החלטת הצוות והעומס במיון."
     },

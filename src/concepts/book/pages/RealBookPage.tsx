@@ -35,7 +35,7 @@ const STAGE_ICONS: Record<string, string> = {
 
 export function RealBookPage() {
   const { t, lang, dir } = useI18n()
-  const labels = { whatHappens: t('ui.labels.book.what'), challenge: t('ui.labels.book.feel'), canAsk: t('ui.labels.book.canAsk') }
+  const labels = { whatHappens: t('ui.labels.book.what'), challenge: t('ui.labels.book.feel'), canAsk: t('ui.tiles.requests.title') }
   const [index, setIndex] = useState(0)
   const [selected, setSelected] = useState<Set<string>>(new Set())
   const [chosen, setChosen] = useState(false)

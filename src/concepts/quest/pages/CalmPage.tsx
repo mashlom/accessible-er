@@ -104,7 +104,7 @@ export function CalmPage({ look }: { look?: 'home' } = {}) {
         ))}
 
         {/* what the parents can ask the staff for: the staff read them, so a tap shows one big to hold up */}
-        <p className={css.parentZoneLabel}>{t('ui.labels.adult.readySentences')}</p>
+        <p className={css.parentZoneLabel}>{t('ui.tiles.requests.title')}</p>
         <section className={home ? css.cardSectionHome : undefined}>
           <ul className={css.calmSentences}>
             {readySentences.map((s, i) => {

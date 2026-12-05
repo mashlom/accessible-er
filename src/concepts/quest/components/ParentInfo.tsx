@@ -278,7 +278,7 @@ export function ParentSheet({
           const asks = singleProc?.adaptations?.length ? singleProc.adaptations : data.canAsk
           return asks && asks.length > 0 ? (
             <section className={css.sheetCard}>
-              <h2>{singleProc?.adaptations?.length ? t('ui.labels.adult.askStaff') : t('ui.tiles.requests.title')}</h2>
+              <h2>{t('ui.tiles.requests.title')}</h2>
               <ul>
                 {asks.map((item, i) => <li key={i}>{item}</li>)}
               </ul>
@@ -390,7 +390,7 @@ export function ProcedurePanel({ pid, onBack, withHead = true, look, chips }: { 
       )}
       {proc.adaptations && proc.adaptations.length > 0 && (
         <section className={card}>
-          {head('card-asks', t('ui.labels.adult.askStaff'))}
+          {head('card-asks', t('ui.tiles.requests.title'))}
           <ul>
             {proc.adaptations.map((item: string, i: number) => <li key={i}>{item}</li>)}
           </ul>
