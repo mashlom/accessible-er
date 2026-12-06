@@ -17,7 +17,6 @@ function Card({ p, cta }: { p: Procedure; cta: string }) {
         <LineIcon id={p.id} emoji={p.emoji} size={22} />
       </span>
       <span className={styles.showName}>{p.title}</span>
-      <span className={styles.showMeta}>⏱️ {p.duration}</span>
       <span className={styles.showCta}>{cta}</span>
     </Link>
   )
