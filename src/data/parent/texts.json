@@ -106,7 +106,8 @@
         "challenge": "טיפולים עם מגע, ולפעמים צריך לשבת במקום אחד זמן מה.",
         "canAsk": [
           "חומר שמרדים את המקום לפני הדבקה או תפירה של פצע",
-          "הסחת דעת, ושרק אדם אחד יוביל",
+          "הסחת דעת: סרטון, בועות, ספירה",
+          "שרק אדם אחד ידבר ויוביל",
           "הכנה בתמונות לפני כל טיפול"
         ],
         "waitRange": "משתנה לפי הטיפול"
@@ -258,7 +259,8 @@
         "prepare": "להסביר שהצינורית כבר ביד ושאין עוד דקירה — רק מחברים אליה צינור. לסכם מראש על הסחת דעת.",
         "adaptations": [
           "הסבר קצר לפני שמחברים את הצינור",
-          "הסחת דעת, ושרק אדם אחד יוביל",
+          "הסחת דעת: סרטון, בועות, ספירה",
+          "שרק אדם אחד ידבר ויוביל",
           "לבקש לכסות את הצינורית במדבקה, כדי לא להסתכל עליה"
         ]
       },
@@ -449,7 +451,8 @@
         "challenge": "Treatments with touch, and sometimes having to sit in one place for a while.",
         "canAsk": [
           "Numbing before a wound is glued or stitched",
-          "Distraction, and only one person to lead",
+          "Distraction: a video, bubbles, counting",
+          "Only one person talks and leads",
           "Preparation with pictures before each treatment"
         ],
         "waitRange": "Depends on the treatment"
@@ -601,7 +604,8 @@
         "prepare": "Explain that the tube is already in the arm and there is no new prick — a line is just connected to it. Agree on a distraction in advance.",
         "adaptations": [
           "A short explanation before the line is connected",
-          "Distraction, and only one person to lead",
+          "Distraction: a video, bubbles, counting",
+          "Only one person talks and leads",
           "Ask to cover the tube with a sticker so your child doesn't have to look at it"
         ]
       },
@@ -792,7 +796,8 @@
         "challenge": "Процедуры с прикосновениями, и иногда нужно какое-то время посидеть на одном месте.",
         "canAsk": [
           "Обезболивание перед тем, как заклеить или зашить рану",
-          "Отвлечение, и чтобы вёл только один человек",
+          "Отвлечение: видео, мыльные пузыри, счёт",
+          "Только один человек для разговора и обследования",
           "Подготовка с картинками перед каждой процедурой"
         ],
         "waitRange": "Зависит от процедуры"
@@ -944,7 +949,8 @@
         "prepare": "Объяснить, что трубочка уже в руке и нового укола не будет — к ней просто подключают трубку. Заранее договориться, чем отвлечься.",
         "adaptations": [
           "Короткое объяснение перед тем, как подключат трубку",
-          "Отвлечение, и чтобы вёл только один человек",
+          "Отвлечение: видео, мыльные пузыри, счёт",
+          "Только один человек для разговора и обследования",
           "Попросить заклеить трубочку наклейкой, чтобы на неё не смотреть"
         ]
       },
