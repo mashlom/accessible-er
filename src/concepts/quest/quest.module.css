@@ -4027,3 +4027,7 @@ path.worldTrailLit {
   cursor: pointer;
   justify-self: center;
 }
+
+/* the parent's procedure page (Shevi's "בדיקת דם"): white cards, the heading icons in small lilac circles */
+.cardSectionHome.cardSectionWhite { background: #fff; box-shadow: 0 2px 12px rgba(60, 40, 110, 0.08); padding: 16px; }
+.cardSectionHome.cardSectionWhite .cardHeadingIconBox { width: 28px; height: 28px; border-radius: 50%; background: #efe7f6; }

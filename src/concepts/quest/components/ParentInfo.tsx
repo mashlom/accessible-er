@@ -325,9 +325,9 @@ export function ParentSheet({
 
 /** One procedure's details for the parent, shown inside the parent sheet (slides in from the "forward" side) */
 /** withHead: false where the page above already titles the procedure */
-export function ProcedurePanel({ pid, onBack, withHead = true, look, chips }: { pid: string; onBack?: () => void; withHead?: boolean; /** the parent's own procedure page (from the home): white cards with line icons */ look?: 'home'; /** the who and the time as pills in one row (the trail's procedure sheet, Shevi) */ chips?: boolean }) {
+export function ProcedurePanel({ pid, onBack, withHead = true, look, chips, white }: { pid: string; onBack?: () => void; withHead?: boolean; /** the parent's own procedure page (from the home): white cards with line icons */ look?: 'home'; /** the who and the time as pills in one row (the trail's procedure sheet, Shevi) */ chips?: boolean; /** white cards with the icons in lilac circles (the procedure page, Shevi) */ white?: boolean }) {
   const home = look === 'home'
-  const card = home ? `${css.sheetCard} ${css.cardSectionHome}` : css.sheetCard
+  const card = home ? `${css.sheetCard} ${css.cardSectionHome} ${white ? css.cardSectionWhite : ''}` : css.sheetCard
   // a part's heading, with its line icon in the home's look
   const head = (icon: string, text: string) =>
     home ? (

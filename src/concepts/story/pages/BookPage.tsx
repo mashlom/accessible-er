@@ -36,7 +36,7 @@ export function BookPage() {
       </header>
 
       <div className={shell.stack} style={{ marginTop: 'var(--space-5)' }}>
-        <ProcedurePanel pid={procedure.id} withHead={false} look="home" />
+        <ProcedurePanel pid={procedure.id} withHead={false} look="home" chips white />
 
         <Note>{tx.note}</Note>
       </div>
