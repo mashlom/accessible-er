@@ -41,6 +41,8 @@ function index() {
         if (typeof o === 'string') {
           const text = o.trim()
           if (!/\p{L}/u.test(text)) return
+          // "@name" points at a shared phrase (parent/texts.json phrases), it is not a text of its own
+          if (text.startsWith('@')) return
           const map = out[lang]
           map.set(text, [...(map.get(text) ?? []), `${name}:${at.join('.')}`])
         } else if (Array.isArray(o)) o.forEach((v, i) => walk(v, [...at, String(i)]))

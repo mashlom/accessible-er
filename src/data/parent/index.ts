@@ -30,8 +30,30 @@ type ParentTexts = {
   procedures: Record<string, ParentProcedureText>
 }
 
+/**
+ * The same request in several lists is written once, under a name in `phrases`, and the lists say "@name"
+ * (e.g. "@onePerson"): one text and one key (parent/texts:phrases.onePerson) wherever it shows.
+ */
+type RawParentTexts = ParentTexts & { phrases?: Record<string, string> }
+
+function withPhrases(raw: string[] | undefined, shown: string[] | undefined, phrases: Record<string, string> | undefined): string[] {
+  return (shown ?? []).map((text, i) => {
+    const r = raw?.[i]
+    return r?.startsWith('@') ? phrases?.[r.slice(1)] ?? r : text
+  })
+}
+
 export function parentTexts(lang: ParentLang): ParentTexts {
-  return keyed((texts as unknown as Record<ParentLang, ParentTexts>)[lang], 'parent/texts')
+  const raw = (texts as unknown as Record<ParentLang, RawParentTexts>)[lang]
+  const shown = keyed(raw, 'parent/texts')
+  const mapValues = <T,>(o: Record<string, T>, f: (k: string, v: T) => T) =>
+    Object.fromEntries(Object.entries(o).map(([k, v]) => [k, f(k, v)])) as Record<string, T>
+  return {
+    stages: mapValues(shown.stages, (k, v) => ({ ...v, canAsk: withPhrases(raw.stages[k]?.canAsk, v.canAsk, shown.phrases) })),
+    procedures: mapValues(shown.procedures, (k, v) =>
+      v.adaptations ? { ...v, adaptations: withPhrases(raw.procedures[k]?.adaptations, v.adaptations, shown.phrases) } : v,
+    ),
+  }
 }
 
 import { journeyStages } from '../journey'

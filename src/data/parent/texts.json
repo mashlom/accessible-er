@@ -1,5 +1,15 @@
 {
   "he": {
+    "phrases": {
+      "askWait": "לשאול בערך כמה זמן נחכה",
+      "vrWait": "משקפי מציאות מדומה, כדי שהזמן יעבור מהר יותר",
+      "onePerson": "שרק אדם אחד ידבר ויוביל",
+      "newsAlong": "עדכון באמצע, על מה שכבר ידוע",
+      "distraction": "הסחת דעת: סרטון, בועות, ספירה",
+      "vr": "משקפי מציאות מדומה",
+      "countThree": "לספור יחד עד שלוש",
+      "parentLap": "לשבת על הברכיים של ההורה"
+    },
     "stages": {
       "reception": {
         "title": "קבלה במזכירות",
@@ -19,8 +29,8 @@
         "challenge": "צפוף ורועש, ולא יודעים כמה זמן נחכה. כשיש מסביב כל כך הרבה גירויים, קשה למשוך את תשומת הלב של הילד.",
         "canAsk": [
           "מקום שקט יותר, או פחות צפוף",
-          "לשאול בערך כמה זמן נחכה",
-          "משקפי מציאות מדומה, כדי שהזמן יעבור מהר יותר"
+          "@askWait",
+          "@vrWait"
         ],
         "waitRange": "t5-15",
         "nextStagePrepare": "זה זמן טוב להכין את הילד למה שיקרה אצל האחות: שקילה, חום, חמצן בדם ולחץ דם. דברו על המכשירים ותרגלו יחד."
@@ -44,8 +54,8 @@
         "challenge": "ההמתנה עצמה, ולא לדעת כמה זמן. כשמסביב עמוס, זה יכול להציף.",
         "canAsk": [
           "מקום שקט יותר או פינת המתנה רגועה",
-          "לשאול בערך כמה זמן נחכה",
-          "משקפי מציאות מדומה, כדי שהזמן יעבור מהר יותר"
+          "@askWait",
+          "@vrWait"
         ],
         "waitRange": "t30-90",
         "nextStagePrepare": "אפשר לשחק \"רופא\" עם בובה, ולהסביר שהרופא מסתכל ומקשיב כדי לעזור."
@@ -56,7 +66,7 @@
         "whatHappens": "הרופא מדבר איתכם קצת, בודק את הילד וממליץ אם צריך בדיקות או טיפול. יש מגע: סטטוסקופ על החזה, מכשיר קטן לבדיקת הגרון והאוזניים, ולפעמים לחיצה עדינה על הבטן.",
         "challenge": "מגע של בדיקה, אדם חדש שמתקרב, והרבה שאלות.",
         "canAsk": [
-          "שרק אדם אחד ידבר ויוביל",
+          "@onePerson",
           "הסבר לפני כל נגיעה",
           "זמן לחשוב לפני שעונים"
         ],
@@ -92,10 +102,10 @@
         "whatHappens": "התשובות מגיעות בהדרגה. הרופא יעדכן כשיהיה מה לספר.",
         "challenge": "המתנה ארוכה, ולא יודעים כמה. קל להרגיש ששכחו אותנו.",
         "canAsk": [
-          "עדכון באמצע, על מה שכבר ידוע",
+          "@newsAlong",
           "מקום שקט להמתנה",
           "לשאול בערך מתי יהיו תשובות",
-          "משקפי מציאות מדומה, כדי שהזמן יעבור מהר יותר"
+          "@vrWait"
         ],
         "waitRange": "t45-120"
       },
@@ -106,9 +116,9 @@
         "challenge": "טיפולים עם מגע, ולפעמים צריך לשבת במקום אחד זמן מה.",
         "canAsk": [
           "חומר שמרדים את המקום לפני הדבקה או תפירה של פצע",
-          "הסחת דעת: סרטון, בועות, ספירה",
-          "משקפי מציאות מדומה",
-          "שרק אדם אחד ידבר ויוביל",
+          "@distraction",
+          "@vr",
+          "@onePerson",
           "הכנה בתמונות לפני כל טיפול"
         ],
         "waitRange": "משתנה לפי הטיפול"
@@ -134,7 +144,7 @@
         "adaptations": [
           "שההורה יעלה קודם על המשקל, כדי להראות",
           "להחזיק יד בזמן שעולים על המשקל",
-          "לספור יחד עד שלוש"
+          "@countThree"
         ]
       },
       "temperature": {
@@ -144,7 +154,7 @@
         "prepare": "תרגלו לסגור את הפה חזק לכמה שניות, כאילו יש סוכריה בפנים, או להצמיד יד לגוף.",
         "adaptations": [
           "לבחור אם למדוד בפה או מתחת לבית השחי",
-          "לספור יחד עד שלוש",
+          "@countThree",
           "לתת לילד להחזיק את המכשיר קודם"
         ]
       },
@@ -176,7 +186,7 @@
         "feel": "מגע עדין, מכשיר קצת קר על החזה או הגב, ופנס קטן. בדרך כלל לא כואב.",
         "prepare": "אפשר לשחק \"רופא\" עם בובה, ולהסביר שהרופא מסתכל ומקשיב כדי לעזור.",
         "adaptations": [
-          "שרק אדם אחד ידבר ויוביל",
+          "@onePerson",
           "הסבר קצר לפני כל נגיעה",
           "להראות כל בדיקה קודם על בובה או על ההורה",
           "לשבת על הברכיים של ההורה בזמן הבדיקה"
@@ -191,11 +201,11 @@
         "prepare": "לבקש מראש משחה שמרדימה את העור. לסכם עם הילד על מה מסתכלים במקום על היד: סרטון, ההורה, או משקפי מציאות מדומה.",
         "adaptations": [
           "חדר שקט לפני ואחרי",
-          "לשבת על הברכיים של ההורה",
-          "שרק אדם אחד ידבר ויוביל",
+          "@parentLap",
+          "@onePerson",
           "לבקש משחה שמרדימה את העור, ולחכות שתשפיע",
-          "הסחת דעת: סרטון, בועות, ספירה",
-          "משקפי מציאות מדומה"
+          "@distraction",
+          "@vr"
         ]
       },
       "urine": {
@@ -260,8 +270,8 @@
         "prepare": "להסביר שהצינורית כבר ביד ושאין עוד דקירה — רק מחברים אליה צינור. לסכם מראש על הסחת דעת.",
         "adaptations": [
           "הסבר קצר לפני שמחברים את הצינור",
-          "הסחת דעת: סרטון, בועות, ספירה",
-          "שרק אדם אחד ידבר ויוביל",
+          "@distraction",
+          "@onePerson",
           "לבקש לכסות את הצינורית במדבקה, כדי לא להסתכל עליה"
         ]
       },
@@ -286,7 +296,7 @@
         "adaptations": [
           "להחזיק את המסכה יחד עם ההורה",
           "לבקש להחליש את האוויר אם הוא מדגדג בעיניים או בפנים",
-          "לשבת על הברכיים של ההורה",
+          "@parentLap",
           "משקפי מציאות מדומה בזמן השאיפה"
         ]
       },
@@ -338,14 +348,24 @@
         "adaptations": [
           "מקום שקט או פינה רגועה להמתנה",
           "אוזניות או חפץ מרגיע שהבאתם מהבית",
-          "משקפי מציאות מדומה, כדי שהזמן יעבור מהר יותר",
-          "עדכון באמצע, על מה שכבר ידוע",
+          "@vrWait",
+          "@newsAlong",
           "לשאול בערך כמה זמן זה ייקח"
         ]
       }
     }
   },
   "en": {
+    "phrases": {
+      "askWait": "Ask roughly how long the wait will be",
+      "vrWait": "Virtual reality (VR) glasses, to help the time pass",
+      "onePerson": "Only one person talks and leads",
+      "newsAlong": "An update along the way, on what's already known",
+      "distraction": "Distraction: a video, bubbles, counting",
+      "vr": "Virtual reality (VR) glasses",
+      "countThree": "Count to three together",
+      "parentLap": "Your child sits on the parent's lap"
+    },
     "stages": {
       "reception": {
         "title": "Check-in at the reception desk",
@@ -365,8 +385,8 @@
         "challenge": "Crowded and noisy, and you don't know how long you'll wait. With so much going on around, it's hard to get your child's attention.",
         "canAsk": [
           "A quieter or less crowded place",
-          "Ask roughly how long the wait will be",
-          "Virtual reality (VR) glasses, to help the time pass"
+          "@askWait",
+          "@vrWait"
         ],
         "waitRange": "t5-15",
         "nextStagePrepare": "This is a good time to prepare your child for what happens with the nurse: weighing, temperature, oxygen saturation and blood pressure. Talk about the devices and practise together."
@@ -390,8 +410,8 @@
         "challenge": "The waiting itself, and not knowing how long. When it's busy around you, it can be overwhelming.",
         "canAsk": [
           "A quieter place or a calm waiting corner",
-          "Ask roughly how long the wait will be",
-          "Virtual reality (VR) glasses, to help the time pass"
+          "@askWait",
+          "@vrWait"
         ],
         "waitRange": "t30-90",
         "nextStagePrepare": "You can play \"doctor\" with a doll, and explain that the doctor looks and listens in order to help."
@@ -438,10 +458,10 @@
         "whatHappens": "The answers come in bit by bit. The doctor will update you when there's something to tell.",
         "challenge": "A long wait, and you don't know how long. It's easy to feel they've forgotten about you.",
         "canAsk": [
-          "An update along the way, on what's already known",
+          "@newsAlong",
           "A quiet place to wait",
           "Ask roughly when the answers will be ready",
-          "Virtual reality (VR) glasses, to help the time pass"
+          "@vrWait"
         ],
         "waitRange": "t45-120"
       },
@@ -452,9 +472,9 @@
         "challenge": "Treatments with touch, and sometimes having to sit in one place for a while.",
         "canAsk": [
           "Numbing before a wound is glued or stitched",
-          "Distraction: a video, bubbles, counting",
-          "Virtual reality (VR) glasses",
-          "Only one person talks and leads",
+          "@distraction",
+          "@vr",
+          "@onePerson",
           "Preparation with pictures before each treatment"
         ],
         "waitRange": "Depends on the treatment"
@@ -480,7 +500,7 @@
         "adaptations": [
           "The parent steps on the scale first, to show how",
           "Hold hands while stepping onto the scale",
-          "Count to three together"
+          "@countThree"
         ]
       },
       "temperature": {
@@ -490,7 +510,7 @@
         "prepare": "Practise closing the mouth tight for a few seconds, as if there's a sweet inside, or pressing an arm against the body.",
         "adaptations": [
           "Choose between measuring in the mouth or under the armpit",
-          "Count to three together",
+          "@countThree",
           "Let your child hold the device first"
         ]
       },
@@ -522,7 +542,7 @@
         "feel": "Gentle touch, a slightly cold tool on the chest or back, and a small torch. Usually it doesn't hurt.",
         "prepare": "You can play “doctor” with a doll, and explain that the doctor looks and listens in order to help.",
         "adaptations": [
-          "Only one person talks and leads",
+          "@onePerson",
           "A short explanation before every touch",
           "Show each check on a doll or on the parent first",
           "Your child sits on the parent's lap during the exam"
@@ -537,11 +557,11 @@
         "prepare": "Ask for numbing cream in advance. Agree with your child where they will look instead of at the arm: a video, you, or virtual reality (VR) glasses.",
         "adaptations": [
           "A quiet room before and after",
-          "Your child sits on the parent's lap",
-          "Only one person talks and leads",
+          "@parentLap",
+          "@onePerson",
           "Ask for numbing cream and wait for it to work",
-          "Distraction: a video, bubbles, counting",
-          "Virtual reality (VR) glasses"
+          "@distraction",
+          "@vr"
         ]
       },
       "urine": {
@@ -606,8 +626,8 @@
         "prepare": "Explain that the tube is already in the arm and there is no new prick — a line is just connected to it. Agree on a distraction in advance.",
         "adaptations": [
           "A short explanation before the line is connected",
-          "Distraction: a video, bubbles, counting",
-          "Only one person talks and leads",
+          "@distraction",
+          "@onePerson",
           "Ask to cover the tube with a sticker so your child doesn't have to look at it"
         ]
       },
@@ -632,7 +652,7 @@
         "adaptations": [
           "Your child holds the mask together with the parent",
           "Ask to turn the air down if it tickles the eyes or face",
-          "Your child sits on the parent's lap",
+          "@parentLap",
           "Virtual reality (VR) glasses during the inhalation"
         ]
       },
@@ -684,14 +704,25 @@
         "adaptations": [
           "A quiet space or a calm corner to wait in",
           "Headphones or a comforting object you brought from home",
-          "Virtual reality (VR) glasses, to help the time pass",
-          "An update along the way, on what's already known",
+          "@vrWait",
+          "@newsAlong",
           "Ask roughly how long it will take"
         ]
       }
     }
   },
   "ru": {
+    "phrases": {
+      "askWait": "Спросить, сколько примерно придётся ждать",
+      "vrWait": "Очки виртуальной реальности, чтобы время прошло быстрее",
+      "onePerson": "Только один человек для разговора и обследования",
+      "explainTouch": "Объяснять, что будет, перед каждым прикосновением",
+      "newsAlong": "Новости по ходу — сообщать о том, что уже известно",
+      "distraction": "Отвлечение: видео, мыльные пузыри, счёт",
+      "vr": "Очки виртуальной реальности",
+      "countThree": "Посчитать вместе до трёх",
+      "parentLap": "Сидеть на коленях у родителя"
+    },
     "stages": {
       "reception": {
         "title": "Оформление в регистратуре",
@@ -711,8 +742,8 @@
         "challenge": "Тесно и шумно, и неизвестно, сколько придётся ждать. Когда вокруг столько раздражителей, трудно привлечь внимание ребёнка.",
         "canAsk": [
           "Более тихое или менее людное место",
-          "Спросить, сколько примерно придётся ждать",
-          "Очки виртуальной реальности, чтобы время прошло быстрее"
+          "@askWait",
+          "@vrWait"
         ],
         "waitRange": "t5-15",
         "nextStagePrepare": "Это хорошее время, чтобы подготовить ребёнка к тому, что будет у медсестры: взвешивание, температура, сатурация и давление. Поговорите о приборах и потренируйтесь вместе."
@@ -736,8 +767,8 @@
         "challenge": "Само ожидание и неизвестность, сколько ещё ждать. Когда вокруг людно, это может перегружать.",
         "canAsk": [
           "Более тихое место или спокойный уголок для ожидания",
-          "Спросить, сколько примерно придётся ждать",
-          "Очки виртуальной реальности, чтобы время прошло быстрее"
+          "@askWait",
+          "@vrWait"
         ],
         "waitRange": "t30-90",
         "nextStagePrepare": "Можно поиграть с куклой «в доктора» и объяснить, что врач смотрит и слушает, чтобы помочь."
@@ -748,8 +779,8 @@
         "whatHappens": "Врач немного разговаривает с вами, осматривает ребёнка и решает, нужны ли обследования или лечение. Есть прикосновения: стетоскоп на груди, маленький прибор для осмотра горла и ушей, а иногда мягкое надавливание на живот.",
         "challenge": "Прикосновения при осмотре, новый человек рядом и много вопросов.",
         "canAsk": [
-          "Только один человек для разговора и обследования",
-          "Объяснять, что будет, перед каждым прикосновением",
+          "@onePerson",
+          "@explainTouch",
           "Дать ребёнку время подумать перед ответом"
         ],
         "waitRange": "t10-20"
@@ -784,10 +815,10 @@
         "whatHappens": "Результаты приходят постепенно. Врач расскажет, когда будет что сообщить.",
         "challenge": "Долгое ожидание, и неизвестно, сколько ещё. Легко почувствовать, что про нас забыли.",
         "canAsk": [
-          "Новости по ходу — сообщать о том, что уже известно",
+          "@newsAlong",
           "Тихое место для ожидания",
           "Спросить, когда примерно будут результаты",
-          "Очки виртуальной реальности, чтобы время прошло быстрее"
+          "@vrWait"
         ],
         "waitRange": "t45-120"
       },
@@ -798,9 +829,9 @@
         "challenge": "Процедуры с прикосновениями, и иногда нужно какое-то время посидеть на одном месте.",
         "canAsk": [
           "Обезболивание перед тем, как заклеить или зашить рану",
-          "Отвлечение: видео, мыльные пузыри, счёт",
-          "Очки виртуальной реальности",
-          "Только один человек для разговора и обследования",
+          "@distraction",
+          "@vr",
+          "@onePerson",
           "Подготовка с картинками перед каждой процедурой"
         ],
         "waitRange": "Зависит от процедуры"
@@ -826,7 +857,7 @@
         "adaptations": [
           "Сначала на весы встаёт родитель, чтобы показать",
           "Держаться за руку, когда встаёте на весы",
-          "Посчитать вместе до трёх"
+          "@countThree"
         ]
       },
       "temperature": {
@@ -836,7 +867,7 @@
         "prepare": "Потренируйтесь несколько секунд крепко держать рот закрытым, как будто там конфета, или прижимать руку к телу.",
         "adaptations": [
           "Выбрать, измерять во рту или под мышкой",
-          "Посчитать вместе до трёх",
+          "@countThree",
           "Дать ребёнку сначала подержать прибор"
         ]
       },
@@ -868,8 +899,8 @@
         "feel": "Мягкие прикосновения, немного холодный прибор на груди или спине и маленький фонарик. Обычно не больно.",
         "prepare": "Можно поиграть с куклой «в доктора» и объяснить, что врач смотрит и слушает, чтобы помочь.",
         "adaptations": [
-          "Только один человек для разговора и обследования",
-          "Объяснять, что будет, перед каждым прикосновением",
+          "@onePerson",
+          "@explainTouch",
           "Сначала показать каждую проверку на кукле или на родителе",
           "Сидеть на коленях у родителя во время осмотра"
         ]
@@ -883,11 +914,11 @@
         "prepare": "Заранее попросить обезболивающий крем. Договориться с ребёнком, куда смотреть вместо руки: на видео, на родителя или в очки виртуальной реальности.",
         "adaptations": [
           "Тихая комната до и после",
-          "Сидеть на коленях у родителя",
-          "Только один человек для разговора и обследования",
+          "@parentLap",
+          "@onePerson",
           "Нанести обезболивающий крем и подождать, пока он подействует",
-          "Отвлечение: видео, мыльные пузыри, счёт",
-          "Очки виртуальной реальности"
+          "@distraction",
+          "@vr"
         ]
       },
       "urine": {
@@ -952,8 +983,8 @@
         "prepare": "Объяснить, что трубочка уже в руке и нового укола не будет — к ней просто подключают трубку. Заранее договориться, чем отвлечься.",
         "adaptations": [
           "Короткое объяснение перед тем, как подключат трубку",
-          "Отвлечение: видео, мыльные пузыри, счёт",
-          "Только один человек для разговора и обследования",
+          "@distraction",
+          "@onePerson",
           "Попросить заклеить трубочку наклейкой, чтобы на неё не смотреть"
         ]
       },
@@ -978,7 +1009,7 @@
         "adaptations": [
           "Держать маску вместе с родителем",
           "Попросить сделать поток воздуха слабее, если он щекочет глаза или лицо",
-          "Сидеть на коленях у родителя",
+          "@parentLap",
           "Очки виртуальной реальности во время ингаляции"
         ]
       },
@@ -1030,8 +1061,8 @@
         "adaptations": [
           "Тихое место или спокойный уголок для ожидания",
           "Наушники или успокаивающая вещь, которую вы взяли из дома",
-          "Очки виртуальной реальности, чтобы время прошло быстрее",
-          "Новости по ходу — сообщать о том, что уже известно",
+          "@vrWait",
+          "@newsAlong",
           "Спросить, сколько примерно это займёт"
         ]
       }
