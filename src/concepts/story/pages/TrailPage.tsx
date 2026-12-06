@@ -110,7 +110,7 @@ export function TrailPage() {
           return (
             <li key={stage.id} className={`${styles.stop} ${currentIndex > -1 && i < currentIndex ? styles.stopPassed : ''}`}>
               {/* as in Shevi's design: the station's circle (number or tick) at the start side, then the icon (its type's colour) and the name */}
-              <div className={`${styles.stopCard} ${isHere ? styles.stopCardHere : ''}`} data-type={stationType[stage.id]}>
+              <div className={`${styles.stopCard} ${isHere ? styles.stopCardHere : ''} ${isOpen ? styles.stopCardOpen : ''}`} data-type={stationType[stage.id]}>
                 <button
                   type="button"
                   className={styles.stopHead}

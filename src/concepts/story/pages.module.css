@@ -1982,3 +1982,11 @@ button.dest {
   text-align: center;
 }
 .trailLook .showCard:hover .showCta { background: var(--h-lilac); }
+
+/* the opened stop card, Shevi's design: white with a thin ink frame, lilac-grey boxes inside; the type tint stays on closed cards */
+.trailLook .stopCard[data-type].stopCardOpen,
+.trailLook .stopPassed .stopCard.stopCardOpen { background: #fff; box-shadow: 0 0 0 1px var(--h-ink), 0 2px 12px rgba(60, 40, 110, 0.08); }
+.trailLook .stopCard.stopCardOpen.stopCardHere { box-shadow: 0 0 0 1.5px #f0a04b, 0 2px 12px rgba(60, 40, 110, 0.08); }
+.trailLook .stopCard[data-type].stopCardOpen .detailBox { background: #f6f3f8; }
+.trailLook .stopPassed .stopCardOpen .stopTitle { color: var(--h-ink); }
+.trailLook .stopPassed .stopCardOpen .stopHead .stopIcon[data-type] { color: var(--h-ink); }
