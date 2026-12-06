@@ -12,7 +12,7 @@ import i18nUi from '../../../data/i18n/ui.json'
 const staff = keyed((i18nUi as unknown as { he: { staffSign: Record<string, string> } }).he, 'i18n/ui').staffSign
 
 /**
- * Staff-only page (reached directly at #/story/settings, deliberately not
+ * Staff-only page (reached directly at #/settings, deliberately not
  * linked from the family-facing UI): the quick-entry QR the team prints
  * and posts in the ER. No download, no signup.
  */

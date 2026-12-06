@@ -32,8 +32,8 @@ export function useConceptBase(): string {
 /** The card is one page at the app's own address, reached from every concept: its links are never prefixed. */
 const APP_PAGES = ['/card']
 
-// the calm page is one page, at the story address, reached from every concept
-const CANONICAL: Record<string, string> = { '/calm': '/story/calm' }
+// the calm page is one page, at the parent's side (the app's root), reached from every concept
+const CANONICAL: Record<string, string> = { '/calm': '/calm' }
 
 function resolve(base: string, to: string): string {
   if (CANONICAL[to]) return CANONICAL[to]

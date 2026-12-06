@@ -16,7 +16,7 @@ import { WaitTimesPage } from './pages/WaitTimesPage'
 import { QrPage } from './pages/QrPage'
 import styles from './story.module.css'
 
-/** Concept 2 — "Roni's journey". Mounted at /story by App.tsx. */
+/** Concept 2 — "Roni's journey". Mounted at the app's root by App.tsx (the old /story addresses redirect). */
 export default function StoryConcept() {
   return (
     <Routes>

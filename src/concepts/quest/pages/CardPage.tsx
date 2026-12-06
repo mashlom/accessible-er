@@ -45,7 +45,7 @@ export function CardPage({ look }: { look?: 'home' } = {}) {
         {/* the home's other pages have no picture over the title either */}
         {!home && <span className={css.stageHeroIcon}>🪪</span>}
         {home ? (
-          <TitleRow fallback="/story">
+          <TitleRow fallback="/">
             <h1 style={{ color: '#173b4d' }}>{t('ui.tiles.card.title')}</h1>
           </TitleRow>
         ) : (

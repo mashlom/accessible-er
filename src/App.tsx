@@ -40,6 +40,12 @@ function useFocusOnNavigate() {
   }, [pathname])
 }
 
+/** /story/trail → /trail: the parent's pages lived under /story before they moved to the root */
+function WithoutStory() {
+  const { pathname, search, state } = useLocation()
+  return <Navigate to={{ pathname: pathname.replace(/^\/story/, '') || '/', search }} state={state} replace />
+}
+
 /** The accessibility statement link in the accessibility menu, in the menu's languages. */
 const STATEMENT_LINK_LABEL = { he: 'הצהרת נגישות (PDF)', en: 'Accessibility statement (PDF)' } as const
 
@@ -76,8 +82,8 @@ export default function App() {
     {/* «קשה לנו כרגע» in the bottom right corner of every screen */}
     <CornerHardNow />
     <Routes>
-      {/* the start of the site is the story home; the old concept menu address falls back to it */}
-      <Route index element={<Navigate to="/story" replace />} />
+      {/* the old addresses under /story (links, printed QR codes) lead to the same page without it */}
+      <Route path="/story/*" element={<WithoutStory />} />
 
       {/* Reachable before picking a concept — per Rotem's feedback (issue #8):
           the care card should be visible on the home screen, not buried
@@ -97,15 +103,6 @@ export default function App() {
           <StandaloneCardShell>
             <CareCardViewPage />
           </StandaloneCardShell>
-        }
-      />
-
-      <Route
-        path="/story/*"
-        element={
-          <ConceptBase base="/story">
-            <StoryConcept />
-          </ConceptBase>
         }
       />
 
@@ -136,9 +133,15 @@ export default function App() {
         }
       />
 
-      {/* Legacy links from before the concept menu pointed at the app root. */}
-      <Route path="/settings" element={<Navigate to="/story/settings" replace />} />
-      <Route path="*" element={<Navigate to="/" replace />} />
+      {/* the parent's home and its pages are at the app's root (#/, #/trail…); the other concepts above take their own bases first */}
+      <Route
+        path="/*"
+        element={
+          <ConceptBase base="">
+            <StoryConcept />
+          </ConceptBase>
+        }
+      />
     </Routes>
     </>
   )
