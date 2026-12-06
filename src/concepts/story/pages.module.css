@@ -1961,3 +1961,6 @@ button.dest {
 /* the card's foot: the time and "we are here" each on one line; on a narrow phone the button goes under the time */
 .trailLook .stopFoot { flex-wrap: wrap; gap: 8px 12px; }
 .trailLook .stopFoot .hereBtn { white-space: nowrap; margin-inline-start: auto; }
+/* "אנחנו כאן" as in the design: a white pill with a dark frame and dark words; once pressed, purple */
+.trailLook .stopFoot .hereBtn { background: #fff; border: 1.5px solid var(--h-ink, #0f0341); color: var(--h-ink, #0f0341); font-weight: 400; }
+.trailLook .stopFoot .hereBtn.hereBtnOn { background: var(--h-purple, #6f4691); border-color: var(--h-purple, #6f4691); color: #fff; }
