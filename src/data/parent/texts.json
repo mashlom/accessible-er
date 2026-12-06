@@ -270,9 +270,9 @@
         "prepare": "להסביר שהצינורית כבר ביד ושאין עוד דקירה — רק מחברים אליה צינור. לסכם מראש על הסחת דעת.",
         "adaptations": [
           "הסבר קצר לפני שמחברים את הצינור",
-          "@distraction",
           "@onePerson",
-          "לבקש לכסות את הצינורית במדבקה, כדי לא להסתכל עליה"
+          "לבקש לכסות את הצינורית במדבקה, כדי לא להסתכל עליה",
+          "@distraction"
         ]
       },
       "medication": {
@@ -626,9 +626,9 @@
         "prepare": "Explain that the tube is already in the arm and there is no new prick — a line is just connected to it. Agree on a distraction in advance.",
         "adaptations": [
           "A short explanation before the line is connected",
-          "@distraction",
           "@onePerson",
-          "Ask to cover the tube with a sticker so your child doesn't have to look at it"
+          "Ask to cover the tube with a sticker so your child doesn't have to look at it",
+          "@distraction"
         ]
       },
       "medication": {
@@ -982,10 +982,10 @@
         "feel": "Не больно, трубочка уже в руке. Прикосновение: к ней подсоединяют трубку. Когда жидкость начинает поступать, иногда сначала немного холодно. Через минутку это проходит, и почти ничего не чувствуется.",
         "prepare": "Объяснить, что трубочка уже в руке и нового укола не будет — к ней просто подключают трубку. Заранее договориться, чем отвлечься.",
         "adaptations": [
-          "Короткое объяснение перед тем, как подключат трубку",
-          "@distraction",
+          "Короткое объяснение перед тем, как подключат капельницу",
           "@onePerson",
-          "Попросить заклеить трубочку наклейкой, чтобы на неё не смотреть"
+          "Попросить заклеить трубочку наклейкой, чтобы на неё не смотреть",
+          "@distraction"
         ]
       },
       "medication": {
