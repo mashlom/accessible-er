@@ -1,0 +1,100 @@
+import { useEffect } from 'react'
+import { createPortal } from 'react-dom'
+import { useLocation, useNavigate, Link as RouterLink } from 'react-router-dom'
+import { useGoBackTo } from '../../nav'
+import { lockBodyScroll } from '../../../lib/scrollLock'
+import { useParentTheme, useQuestTheme } from '../useQuestTheme'
+import { useI18n } from '../../../hooks/useI18n'
+import ui from '../../../data/i18n/ui.json'
+import css from '../quest.module.css'
+import { usePageTitle } from '../../../lib/pageTitle'
+
+/** the cards' pictures, in the order of ui.childHard.cards (emoji for now; Shevi may draw them later) */
+const EMOJI = ['🤕', '✋', '❓', '🛑', '🏠']
+
+/**
+ * «קשה לי»: the child's own page, opened from the corner button inside a world (Rotem #250, students: the child
+ * marks "it hurts", "a break", "what's next" himself). Big cards; a tap shows one on the whole screen to hold up to
+ * a parent or the staff. Under the cards, the parent's «קשה לנו כרגע» (and that page links back here).
+ */
+export function ChildHardPage() {
+  const location = useLocation()
+  const navigate = useNavigate()
+  const goBackTo = useGoBackTo()
+  const state = location.state as { fromWorld?: boolean; back?: string; from?: string } | null
+  const world = useQuestTheme().theme
+  const parent = useParentTheme().theme
+  const theme = state?.fromWorld ? world : parent
+  const { t, lang, dir } = useI18n()
+  const tx = ui[lang].childHard
+  const he = ui.he.childHard
+  usePageTitle(tx.title)
+
+  // the shown card's number is in the address (?show=2), so the browser's back closes it
+  const showParam = new URLSearchParams(location.search).get('show')
+  const shownIndex = showParam !== null && tx.cards[Number(showParam)] ? Number(showParam) : null
+  const show = (i: number | null) => {
+    if (i !== null) navigate({ search: `?show=${i}` }, { state: location.state })
+    else if (window.history.state?.idx > 0) navigate(-1)
+    else navigate({ search: '' }, { replace: true, state: location.state })
+  }
+  useEffect(() => {
+    if (shownIndex === null) return
+    const unlock = lockBodyScroll()
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') show(null) }
+    window.addEventListener('keydown', onKey)
+    return () => { unlock(); window.removeEventListener('keydown', onKey) }
+  }, [shownIndex])
+
+  // back: to the screen the corner button was pressed on; without one, the browser's history (or the home)
+  const back = () => state?.back ? goBackTo(state.back, { absolute: true }) : window.history.state?.idx > 0 ? navigate(-1) : navigate('/', { replace: true })
+
+  return (
+    <div className={css.stagePage}>
+      <div className={css.stageHero} style={{ background: theme.accentSoft }}>
+        <h1 style={{ color: theme.accent }}>{tx.title}</h1>
+        <p className={css.stageHeroHint}>{tx.hint}</p>
+
+        <ul className={css.hardCards}>
+          {tx.cards.map((text, i) => (
+            <li key={i}>
+              <button type="button" className={css.hardCard} style={{ borderColor: theme.accent, color: theme.accent }} onClick={() => show(i)}>
+                <span className={css.hardCardEmoji} aria-hidden>{EMOJI[i]}</span>
+                {text}
+              </button>
+            </li>
+          ))}
+        </ul>
+
+        <div className={css.stageBack}>
+          <button className={css.backBtn} style={{ borderColor: theme.accent, color: theme.accent }} onClick={back}>
+            {t('ui.buttons.back')}
+          </button>
+        </div>
+      </div>
+
+      {/* the parent's side, under the child's (as everywhere in the worlds) */}
+      <div className={css.stageBody}>
+        <RouterLink to="/calm" replace state={location.state} className={css.calmLink}>
+          {t('ui.buttons.oceanHardNow')}
+        </RouterLink>
+      </div>
+
+      {shownIndex !== null && createPortal(
+        <div className={css.calmBig} style={{ color: theme.accent }} onClick={() => show(null)} role="dialog" aria-modal="true">
+          <button type="button" className={css.calmBigBack} onClick={(e) => { e.stopPropagation(); show(null) }} aria-label={t('ui.buttons.back')}>
+            <span aria-hidden>{dir === 'rtl' ? '→' : '←'}</span>
+          </button>
+          <span className={css.hardBigEmoji} aria-hidden>{EMOJI[shownIndex]}</span>
+          <span className={css.calmBigText}>{tx.cards[shownIndex]}</span>
+          {/* the staff read Hebrew: under another language, the Hebrew too */}
+          {lang !== 'he' && <span className={css.hardBigHe} dir="rtl" lang="he">{he.cards[shownIndex]}</span>}
+          <button type="button" className={css.calmBigBackBig} style={{ borderColor: theme.accent, color: theme.accent }} onClick={(e) => { e.stopPropagation(); show(null) }}>
+            {t('ui.buttons.back').replace(/[←→]/g, '').trim()}
+          </button>
+        </div>,
+        document.body,
+      )}
+    </div>
+  )
+}

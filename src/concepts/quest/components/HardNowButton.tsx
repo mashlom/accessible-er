@@ -24,7 +24,7 @@ export function HardNowButton({ inSheet }: { inSheet?: boolean } = {}) {
 }
 
 /** Where the corner heart is not shown: the calm page itself, the staff's screens, and a world's sheets (they have their own) */
-const HIDDEN = [/^\/calm$/, /^\/card\/view$/, /^\/settings$/, /^\/quest\/[^/]+\/(stage|procedure|procedures|celebrate|shop)\b/]
+const HIDDEN = [/^\/calm$/, /^\/hard$/, /^\/card\/view$/, /^\/settings$/, /^\/quest\/[^/]+\/(stage|procedure|procedures|celebrate|shop)\b/]
 
 /**
  * "It's hard for us right now" on every screen, in the same place: the bottom right corner (the accessibility button
@@ -38,9 +38,10 @@ export function CornerHardNow() {
   const world = /^\/quest\/[^/]+\//.test(pathname)
   return (
     // the same look as each screen's «דף הבית»: the worlds' dark pill, the parents' pages' white pill
-    <RouterLink to="/calm" state={{ from: pathname, fromWorld: world, back: pathname }} className={world ? `${css.worldPill} ${css.hardNow}` : `${homePill.pill} ${css.hardNow}`}>
+    // inside a world it is the child's own «קשה לי» page; elsewhere the parent's «קשה לנו כרגע»
+    <RouterLink to={world ? '/hard' : '/calm'} state={{ from: pathname, fromWorld: world, back: pathname }} className={world ? `${css.worldPill} ${css.hardNow}` : `${homePill.pill} ${css.hardNow}`}>
       <Heart className={world ? css.worldPillIcon : homePill.icon} />
-      {withoutEmoji(t('ui.buttons.oceanHardNow'))}
+      {world ? t('ui.childHard.title') : withoutEmoji(t('ui.buttons.oceanHardNow'))}
     </RouterLink>
   )
 }

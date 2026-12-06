@@ -8,6 +8,7 @@ import { ShowPage } from './pages/ShowPage'
 import { BookPage } from './pages/BookPage'
 import { MapPage } from './pages/MapPage'
 import { CalmPage } from '../quest/pages/CalmPage'
+import { ChildHardPage } from '../quest/pages/ChildHardPage'
 import { DistractPage } from './pages/DistractPage'
 import { RequestsPage } from './pages/RequestsPage'
 import { GoingHomePage } from './pages/GoingHomePage'
@@ -30,6 +31,7 @@ export default function StoryConcept() {
         <Route path="show/:id" element={<BookPage />} />
         <Route path="map" element={<MapPage />} />
         <Route path="calm" element={<div className={styles.column}><CalmPage look="home" /></div>} />
+        <Route path="hard" element={<div className={styles.column}><ChildHardPage /></div>} />
         <Route path="distract" element={<DistractPage />} />
         <Route path="requests" element={<RequestsPage />} />
         <Route path="going-home" element={<GoingHomePage />} />

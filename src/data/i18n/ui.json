@@ -403,6 +403,18 @@
       "left": "{n} stars left",
       "buy": "Buy",
       "bought": "✓ Bought"
+    },
+    "childHard": {
+      "title": "It's hard for me",
+      "hint": "Tap a card and show it",
+      "cards": [
+        "It hurts",
+        "A break, please",
+        "What's next?",
+        "Stop, please",
+        "I want to go home"
+      ],
+      "childCards": "Cards your child can show"
     }
   },
   "ru": {
@@ -809,6 +821,18 @@
       "left": "Осталось звёзд: {n}",
       "buy": "Купить",
       "bought": "✓ Куплено"
+    },
+    "childHard": {
+      "title": "Мне тяжело",
+      "hint": "Нажми на карточку и покажи её",
+      "cards": [
+        "Мне больно",
+        "Перерыв, пожалуйста",
+        "Что сейчас?",
+        "Хватит",
+        "Хочу домой"
+      ],
+      "childCards": "Карточки, которые ребёнок может показать"
     }
   },
   "he": {
@@ -1221,6 +1245,18 @@
       "left": "נשארו {n} כוכבים",
       "buy": "לקנות",
       "bought": "✓ נקנה"
+    },
+    "childHard": {
+      "title": "קשה לי",
+      "hint": "לוחצים על כרטיס ומראים אותו",
+      "cards": [
+        "כואב לי",
+        "הפסקה, בבקשה",
+        "מה עכשיו?",
+        "די, מספיק",
+        "רוצה הביתה"
+      ],
+      "childCards": "כרטיסים שהילד יכול להראות"
     }
   }
 }

@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom'
 import { Link, useGoBackTo } from '../../nav'
 import { lockBodyScroll } from '../../../lib/scrollLock'
 import { useParentTheme, useQuestTheme } from '../useQuestTheme'
-import { useLocation, useNavigate } from 'react-router-dom'
+import { useLocation, useNavigate, Link as RouterLink } from 'react-router-dom'
 import { useReturnTo } from '../useReturnTo'
 import { distressTips, readySentences } from '../../../data/support'
 import { AnimatedIcon } from '../../../components/AnimatedIcon'
@@ -102,6 +102,11 @@ export function CalmPage({ look }: { look?: 'home' } = {}) {
             )}
           </section>
         ))}
+
+        {/* the child's own cards («קשה לי»), in place of this page: back from there returns where this page would */}
+        <RouterLink to="/hard" replace state={location.state} className={css.calmLink}>
+          {t('ui.childHard.childCards')}
+        </RouterLink>
 
         {/* what the parents can ask the staff for: the staff read them, so a tap shows one big to hold up */}
         <p className={css.parentZoneLabel}>{t('ui.tiles.requests.title')}</p>

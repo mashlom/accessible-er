@@ -4028,3 +4028,25 @@ path.worldTrailLit {
 /* the parent's procedure page (Shevi's "בדיקת דם"): white cards, the heading icons in small lilac circles */
 .cardSectionHome.cardSectionWhite { background: #fff; box-shadow: 0 2px 12px rgba(60, 40, 110, 0.08); padding: 16px; }
 .cardSectionHome.cardSectionWhite .cardHeadingIconBox { width: 28px; height: 28px; border-radius: 50%; background: #efe7f6; }
+
+/* «קשה לי», the child's cards: big, a picture and a few words; a tap shows one on the whole screen */
+.hardCards { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; width: 100%; max-width: 480px; }
+.hardCard {
+  width: 100%;
+  min-height: 120px;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 8px;
+  padding: 12px;
+  border: 2px solid currentColor;
+  border-radius: 20px;
+  background: #fff;
+  font: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.hardCardEmoji { font-size: 44px; line-height: 1; }
+.hardBigEmoji { font-size: 120px; line-height: 1; justify-self: center; }
+.hardBigHe { justify-self: center; font-size: 24px; font-weight: 600; opacity: 0.8; }
