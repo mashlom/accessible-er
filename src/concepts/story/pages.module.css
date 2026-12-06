@@ -1905,9 +1905,10 @@ button.dest {
    orange line between the circles (solid between the passed ones, dashed onwards), the passed cards pale, the current
    card in an orange frame. The type's colour (Rotem) stays on the small icon beside the name. ---- */
 .trailLook .stop { position: relative; }
-.trailLook .stopHead .stopDot { display: grid; place-items: center; order: 0; flex: none; width: 32px; height: 32px; border: none; background: #efe7f6; color: var(--h-ink); font-size: 16px; font-weight: 700; }
+.trailLook .stopHead .stopDot { display: grid; place-items: center; order: 0; flex: none; width: 36px; height: 36px; border: none; background: #efe7f6; color: var(--h-ink); font-size: 16px; font-weight: 700; }
 .trailLook .stopHead .stopDone { background: var(--h-purple); color: #fff; }
-.trailLook .stopHead .stopHere { background: #efe7f6; color: var(--h-ink); box-shadow: inset 0 0 0 2px var(--h-purple); }
+/* the current station: a purple circle with a white number, in a white and a purple ring */
+.trailLook .stopHead .stopHere { background: var(--h-purple); color: #fff; box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--h-purple); }
 .trailLook .stop:not(:last-child)::after {
   display: block;
   content: '';
@@ -1915,7 +1916,7 @@ button.dest {
   z-index: 0;
   top: 32px;
   bottom: -40px;
-  inset-inline-start: 31px;
+  inset-inline-start: 33px;
   border: none;
   border-inline-start: 2px dashed #f0a04b;
 }
