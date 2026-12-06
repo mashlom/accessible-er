@@ -102,9 +102,9 @@ export interface Ctx {
 
 // the topics of the helper: the labels come from talk.json (topicNames) in the chosen language.
 // Roni asks and the family answers, so each label is worded as the family's answer ("להכין כרטיס לצוות").
-const TOPIC_IDS: { emoji: string; go: string }[] = [
+const TOPIC_IDS: { emoji?: string; go: string }[] = [
   { emoji: '💭', go: 'reason' },
-  { emoji: '📍', go: 'where' },
+  { go: 'where' },
   { emoji: '🎬', go: 'prep' },
   { emoji: '🪪', go: 'card' },
   { emoji: '🗺️', go: 'map' },
@@ -372,7 +372,7 @@ export function resolveNode(id: string, ctx: Ctx): TalkNode {
           { text: talkText(ctx.lang).reason.whereAsk, mood: 'curious' },
         ],
         choices: [
-          { emoji: '📍', label: talkText(ctx.lang).reason.where, go: 'where' },
+          { label: talkText(ctx.lang).reason.where, go: 'where' },
           { emoji: '🎬', label: talkText(ctx.lang).reason.prep, go: 'prep' },
           { label: talkText(ctx.lang).reason.change, go: 'reason', quiet: true },
           BACK,
