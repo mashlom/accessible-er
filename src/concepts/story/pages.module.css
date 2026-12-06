@@ -1900,3 +1900,30 @@ button.dest {
 .endTab { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 6px 8px; line-height: 1.2; border: 0; border-radius: 999px; background: transparent; color: var(--h-ink, #0f0341); font: inherit; font-family: Rubik, var(--font); font-size: 16px; font-weight: 400; cursor: pointer; }
 .endTab[aria-selected='true'] { background: var(--h-purple, #6f4691); color: #fff; font-weight: 700; }
 .endTab:focus-visible { outline: 3px solid var(--h-ink, #0f0341); outline-offset: 2px; }
+
+/* ---- "השביל שלנו- חדש" (Shevi's Figma): the circle with the number (a tick when passed) at the start side, an
+   orange line between the circles (solid between the passed ones, dashed onwards), the passed cards pale, the current
+   card in an orange frame. The type's colour (Rotem) stays on the small icon beside the name. ---- */
+.trailLook .stop { position: relative; }
+.trailLook .stopHead .stopDot { display: grid; place-items: center; order: 0; flex: none; width: 32px; height: 32px; border: none; background: #efe7f6; color: var(--h-ink); font-size: 16px; font-weight: 700; }
+.trailLook .stopHead .stopDone { background: var(--h-purple); color: #fff; }
+.trailLook .stopHead .stopHere { background: #efe7f6; color: var(--h-ink); box-shadow: inset 0 0 0 2px var(--h-purple); }
+.trailLook .stop:not(:last-child)::after {
+  display: block;
+  content: '';
+  position: absolute;
+  z-index: 0;
+  top: 32px;
+  bottom: -40px;
+  inset-inline-start: 31px;
+  border: none;
+  border-inline-start: 2px dashed #f0a04b;
+}
+.trailLook .stopPassed:not(:last-child)::after { border-inline-start-style: solid; }
+.trailLook .stopHead .stopIcon { order: 1; margin-inline-start: 0; width: 28px; height: 28px; border-radius: 8px; }
+.trailLook .stopHead .stopIcon svg, .trailLook .stopHead .stopIcon img { width: 18px; height: 18px; }
+.trailLook .stopTitleBox { order: 2; }
+.trailLook .stopPassed .stopCard { background: #f7f5f9; box-shadow: 0 2px 12px rgba(60, 40, 110, 0.06); }
+.trailLook .stopPassed .stopTitle, .trailLook .stopPassed .stopTimeLine { color: #8a8191; }
+.trailLook .stopCard.stopCardHere { box-shadow: 0 0 0 1.5px #f0a04b, 0 2px 12px rgba(60, 40, 110, 0.08); }
+.trailLook .detailBox { background: #f6f3f8; }

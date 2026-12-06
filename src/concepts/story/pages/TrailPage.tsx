@@ -109,7 +109,7 @@ export function TrailPage() {
           const isOpen = openId === stage.id
           return (
             <li key={stage.id} className={`${styles.stop} ${currentIndex > -1 && i < currentIndex ? styles.stopPassed : ''}`}>
-              {/* as in Shevi's design: the station's circle inside its card, beside the icon and the name */}
+              {/* as in Shevi's design: the station's circle (number or tick) at the start side, then the icon (its type's colour) and the name */}
               <div className={`${styles.stopCard} ${isHere ? styles.stopCardHere : ''}`}>
                 <button
                   type="button"
@@ -128,10 +128,8 @@ export function TrailPage() {
                     <LineIcon id={`stage-${stage.id}`} emoji={stage.emoji} size={22} />
                   </span>
                   <span className={styles.stopTitleBox}>
-                    {/* as in Shevi's "זמנים משוערים": the number in the name, a tick for a passed station */}
-                    <span className={styles.stopTitle}>
-                      <span className={isDone ? styles.stopNumDone : undefined}>{isDone ? '✓' : `${i + 1}.`}</span> {stage.title}
-                    </span>
+                    {/* the number and the tick are in the circle at the start side, as in Shevi's "השביל שלנו- חדש" */}
+                    <span className={styles.stopTitle}>{stage.title}</span>
                     {/* closed, the estimated time sits under the name; opened, it moves to the card's foot */}
                     {!isOpen && stage.waitRange && (
                       <span className={styles.stopTimeLine}>
