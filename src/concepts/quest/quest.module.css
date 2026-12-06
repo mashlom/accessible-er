@@ -430,7 +430,6 @@
   inset: 0;
   border-radius: 0.75rem;
   border: 3px solid #f5a623;
-  animation: pulse 1.6s ease-in-out infinite;
   pointer-events: none;
 }
 
@@ -1514,9 +1513,7 @@
 }
 
 .worldStage.pin--active .worldObj {
-  animation: worldBob 2.4s ease-in-out infinite;
-  /* the picture is drawn once and only moved (a heavy SVG is not redrawn on every frame) */
-  will-change: translate;
+  /* no bobbing: the station stays still (sensory-sensitive users, Rotem #250) */
 }
 
 @keyframes worldBob {

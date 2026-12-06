@@ -103,7 +103,6 @@
   left: 6%;
   width: 96px;
   height: 30px;
-  animation: drift 46s linear infinite;
 }
 .cloudA::before {
   width: 42px;
@@ -123,7 +122,6 @@
   width: 68px;
   height: 22px;
   opacity: 0.7;
-  animation: drift 64s linear infinite reverse;
 }
 .cloudB::before {
   width: 32px;
