@@ -196,7 +196,7 @@
         "title": "בדיקת דם",
         "duration": "t2-5",
         "who": "אחות או טכנאי מעבדה",
-        "what": "לוקחים קצת דם מהיד, בדרך כלל עם מחט דקה. לפני כן אפשר לשים משחה שמפחיתה את התחושה.",
+        "what": "לוקחים קצת דם מהיד, בדרך כלל עם מחט דקה. לפני כן אפשר לשים משחה שמפחיתה את התחושה. בדרך כלל, כשלוקחים דם, מכניסים לווריד צינורית רכה (קטטר), כדי שלא יצטרכו לדקור שוב את היד אם יהיה צריך לתת תרופה בעירוי.",
         "feel": "כואב קצת לרגע. יש מגע: גומייה על הזרוע ודקירה. דקירה קצרה, כמו צביטה קטנה. לפני כן שמים על הזרוע גומייה שלוחצת קצת, כדי שיהיה קל יותר למצוא את הווריד.",
         "prepare": "לבקש מראש משחה שמרדימה את העור. לסכם עם הילד על מה מסתכלים במקום על היד: סרטון, ההורה, או משקפי מציאות מדומה.",
         "adaptations": [
@@ -552,7 +552,7 @@
         "title": "Blood test",
         "duration": "t2-5",
         "who": "A nurse or a lab technician",
-        "what": "A little blood is taken from the arm, usually with a thin needle. Before that, a cream that dulls the feeling can be put on.",
+        "what": "A little blood is taken from the arm, usually with a thin needle. Before that, a cream that dulls the feeling can be put on. Usually, when blood is taken, a soft tube (a catheter) is put into the vein, so the arm won't need another needle if medicine has to be given through a drip.",
         "feel": "Hurts a little for a moment. Touch: a band on the arm and a poke. A short prick, like a small pinch. First a rubber band goes around the arm and presses a little, so the vein is easier to find.",
         "prepare": "Ask for numbing cream in advance. Agree with your child where they will look instead of at the arm: a video, you, or virtual reality (VR) glasses.",
         "adaptations": [
