@@ -42,8 +42,8 @@
         "challenge": "כמה מדידות אחת אחרי השנייה, עם מגע קרוב. מכשירים חדשים ותחושות חדשות.",
         "canAsk": [
           "הסבר קצר לפני כל מדידה",
-          "לעשות את המדידות אחת־אחת, בקצב שלנו",
-          "להראות קודם את המכשירים על ההורה"
+          "להראות קודם את המכשירים על ההורה",
+          "לעשות את המדידות אחת־אחת, בקצב שלנו"
         ],
         "waitRange": "t10-20"
       },
@@ -102,10 +102,10 @@
         "whatHappens": "התשובות מגיעות בהדרגה. הרופא יעדכן כשיהיה מה לספר.",
         "challenge": "המתנה ארוכה, ולא יודעים כמה. קל להרגיש ששכחו אותנו.",
         "canAsk": [
-          "@newsAlong",
           "מקום שקט להמתנה",
           "לשאול בערך מתי יהיו תשובות",
-          "@vrWait"
+          "@vrWait",
+          "@newsAlong"
         ],
         "waitRange": "t45-120"
       },
@@ -115,11 +115,11 @@
         "whatHappens": "נותנים את הטיפול שהרופא המליץ עליו: עירוי, תרופות, שאיפת תרופה (אינהלציה), גבס, תחבושת או תפירה. כמעט תמיד אפשר לבקש דברים שיקלו. בכל הטיפולים האלה יש מגע, ולפעמים גם מכשירים — כמו מסכה בשאיפה, או גבס שעוטפים בו את היד או הרגל.",
         "challenge": "טיפולים עם מגע, ולפעמים צריך לשבת במקום אחד זמן מה.",
         "canAsk": [
+          "הכנה בתמונות לפני כל טיפול",
+          "@onePerson",
           "חומר שמרדים את המקום לפני הדבקה או תפירה של פצע",
           "@distraction",
-          "@vr",
-          "@onePerson",
-          "הכנה בתמונות לפני כל טיפול"
+          "@vr"
         ],
         "waitRange": "משתנה לפי הטיפול"
       },
@@ -129,8 +129,8 @@
         "whatHappens": "הרופא מסכם איתכם, נותן הנחיות להמשך ומרשמים אם צריך, ואתם מתכוננים לחזור הביתה או לעבור למחלקה.",
         "challenge": "הרבה מידע בסוף ביקור ארוך ומעייף. ואם מאשפזים, עוברים למקום חדש.",
         "canAsk": [
-          "הנחיות בכתב או בתמונות",
           "סיכום קצר במשפטים פשוטים",
+          "הנחיות בכתב או בתמונות",
           "זמן להיפרד מהמקום לפני שעוברים"
         ]
       }
@@ -154,8 +154,8 @@
         "prepare": "תרגלו לסגור את הפה חזק לכמה שניות, כאילו יש סוכריה בפנים, או להצמיד יד לגוף.",
         "adaptations": [
           "לבחור אם למדוד בפה או מתחת לבית השחי",
-          "@countThree",
-          "לתת לילד להחזיק את המכשיר קודם"
+          "לתת לילד להחזיק את המכשיר קודם",
+          "@countThree"
         ]
       },
       "saturation": {
@@ -187,9 +187,9 @@
         "prepare": "אפשר לשחק \"רופא\" עם בובה, ולהסביר שהרופא מסתכל ומקשיב כדי לעזור.",
         "adaptations": [
           "@onePerson",
-          "הסבר קצר לפני כל נגיעה",
+          "לשבת על הברכיים של ההורה בזמן הבדיקה",
           "להראות כל בדיקה קודם על בובה או על ההורה",
-          "לשבת על הברכיים של ההורה בזמן הבדיקה"
+          "הסבר קצר לפני כל נגיעה"
         ]
       },
       "blood-test": {
@@ -201,9 +201,9 @@
         "prepare": "לבקש מראש משחה שמרדימה את העור. לסכם עם הילד על מה מסתכלים במקום על היד: סרטון, ההורה, או משקפי מציאות מדומה.",
         "adaptations": [
           "חדר שקט לפני ואחרי",
+          "לבקש משחה שמרדימה את העור, ולחכות שתשפיע",
           "@parentLap",
           "@onePerson",
-          "לבקש משחה שמרדימה את העור, ולחכות שתשפיע",
           "@distraction",
           "@vr"
         ]
@@ -216,9 +216,9 @@
         "feel": "לא כואב. בלי מגע. כמו ללכת לשירותים כרגיל, רק לתוך כוס.",
         "prepare": "להסביר שזה כמו ללכת לשירותים, רק שאוספים קצת לתוך כוס קטנה.",
         "adaptations": [
-          "לא למהר",
+          "לבקש הסבר בתמונות",
           "לבקש שירותים שקטים יותר",
-          "לבקש הסבר בתמונות"
+          "לא למהר"
         ]
       },
       "xray": {
@@ -231,8 +231,8 @@
         "adaptations": [
           "לבקש להיכנס ולראות את החדר לפני",
           "להסביר מראש על הסינר הכבד ועל הצווארון",
-          "שההורה יישאר קרוב, עם סינר מגן",
-          "לתרגל \"לא לזוז\" כמו משחק"
+          "לתרגל \"לא לזוז\" כמו משחק",
+          "שההורה יישאר קרוב, עם סינר מגן"
         ]
       },
       "ultrasound": {
@@ -257,9 +257,9 @@
         "feel": "לא כואב. מעט מגע: עוזרים לשכב נכון על המיטה. המכונה משמיעה רעש, והמיטה זזה לאט.",
         "prepare": "להראות מראש סרטון של המכונה ולתרגל לשכב בשקט. אפשר להביא אוזניות שמפחיתות רעש.",
         "adaptations": [
+          "הסבר בתמונות לכל שלב",
           "לבקש אוזניות או אטמי אוזניים",
-          "שההורה יישאר הכי קרוב שאפשר",
-          "הסבר בתמונות לכל שלב"
+          "שההורה יישאר הכי קרוב שאפשר"
         ]
       },
       "iv": {
@@ -283,8 +283,8 @@
         "prepare": "לבדוק עם הצוות אם מותר לילד לשתות, או שצריך להישאר בצום. אפשר לספר לילד מראש שהסירופ בטעם פטל.",
         "adaptations": [
           "לבדוק עם הצוות אם מותר לשתות, או שצריך להישאר בצום",
-          "אם מותר: מים או חטיף אחרי הסירופ",
-          "לתת לילד להחזיק את הכוסית"
+          "לתת לילד להחזיק את הכוסית",
+          "אם מותר: מים או חטיף אחרי הסירופ"
         ]
       },
       "inhalation": {
@@ -294,10 +294,10 @@
         "feel": "לא כואב. יש מגע: מסכה רכה על הפנים. מרגישים אוויר לח וקריר על הפנים, ולפעמים זה קצת מדגדג בעיניים. המכונה משמיעה רעש קטן.",
         "prepare": "להראות את המסכה מראש ולתת להריח אותה. להסביר שלא צריך לנשום חזק — רק להחזיק את המסכה על הפנים ולנשום רגיל, עד שהנוזל בכוסית נגמר.",
         "adaptations": [
-          "להחזיק את המסכה יחד עם ההורה",
-          "לבקש להחליש את האוויר אם הוא מדגדג בעיניים או בפנים",
           "@parentLap",
-          "משקפי מציאות מדומה בזמן השאיפה"
+          "להחזיק את המסכה יחד עם ההורה",
+          "משקפי מציאות מדומה בזמן השאיפה",
+          "לבקש להחליש את האוויר אם הוא מדגדג בעיניים או בפנים"
         ]
       },
       "stitches": {
@@ -309,9 +309,9 @@
         "prepare": "לבקש מראש חומר שמרדים, אם צריך. לסכם מה עושים בזמן הזה: סרטון בטלפון, שיחה עם ההורים, או סיפור.",
         "adaptations": [
           "לבקש חומר שמרדים את המקום, ולחכות שישפיע",
+          "לכסות את המקום כדי לא לראות",
           "להחזיק יד של אמא או אבא, לראות סרטון בטלפון או לשמוע סיפור",
-          "לבקש מההורה או מהרופא לנשוף אוויר קר על הפצע כשהדבק מתחמם",
-          "לכסות את המקום כדי לא לראות"
+          "לבקש מההורה או מהרופא לנשוף אוויר קר על הפצע כשהדבק מתחמם"
         ]
       },
       "cast": {
@@ -322,9 +322,9 @@
         "feel": "לא כואב. יש מגע: עוטפים את היד או הרגל. הגבס יכול להרגיש חמים לרגע כשהוא מתקשה, ואחר כך הוא יציב וקצת כבד.",
         "prepare": "להסביר שהגבס שומר על העצם ועוזר לה להחלים. אפשר לבחור מראש אם לשבת או לשכב, ואם ההורה יהיה ליד. חשוב לדעת: כשמתחילים, לא עוצרים באמצע.",
         "adaptations": [
+          "הסבר לאט, שלב אחרי שלב, לפני שמתחילים",
           "לבחור אם לשבת או לשכב",
-          "לבחור אם ההורה יהיה ליד",
-          "הסבר לאט, שלב אחרי שלב, לפני שמתחילים"
+          "לבחור אם ההורה יהיה ליד"
         ]
       },
       "bandage": {
@@ -347,10 +347,10 @@
         "prepare": "להכין מראש משהו לעשות: משחק, סרטון, חטיף. אפשר לבקש פינה שקטה יותר להמתנה.",
         "adaptations": [
           "מקום שקט או פינה רגועה להמתנה",
+          "לשאול בערך כמה זמן זה ייקח",
           "אוזניות או חפץ מרגיע שהבאתם מהבית",
           "@vrWait",
-          "@newsAlong",
-          "לשאול בערך כמה זמן זה ייקח"
+          "@newsAlong"
         ]
       }
     }
@@ -398,8 +398,8 @@
         "challenge": "Several measurements one after another, with close touch. New devices and new sensations.",
         "canAsk": [
           "A short explanation before each measurement",
-          "Do the measurements one at a time, at our pace",
-          "Show the devices on the parent first"
+          "Show the devices on the parent first",
+          "Do the measurements one at a time, at our pace"
         ],
         "waitRange": "t10-20"
       },
@@ -458,10 +458,10 @@
         "whatHappens": "The answers come in bit by bit. The doctor will update you when there's something to tell.",
         "challenge": "A long wait, and you don't know how long. It's easy to feel they've forgotten about you.",
         "canAsk": [
-          "@newsAlong",
           "A quiet place to wait",
           "Ask roughly when the answers will be ready",
-          "@vrWait"
+          "@vrWait",
+          "@newsAlong"
         ],
         "waitRange": "t45-120"
       },
@@ -471,11 +471,11 @@
         "whatHappens": "The treatment the doctor decided on is given — an IV, medicine, inhalation, a cast, a bandage or stitches. You can almost always ask for things that make it easier. All of these treatments involve touch, and sometimes devices — like a mask for inhalation, or a cast wrapped around the arm or leg.",
         "challenge": "Treatments with touch, and sometimes having to sit in one place for a while.",
         "canAsk": [
+          "Preparation with pictures before each treatment",
+          "@onePerson",
           "Numbing before a wound is glued or stitched",
           "@distraction",
-          "@vr",
-          "@onePerson",
-          "Preparation with pictures before each treatment"
+          "@vr"
         ],
         "waitRange": "Depends on the treatment"
       },
@@ -485,8 +485,8 @@
         "whatHappens": "The doctor goes over everything with you, gives instructions for what comes next and prescriptions if needed, and you get ready to go home or to move to a ward.",
         "challenge": "A lot of information at the end of a long, tiring visit. And if your child is admitted, you move to a new place.",
         "canAsk": [
-          "Instructions in writing or in pictures",
           "A short summary in simple sentences",
+          "Instructions in writing or in pictures",
           "Time to say goodbye to the place before moving"
         ]
       }
@@ -510,8 +510,8 @@
         "prepare": "Practise closing the mouth tight for a few seconds, as if there's a sweet inside, or pressing an arm against the body.",
         "adaptations": [
           "Choose between measuring in the mouth or under the armpit",
-          "@countThree",
-          "Let your child hold the device first"
+          "Let your child hold the device first",
+          "@countThree"
         ]
       },
       "saturation": {
@@ -543,9 +543,9 @@
         "prepare": "You can play “doctor” with a doll, and explain that the doctor looks and listens in order to help.",
         "adaptations": [
           "@onePerson",
-          "A short explanation before every touch",
+          "Your child sits on the parent's lap during the exam",
           "Show each check on a doll or on the parent first",
-          "Your child sits on the parent's lap during the exam"
+          "A short explanation before every touch"
         ]
       },
       "blood-test": {
@@ -557,9 +557,9 @@
         "prepare": "Ask for numbing cream in advance. Agree with your child where they will look instead of at the arm: a video, you, or virtual reality (VR) glasses.",
         "adaptations": [
           "A quiet room before and after",
+          "Ask for numbing cream and wait for it to work",
           "@parentLap",
           "@onePerson",
-          "Ask for numbing cream and wait for it to work",
           "@distraction",
           "@vr"
         ]
@@ -572,9 +572,9 @@
         "feel": "Doesn't hurt. No touch. Just like a normal pee, only into a cup.",
         "prepare": "Explain that it's like going to the toilet, only you do a little wee into a cup.",
         "adaptations": [
-          "No rushing",
+          "Ask for an explanation with pictures",
           "Ask for a quieter toilet",
-          "Ask for an explanation with pictures"
+          "No rushing"
         ]
       },
       "xray": {
@@ -587,8 +587,8 @@
         "adaptations": [
           "Ask to go in and see the room beforehand",
           "Explain in advance about the heavy apron and the collar",
-          "The parent stays close, wearing a protective apron",
-          "Practise “not moving” as a game"
+          "Practise “not moving” as a game",
+          "The parent stays close, wearing a protective apron"
         ]
       },
       "ultrasound": {
@@ -613,9 +613,9 @@
         "feel": "Doesn't hurt. A little touch: help to lie right on the bed. The machine makes noise, and the bed moves slowly.",
         "prepare": "Show a video of the machine in advance and practise lying still. You can bring headphones that reduce noise.",
         "adaptations": [
+          "An explanation of each step with pictures",
           "Ask for headphones or earplugs",
-          "The parent stays as close as possible",
-          "An explanation of each step with pictures"
+          "The parent stays as close as possible"
         ]
       },
       "iv": {
@@ -639,8 +639,8 @@
         "prepare": "Check with the staff whether your child may drink, or needs to stay fasting. You can tell your child in advance that the syrup is raspberry flavoured.",
         "adaptations": [
           "Check with the staff whether drinking is allowed, or your child needs to stay fasting",
-          "If allowed: water or a snack after the syrup",
-          "Let your child hold the little cup"
+          "Let your child hold the little cup",
+          "If allowed: water or a snack after the syrup"
         ]
       },
       "inhalation": {
@@ -650,10 +650,10 @@
         "feel": "Doesn't hurt. Touch: a soft mask on the face. Moist, cool air on the face, and sometimes it tickles the eyes a little. The machine makes a small noise.",
         "prepare": "Show the mask in advance and let your child smell it. Explain that there’s no need to breathe hard — just keep the mask on the face and breathe normally until the liquid in the cup is used up.",
         "adaptations": [
-          "Your child holds the mask together with the parent",
-          "Ask to turn the air down if it tickles the eyes or face",
           "@parentLap",
-          "Virtual reality (VR) glasses during the inhalation"
+          "Your child holds the mask together with the parent",
+          "Virtual reality (VR) glasses during the inhalation",
+          "Ask to turn the air down if it tickles the eyes or face"
         ]
       },
       "stitches": {
@@ -665,9 +665,9 @@
         "prepare": "Ask in advance for numbing medicine, if needed. Agree on what to do during this time: a video on the phone, a chat with the parents, or a story.",
         "adaptations": [
           "Ask for numbing medicine for the area and wait for it to work",
+          "Cover the area so your child doesn't see it",
           "Hold mum's or dad's hand, watch a video on the phone, or listen to a story",
-          "Ask the parent or the doctor to blow cool air on the cut when the glue gets warm",
-          "Cover the area so your child doesn't see it"
+          "Ask the parent or the doctor to blow cool air on the cut when the glue gets warm"
         ]
       },
       "cast": {
@@ -678,9 +678,9 @@
         "feel": "Doesn't hurt. Touch: the arm or leg is wrapped. The cast may feel warm for a moment as it hardens, and then it becomes firm and a little heavy.",
         "prepare": "Explain that the cast protects the bone and helps it heal. You can choose in advance whether your child sits or lies down, and whether the parent will be next to them. Good to know: once it's started, it doesn't stop in the middle.",
         "adaptations": [
+          "A slow explanation, step by step, before starting",
           "Choose whether to sit or lie down",
-          "Choose whether the parent will be close by",
-          "A slow explanation, step by step, before starting"
+          "Choose whether the parent will be close by"
         ]
       },
       "bandage": {
@@ -703,10 +703,10 @@
         "prepare": "Plan something to do in advance: a game, a video, a snack. You can ask for a quieter corner to wait in.",
         "adaptations": [
           "A quiet space or a calm corner to wait in",
+          "Ask roughly how long it will take",
           "Headphones or a comforting object you brought from home",
           "@vrWait",
-          "@newsAlong",
-          "Ask roughly how long it will take"
+          "@newsAlong"
         ]
       }
     }
@@ -755,8 +755,8 @@
         "challenge": "Несколько измерений подряд: чужой человек близко и много раз касается ребёнка. Новые приборы и новые ощущения.",
         "canAsk": [
           "Коротко объяснять перед каждым измерением",
-          "Делать измерения по одному, в комфортном темпе",
-          "Сначала провести измерения на родителе"
+          "Сначала провести измерения на родителе",
+          "Делать измерения по одному, в комфортном темпе"
         ],
         "waitRange": "t10-20"
       },
@@ -815,10 +815,10 @@
         "whatHappens": "Результаты приходят постепенно. Врач расскажет, когда будет что сообщить.",
         "challenge": "Долгое ожидание, и неизвестно, сколько ещё. Легко почувствовать, что про нас забыли.",
         "canAsk": [
-          "@newsAlong",
           "Тихое место для ожидания",
           "Спросить, когда примерно будут результаты",
-          "@vrWait"
+          "@vrWait",
+          "@newsAlong"
         ],
         "waitRange": "t45-120"
       },
@@ -828,11 +828,11 @@
         "whatHappens": "Проводят лечение, которое назначил врач, — капельницу, лекарства, ингаляцию, гипс, повязку или швы. Почти всегда можно попросить то, что облегчит процесс. Все эти процедуры включают прикосновения, а иногда и приборы — например, маску для ингаляции или гипс, которым обматывают руку или ногу.",
         "challenge": "Процедуры с прикосновениями, и иногда нужно какое-то время посидеть на одном месте.",
         "canAsk": [
+          "Подготовка с картинками перед каждой процедурой",
+          "@onePerson",
           "Обезболивание перед тем, как заклеить или зашить рану",
           "@distraction",
-          "@vr",
-          "@onePerson",
-          "Подготовка с картинками перед каждой процедурой"
+          "@vr"
         ],
         "waitRange": "Зависит от процедуры"
       },
@@ -842,8 +842,8 @@
         "whatHappens": "Врач подводит итоги, если нужно, даёт рекомендации и рецепты. Вы готовитесь ехать домой или переходить в отделение.",
         "challenge": "Много информации в конце долгого и утомительного визита. А если ребёнка госпитализируют, вы переходите в новое место.",
         "canAsk": [
-          "Рекомендации письменно или в картинках",
           "Короткое резюме простыми фразами",
+          "Рекомендации письменно или в картинках",
           "Время попрощаться с местом перед переходом"
         ]
       }
@@ -867,8 +867,8 @@
         "prepare": "Потренируйтесь несколько секунд крепко держать рот закрытым, как будто там конфета, или прижимать руку к телу.",
         "adaptations": [
           "Выбрать, измерять во рту или под мышкой",
-          "@countThree",
-          "Дать ребёнку сначала подержать прибор"
+          "Дать ребёнку сначала подержать прибор",
+          "@countThree"
         ]
       },
       "saturation": {
@@ -900,9 +900,9 @@
         "prepare": "Можно поиграть с куклой «в доктора» и объяснить, что врач смотрит и слушает, чтобы помочь.",
         "adaptations": [
           "@onePerson",
-          "@explainTouch",
+          "Сидеть на коленях у родителя во время осмотра",
           "Сначала показать каждую проверку на кукле или на родителе",
-          "Сидеть на коленях у родителя во время осмотра"
+          "@explainTouch"
         ]
       },
       "blood-test": {
@@ -914,9 +914,9 @@
         "prepare": "Заранее попросить обезболивающий крем. Договориться с ребёнком, куда смотреть вместо руки: на видео, на родителя или в очки виртуальной реальности.",
         "adaptations": [
           "Тихая комната до и после",
+          "Нанести обезболивающий крем и подождать, пока он подействует",
           "@parentLap",
           "@onePerson",
-          "Нанести обезболивающий крем и подождать, пока он подействует",
           "@distraction",
           "@vr"
         ]
@@ -929,9 +929,9 @@
         "feel": "Не больно. Без прикосновений. Зайти в туалет и пописать, как обычно, только в стаканчик.",
         "prepare": "Объяснить, что это как сходить в туалет, только немного пописать в стаканчик.",
         "adaptations": [
-          "Не торопиться",
+          "Попросить объяснение в картинках",
           "Попросить более тихий туалет",
-          "Попросить объяснение в картинках"
+          "Не торопиться"
         ]
       },
       "xray": {
@@ -944,8 +944,8 @@
         "adaptations": [
           "Попросить заранее зайти и посмотреть кабинет",
           "Заранее рассказать о тяжёлом фартуке и воротнике",
-          "Чтобы родитель оставался рядом, в защитном фартуке",
-          "Тренировать «не двигаться» как игру"
+          "Тренировать «не двигаться» как игру",
+          "Чтобы родитель оставался рядом, в защитном фартуке"
         ]
       },
       "ultrasound": {
@@ -970,9 +970,9 @@
         "feel": "Не больно. Немного прикосновений: помогают правильно лечь. Аппарат шумит, а кушетка медленно двигается.",
         "prepare": "Заранее показать видео аппарата и потренироваться лежать тихо. Можно взять наушники, которые приглушают шум.",
         "adaptations": [
+          "Объяснение каждого шага в картинках",
           "Попросить наушники или беруши",
-          "Чтобы родитель оставался как можно ближе",
-          "Объяснение каждого шага в картинках"
+          "Чтобы родитель оставался как можно ближе"
         ]
       },
       "iv": {
@@ -996,8 +996,8 @@
         "prepare": "Уточнить у персонала, можно ли ребёнку пить или нужно оставаться натощак. Можно заранее сказать ребёнку, что сироп малиновый.",
         "adaptations": [
           "Уточнить у персонала, можно ли пить или нужно оставаться натощак",
-          "Если можно: вода или перекус после сиропа",
-          "Дать ребёнку самому подержать стаканчик"
+          "Дать ребёнку самому подержать стаканчик",
+          "Если можно: вода или перекус после сиропа"
         ]
       },
       "inhalation": {
@@ -1007,10 +1007,10 @@
         "feel": "Не больно. Прикосновение: мягкая маска на лице. На лице ощущается влажный прохладный воздух, и иногда он немного щекочет глаза. Аппарат тихо шумит.",
         "prepare": "Заранее показать маску, дать её понюхать. Объяснить, что не нужно дышать с силой — только держать маску на лице и дышать как обычно, пока жидкость в стаканчике не закончится.",
         "adaptations": [
-          "Держать маску вместе с родителем",
-          "Попросить сделать поток воздуха слабее, если он щекочет глаза или лицо",
           "@parentLap",
-          "Очки виртуальной реальности во время ингаляции"
+          "Держать маску вместе с родителем",
+          "Очки виртуальной реальности во время ингаляции",
+          "Попросить сделать поток воздуха слабее, если он щекочет глаза или лицо"
         ]
       },
       "stitches": {
@@ -1022,9 +1022,9 @@
         "prepare": "Заранее попросить обезболивающее средство, если нужно. Договориться, чем заняться в это время: видео в телефоне, разговор с родителями или сказка.",
         "adaptations": [
           "Попросить обезболивающее средство для этого места и подождать, пока оно подействует",
+          "Закрыть это место, чтобы ребёнок его не видел",
           "Держать маму или папу за руку, смотреть видео в телефоне или слушать сказку",
-          "Попросить родителя или врача подуть прохладным воздухом на ранку, когда клей нагревается",
-          "Закрыть это место, чтобы ребёнок его не видел"
+          "Попросить родителя или врача подуть прохладным воздухом на ранку, когда клей нагревается"
         ]
       },
       "cast": {
@@ -1035,9 +1035,9 @@
         "feel": "Не больно. Прикосновение: руку или ногу обматывают. Когда гипс застывает, он может ненадолго стать тёплым, а потом становится твёрдым и немного тяжёлым.",
         "prepare": "Объяснить, что гипс защищает кость и помогает ей зажить. Можно заранее выбрать, сидеть или лежать и будет ли родитель рядом. Важно знать: когда начали, посередине не останавливаются.",
         "adaptations": [
+          "Медленное объяснение, шаг за шагом, перед началом",
           "Выбрать, сидеть или лежать",
-          "Выбрать, будет ли родитель рядом",
-          "Медленное объяснение, шаг за шагом, перед началом"
+          "Выбрать, будет ли родитель рядом"
         ]
       },
       "bandage": {
@@ -1060,10 +1060,10 @@
         "prepare": "Заранее приготовить, чем заняться: игру, видео, перекус. Можно попросить более тихий уголок для ожидания.",
         "adaptations": [
           "Тихое место или спокойный уголок для ожидания",
+          "Спросить, сколько примерно это займёт",
           "Наушники или успокаивающая вещь, которую вы взяли из дома",
           "@vrWait",
-          "@newsAlong",
-          "Спросить, сколько примерно это займёт"
+          "@newsAlong"
         ]
       }
     }
