@@ -1990,3 +1990,5 @@ button.dest {
 .trailLook .stopCard[data-type].stopCardOpen .detailBox { background: #f6f3f8; }
 .trailLook .stopPassed .stopCardOpen .stopTitle { color: var(--h-ink); }
 .trailLook .stopPassed .stopCardOpen .stopHead .stopIcon[data-type] { color: var(--h-ink); }
+/* Shevi's Component 4: the opened card of the station you are at has cream boxes */
+.trailLook .stopCard[data-type].stopCardOpen.stopCardHere .detailBox { background: #fff9f3; }
