@@ -11,7 +11,31 @@ const dictionaries: Record<string, Record<string, unknown>> = Object.fromEntries
   ).map(([path, data]) => [path.replace(/^.*\/(.+)\.json$/, '$1'), data]),
 )
 
+/**
+ * The language is in the address too, before the hash (`/?lang=ru#/trail`), so a link sent to someone opens in the
+ * same language; Hebrew has no `lang`. The part before the hash stays as it is while the hash routes change.
+ */
+function langInUrl(): Language | null {
+  try {
+    const v = new URLSearchParams(window.location.search).get('lang')
+    return v === 'en' || v === 'ru' || v === 'he' ? v : null
+  } catch {
+    return null
+  }
+}
+
+function writeLangToUrl(l: Language) {
+  try {
+    const url = new URL(window.location.href)
+    if (l === 'he') url.searchParams.delete('lang')
+    else url.searchParams.set('lang', l)
+    if (url.href !== window.location.href) window.history.replaceState(window.history.state, '', url.href)
+  } catch {}
+}
+
 function readLang(): Language {
+  const fromUrl = langInUrl()
+  if (fromUrl) return fromUrl
   try {
     const v = sessionStorage.getItem(KEY)
     return v === 'en' || v === 'ru' ? v : 'he'
@@ -21,6 +45,10 @@ function readLang(): Language {
 }
 
 let lang: Language = readLang()
+try { sessionStorage.setItem(KEY, lang) } catch {}
+writeLangToUrl(lang)
+// back and forward reach entries saved before a change of language: give them the language on the screen
+window.addEventListener('popstate', () => writeLangToUrl(lang))
 let enabled = false
 const listeners = new Set<() => void>()
 const notify = () => listeners.forEach((l) => l())
@@ -45,6 +73,7 @@ export function setKeysOn(on: boolean) {
 export function setLang(next: Language) {
   lang = next
   try { sessionStorage.setItem(KEY, next) } catch {}
+  writeLangToUrl(next)
   notify()
 }
 
