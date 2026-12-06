@@ -35,7 +35,7 @@ export function CornerHardNow() {
   const { t } = useI18n()
   const { pathname } = useLocation()
   if (HIDDEN.some((re) => re.test(pathname))) return null
-  const world = /^\/quest\/[^/]+\//.test(pathname)
+  const world = /^\/quest\/[^/]+/.test(pathname)
   return (
     // the same look as each screen's «דף הבית»: the worlds' dark pill, the parents' pages' white pill
     // inside a world it is the child's own «קשה לי» page; elsewhere the parent's «קשה לנו כרגע»
