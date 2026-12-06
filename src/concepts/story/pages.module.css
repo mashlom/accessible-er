@@ -1950,3 +1950,5 @@ button.dest {
 .typeDot[data-type='tests'] { box-shadow: inset 0 0 0 1px #087e8b; }
 .typeDot { width: 16px; height: 16px; }
 .trailLook .stopCard[data-type] .detailBox { background: #fff; }
+/* the note under the trail: plain text, no box (a coloured box looked like one more station) */
+.trailLook .trailNote { background: none; padding-inline: 0; }
