@@ -107,6 +107,28 @@
       "disclaimer": "הכלי אינו מחליף את הצוות הרפואי ואינו נותן ייעוץ רפואי. אין צורך בפרטים מזהים.",
       "animations": "אנימציות: Noto Animated Emoji של Google, ברישיון CC BY 4.0.",
       "short": "האנימציות מבית גוגל. האיורים נוצרו בבינה מלאכותית."
+    },
+    "about": {
+      "lead": "האפליקציה הזאת תעזור לכם ולילד להתכונן לביקור במיון ולהרגיש בטוחים יותר בכל שלב.",
+      "more": "עוד…",
+      "less": "סגירה",
+      "childHead": "בחלק של הילד הביקור הופך למסע. אפשר:",
+      "child": [
+        "לבחור במה לשחק בזמן הביקור: בחלל, בדינוזאורים או בבית הבובות;",
+        "לעבור מתחנה לתחנה ולצבור כוכבים;",
+        "לקנות בכוכבים בגדים וחפצים לדמות;",
+        "ללחוץ על «קשה לי» ולהראות בתמונה מה קשה עכשיו."
+      ],
+      "parentHead": "בחלק של ההורים אפשר:",
+      "parent": [
+        "לדבר על הביקור בצ׳אט עם הדובי רוני;",
+        "לפתוח את «השביל שלנו» ולראות מה מחכה לכם;",
+        "לפני כל בדיקה לקרוא איך מתכוננים אליה;",
+        "למלא כרטיס, כדי שהצוות יבין טוב יותר את הילד;",
+        "לגלות מה אפשר לבקש מהצוות;",
+        "להסתכל על מפת המיון עם המקומות השקטים;",
+        "ללחוץ על «קשה לנו כרגע» ולקרוא טיפים קצרים לרגעים קשים."
+      ]
     }
   },
   "en": {
@@ -217,6 +239,28 @@
       "disclaimer": "The tool does not replace the medical team or give medical advice. No identifying details are needed.",
       "animations": "Animations: Noto Animated Emoji by Google, under CC BY 4.0.",
       "short": "Animations by Google. Illustrations made with AI."
+    },
+    "about": {
+      "lead": "This app helps you and your child get ready for the ER visit and feel more confident at every step.",
+      "more": "More…",
+      "less": "Show less",
+      "childHead": "In the child's part the visit becomes a quest. You can:",
+      "child": [
+        "choose what to play during the visit: be an astronaut, a dinosaur explorer or a guest in the dollhouse;",
+        "go from station to station and earn stars;",
+        "spend the stars on clothes and items for your hero;",
+        "tap \"It's hard for me\" and show with a picture what's wrong right now."
+      ],
+      "parentHead": "In the parents' part you can:",
+      "parent": [
+        "talk about the visit in a chat with Roni the bear;",
+        "open \"Our trail\" and see what's ahead;",
+        "before each procedure, read how to get ready for it;",
+        "fill in a card so the staff understand your child better;",
+        "find out what you can ask the staff for;",
+        "look at the ER map with its quiet places;",
+        "tap \"It's hard for us\" and read short tips for hard moments."
+      ]
     }
   },
   "ru": {
@@ -327,6 +371,28 @@
       "disclaimer": "Данная система не заменяет медицинскую команду, не даёт медицинских советов и не запрашивает личных данных.",
       "animations": "Анимации: Noto Animated Emoji от Google, лицензия CC BY 4.0.",
       "short": "Анимации от Google. Иллюстрации сделаны с ИИ."
+    },
+    "about": {
+      "lead": "Это приложение поможет вам и ребёнку подготовиться к визиту в приёмный покой и чувствовать себя увереннее на каждом этапе.",
+      "more": "Подробнее…",
+      "less": "Свернуть",
+      "childHead": "В детской части визит превращается в квест. Можно:",
+      "child": [
+        "выбрать, во что играть во время визита: быть космонавтом, исследователем динозавров или гостем кукольного домика;",
+        "пройти от станции к станции и заработать звёзды;",
+        "купить на звёзды одежду и предметы для своего героя;",
+        "нажать «Мне тяжело» и показать картинкой, что сейчас не так."
+      ],
+      "parentHead": "Во взрослой части можно:",
+      "parent": [
+        "обсудить предстоящий визит в чате с медвежонком Рони;",
+        "открыть «Наш путь» и посмотреть, что вас ждёт;",
+        "перед каждой процедурой прочитать, как к ней подготовиться;",
+        "заполнить карточку, чтобы персонал лучше понимал особенности ребёнка;",
+        "узнать, о чём можно попросить персонал;",
+        "посмотреть карту приёмного покоя с тихими местами;",
+        "нажать «Нам тяжело» и прочитать короткие советы для трудных моментов."
+      ]
     }
   }
 }

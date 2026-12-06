@@ -1992,3 +1992,11 @@ button.dest {
 .trailLook .stopPassed .stopCardOpen .stopHead .stopIcon[data-type] { color: var(--h-ink); }
 /* Shevi's Component 4: the opened card of the station you are at has cream boxes */
 .trailLook .stopCard[data-type].stopCardOpen.stopCardHere .detailBox { background: #fff9f3; }
+
+/* the home's «what's in the app», under the title: one line and «עוד…», opening the two lists */
+.about { margin: 8px auto 0; max-width: 560px; text-align: start; color: var(--h-ink); font-family: Rubik, var(--font); font-size: 16px; line-height: 1.5; }
+.aboutLead { margin: 0; text-align: center; }
+.aboutToggle { display: inline; padding: 4px 2px; min-height: 0; border: none; background: none; font: inherit; font-weight: 700; color: var(--h-purple); text-decoration: underline; cursor: pointer; }
+.aboutHead { margin: 12px 0 4px; font-weight: 700; }
+.aboutList { margin: 0; padding-inline-start: 1.25em; list-style: disc; }
+.aboutList li { margin: 2px 0; }

@@ -65,6 +65,28 @@ let welcomedThisLoad = !isHomeHash()
 // leaving the home in any way (the floating "קשה לנו כרגע" too) means the welcome is done
 window.addEventListener('hashchange', () => { if (!isHomeHash()) welcomedThisLoad = true })
 
+/** under «מה שלומי?»: what the app offers, one line and «עוד…» that opens the rest */
+function About({ a }: { a: { lead: string; more: string; less: string; childHead: string; child: string[]; parentHead: string; parent: string[] } }) {
+  const [open, setOpen] = useState(false)
+  return (
+    <div className={styles.about}>
+      <p className={styles.aboutLead}>
+        {a.lead}{' '}
+        {!open && <button type="button" className={styles.aboutToggle} aria-expanded={false} onClick={() => setOpen(true)}>{a.more}</button>}
+      </p>
+      {open && (
+        <>
+          <p className={styles.aboutHead}>{a.childHead}</p>
+          <ul className={styles.aboutList}>{a.child.map((x, i) => <li key={i}>{x}</li>)}</ul>
+          <p className={styles.aboutHead}>{a.parentHead}</p>
+          <ul className={styles.aboutList}>{a.parent.map((x, i) => <li key={i}>{x}</li>)}</ul>
+          <button type="button" className={styles.aboutToggle} aria-expanded onClick={() => setOpen(false)}>{a.less}</button>
+        </>
+      )}
+    </div>
+  )
+}
+
 export function WorldPage() {
   const { lang, dir } = useI18n()
   const tx = keyed(homeTexts[lang as HomeLang], 'parent/home') ?? keyed(homeTexts.he, 'parent/home')
@@ -105,6 +127,7 @@ export function WorldPage() {
           <span className={styles.homeEyebrow} dir={dir}>{tx.eyebrow}</span>
         </div>
         <h1 className={styles.homeTitle}>{tx.title}</h1>
+        <About a={tx.about} />
       </header>
 
       <section className={styles.homeSection}>
