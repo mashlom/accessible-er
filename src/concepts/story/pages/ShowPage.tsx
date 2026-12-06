@@ -10,7 +10,7 @@ import type { Procedure } from '../../../data/types'
 import styles from '../pages.module.css'
 import { LineIcon } from '../../../components/LineIcon'
 
-function Card({ p }: { p: Procedure }) {
+function Card({ p, cta }: { p: Procedure; cta: string }) {
   return (
     <Link to={`/show/${p.id}`} className={styles.showCard}>
       <span className={styles.showEmoji} aria-hidden>
@@ -18,6 +18,7 @@ function Card({ p }: { p: Procedure }) {
       </span>
       <span className={styles.showName}>{p.title}</span>
       <span className={styles.showMeta}>⏱️ {p.duration}</span>
+      <span className={styles.showCta}>{cta}</span>
     </Link>
   )
 }
@@ -51,7 +52,7 @@ export function ShowPage() {
           </h2>
           <div className={styles.showGrid}>
             {likely.map((p) => (
-              <Card key={p.id} p={p} />
+              <Card key={p.id} p={p} cta={t('ui.procedurePage.prepare')} />
             ))}
           </div>
         </>
@@ -64,7 +65,7 @@ export function ShowPage() {
       )}
       <div className={styles.showGrid}>
         {rest.map((p) => (
-          <Card key={p.id} p={p} />
+          <Card key={p.id} p={p} cta={t('ui.procedurePage.prepare')} />
         ))}
       </div>
     </Scene>

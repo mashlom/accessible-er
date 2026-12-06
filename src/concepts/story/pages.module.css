@@ -1964,3 +1964,21 @@ button.dest {
 /* "אנחנו כאן" as in the design: a white pill with a dark frame and dark words; once pressed, purple */
 .trailLook .stopFoot .hereBtn { background: #fff; border: 1.5px solid var(--h-ink, #0f0341); color: var(--h-ink, #0f0341); font-weight: 400; }
 .trailLook .stopFoot .hereBtn.hereBtnOn { background: var(--h-purple, #6f4691); border-color: var(--h-purple, #6f4691); color: #fff; }
+
+/* procedures library, Shevi's design: round lilac icon, title, and a pill at the bottom */
+.trailLook .showEmoji { border-radius: 50%; }
+.trailLook .showCard { min-height: 100%; }
+.showCta { display: none; }
+.trailLook .showCta {
+  display: block;
+  margin-top: auto;
+  align-self: stretch;
+  padding: 8px 12px;
+  border: 1.5px solid var(--h-ink);
+  border-radius: 999px;
+  color: var(--h-ink);
+  font-size: 15px;
+  font-weight: 500;
+  text-align: center;
+}
+.trailLook .showCard:hover .showCta { background: var(--h-lilac); }
