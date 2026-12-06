@@ -1935,3 +1935,18 @@ button.dest {
 .trailLook .prepLink { background: var(--h-purple, #6f4691); color: #fff; }
 /* the note under the trail: a lilac box, as in the design */
 .trailLook .trailNote { background: var(--h-lilac, #efe7f6); }
+
+/* Rotem's station types by the colour of the whole station card (light tints from Shevi's palette), the icon a plain
+   outline as in the design; the legend's dots in the same tints. The boxes inside an opened card are white. */
+.trailLook .stopHead .stopIcon, .trailLook .stopHead .stopIcon[data-type] { background: none; color: var(--h-ink); width: auto; height: auto; }
+.trailLook .stopPassed .stopHead .stopIcon[data-type] { color: #8a8191; }
+.trailLook .stopCard[data-type='admin'], .typeDot[data-type='admin'] { background: #fbeadb; }
+.trailLook .stopCard[data-type='assess'], .typeDot[data-type='assess'] { background: #e7eaf8; }
+.trailLook .stopCard[data-type='doctor'], .typeDot[data-type='doctor'] { background: #eadcf4; }
+.trailLook .stopCard[data-type='tests'], .typeDot[data-type='tests'] { background: #def3ec; }
+.typeDot[data-type='admin'] { box-shadow: inset 0 0 0 1px #e3a46e; }
+.typeDot[data-type='assess'] { box-shadow: inset 0 0 0 1px #8f97d6; }
+.typeDot[data-type='doctor'] { box-shadow: inset 0 0 0 1px #6f4691; }
+.typeDot[data-type='tests'] { box-shadow: inset 0 0 0 1px #087e8b; }
+.typeDot { width: 16px; height: 16px; }
+.trailLook .stopCard[data-type] .detailBox { background: #fff; }
