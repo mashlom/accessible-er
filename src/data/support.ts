@@ -21,6 +21,7 @@ const tipIcons: Pick<DistressTip, 'emoji' | 'id'>[] = [
   { emoji: '⏸️', id: 'pause' },
   { emoji: '🧸', id: 'familiar' },
   { emoji: '💬', id: 'mediate' },
+  { emoji: '🔍', id: 'search-game' },
 ]
 export const distressTips: DistressTip[] = tipIcons.map((tip, i) => ({ ...tip, ...he.distressTips[i] }))
 

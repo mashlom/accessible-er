@@ -24,6 +24,10 @@
       {
         "title": "לספר לצוות מה עוזר",
         "body": "אתם מכירים את הילד שלכם הכי טוב. ספרו לצוות במשפט קצר מה עוזר ומה מחמיר. זה בסדר גמור לכוון אותם."
+      },
+      {
+        "title": "משחק חיפוש קטן",
+        "body": "מחפשים יחד דברים בחדר: חמישה דברים כחולים, שלושה ריבועים, משהו רך. משחק כזה עוזר להחזיר את תשומת הלב למה שקורה כאן ועכשיו."
       }
     ],
     "readySentences": [
@@ -99,6 +103,10 @@
       {
         "title": "Tell the staff what helps",
         "body": "You know your child best. Tell the staff in one short sentence what helps and what makes things worse. It's completely fine to guide them."
+      },
+      {
+        "title": "A little search game",
+        "body": "Look for things in the room together: five blue things, three squares, something soft. A game like this helps bring attention back to the here and now."
       }
     ],
     "readySentences": [
@@ -174,6 +182,10 @@
       {
         "title": "Рассказать персоналу, что помогает",
         "body": "Вы лучше всех знаете своего ребёнка. Коротко скажите персоналу, что помогает, а что делает хуже. Подсказывать им — совершенно нормально."
+      },
+      {
+        "title": "Маленькая игра в поиск",
+        "body": "Поищите вместе в комнате: пять синих вещей, три квадрата, что-нибудь мягкое. Такая игра помогает вернуть внимание к тому, что происходит здесь и сейчас."
       }
     ],
     "readySentences": [

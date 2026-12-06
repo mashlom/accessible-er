@@ -95,6 +95,7 @@ const PATHS: Record<string, string[]> = {
   'tip-pause': [ring(12, 12, 9), 'M10 9v6', 'M14 9v6'],
   'tip-familiar': [ring(12, 13, 6), ring(7.5, 6.5, 2.2), ring(16.5, 6.5, 2.2), 'M10.5 12v.5', 'M13.5 12v.5', 'M10.5 15.5a2 2 0 0 0 3 0'],
   'tip-mediate': [ring(6, 7, 2.5), 'M2 17a4 4 0 0 1 8 0', ring(18, 7, 2.5), 'M14 17a4 4 0 0 1 8 0', 'M10 12h4'],
+  'tip-search-game': [ring(10.5, 10.5, 6), 'M15 15l5.5 5.5'],
 
   // going home and staying in the hospital: the blocks' icons, end-<kind>-<n>
   'end-discharge-0': ['M9 3h6v3H9z', 'M7.5 4.5H5V21h14V4.5h-2.5', 'M8.5 11h7', 'M8.5 15h5'],
