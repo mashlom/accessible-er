@@ -1927,3 +1927,10 @@ button.dest {
 .trailLook .stopPassed .stopTitle, .trailLook .stopPassed .stopTimeLine { color: #8a8191; }
 .trailLook .stopCard.stopCardHere { box-shadow: 0 0 0 1.5px #f0a04b, 0 2px 12px rgba(60, 40, 110, 0.08); }
 .trailLook .detailBox { background: #f6f3f8; }
+/* more room between the cards, so the orange line between the circles shows, as in the design */
+.trailLook .trail { gap: 24px; }
+.trailLook .stop:not(:last-child)::after { bottom: -56px; }
+/* the procedures inside a station: purple pills with white words, as in the design */
+.trailLook .prepLink { background: var(--h-purple, #6f4691); color: #fff; }
+/* the note under the trail: a lilac box, as in the design */
+.trailLook .trailNote { background: var(--h-lilac, #efe7f6); }
