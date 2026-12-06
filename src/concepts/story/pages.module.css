@@ -1952,3 +1952,9 @@ button.dest {
 .trailLook .stopCard[data-type] .detailBox { background: #fff; }
 /* the note under the trail: plain text, no box (a coloured box looked like one more station) */
 .trailLook .trailNote { background: none; padding-inline: 0; }
+/* the boxes inside an opened station 16px apart, as in Shevi's design */
+.trailLook .stopDetail { gap: 16px; }
+.trailLook .stopDetail > * { margin-bottom: 0; }
+/* the estimated time readable: dark, and bold at the opened card's foot */
+.trailLook .stopFoot .stopWait { color: var(--h-ink, #0f0341); font-weight: 700; }
+.trailLook .stopTimeLine { color: var(--h-ink, #0f0341); }
