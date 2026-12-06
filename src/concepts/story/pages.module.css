@@ -1958,3 +1958,6 @@ button.dest {
 /* the estimated time readable: dark, and bold at the opened card's foot */
 .trailLook .stopFoot .stopWait { color: var(--h-ink, #0f0341); font-weight: 700; }
 .trailLook .stopTimeLine { color: var(--h-ink, #0f0341); }
+/* the card's foot: the time and "we are here" each on one line; on a narrow phone the button goes under the time */
+.trailLook .stopFoot { flex-wrap: wrap; gap: 8px 12px; }
+.trailLook .stopFoot .hereBtn { white-space: nowrap; margin-inline-start: auto; }

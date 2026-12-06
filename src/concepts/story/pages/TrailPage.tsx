@@ -130,12 +130,7 @@ export function TrailPage() {
                   <span className={styles.stopTitleBox}>
                     {/* the number and the tick are in the circle at the start side, as in Shevi's "השביל שלנו- חדש" */}
                     <span className={styles.stopTitle}>{stage.title}</span>
-                    {/* closed, the estimated time sits under the name; opened, it moves to the card's foot */}
-                    {!isOpen && stage.waitRange && (
-                      <span className={styles.stopTimeLine}>
-                        <img src={`${import.meta.env.BASE_URL}icons/hourglass.svg`} alt="" aria-hidden width={16} height={16} /> {kindLabel(stage.waitKind)}: {stage.waitRange}
-                      </span>
-                    )}
+                    {/* the estimated time only inside the opened card, at its foot, as in Shevi's design */}
                   </span>
                 </button>
 
