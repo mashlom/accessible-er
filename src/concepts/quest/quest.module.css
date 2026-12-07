@@ -4029,24 +4029,77 @@ path.worldTrailLit {
 .cardSectionHome.cardSectionWhite { background: #fff; box-shadow: 0 2px 12px rgba(60, 40, 110, 0.08); padding: 16px; }
 .cardSectionHome.cardSectionWhite .cardHeadingIconBox { width: 28px; height: 28px; border-radius: 50%; background: #efe7f6; }
 
-/* «קשה לי», the child's cards: big, a picture and a few words; a tap shows one on the whole screen */
-.hardCards { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; width: 100%; max-width: 480px; }
+/* «קשה לי», the child's page, in Shevi's look of the world's sheets: the world's picture at the top, a white
+   rounded sheet over it, cards in the world's soft tint, the world's action colour for the words and buttons */
+.hardPage {
+  --hc-text: var(--w-text, #173b4d);
+  --hc-text2: var(--w-text2, #526570);
+  --hc-action: var(--w-action, var(--hard-accent, #087e8b));
+  --hc-soft: var(--w-blue, var(--hard-soft, #e5f2f7));
+  min-height: 100dvh;
+  background: var(--hc-soft);
+  font-family: Rubik, var(--font);
+}
+.hardTop { height: 160px; margin-bottom: -24px; background: var(--w-background, none) center 55% / cover no-repeat; }
+.hardSheet {
+  position: relative;
+  min-height: calc(100dvh - 136px);
+  padding: 24px 20px 32px;
+  border-radius: 24px 24px 0 0;
+  background: var(--w-card, #fff);
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.12);
+  color: var(--hc-text);
+}
+.hardTitle { margin: 0; font-size: 28px; font-weight: 700; color: var(--hc-text); }
+.hardHint { margin: 4px 0 0; font-size: 16px; color: var(--hc-text2); }
+.hardCards { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .hardCard {
   width: 100%;
-  min-height: 120px;
+  min-height: 132px;
   display: grid;
   justify-items: center;
   align-content: center;
   gap: 8px;
-  padding: 12px;
-  border: 2px solid currentColor;
-  border-radius: 20px;
-  background: #fff;
+  padding: 16px 8px;
+  border: none;
+  border-radius: 16px;
+  background: var(--hc-soft);
+  color: var(--hc-text);
   font: inherit;
-  font-size: 20px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+.hardCard:active { transform: scale(0.97); }
+.hardCard:focus-visible { outline: 3px solid var(--hc-action); outline-offset: 2px; }
+.hardCardEmoji { font-size: 48px; line-height: 1; }
+.hardFoot { display: grid; gap: 12px; margin-top: 24px; }
+.hardBack {
+  min-height: 48px;
+  border: 1.5px solid var(--hc-action);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--hc-action);
+  font: inherit;
+  font-size: 16px;
   font-weight: 700;
   cursor: pointer;
 }
-.hardCardEmoji { font-size: 44px; line-height: 1; }
+.hardParent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  border: 1px solid #c9c9c9;
+  border-radius: 999px;
+  background: #fff;
+  color: #222;
+  font-size: 16px;
+  text-decoration: none;
+}
+.hardBig { color: var(--hc-text); background: var(--w-card, #fff); }
+.hardBig.calmBig { --hc-text: var(--w-text, #173b4d); --hc-action: var(--w-action, var(--hard-accent, #087e8b)); }
+.hardBig .hardBack { min-width: 200px; border-radius: 999px; font-size: 20px; }
 .hardBigEmoji { font-size: 120px; line-height: 1; justify-self: center; }
 .hardBigHe { justify-self: center; font-size: 24px; font-weight: 600; opacity: 0.8; }
