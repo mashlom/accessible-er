@@ -27,8 +27,4 @@ Not a prompt yet: first agree, per world, which character stands for the child, 
 - dinosaurs: the woman with the hat;
 - fairy garden: what the helper elf looks like.
 
-## 4. Ocean world (from Shevi's open list)
-
-Redraws by Shevi from her originals, not prompts: high-resolution station pictures, separate sea and shore backgrounds, the child's procedure page design, a procedure icon set.
-
 Not needed: pictures or new icons for "What to do when it's hard" and "Important to know about my child" — these are the parents' pages, and every tip and card part already has its line icon (`src/components/LineIcon.tsx`). Maria, 2026-12-07.
