@@ -26,11 +26,48 @@ export function ChildHardPage() {
   const world = useQuestTheme().theme
   const parent = useParentTheme().theme
   const theme = state?.fromWorld ? world : parent
+  const { t, lang } = useI18n()
+  const tx = ui[lang].childHard
+  usePageTitle(tx.title)
+
+
+  // back: to the screen the corner button was pressed on; without one, the browser's history (or the home)
+  const back = () => state?.back ? goBackTo(state.back, { absolute: true }) : window.history.state?.idx > 0 ? navigate(-1) : navigate('/', { replace: true })
+
+  // in Shevi's look of the world's sheets: the world's picture above, a white sheet with the cards, the world's buttons
+  const look = { ...designVars(theme.design), '--hard-accent': theme.accent, '--hard-soft': theme.accentSoft } as React.CSSProperties
+
+  return (
+    <div className={css.hardPage} style={look}>
+      <div className={css.hardTop} aria-hidden />
+      <div className={css.hardSheet}>
+        <h1 className={css.hardTitle}>{tx.title}</h1>
+        <p className={css.hardHint}>{tx.hint}</p>
+
+        <HardCards look={look} />
+
+        <div className={css.hardFoot}>
+          <button type="button" className={css.hardBack} onClick={back}>
+            {t('ui.buttons.back')}
+          </button>
+          {/* the parent's side, under the child's (as everywhere in the worlds) */}
+          <RouterLink to="/calm" replace state={location.state} className={css.hardParent}>
+            {t('ui.buttons.oceanHardNow')}
+          </RouterLink>
+        </div>
+      </div>
+
+    </div>
+  )
+}
+
+/** the five cards; a tap shows one on the whole screen (its number in the address, so the browser's back closes it) */
+export function HardCards({ look }: { look: React.CSSProperties }) {
+  const location = useLocation()
+  const navigate = useNavigate()
   const { t, lang, dir } = useI18n()
   const tx = ui[lang].childHard
   const he = ui.he.childHard
-  usePageTitle(tx.title)
-
   // the shown card's number is in the address (?show=2), so the browser's back closes it
   const showParam = new URLSearchParams(location.search).get('show')
   const shownIndex = showParam !== null && tx.cards[Number(showParam)] ? Number(showParam) : null
@@ -47,20 +84,9 @@ export function ChildHardPage() {
     return () => { unlock(); window.removeEventListener('keydown', onKey) }
   }, [shownIndex])
 
-  // back: to the screen the corner button was pressed on; without one, the browser's history (or the home)
-  const back = () => state?.back ? goBackTo(state.back, { absolute: true }) : window.history.state?.idx > 0 ? navigate(-1) : navigate('/', { replace: true })
-
-  // in Shevi's look of the world's sheets: the world's picture above, a white sheet with the cards, the world's buttons
-  const look = { ...designVars(theme.design), '--hard-accent': theme.accent, '--hard-soft': theme.accentSoft } as React.CSSProperties
-
   return (
-    <div className={css.hardPage} style={look}>
-      <div className={css.hardTop} aria-hidden />
-      <div className={css.hardSheet}>
-        <h1 className={css.hardTitle}>{tx.title}</h1>
-        <p className={css.hardHint}>{tx.hint}</p>
-
-        <ul className={css.hardCards}>
+    <>
+      <ul className={css.hardCards}>
           {tx.cards.map((text, i) => (
             <li key={i}>
               <button type="button" className={css.hardCard} onClick={() => show(i)}>
@@ -70,18 +96,6 @@ export function ChildHardPage() {
             </li>
           ))}
         </ul>
-
-        <div className={css.hardFoot}>
-          <button type="button" className={css.hardBack} onClick={back}>
-            {t('ui.buttons.back')}
-          </button>
-          {/* the parent's side, under the child's (as everywhere in the worlds) */}
-          <RouterLink to="/calm" replace state={location.state} className={css.hardParent}>
-            {t('ui.buttons.oceanHardNow')}
-          </RouterLink>
-        </div>
-      </div>
-
       {shownIndex !== null && createPortal(
         <div className={`${css.calmBig} ${css.hardBig}`} style={look} onClick={() => show(null)} role="dialog" aria-modal="true">
           <button type="button" className={css.calmBigBack} onClick={(e) => { e.stopPropagation(); show(null) }} aria-label={t('ui.buttons.back')}>
@@ -97,6 +111,6 @@ export function ChildHardPage() {
         </div>,
         document.body,
       )}
-    </div>
+    </>
   )
 }

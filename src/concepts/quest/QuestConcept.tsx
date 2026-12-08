@@ -12,6 +12,7 @@ import { ProcedureDetailPage } from './pages/ProcedureDetailPage'
 import { ShopPage } from './pages/ShopPage'
 import { ReasonPage } from './pages/ReasonPage'
 import { DistractPage } from './pages/DistractPage'
+import { WorldHardSheet } from './pages/WorldHardSheet'
 import { WaitTimesPage } from './pages/WaitTimesPage'
 import { FeedbackPage } from '../story/pages/FeedbackPage'
 import storyStyles from '../story/story.module.css'
@@ -32,6 +33,7 @@ function WorldRoutes() {
       <Route path="procedure/:id" element={<ProcedureDetailPage />} />
       <Route path="reason" element={<ReasonPage />} />
       <Route path="wait-times" element={<WaitTimesPage />} />
+      <Route path="hard" element={<WorldHardSheet />} />
       <Route path="distract" element={<DistractPage />} />
       {/* the home's feedback page, inside the home's theme and look: without them its answer chips had no frame and
           showed no choice (the meeting of 30.11) */}
