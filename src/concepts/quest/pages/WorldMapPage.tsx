@@ -406,7 +406,13 @@ export function WorldMapView({ portrait, landscape, items, underSheet, progress,
               data-hover={hover === i && open ? '' : undefined}
               // a touch is placed by the scene (stationAt); this one is a screen reader's or the keyboard's "click"
               onClick={(e) => e.detail === 0 && open?.()}
-              onKeyDown={(e) => open && (e.key === 'Enter' || e.key === ' ') && open()}
+              // preventDefault: the sheet that opens focuses its close button at once, and a real Enter's
+              // activation (after keydown) would then press it and close the sheet. Also keeps Space from scrolling
+              onKeyDown={(e) => {
+                if (!open || (e.key !== 'Enter' && e.key !== ' ')) return
+                e.preventDefault()
+                open()
+              }}
               role="button"
               tabIndex={open ? 0 : -1}
               aria-disabled={!open}
