@@ -4055,7 +4055,7 @@ path.worldTrailLit {
 .hardCards { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .hardCard {
   width: 100%;
-  min-height: 132px;
+  min-height: 180px;
   display: grid;
   justify-items: center;
   align-content: center;
@@ -4073,7 +4073,7 @@ path.worldTrailLit {
 }
 .hardCard:active { transform: scale(0.97); }
 .hardCard:focus-visible { outline: 3px solid var(--hc-action); outline-offset: 2px; }
-.hardCardEmoji { font-size: 48px; line-height: 1; }
+.hardCardPic { height: 120px; width: auto; justify-self: center; }
 .hardFoot { display: grid; gap: 12px; margin-top: 24px; }
 .hardBack {
   min-height: 48px;
@@ -4101,5 +4101,5 @@ path.worldTrailLit {
 .hardBig { color: var(--hc-text); background: var(--w-card, #fff); }
 .hardBig.calmBig { --hc-text: var(--w-text, #173b4d); --hc-action: var(--w-action, var(--hard-accent, #087e8b)); }
 .hardBig .hardBack { min-width: 200px; border-radius: 999px; font-size: 20px; }
-.hardBigEmoji { font-size: 120px; line-height: 1; justify-self: center; }
+.hardBigPic { height: min(40vh, 320px); width: auto; justify-self: center; }
 .hardBigHe { justify-self: center; font-size: 24px; font-weight: 600; opacity: 0.8; }

@@ -1,0 +1,4 @@
+The five «קשה לי» card pictures (hurts, break, whats-next, stop, home) were generated with AI
+from docs/art-prompts/hard-cards.md, in the same generator as the worlds' pictures (Maria, 2026-12-08),
+by Yonatan; trimmed and converted to WebP for the app.
+Licence: NOT settled — same status as the worlds' AI pictures (see CLAUDE.md, media).

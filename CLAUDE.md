@@ -239,6 +239,7 @@ src/
 | איורי עולם הפיות (`public/worlds/fairy/art/*`) | נוצרו ב־OpenAI GPT Image ונכנסו עם `scripts/art/import_world.py` | **טרם נסגר** — מותר מסחרית ובלי ייחוס לפי תנאי השירות, בלי ערובה לזכויות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
 | איורי עולם הספארי (`public/worlds/safari/art/*`) | נוצרו ב־Google Gemini ונכנסו עם `scripts/art/import_world.py` | **טרם נסגר** — מותר מסחרית ובלי ייחוס לפי תנאי השירות, בלי ערובה לזכויות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
 | איורי עולם החלל (`public/worlds/space/art/*`) | נוצרו ב־Google Gemini ונכנסו עם `scripts/art/import_world.py` | **טרם נסגר** — מותר מסחרית ובלי ייחוס לפי תנאי השירות, בלי ערובה לזכויות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
+| כרטיסי "קשה לי" (`public/hard-cards/*`) | נוצרו ב־AI באותו מחולל של איורי העולמות (יונתן), מהפרומפט ב־`docs/art-prompts/hard-cards.md` | **טרם נסגר** — ראו `NOTICE.txt` |
 | איור קבלת הפנים (`public/welcome/hospital.png`) | מהפיגמה של שבי ("השביל שלנו- חדש") | **טרם נבדק** — לברר עם שבי את המקור |
 | ציורי עולם האוקיינוס (`public/worlds/ocean/*`) | נוצרו ב־Gemini (גרסה חינמית) ועובדו ע״י שבי | **טרם נסגר** — ראו [NOTICE.txt](public/worlds/ocean/NOTICE.txt); חובה לציין ב־README ובתחתית דף הבית שנוצרו ב־AI |
 

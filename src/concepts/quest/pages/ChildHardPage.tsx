@@ -10,8 +10,8 @@ import ui from '../../../data/i18n/ui.json'
 import css from '../quest.module.css'
 import { usePageTitle } from '../../../lib/pageTitle'
 
-/** the cards' pictures, in the order of ui.childHard.cards (emoji for now; Shevi may draw them later) */
-const EMOJI = ['🤕', '✋', '❓', '🛑', '🏠']
+/** the cards' pictures, in the order of ui.childHard.cards (AI-generated, see public/hard-cards/NOTICE.txt) */
+const PICS = ['hurts', 'break', 'whats-next', 'stop', 'home'].map((n) => `/hard-cards/${n}.webp`)
 
 /**
  * «קשה לי»: the child's own page, opened from the corner button inside a world (Rotem #250, students: the child
@@ -64,7 +64,7 @@ export function ChildHardPage() {
           {tx.cards.map((text, i) => (
             <li key={i}>
               <button type="button" className={css.hardCard} onClick={() => show(i)}>
-                <span className={css.hardCardEmoji} aria-hidden>{EMOJI[i]}</span>
+                <img className={css.hardCardPic} src={PICS[i]} alt="" aria-hidden />
                 {text}
               </button>
             </li>
@@ -87,7 +87,7 @@ export function ChildHardPage() {
           <button type="button" className={css.calmBigBack} onClick={(e) => { e.stopPropagation(); show(null) }} aria-label={t('ui.buttons.back')}>
             <span aria-hidden>{dir === 'rtl' ? '→' : '←'}</span>
           </button>
-          <span className={css.hardBigEmoji} aria-hidden>{EMOJI[shownIndex]}</span>
+          <img className={css.hardBigPic} src={PICS[shownIndex]} alt="" aria-hidden />
           <span className={css.calmBigText}>{tx.cards[shownIndex]}</span>
           {/* the staff read Hebrew: under another language, the Hebrew too */}
           {lang !== 'he' && <span className={css.hardBigHe} dir="rtl" lang="he">{he.cards[shownIndex]}</span>}
