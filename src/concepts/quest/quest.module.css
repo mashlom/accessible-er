@@ -4108,3 +4108,7 @@ path.worldTrailLit {
 .hardSheet > * { max-width: 960px; margin-inline: auto; }
 @media (min-width: 720px) { .hardCards { grid-template-columns: repeat(5, minmax(0, 170px)); justify-content: center; } }
 .hardFoot { max-width: 360px; }
+/* the cards of one row are the same height, the pictures on one line */
+.hardCards { grid-auto-rows: 1fr; }
+.hardCards > li { display: flex; }
+.hardCard { height: 100%; align-content: start; }
