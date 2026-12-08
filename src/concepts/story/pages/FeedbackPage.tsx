@@ -31,6 +31,7 @@ type FeedbackTexts = {
   submit: string
   sending: string
   failed: string
+  needAnswer: string
   thanks: string
   thanksText: string
   back: string
@@ -81,6 +82,7 @@ export function FeedbackPage() {
   const worldNoteId = useId()
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'failed'>('idle')
   const noteId = useId()
+  const needAnswerId = useId()
   const ratingTitleId = useId()
   const diagTitleId = useId()
   // the two single-choice questions are radio groups (WCAG 4.1.2): arrows move and choose, one Tab stop each
@@ -88,8 +90,14 @@ export function FeedbackPage() {
   const worldRadio = useRadioGroup(WORLD_IDS, world, setWorld, dir)
   const diagRadio = useRadioGroup(DIAG_IDS, diagnosis as (typeof DIAG_IDS)[number] | null, setDiagnosis, dir)
 
+  // nothing answered yet: nothing to send (any question counts, the optional diagnosis too)
+  const empty = rating === null && helped.length === 0 && !world && !diagnosis && !note.trim()
+  // aria-disabled, not disabled: the button stays in the Tab order and says why it does not send (WCAG 3.3.2)
+  const blocked = empty || status === 'sending'
+
   // the feedback goes straight to the team's mail (mashlom.me@gmail.com); a copy stays on this device
   async function submit() {
+    if (blocked) return
     const feedback = { rating, helped, diagnosis, world, worldNote, note }
     setSaved(feedback)
     setStatus('sending')
@@ -228,12 +236,14 @@ export function FeedbackPage() {
           type="button"
           className={shell.bigBtn}
           onClick={submit}
-          disabled={status === 'sending' || (rating === null && helped.length === 0 && !world && !note.trim())}
+          aria-disabled={blocked}
+          aria-describedby={empty ? needAnswerId : undefined}
           aria-busy={status === 'sending'}
         >
           {status === 'sending' ? tx.sending : tx.submit}
         </button>
       </div>
+      {empty && <p id={needAnswerId} className={styles.sendHint}>{tx.needAnswer}</p>}
       <p role="status" className={styles.sendFailed}>
         {status === 'failed' && tx.failed}
       </p>

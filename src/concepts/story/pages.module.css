@@ -1042,6 +1042,13 @@ button.dest {
 .homeHead + .homeSection { margin-top: 0; }
 .homeHead { padding-bottom: 0; }
 
+/* why "send" does not send yet (the button's aria-describedby) */
+.sendHint {
+  margin: var(--space-2, 8px) 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--s-ink-soft);
+}
 /* the feedback could not be sent: said under the send button */
 .sendFailed {
   margin: var(--space-3, 12px) 0 0;
