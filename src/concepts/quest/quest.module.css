@@ -4052,7 +4052,8 @@ path.worldTrailLit {
 }
 .hardTitle { margin: 0; font-size: 28px; font-weight: 700; color: var(--hc-text); }
 .hardHint { margin: 4px 0 0; font-size: 16px; color: var(--hc-text2); }
-.hardCards { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.hardCards { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+@media (min-width: 720px) { .hardCards { grid-template-columns: repeat(5, 1fr); gap: 16px; } }
 .hardCard {
   width: 100%;
   min-height: 180px;
@@ -4060,13 +4061,13 @@ path.worldTrailLit {
   justify-items: center;
   align-content: center;
   gap: 8px;
-  padding: 16px 8px;
+  padding: 12px 6px;
   border: none;
   border-radius: 16px;
   background: var(--hc-soft);
   color: var(--hc-text);
   font: inherit;
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 700;
   cursor: pointer;
   transition: transform 0.15s;
@@ -4103,3 +4104,7 @@ path.worldTrailLit {
 .hardBig .hardBack { min-width: 200px; border-radius: 999px; font-size: 20px; }
 .hardBigPic { height: min(40vh, 320px); width: auto; justify-self: center; }
 .hardBigHe { justify-self: center; font-size: 24px; font-weight: 600; opacity: 0.8; }
+/* wide screens: the cards keep a child's size (no stretching), the buttons a normal width, all in the middle */
+.hardSheet > * { max-width: 960px; margin-inline: auto; }
+@media (min-width: 720px) { .hardCards { grid-template-columns: repeat(5, minmax(0, 170px)); justify-content: center; } }
+.hardFoot { max-width: 360px; }
