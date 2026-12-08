@@ -231,6 +231,9 @@
 .answers {
   flex: none;
   padding: var(--space-3);
+  /* the floating buttons stand on the floor, under the answers (index.css, --app-float-clear) */
+  padding-bottom: calc(var(--space-3) + var(--app-float-clear));
+  scroll-padding-bottom: var(--app-float-clear);
   background: var(--t-answers, rgba(0, 0, 0, 0.22));
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   max-height: 42vh;
