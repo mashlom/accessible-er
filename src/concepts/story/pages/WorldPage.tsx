@@ -65,6 +65,14 @@ let welcomedThisLoad = !isHomeHash()
 // leaving the home in any way (the floating "קשה לנו כרגע" too) means the welcome is done
 window.addEventListener('hashchange', () => { if (!isHomeHash()) welcomedThisLoad = true })
 
+/** a line with [label](/path) links into the app */
+function withLinks(text: string) {
+  return text.split(/(\[[^\]]+\]\([^)]+\))/).map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+    return m ? <Link key={i} to={m[2]} state={{ from: '/' }} className={styles.aboutLink}>{m[1]}</Link> : part
+  })
+}
+
 /** under «מה שלומי?»: what the app offers, one line and «עוד…» that opens the rest */
 function About({ a }: { a: { lead: string; more: string; less: string; childHead: string; child: string[]; parentHead: string; parent: string[] } }) {
   const [open, setOpen] = useState(false)
@@ -77,9 +85,9 @@ function About({ a }: { a: { lead: string; more: string; less: string; childHead
       {open && (
         <>
           <p className={styles.aboutHead}>{a.childHead}</p>
-          <ul className={styles.aboutList}>{a.child.map((x, i) => <li key={i}>{x}</li>)}</ul>
+          <ul className={styles.aboutList}>{a.child.map((x, i) => <li key={i}>{withLinks(x)}</li>)}</ul>
           <p className={styles.aboutHead}>{a.parentHead}</p>
-          <ul className={styles.aboutList}>{a.parent.map((x, i) => <li key={i}>{x}</li>)}</ul>
+          <ul className={styles.aboutList}>{a.parent.map((x, i) => <li key={i}>{withLinks(x)}</li>)}</ul>
           <button type="button" className={styles.aboutToggle} aria-expanded onClick={() => setOpen(false)}>{a.less}</button>
         </>
       )}

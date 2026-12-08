@@ -117,17 +117,17 @@
         "לבחור במה לשחק בזמן הביקור: בחלל, בדינוזאורים או בבית הבובות;",
         "לעבור מתחנה לתחנה ולצבור כוכבים;",
         "לקנות בכוכבים בגדים וחפצים לדמות;",
-        "ללחוץ על «קשה לי» ולהראות בתמונה מה קשה עכשיו."
+        "ללחוץ על [קשה לי](/hard) ולהראות בתמונה מה קשה עכשיו."
       ],
       "parentHead": "בחלק של ההורים אפשר:",
       "parent": [
         "לדבר על הביקור בצ׳אט עם הדובי רוני;",
-        "לפתוח את «השביל שלנו» ולראות מה מחכה לכם;",
+        "לפתוח את [השביל שלנו](/trail) ולראות מה מחכה לכם;",
         "לפני כל בדיקה לקרוא איך מתכוננים אליה;",
         "למלא כרטיס, כדי שהצוות יבין טוב יותר את הילד;",
         "לגלות מה אפשר לבקש מהצוות;",
         "להסתכל על מפת המיון עם המקומות השקטים;",
-        "ללחוץ על «קשה לנו כרגע» ולקרוא טיפים קצרים לרגעים קשים."
+        "ללחוץ על [קשה לנו כרגע](/calm) ולקרוא טיפים קצרים לרגעים קשים."
       ]
     }
   },
@@ -249,17 +249,17 @@
         "choose what to play during the visit: be an astronaut, a dinosaur explorer or a guest in the dollhouse;",
         "go from station to station and earn stars;",
         "spend the stars on clothes and items for your hero;",
-        "tap \"It's hard for me\" and show with a picture what's wrong right now."
+        "tap [\"It's hard for me\"](/hard) and show with a picture what's wrong right now."
       ],
       "parentHead": "In the parents' part you can:",
       "parent": [
         "talk about the visit in a chat with Roni the bear;",
-        "open \"Our trail\" and see what's ahead;",
+        "open [\"Our trail\"](/trail) and see what's ahead;",
         "before each procedure, read how to get ready for it;",
         "fill in a card so the staff understand your child better;",
         "find out what you can ask the staff for;",
         "look at the ER map with its quiet places;",
-        "tap \"It's hard for us\" and read short tips for hard moments."
+        "tap [\"It's hard for us\"](/calm) and read short tips for hard moments."
       ]
     }
   },
@@ -381,17 +381,17 @@
         "выбрать, во что играть во время визита: быть космонавтом, исследователем динозавров или гостем кукольного домика;",
         "пройти от станции к станции и заработать звёзды;",
         "купить на звёзды одежду и предметы для своего героя;",
-        "нажать «Мне тяжело» и показать картинкой, что сейчас не так."
+        "нажать [«Мне тяжело»](/hard) и показать картинкой, что сейчас не так."
       ],
       "parentHead": "Во взрослой части можно:",
       "parent": [
         "обсудить предстоящий визит в чате с медвежонком Рони;",
-        "открыть «Наш путь» и посмотреть, что вас ждёт;",
+        "открыть [«Наш путь»](/trail) и посмотреть, что вас ждёт;",
         "перед каждой процедурой прочитать, как к ней подготовиться;",
         "заполнить карточку, чтобы персонал лучше понимал особенности ребёнка;",
         "узнать, о чём можно попросить персонал;",
         "посмотреть карту приёмного покоя с тихими местами;",
-        "нажать «Нам тяжело» и прочитать короткие советы для трудных моментов."
+        "нажать [«Нам тяжело»](/calm) и прочитать короткие советы для трудных моментов."
       ]
     }
   }
