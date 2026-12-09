@@ -18,7 +18,8 @@
   --t-ink-soft: #5c4d70;
 
   --t-on-dark: #f3ecf8;
-  --t-on-dark-soft: #bfb0d0;
+  /* on the answers floor (--t-answers): 4.8:1 (WCAG 1.4.3) */
+  --t-on-dark-soft: #c9bcd8;
 
   --t-amber: #ffb45c;
   --t-amber-dark: #d98c33;

@@ -2924,8 +2924,11 @@ path.worldTrailLit {
   color: var(--tok-text2);
 }
 
+/* the world's action colour, a little darker with its text colour, and not faded: 4.5:1 on the page in every
+   world (the action colour itself is 3.97:1 in space, 4.14:1 with the fairies; WCAG 1.4.3) */
 .worldSheet .pickNote {
-  color: var(--tok-action);
+  color: color-mix(in srgb, var(--tok-action) 80%, var(--tok-text));
+  opacity: 1;
 }
 
 .worldSheet .pickCard {
