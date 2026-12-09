@@ -58,6 +58,18 @@ frightening: no needles, no blood. No text.
 9. treatment (new picture): `The treatment corner: the bunny gently puts a soft bandage on the child's arm as she sits on a little bed; the mother sits beside her. The bear doctor stands a little behind, watching kindly, not in the centre. The robot in the background with a roll of soft cast bandage. Nobody else.`
 10. decision: `At the front door the bear doctor waves goodbye; the child and the mother walk out holding hands. Remove the bunny, the owl, the robot, the soldier and all other dolls.`
 
-Also check the station buttons on the map: `world.json` seems to swap the pictures of wait-doctor and wait-results.
+## Map buttons
+
+- 4 (wait-doctor): the open book with the bear and the house. Fine as it is (its file is named `station-wait-results.webp`).
+- 8 (wait-results): today the bear reading in an armchair (file `station-wait-doctor.webp`). The bear is the doctor, and he isn't at station 8, so it needs a new button:
+
+```text
+Edit this existing dollhouse map button. Keep exactly the same 3D felt-toy style, round wooden base,
+pink armchair, lamp, cushion, blanket, size and transparent background. Remove the bear. On the empty
+armchair: a small open picture book; beside it on the base, a little basket of soft toys and blocks.
+No characters, no text.
+```
+
+When the new picture comes in, give both files their right names (`station-wait-doctor.webp` = the book, `station-wait-results.webp` = the armchair) and fix the paths in `world.json`.
 
 Whatever is generated: record its source and licence (CLAUDE.md, media).
