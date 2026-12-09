@@ -69,6 +69,15 @@ armchair: a small open picture book; beside it on the base, a little basket of s
 No characters, no text.
 ```
 
+- 6 (tests, `station-tests.webp`): the doll beside the magic machine wears teal with a bag and a stethoscope, so she reads as a doll doctor, a role the world doesn't have. Make her our child:
+
+```text
+Edit this existing dollhouse map button. Keep exactly the same 3D felt-toy style, magic machine with
+its round window, wooden base, size and transparent background. The doll beside the machine becomes
+the child of the other scenes: brown pigtails, pink dress, no stethoscope, no bag. She leans to the
+round window and looks in with curiosity. No other characters, no text.
+```
+
 When the new picture comes in, give both files their right names (`station-wait-doctor.webp` = the book, `station-wait-results.webp` = the armchair) and fix the paths in `world.json`.
 
 Whatever is generated: record its source and licence (CLAUDE.md, media).
