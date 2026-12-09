@@ -11,7 +11,7 @@ Agreed with Maria on 2026-12-09, following Rotem's feedback (#250: one fixed rol
 | Reception and triage nurse | the toy soldier (he: השומר) | 1, 2, 3, 7 (brings the letter) |
 | Treatment nurse | the bunny | 6, 9 |
 | Specialist | the owl | 7 |
-| Doctor | the bear doctor | 5, 9, 10 |
+| Doctor | the bear doctor | 5, 10 |
 
 Nobody else: the robot and the small extra dolls leave every scene. The ER technician has no character: the texts say only "the camera takes a picture", and the bunny wraps the cast.
 
@@ -31,7 +31,7 @@ In every scene: the pigtail doll and the mother doll. Besides them:
 | 6 | tests | the bunny, by the magic machine | remove the bear, owl, soldier, robot, extra dolls |
 | 7 | consult | the owl, the soldier with the letter | add the child and the mother |
 | 8 | wait-results | nobody | remove everyone else |
-| 9 | treatment | the bunny treating, the bear beside | redraw |
+| 9 | treatment | the bunny treating | redraw |
 | 10 | decision | the bear | remove the farewell crowd |
 
 ## Prompts
@@ -54,7 +54,7 @@ frightening: no needles, no blood. No text.
 6. tests: `The child looks into the round window of the magic machine; the bunny stands by her with a small cotton pad and a plaster. The mother holds the child's hand. Remove the bear, the owl, the soldier, the robot and all other dolls.`
 7. consult: `Add the child and the mother, sitting and listening to the owl. Keep the owl and the toy soldier handing her the letter.`
 8. wait-results: `Only the child and the mother on the sofa, reading a book among toys. Remove the bear, the owl, the bunny, the robot, the soldier and all other dolls.`
-9. treatment (new picture): `The treatment corner: the bunny gently puts a soft bandage on the child's arm as she sits on a little bed; the mother sits beside her. The bear doctor stands a little behind, watching kindly, not in the centre. Nobody else, no robot.`
+9. treatment (new picture): `The treatment corner: the bunny gently puts a soft bandage on the child's arm as she sits on a little bed; the mother sits beside her. Nobody else: no bear, no robot.`
 10. decision: `At the front door the bear doctor waves goodbye; the child and the mother walk out holding hands. Remove the bunny, the owl, the robot, the soldier and all other dolls.`
 
 ## Map buttons
