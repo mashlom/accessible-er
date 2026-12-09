@@ -122,10 +122,10 @@
         "choice": "/worlds/ocean/art/station-treatment.webp"
       },
       "decision": {
-        "map": "/worlds/ocean/art/station-decision.webp",
+        "map": "/worlds/ocean/art/station-house.webp",
         "sheet": "/worlds/ocean/art/scene-decision.webp",
         "panel": "scene",
-        "choice": "/worlds/ocean/art/station-decision.webp"
+        "choice": "/worlds/ocean/art/station-house.webp"
       }
     },
     "images": {

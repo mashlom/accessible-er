@@ -67,6 +67,6 @@ monitor with a heart line. No other characters, no text.
 
 - 6 (tests): `Edit this map button: replace the red-haired woman with the curly-haired diver, looking at the sonar. Nothing else changes.`
 - 8 (wait-results): `Edit this map button: the red-haired woman sitting by the diver becomes the mother (long dark braid, coral jumper). Nothing else changes.`
-- 1 and 10 both show Shevi's dock house on purpose (#159). An unused AI picture, `station-decision.webp` (the sub surfacing by the pier with the diver in its window), could go on 10: only a file change in `world.json`, if wanted.
+- 1 and 10 both show Shevi's dock house on purpose (#159). The unused `station-decision.webp` (the sub surfacing in a round bowl of water) was tried on 10 and rejected: on the sea map it looks like a floating aquarium, not an island.
 
 Whatever is generated: record its source and licence (CLAUDE.md, media).
