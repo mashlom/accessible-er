@@ -3901,7 +3901,7 @@ path.worldTrailLit {
   left: 50%;
   width: min(1100px, 200vw);
   transform: translateX(-50%);
-  background: url('/home-glow.svg') top center / 100% auto repeat-y;
+  background: var(--app-glow) top center / 100% auto repeat-y;
   pointer-events: none;
 }
 
@@ -4123,3 +4123,33 @@ path.worldTrailLit {
 /* «קשה לי» in a world's sheet: the cards fill the sheet's width */
 .hardInSheet .hardCards { margin-top: 12px; }
 @media (min-width: 720px) { .hardInSheet { max-width: 960px; } }
+
+/* the accessibility menu's contrast modes take every shadow away: a box whose edge was its shadow keeps
+   one (index.css, --app-hc-edge) */
+:global(html[data-a11y-contrast]) .doneBtn {
+  box-shadow: var(--app-hc-edge) !important;
+}
+
+/* the contrast modes paint every box (black or white): a station's box is only its place on the world's picture,
+   so it stays see-through and the picture is not cut by rectangles */
+:global(html[data-a11y-contrast]) .worldStage,
+:global(html[data-a11y-contrast]) .worldStars {
+  background-color: transparent !important;
+}
+
+/* the world's colours given with !important (above) win over the contrast modes too: there they follow the mode */
+:global(html[data-a11y-contrast]) .worldSheet .stageSheetTitle,
+:global(html[data-a11y-contrast]) .worldSheet.stageSheet .stageSheetTitle,
+:global(html[data-a11y-contrast]) .worldSheet .procedureSteps,
+:global(html[data-a11y-contrast]) .questShellWorld .outcomeBtn,
+:global(html[data-a11y-contrast]) .questShellWorld .backBtn {
+  color: inherit !important;
+  background: transparent !important;
+}
+/* a sheet's handle in the contrast modes: the bar in the words' colour, without the frame the widget gives buttons */
+:global(html[data-a11y-contrast]) .sheetHandle {
+  border-color: transparent !important;
+}
+:global(html[data-a11y-contrast]) .sheetHandle span {
+  background-color: currentColor !important;
+}

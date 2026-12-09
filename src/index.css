@@ -58,6 +58,9 @@
      and a gap above them: what a page keeps free at its bottom (WCAG 2.4.11), see .app-float-clear */
   --app-float-clear: calc(80px + env(safe-area-inset-bottom, 0px));
 
+  /* the soft glows behind the parent's pages (a decoration): none in the contrast modes, see below */
+  --app-glow: url('/home-glow.svg');
+
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
@@ -125,6 +128,34 @@ a {
 /* rounded corners for a focused element that has none (a link); one with its own corners keeps them (no weight) */
 :where(:focus-visible) {
   border-radius: 4px;
+}
+
+/* ============================================================
+   The accessibility menu's dark and light contrast (WCAG 1.4.11)
+   The widget (@mashlom.me/a11y) paints every box black with white
+   text (or the reverse); main.tsx marks <html data-a11y-contrast>,
+   and these finish what it leaves: the glows behind the pages, the
+   line icons' own colours, and a box's edge that was only a shadow
+   (a screen gives its cards box-shadow: var(--app-hc-edge)).
+   ============================================================ */
+html[data-a11y-contrast] {
+  --app-glow: none;
+}
+html[data-a11y-contrast='dark'] {
+  --app-hc-edge: 0 0 0 1px #fff;
+  --app-hc-icon-filter: brightness(0) invert(1);
+}
+html[data-a11y-contrast='light'] {
+  --app-hc-edge: 0 0 0 1px #000;
+  --app-hc-icon-filter: brightness(0);
+}
+/* a line icon (LineIcon) in the colour of its words: white (yellow in a link) on black */
+html[data-a11y-contrast] svg.app-line-icon {
+  stroke: currentColor !important;
+}
+/* a drawn icon file, tinted by its screen: white (black in light) */
+html[data-a11y-contrast] img.app-line-icon {
+  filter: var(--app-hc-icon-filter) !important;
 }
 
 /* Honour the OS "reduce motion" preference. */

@@ -407,3 +407,9 @@
   color: #087e8b;
 }
 
+
+/* the accessibility menu's contrast modes take every shadow away: a box whose edge was its shadow keeps
+   one (index.css, --app-hc-edge) */
+:global(html[data-a11y-contrast]) .subText {
+  box-shadow: var(--app-hc-edge) !important;
+}

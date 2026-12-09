@@ -1083,7 +1083,7 @@ button.dest {
   width: calc(812% / 364 * 100);
   margin-top: calc(-483% / 364 * 100);
   aspect-ratio: 812 / 1340;
-  background: url('/home-glow.svg') center / 100% 100% no-repeat;
+  background: var(--app-glow) center / 100% 100% no-repeat;
   pointer-events: none;
 }
 .home .homeEyebrow { color: #087e8b; }
@@ -1212,7 +1212,7 @@ button.dest {
   left: 50%;
   width: min(1100px, 200vw);
   transform: translateX(-50%);
-  background: url('/home-glow.svg') top center / 100% auto repeat-y;
+  background: var(--app-glow) top center / 100% auto repeat-y;
   pointer-events: none;
 }
 .trailLook .trailTitle { color: #173b4d; }
@@ -2011,3 +2011,26 @@ button.dest {
 .aboutList { margin: 0; padding-inline-start: 1.25em; list-style: disc; }
 .aboutList li { margin: 2px 0; }
 .aboutLink { color: var(--h-purple); font-weight: 700; text-decoration: underline; }
+
+/* the accessibility menu's contrast modes take every shadow away: a box whose edge was its shadow keeps
+   one (index.css, --app-hc-edge) */
+:global(html[data-a11y-contrast]) .childCard,
+:global(html[data-a11y-contrast]) .reasonStrip,
+:global(html[data-a11y-contrast]) .dest,
+:global(html[data-a11y-contrast]) .stopCard,
+:global(html[data-a11y-contrast]) .showCard,
+:global(html[data-a11y-contrast]) .room,
+:global(html[data-a11y-contrast]) .watchStage,
+:global(html[data-a11y-contrast]) .crossLink,
+:global(html[data-a11y-contrast]) .request,
+:global(html[data-a11y-contrast]) .tip {
+  box-shadow: var(--app-hc-edge) !important;
+}
+
+/* the handle in the contrast modes: the bar in the words' colour, without the frame the widget gives buttons */
+:global(html[data-a11y-contrast]) .procSheetHandle {
+  border-color: transparent !important;
+}
+:global(html[data-a11y-contrast]) .procSheetHandle span {
+  background-color: currentColor !important;
+}
