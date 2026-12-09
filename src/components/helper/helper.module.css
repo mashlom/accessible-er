@@ -64,3 +64,11 @@
   }
 }
 
+
+/* the handle in the contrast modes: the bar in the words' colour, without the frame the widget gives buttons */
+:global(html[data-a11y-contrast]) .handle {
+  border-color: transparent !important;
+}
+:global(html[data-a11y-contrast]) .handle span {
+  background-color: currentColor !important;
+}

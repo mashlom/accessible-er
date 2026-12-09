@@ -162,12 +162,12 @@ export function hasShevisIcon(id: string): boolean {
 export function LineIcon({ id, emoji, size = 24 }: { id: string; emoji?: string; size?: number }) {
   const file = FILES[id]
   if (file) {
-    return <img src={`${import.meta.env.BASE_URL}icons/${file}`} alt="" aria-hidden style={{ width: size, height: size, objectFit: 'contain' }} />
+    return <img src={`${import.meta.env.BASE_URL}icons/${file}`} alt="" aria-hidden className="app-line-icon" style={{ width: size, height: size, objectFit: 'contain' }} />
   }
   const paths = PATHS[id]
   if (!paths) return <>{emoji ?? null}</>
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="#000" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+    <svg className="app-line-icon" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="#000" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
       {paths.map((d, i) => (
         <path key={i} d={d} />
       ))}

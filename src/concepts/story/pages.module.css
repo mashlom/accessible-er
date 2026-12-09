@@ -771,8 +771,10 @@
   color: var(--s-ink);
 }
 
+/* a ring, not only the border's colour (WCAG 2.4.7), 3:1 on white at least (1.4.11; the mint border is 2.2:1) */
 .textarea:focus {
-  outline: none;
+  outline: 3px solid #0a6b8a;
+  outline-offset: 2px;
   border-color: var(--s-mint);
 }
 
@@ -1042,6 +1044,13 @@ button.dest {
 .homeHead + .homeSection { margin-top: 0; }
 .homeHead { padding-bottom: 0; }
 
+/* why "send" does not send yet (the button's aria-describedby) */
+.sendHint {
+  margin: var(--space-2, 8px) 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--s-ink-soft);
+}
 /* the feedback could not be sent: said under the send button */
 .sendFailed {
   margin: var(--space-3, 12px) 0 0;
@@ -1074,7 +1083,7 @@ button.dest {
   width: calc(812% / 364 * 100);
   margin-top: calc(-483% / 364 * 100);
   aspect-ratio: 812 / 1340;
-  background: url('/home-glow.svg') center / 100% 100% no-repeat;
+  background: var(--app-glow) center / 100% 100% no-repeat;
   pointer-events: none;
 }
 .home .homeEyebrow { color: #087e8b; }
@@ -1203,7 +1212,7 @@ button.dest {
   left: 50%;
   width: min(1100px, 200vw);
   transform: translateX(-50%);
-  background: url('/home-glow.svg') top center / 100% auto repeat-y;
+  background: var(--app-glow) top center / 100% auto repeat-y;
   pointer-events: none;
 }
 .trailLook .trailTitle { color: #173b4d; }
@@ -1361,7 +1370,7 @@ button.dest {
 .trailLook .face { border: 2px solid #ddd3ea; border-radius: 16px; color: var(--h-ink); font-family: Rubik, var(--font); }
 .trailLook .faceOn { border-color: var(--h-purple); background: var(--h-lilac); color: var(--h-purple); }
 .trailLook .textarea { border-color: #ddd3ea; }
-.trailLook .textarea:focus { border-color: var(--h-purple); }
+.trailLook .textarea:focus { border-color: var(--h-purple); outline-color: var(--h-purple); }
 /* the distraction corner in the home's look: the cartoons themselves unchanged, their stage and choices in lilac */
 .trailLook .watchStage {
   border-radius: 16px;
@@ -1742,7 +1751,8 @@ button.dest {
 .home .childCardWorlds .homeBtnDesc { color: var(--h-text); }
 
 /* the welcome before the home (Shevi's design, "היי, טוב שבאתם!") */
-.welcome { display: flex; flex-direction: column; align-items: center; text-align: center; min-height: 100dvh; }
+/* one screen together with the room the shell keeps under it for the floating buttons (index.css, .app-float-clear) */
+.welcome { display: flex; flex-direction: column; align-items: center; text-align: center; min-height: calc(100dvh - var(--app-float-clear)); }
 .welcome .homeTopLine { align-self: stretch; }
 .welcomeArt { width: min(278px, 70vw); height: auto; margin-top: 24px; }
 .welcomeTitle { margin: 24px 0 12px; font-size: 24px; font-weight: 700; color: var(--h-ink); }
@@ -2001,3 +2011,26 @@ button.dest {
 .aboutList { margin: 0; padding-inline-start: 1.25em; list-style: disc; }
 .aboutList li { margin: 2px 0; }
 .aboutLink { color: var(--h-purple); font-weight: 700; text-decoration: underline; }
+
+/* the accessibility menu's contrast modes take every shadow away: a box whose edge was its shadow keeps
+   one (index.css, --app-hc-edge) */
+:global(html[data-a11y-contrast]) .childCard,
+:global(html[data-a11y-contrast]) .reasonStrip,
+:global(html[data-a11y-contrast]) .dest,
+:global(html[data-a11y-contrast]) .stopCard,
+:global(html[data-a11y-contrast]) .showCard,
+:global(html[data-a11y-contrast]) .room,
+:global(html[data-a11y-contrast]) .watchStage,
+:global(html[data-a11y-contrast]) .crossLink,
+:global(html[data-a11y-contrast]) .request,
+:global(html[data-a11y-contrast]) .tip {
+  box-shadow: var(--app-hc-edge) !important;
+}
+
+/* the handle in the contrast modes: the bar in the words' colour, without the frame the widget gives buttons */
+:global(html[data-a11y-contrast]) .procSheetHandle {
+  border-color: transparent !important;
+}
+:global(html[data-a11y-contrast]) .procSheetHandle span {
+  background-color: currentColor !important;
+}

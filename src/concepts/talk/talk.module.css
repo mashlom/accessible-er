@@ -18,7 +18,8 @@
   --t-ink-soft: #5c4d70;
 
   --t-on-dark: #f3ecf8;
-  --t-on-dark-soft: #bfb0d0;
+  /* on the answers floor (--t-answers): 4.8:1 (WCAG 1.4.3) */
+  --t-on-dark-soft: #c9bcd8;
 
   --t-amber: #ffb45c;
   --t-amber-dark: #d98c33;
@@ -231,6 +232,9 @@
 .answers {
   flex: none;
   padding: var(--space-3);
+  /* the floating buttons stand on the floor, under the answers (index.css, --app-float-clear) */
+  padding-bottom: calc(var(--space-3) + var(--app-float-clear));
+  scroll-padding-bottom: var(--app-float-clear);
   background: var(--t-answers, rgba(0, 0, 0, 0.22));
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   max-height: 42vh;

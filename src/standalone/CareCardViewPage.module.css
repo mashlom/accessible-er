@@ -74,7 +74,7 @@
   left: 50%;
   width: min(1100px, 200vw);
   transform: translateX(-50%);
-  background: url('/home-glow.svg') top center / 100% auto repeat-y;
+  background: var(--app-glow) top center / 100% auto repeat-y;
   pointer-events: none;
 }
 .staffScreen * {

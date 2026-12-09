@@ -396,6 +396,10 @@ export function WorldMapView({ portrait, landscape, items, underSheet, progress,
           // inside the station's box: the number and the stars are placed relative to it
           const inX = (v: number) => `${((v - slot.x) / slot.w) * 100}%`
           const inY = (v: number) => `${((v - slot.y) / slot.h) * 100}%`
+          // the station's state is only drawn (dimmed, stars); a screen reader hears it in the name. A locked station
+          // still opens (a sheet with only the way back), so it is not aria-disabled
+          const state = item.status === 'locked' ? t('ui.labels.adult.stationLocked')
+            : item.status === 'done' ? t('ui.labels.adult.done') : ''
           return (
             <div
               key={item.id}
@@ -406,11 +410,17 @@ export function WorldMapView({ portrait, landscape, items, underSheet, progress,
               data-hover={hover === i && open ? '' : undefined}
               // a touch is placed by the scene (stationAt); this one is a screen reader's or the keyboard's "click"
               onClick={(e) => e.detail === 0 && open?.()}
-              onKeyDown={(e) => open && (e.key === 'Enter' || e.key === ' ') && open()}
+              // preventDefault: the sheet that opens focuses its close button at once, and a real Enter's
+              // activation (after keydown) would then press it and close the sheet. Also keeps Space from scrolling
+              onKeyDown={(e) => {
+                if (!open || (e.key !== 'Enter' && e.key !== ' ')) return
+                e.preventDefault()
+                open()
+              }}
               role="button"
               tabIndex={open ? 0 : -1}
               aria-disabled={!open}
-              aria-label={item.label}
+              aria-label={state ? `${item.label}, ${state}` : item.label}
             >
               <img
                 src={item.image}

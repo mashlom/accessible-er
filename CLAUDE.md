@@ -31,6 +31,13 @@
 - **נגישות:** יעדי מגע ≥48px, ניגודיות סבירה, `aria-*` על רכיבים אינטראקטיביים,
   כיבוד `prefers-reduced-motion` (מטופל גלובלית ב־[src/index.css](src/index.css)).
   קהל היעד רגיש חושית — אנימציות עדינות, בלי הבזקים ובלי צליל.
+  **כפתורים צפים:** כפתור הנגישות ו"קשה לנו כרגע" יושבים בפינות התחתונות של כל מסך. מסך שגולל
+  שומר להם מקום בתחתית (`--app-float-clear`, המחלקה `app-float-clear` ב־[src/index.css](src/index.css)),
+  כדי שפוקוס ואלמנט אחרון לא יוסתרו מתחתם (WCAG 2.4.11). מסך חדש עם shell משלו — להוסיף.
+  **מצבי הניגודיות של תפריט הנגישות** (כהה/בהירה) צובעים כל קופסה בעצמם; `<html data-a11y-contrast>`
+  (מ־[main.tsx](src/main.tsx)) מאפשר לנו להשלים: קישוט ברקע — דרך `--app-glow`, אייקון — `LineIcon`
+  (מחלקה `app-line-icon`), וכרטיס שהגבול שלו הוא צל מקבל `box-shadow: var(--app-hc-edge) !important`
+  תחת `:global(html[data-a11y-contrast])` בקובץ ה־CSS שלו. צבע עם `!important` משלנו גובר על המצב — לבטל אותו שם.
 - **סגנונות: כל קובץ CSS של קומפוננטה הוא `*.module.css`** (CSS Modules). Vite נותן לכל
   מחלקה namespace לפי שם הקובץ (`story-module__card__x7Kq2`, ראו
   [vite.config.ts](vite.config.ts)), כך ששני קבצים לא מתנגשים. הגלובלי היחיד הוא

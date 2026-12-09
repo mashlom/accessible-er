@@ -42,7 +42,7 @@ export function StoryShell() {
         </header>
         )}
 
-        <main id="main" tabIndex={-1}>
+        <main id="main" tabIndex={-1} className="app-float-clear">
           <Outlet />
         </main>
 

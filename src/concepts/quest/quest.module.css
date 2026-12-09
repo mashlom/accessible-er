@@ -2,7 +2,8 @@
 
 .selectPage {
   min-height: 100dvh;
-  padding: 2rem 1.25rem 3rem;
+  /* the bottom keeps room for the floating buttons (index.css, --app-float-clear) */
+  padding: 2rem 1.25rem max(3rem, var(--app-float-clear));
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -556,8 +557,10 @@
   line-height: 1.5;
 }
 
+/* a ring in the world's colour, not only the border's (WCAG 2.4.7); every world's accent is 4.5:1 on white */
 .calmFreeText:focus {
-  outline: none;
+  outline: 3px solid var(--accent, #0a6b8a);
+  outline-offset: 2px;
   border-color: var(--accent, #888);
 }
 
@@ -693,7 +696,8 @@
 }
 
 .cardInput:focus {
-  outline: none;
+  outline: 3px solid var(--accent, #0a6b8a);
+  outline-offset: 2px;
   border-color: var(--accent, #888);
 }
 
@@ -730,7 +734,8 @@
 }
 
 .cardOtherInput:focus {
-  outline: none;
+  outline: 3px solid var(--accent, #0a6b8a);
+  outline-offset: 2px;
   border-color: var(--accent, #888);
 }
 
@@ -2923,8 +2928,11 @@ path.worldTrailLit {
   color: var(--tok-text2);
 }
 
+/* the world's action colour, a little darker with its text colour, and not faded: 4.5:1 on the page in every
+   world (the action colour itself is 3.97:1 in space, 4.14:1 with the fairies; WCAG 1.4.3) */
 .worldSheet .pickNote {
-  color: var(--tok-action);
+  color: color-mix(in srgb, var(--tok-action) 80%, var(--tok-text));
+  opacity: 1;
 }
 
 .worldSheet .pickCard {
@@ -3893,7 +3901,7 @@ path.worldTrailLit {
   left: 50%;
   width: min(1100px, 200vw);
   transform: translateX(-50%);
-  background: url('/home-glow.svg') top center / 100% auto repeat-y;
+  background: var(--app-glow) top center / 100% auto repeat-y;
   pointer-events: none;
 }
 
@@ -4115,3 +4123,33 @@ path.worldTrailLit {
 /* «קשה לי» in a world's sheet: the cards fill the sheet's width */
 .hardInSheet .hardCards { margin-top: 12px; }
 @media (min-width: 720px) { .hardInSheet { max-width: 960px; } }
+
+/* the accessibility menu's contrast modes take every shadow away: a box whose edge was its shadow keeps
+   one (index.css, --app-hc-edge) */
+:global(html[data-a11y-contrast]) .doneBtn {
+  box-shadow: var(--app-hc-edge) !important;
+}
+
+/* the contrast modes paint every box (black or white): a station's box is only its place on the world's picture,
+   so it stays see-through and the picture is not cut by rectangles */
+:global(html[data-a11y-contrast]) .worldStage,
+:global(html[data-a11y-contrast]) .worldStars {
+  background-color: transparent !important;
+}
+
+/* the world's colours given with !important (above) win over the contrast modes too: there they follow the mode */
+:global(html[data-a11y-contrast]) .worldSheet .stageSheetTitle,
+:global(html[data-a11y-contrast]) .worldSheet.stageSheet .stageSheetTitle,
+:global(html[data-a11y-contrast]) .worldSheet .procedureSteps,
+:global(html[data-a11y-contrast]) .questShellWorld .outcomeBtn,
+:global(html[data-a11y-contrast]) .questShellWorld .backBtn {
+  color: inherit !important;
+  background: transparent !important;
+}
+/* a sheet's handle in the contrast modes: the bar in the words' colour, without the frame the widget gives buttons */
+:global(html[data-a11y-contrast]) .sheetHandle {
+  border-color: transparent !important;
+}
+:global(html[data-a11y-contrast]) .sheetHandle span {
+  background-color: currentColor !important;
+}

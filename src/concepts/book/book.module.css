@@ -4,7 +4,8 @@
   flex-direction: column;
   align-items: center;
   background: #f7faf9;
-  padding: 1.5rem 1.5rem 2rem;
+  /* the bottom keeps room for the floating buttons (index.css, --app-float-clear) */
+  padding: 1.5rem 1.5rem max(2rem, var(--app-float-clear));
 }
 
 .pageCounter {
@@ -406,3 +407,9 @@
   color: #087e8b;
 }
 
+
+/* the accessibility menu's contrast modes take every shadow away: a box whose edge was its shadow keeps
+   one (index.css, --app-hc-edge) */
+:global(html[data-a11y-contrast]) .subText {
+  box-shadow: var(--app-hc-edge) !important;
+}
