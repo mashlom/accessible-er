@@ -16,7 +16,7 @@ See [hard-cards.md](hard-cards.md).
 
 Not a prompt yet: first agree, per world, which character stands for the child, reception, the doctor and the tests, and who is only atmosphere. Then redraw the scenes that don't fit:
 - dollhouse: decided, see [dollhouse.md](dollhouse.md);
-- sea: the woman on the right and the captain;
+- sea: decided, see [ocean.md](ocean.md);
 - dinosaurs: the woman with the hat;
 - fairy garden: what the helper elf looks like.
 
