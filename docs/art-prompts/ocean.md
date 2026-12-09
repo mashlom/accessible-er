@@ -31,7 +31,7 @@ Station numbers: 1 reception · 2 wait-before-triage · 3 triage · 4 wait-docto
 | 6 | tests | nobody | the red-haired woman becomes the mother |
 | 7 | consult | the captain, the man on the screen | keep one screen (there are two) |
 | 8 | wait-results | nobody | none |
-| 9 | treatment | the engineer | add the mother |
+| 9 | treatment ("Gear repair") | the engineer | redraw: she patches the diver's sleeve, not the sub; add the mother |
 | 10 | decision | the captain | remove the red-haired woman |
 
 ## Prompts
@@ -51,7 +51,7 @@ no blood. No text.
 5. doctor: `The captain listens to the child with a stethoscope; the mother sits beside them. Remove the man on the video screen (the screen may stay dark or show the sea).`
 6. tests: `Replace the red-haired woman with the mother: she points at the sonar screen with the child. Nobody else.`
 7. consult: `Keep the captain, the child, the mother and the specialist on the big video screen. Remove the second, smaller screen with a person.`
-9. treatment: `Add the mother sitting beside the child, watching the engineer at work. Nobody else.`
+9. treatment (new picture): `The gear repair corner in the same workshop: the engineer, the girl in overalls, gently sticks a soft patch on a small tear in the sleeve of the diver's suit, like a plaster. The child sits calmly; the mother sits beside them. A toolbox nearby. No sub parts being repaired, nobody else.`
 10. decision: `Remove the red-haired woman. Keep the child, the mother and the captain waving goodbye at the pier.`
 
 ## Map buttons
@@ -65,6 +65,7 @@ woman in white and teal checks the curly-haired diver with a small finger clip b
 monitor with a heart line. No other characters, no text.
 ```
 
+- 9 (treatment): `Edit this map button: remove the yellow sub; keep the workshop dome. The engineer sticks a soft patch on the sleeve of the diver's suit, a toolbox beside them. Nothing else.`
 - 6 (tests): `Edit this map button: replace the red-haired woman with the curly-haired diver, looking at the sonar. Nothing else changes.`
 - 8 (wait-results): `Edit this map button: the red-haired woman sitting by the diver becomes the mother (long dark braid, coral jumper). Nothing else changes.`
 - 1 and 10 both show Shevi's dock house on purpose (#159). The unused `station-decision.webp` (the sub surfacing in a round bowl of water) was tried on 10 and rejected: on the sea map it looks like a floating aquarium, not an island.

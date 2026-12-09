@@ -43,7 +43,7 @@
         "done": "הכול נבדק!"
       },
       "treatment": {
-        "label": "תיקון הצוללת",
+        "label": "תיקון הציוד",
         "hint": "המהנדסת מתקנת את מה שצריך",
         "story": "המהנדסת של הצוללת מתקנת את מה שצריך. גם במיון, אם צריך, מקבלים את הטיפול שהרופא המליץ עליו, כמו תרופה, מסכת שאיפה או תחבושת.",
         "done": "הטיפול הסתיים!"
@@ -275,7 +275,7 @@
         "done": "All checked!"
       },
       "treatment": {
-        "label": "Submarine Repairs",
+        "label": "Gear repair",
         "hint": "The engineer fixes what needs fixing",
         "story": "The submarine's engineer fixes what needs fixing. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhalation or a bandage.",
         "done": "Treatment done!"
@@ -507,7 +507,7 @@
         "done": "Всё проверено!"
       },
       "treatment": {
-        "label": "Ремонт подводной лодки",
+        "label": "Ремонт снаряжения",
         "hint": "Инженер чинит то, что нужно",
         "story": "Инженер подводной лодки чинит то, что нужно. В приёмном покое тоже, если нужно, нам дают лечение, которое решил врач, — например, лекарство, ингаляцию или повязку.",
         "done": "Лечение завершено!"
