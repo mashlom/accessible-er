@@ -121,6 +121,9 @@ a {
 :focus-visible {
   outline: 3px solid var(--c-primary);
   outline-offset: 2px;
+}
+/* rounded corners for a focused element that has none (a link); one with its own corners keeps them (no weight) */
+:where(:focus-visible) {
   border-radius: 4px;
 }
 

@@ -557,8 +557,10 @@
   line-height: 1.5;
 }
 
+/* a ring in the world's colour, not only the border's (WCAG 2.4.7); every world's accent is 4.5:1 on white */
 .calmFreeText:focus {
-  outline: none;
+  outline: 3px solid var(--accent, #0a6b8a);
+  outline-offset: 2px;
   border-color: var(--accent, #888);
 }
 
@@ -694,7 +696,8 @@
 }
 
 .cardInput:focus {
-  outline: none;
+  outline: 3px solid var(--accent, #0a6b8a);
+  outline-offset: 2px;
   border-color: var(--accent, #888);
 }
 
@@ -731,7 +734,8 @@
 }
 
 .cardOtherInput:focus {
-  outline: none;
+  outline: 3px solid var(--accent, #0a6b8a);
+  outline-offset: 2px;
   border-color: var(--accent, #888);
 }
 
