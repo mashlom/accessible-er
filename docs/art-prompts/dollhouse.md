@@ -2,6 +2,8 @@
 
 Agreed with Maria on 2026-12-09, following Rotem's feedback (#250: one fixed role per character, the picture matches the text). The world's texts stay as they are; only the pictures change.
 
+**Keep the look.** We like the existing pictures very much and don't want anything different or in another manner: what is needed is something very close to what there is. Only some of the pictures change, so the new ones must sit next to the old ones unnoticed: the same style, characters, colours, light and framing.
+
 ## The cast
 
 | ER role | Dollhouse character | Stations |
