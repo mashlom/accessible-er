@@ -56,18 +56,17 @@ no blood. No text.
 
 ## Map buttons
 
-- 3 (triage) uses the old `station-pod.png`, in another style. A new button, in the style of the others:
+- 3 (triage): now the button that was on 8 (the diver and the red-haired woman at the screens): it fits the bosun's check (Maria, 2026-12-10).
+- 9 (treatment): now the old `station-pod.png` (a bed and a monitor under a dome): it fits treatment. It is in an older, flatter style than the other buttons; if it stands out, redraw it in their style:
 
 ```text
 A map button in the exact style of the other underwater-adventure station buttons (soft 3D, round
-sandy base with blue rocks, seaweed and corals, transparent background, same size): the red-haired
-woman in white and teal checks the curly-haired diver with a small finger clip beside a little
-monitor with a heart line. No other characters, no text.
+sandy base with blue rocks, seaweed and corals, transparent background, same size): a glass dome with
+a small bed and a monitor with a heart line inside. No characters, no text.
 ```
 
-- 9 (treatment): `Edit this map button: remove the yellow sub; keep the workshop dome. The engineer sticks a soft patch on the sleeve of the diver's suit, a toolbox beside them. Nothing else.`
 - 6 (tests): `Edit this map button: replace the red-haired woman with the curly-haired diver, looking at the sonar. Nothing else changes.`
-- 8 (wait-results): `Edit this map button: the red-haired woman sitting by the diver becomes the mother (long dark braid, coral jumper). Nothing else changes.`
+- 8 (wait-results): for now the same button as 3. A new one: `Edit the triage button (station-wait-results.webp): the red-haired woman sitting by the diver becomes the mother (long dark braid, coral jumper); the diver watches the sonar screen. Nothing else changes.` Save it as a new file, the triage one stays.
 - 1 and 10 both show Shevi's dock house on purpose (#159). The unused `station-decision.webp` (the sub surfacing in a round bowl of water) was tried on 10 and rejected: on the sea map it looks like a floating aquarium, not an island.
 
 Whatever is generated: record its source and licence (CLAUDE.md, media).

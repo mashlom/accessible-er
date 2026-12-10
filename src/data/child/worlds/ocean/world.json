@@ -81,7 +81,7 @@
         "choice": "/worlds/ocean/art/station-wait-before-triage.webp"
       },
       "triage": {
-        "map": "/worlds/ocean/station-pod.png",
+        "map": "/worlds/ocean/art/station-wait-results.webp",
         "sheet": "/worlds/ocean/art/scene-triage.webp",
         "panel": "scene"
       },
@@ -116,10 +116,10 @@
         "choice": "/worlds/ocean/art/station-wait-results.webp"
       },
       "treatment": {
-        "map": "/worlds/ocean/art/station-treatment.webp",
+        "map": "/worlds/ocean/station-pod.png",
         "sheet": "/worlds/ocean/art/scene-treatment.webp",
         "panel": "scene",
-        "choice": "/worlds/ocean/art/station-treatment.webp"
+        "choice": "/worlds/ocean/station-pod.png"
       },
       "decision": {
         "map": "/worlds/ocean/art/station-house.webp",
