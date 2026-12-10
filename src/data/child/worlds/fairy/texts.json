@@ -276,7 +276,7 @@
       "treatment": {
         "label": "Healing Wand",
         "hint": "The garden bunny treats what needs treating",
-        "story": "With the healing wand, the garden bunny treats what needs treating. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhaler mask or a bandage.",
+        "story": "With the healing wand, the garden bunny treats what needs treating. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhalation or a bandage.",
         "done": "Treatment done!"
       },
       "consult": {

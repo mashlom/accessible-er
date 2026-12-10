@@ -277,7 +277,7 @@
       "treatment": {
         "label": "Treatment Post",
         "hint": "The herbalist treats what needs treating",
-        "story": "At the treatment post the herbalist helps travellers who need treatment. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhaler mask or a bandage.",
+        "story": "At the treatment post the herbalist helps travellers who need treatment. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhalation or a bandage.",
         "done": "Treatment done!"
       },
       "consult": {

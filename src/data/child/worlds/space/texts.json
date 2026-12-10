@@ -276,7 +276,7 @@
       "treatment": {
         "label": "Station Repair",
         "hint": "The technician fixes what needs fixing",
-        "story": "The station technician fixes what needs fixing. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhaler mask or a bandage.",
+        "story": "The station technician fixes what needs fixing. In the ER too, if we need it, we get the treatment the doctor decided on, like medicine, an inhalation or a bandage.",
         "done": "Treatment done!"
       },
       "consult": {
