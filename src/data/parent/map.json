@@ -81,7 +81,9 @@
         "nurses": "תחנת אחות",
         "store": "מחסן",
         "corridor": "מסדרון",
-        "mobileXray": "רנטגן נייד"
+        "mobileXray": "רנטגן נייד",
+        "clinicsCorridor": "מסדרון מרפאות",
+        "toReception": "לקבלה"
       }
     }
   },

@@ -92,11 +92,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
 
         {/* the entrance hall with the glass arc, the guard and the reception desk */}
         <g {...areaProps('entrance', 'entrance', areaNames.entrance)}>
-          <path d="M830,360 L960,360 Q1200,390 1350,600 L1350,630 L830,630 Z" className={`${styles.hall} ${styles.shape}`} />
-          <path d="M1070,375 Q1250,430 1345,595 L1290,630 Q1210,500 1080,460 Z" className={styles.other} />
-          <text x={1210} y={505} fontSize={FS} textAnchor="middle" className={styles.textOther} transform="rotate(38 1210 505)">
-            {labels.cardiology}
-          </text>
+          <path d="M830,360 L960,360 Q1060,365 1150,385 L1150,630 L830,630 Z" className={`${styles.hall} ${styles.shape}`} />
           <rect x={960} y={388} width={100} height={40} rx={5} className={styles.other} />
           <text x={1010} y={409} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
             {labels.guard}
@@ -112,8 +108,22 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
             {areaNames.entrance}
           </text>
         </g>
-        <text x={990} y={335} fontSize={FS + 6} textAnchor="middle" className={styles.entrance}>
+        <text x={880} y={340} fontSize={FS + 6} textAnchor="middle" className={styles.entrance}>
           {labels.entrance} ↓
+        </text>
+
+        {/* cardiology: a room of its own along the glass, beside the hall */}
+        <path d="M1150,385 Q1270,420 1350,600 L1350,630 L1150,630 Z" className={styles.other} />
+        <text x={1240} y={560} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
+          {labels.cardiology}
+        </text>
+
+        {/* the clinics' corridor at the bottom, towards the hospital's reception */}
+        <text x={900} y={1532} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.corridor}>
+          {labels.clinicsCorridor}
+        </text>
+        <text x={1560} y={1532} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.entrance}>
+          {labels.toReception} →
         </text>
 
         {planRooms.map((r, i) => {
@@ -165,7 +175,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           {labels.corridor}
         </text>
 
-        {[...planRooms.filter((r) => r.area).map((r) => ({ x: r.x + r.w - 3, y: r.y + 3, area: r.area! })), { x: 1340, y: 610, area: 'entrance' }].map((b) => (
+        {[...planRooms.filter((r) => r.area).map((r) => ({ x: r.x + r.w / 2, y: r.y, area: r.area! })), { x: 990, y: 362, area: 'entrance' }].map((b) => (
           <g key={`${b.x},${b.y}`} aria-hidden>
             <circle cx={b.x} cy={b.y} r={22} className={styles.badge} />
             <text x={b.x} y={b.y + 1} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.badgeText}>
