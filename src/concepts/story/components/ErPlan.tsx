@@ -106,8 +106,8 @@ export function ErPlan({ labels, areaNames, onSelect, title }: Props) {
           {[875, 937].map((cx) => (
             <circle key={cx} cx={cx} cy={594} r={10} className={styles.seat} />
           ))}
-          <text x={945} y={620} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textMain}>
-            {labels.reception}
+          <text x={1065} y={560} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textMain}>
+            {areaNames.entrance}
           </text>
         </g>
         <text x={990} y={335} fontSize={FS + 6} textAnchor="middle" className={styles.entrance}>
