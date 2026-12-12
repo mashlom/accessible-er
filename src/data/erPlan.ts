@@ -59,7 +59,7 @@ export const planFloor: PlanBox[] = [
   { x: 340, y: 480, w: 85, h: 1010 },
   // the clinics' side, by the floor plan: the corridor in front of the offices,
   // and the open waiting space by the clinics' desk
-  { x: 20, y: 340, w: 670, h: 140 },
+  { x: 20, y: 340, w: 670, h: 160 },
   { x: 20, y: 660, w: 320, h: 120 },
   { x: 340, y: 1485, w: 1290, h: 80 },
   { x: 1112, y: 870, w: 118, h: 236 },
