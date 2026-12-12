@@ -85,7 +85,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
 
   return (
     <div className={styles.scroll} ref={scroller}>
-      <svg viewBox={`0 0 ${PLAN_VIEW.w} ${PLAN_VIEW.h}`} className={styles.plan} role="group" aria-label={title}>
+      <svg viewBox={`0 ${PLAN_VIEW.top} ${PLAN_VIEW.w} ${PLAN_VIEW.h}`} className={styles.plan} role="group" aria-label={title}>
         {planFloor.map((f, i) => (
           <rect key={i} x={f.x} y={f.y} width={f.w} height={f.h} className={styles.floor} />
         ))}

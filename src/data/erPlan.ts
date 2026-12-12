@@ -24,12 +24,11 @@ export interface PlanRoom extends PlanBox {
   area?: string
 }
 
-export const PLAN_VIEW = { w: 1650, h: 1600 }
+/** the drawing starts at y = top: nothing of ours is above it */
+export const PLAN_VIEW = { top: 230, w: 1650, h: 1370 }
 
 export const planRooms: PlanRoom[] = [
   { x: 425, y: 1105, w: 265, h: 380, kind: 'staff' },
-  { x: 140, y: 60, w: 410, h: 290, kind: 'other', label: 'clinics' },
-  { x: 550, y: 60, w: 270, h: 180, kind: 'other', label: 'stay' },
   { x: 680, y: 265, w: 145, h: 95, kind: 'wc', area: 'restroom' },
   { x: 20, y: 480, w: 320, h: 180, kind: 'main', label: 'clinicsWaiting', area: 'outside' },
   { x: 425, y: 500, w: 260, h: 145, kind: 'staff' },
