@@ -92,7 +92,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
 
         {/* the entrance hall with the glass arc, the guard and the reception desk */}
         <g {...areaProps('entrance', 'entrance', areaNames.entrance)}>
-          <path d="M830,360 L960,360 Q1060,365 1150,385 L1150,630 L830,630 Z" className={`${styles.hall} ${styles.shape}`} />
+          <path d="M830,360 L960,360 Q1060,365 1150,385 L1150,610 L830,610 Z" className={`${styles.hall} ${styles.shape}`} />
           <rect x={960} y={388} width={100} height={40} rx={5} className={styles.other} />
           <text x={1010} y={409} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
             {labels.guard}
