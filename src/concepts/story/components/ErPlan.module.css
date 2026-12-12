@@ -19,7 +19,7 @@
   font-family: inherit;
 }
 
-.floor { fill: #cfe5df; }
+.floor { fill: #cfe5df; stroke: #cfe5df; stroke-width: 2; }
 .hall { fill: #cfe5df; stroke: var(--h-purple, #6f4691); stroke-width: 3; }
 .main { fill: #fff; stroke: var(--h-purple, #6f4691); stroke-width: 3; }
 .special { fill: var(--h-lilac, #efe7f6); stroke: var(--h-purple, #6f4691); stroke-width: 3; }
