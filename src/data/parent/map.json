@@ -58,6 +58,34 @@
       "calm": "שקט",
       "medium": "בינוני",
       "busy": "עמוס"
+    },
+    "plan": {
+      "title": "תרשים המלר\"ד",
+      "hint": "לוחצים על חדר כדי לקרוא עליו",
+      "disclaimer": "להמחשה בלבד. להכוונה בפועל, פונים לצוות",
+      "labels": {
+        "entrance": "כניסה",
+        "guard": "שומר",
+        "cardiology": "קרדיולוגיה",
+        "reception": "מזכירות",
+        "clinics": "מרפאות",
+        "stay": "חדר השהייה",
+        "clinicsWaiting": "חדר המתנה מרפאות",
+        "clinicsWaitingNote": "(ריק כרגע)",
+        "clinicsDesk": "מזכירות מרפאה",
+        "elevators": "מעליות",
+        "stairs": "מדרגות",
+        "triage": "חדר טריאז'",
+        "treatment1": "חדר טיפולים 1",
+        "treatment2": "חדר טיפולים 2",
+        "shock": "חדר הלם והחייאה",
+        "special": "חדר מיוחד",
+        "cast": "חדר גבס",
+        "nurses": "תחנת אחות",
+        "store": "מחסן",
+        "corridor": "מסדרון",
+        "mobileXray": "רנטגן נייד"
+      }
     }
   },
   "en": {

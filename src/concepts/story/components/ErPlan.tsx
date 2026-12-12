@@ -1,0 +1,175 @@
+import { useEffect, useRef, type KeyboardEvent } from 'react'
+import { PLAN_VIEW, planFloor, planRooms, type PlanRoom } from '../../../data/erPlan'
+import styles from './ErPlan.module.css'
+
+/** label size in plan units: at the smallest width of the plan (960px) this is 15px */
+const FS = 26
+
+/** Words of a label broken into lines that fit the room. */
+function lines(text: string, width: number): string[] {
+  const out: string[] = []
+  let cur = ''
+  for (const word of text.split(' ')) {
+    const next = cur ? `${cur} ${word}` : word
+    if (cur && next.length * FS * 0.56 > width - 16) {
+      out.push(cur)
+      cur = word
+    } else cur = next
+  }
+  if (cur) out.push(cur)
+  return out
+}
+
+function Label({ x, y, w, h, text, className }: { x: number; y: number; w: number; h: number; text: string; className?: string }) {
+  const ls = lines(text, w)
+  const top = y + h / 2 - ((ls.length - 1) * FS * 1.2) / 2
+  return (
+    <>
+      {ls.map((l, i) => (
+        <text key={i} x={x + w / 2} y={top + i * FS * 1.2} className={className} fontSize={FS} textAnchor="middle" dominantBaseline="middle">
+          {l}
+        </text>
+      ))}
+    </>
+  )
+}
+
+interface Props {
+  /** the plan's own words (`plan.labels` in parent/map.json) */
+  labels: Record<string, string>
+  /** the names of the map areas, for rooms that belong to one */
+  areaNames: Record<string, string>
+  /** the area chosen on the plan or in the list, highlighted */
+  selected?: string
+  onSelect: (area: string) => void
+  title: string
+}
+
+/**
+ * The plan of the ER: rooms and corridors from src/data/erPlan.ts. A room
+ * that belongs to a map area is a button: it opens that area's card.
+ */
+export function ErPlan({ labels, areaNames, selected, onSelect, title }: Props) {
+  const nameOf = (r: PlanRoom) => (r.label ? labels[r.label] : r.area ? areaNames[r.area] : undefined)
+  const press = (area: string) => (e: KeyboardEvent) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault()
+      onSelect(area)
+    }
+  }
+  const areaProps = (area: string, name: string) => ({
+    role: 'button',
+    tabIndex: 0,
+    'aria-label': name,
+    'aria-pressed': selected === area,
+    className: styles.tap,
+    onClick: () => onSelect(area),
+    onKeyDown: press(area),
+  })
+
+  // on a narrow screen the plan scrolls sideways: open it with the entrance in the middle
+  const scroller = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const el = scroller.current
+    if (!el || el.scrollWidth <= el.clientWidth) return
+    const entrance = (990 / PLAN_VIEW.w) * el.scrollWidth - el.clientWidth / 2
+    const rtl = getComputedStyle(el).direction === 'rtl'
+    el.scrollLeft = rtl ? entrance - (el.scrollWidth - el.clientWidth) : entrance
+  }, [])
+
+  return (
+    <div className={styles.scroll} ref={scroller}>
+      <svg viewBox={`0 0 ${PLAN_VIEW.w} ${PLAN_VIEW.h}`} className={styles.plan} role="group" aria-label={title}>
+        {planFloor.map((f, i) => (
+          <rect key={i} x={f.x} y={f.y} width={f.w} height={f.h} className={styles.floor} />
+        ))}
+
+        {/* the entrance hall with the glass arc, the guard and the reception desk */}
+        <g {...areaProps('entrance', areaNames.entrance)} data-on={selected === 'entrance' || undefined}>
+          <path d="M830,360 L960,360 Q1200,390 1350,600 L1350,630 L830,630 Z" className={styles.hall} />
+          <path d="M1070,375 Q1250,430 1345,595 L1290,630 Q1210,500 1080,460 Z" className={styles.other} />
+          <text x={1210} y={505} fontSize={FS} textAnchor="middle" className={styles.textOther} transform="rotate(38 1210 505)">
+            {labels.cardiology}
+          </text>
+          <rect x={960} y={388} width={100} height={40} rx={5} className={styles.other} />
+          <text x={1010} y={409} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
+            {labels.guard}
+          </text>
+          <path d="M838,540 L962,540 Q980,540 980,558 L980,577 L838,577 Z" className={styles.counter} />
+          {[853, 880, 925, 952].map((cx) => (
+            <circle key={cx} cx={cx} cy={522} r={10} className={styles.seatGuest} />
+          ))}
+          {[875, 937].map((cx) => (
+            <circle key={cx} cx={cx} cy={594} r={10} className={styles.seat} />
+          ))}
+          <text x={945} y={620} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textMain}>
+            {labels.reception}
+          </text>
+        </g>
+        <text x={990} y={335} fontSize={FS + 6} textAnchor="middle" className={styles.entrance}>
+          {labels.entrance} ↓
+        </text>
+
+        {planRooms.map((r, i) => {
+          const name = nameOf(r)
+          const box = (
+            <>
+              <rect x={r.x} y={r.y} width={r.w} height={r.h} rx={6} className={styles[r.kind]} />
+              {name && (r.kind === 'wc' && r.w < 90 ? (
+                <text x={r.x + r.w / 2} y={r.y + r.h / 2} fontSize={FS} textAnchor="middle" dominantBaseline="middle" aria-hidden>
+                  🚻
+                </text>
+              ) : (
+                <Label x={r.x} y={r.y} w={r.w} h={r.h} text={name} className={r.kind === 'main' || r.kind === 'special' ? styles.textMain : r.kind === 'wc' ? styles.textWc : styles.textOther} />
+              ))}
+              {r.label === 'clinicsWaiting' && (
+                <text x={r.x + r.w / 2} y={r.y + r.h / 2 + FS * 1.5} fontSize={FS} textAnchor="middle" className={styles.textOther}>
+                  {labels.clinicsWaitingNote}
+                </text>
+              )}
+            </>
+          )
+          return r.area ? (
+            <g key={i} {...areaProps(r.area, name ?? areaNames[r.area])} data-on={selected === r.area || undefined}>
+              {box}
+            </g>
+          ) : (
+            <g key={i}>{box}</g>
+          )
+        })}
+
+        {/* the nurses' station: an open counter with chairs */}
+        <path d="M1117,885 L1151,885 L1151,1040 L1117,1040 Z" className={styles.counter} />
+        {[915, 962, 1009].map((cy) => (
+          <circle key={cy} cx={1175} cy={cy} r={11} className={styles.seat} />
+        ))}
+        <text x={1160} y={1092} fontSize={FS} textAnchor="middle" className={styles.textMain}>
+          {labels.nurses}
+        </text>
+
+        {/* the mobile X-ray parks in the corridor */}
+        <rect x={1460} y={1132} width={44} height={44} rx={8} className={styles.xray} />
+        <text x={1482} y={1155} fontSize={FS} textAnchor="middle" dominantBaseline="middle" aria-hidden>
+          🩻
+        </text>
+        <text x={1390} y={1158} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textMain}>
+          {labels.mobileXray}
+        </text>
+        <text x={870} y={1160} fontSize={FS} textAnchor="middle" className={styles.corridor}>
+          {labels.corridor}
+        </text>
+
+        {planRooms
+          .filter((r) => r.num)
+          .map((r) => (
+            <g key={`n${r.num}`} aria-hidden>
+              <circle cx={r.x + r.w - 3} cy={r.y + 3} r={22} className={styles.badge} />
+              <text x={r.x + r.w - 3} y={r.y + 4} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.badgeText}>
+                {r.num}
+              </text>
+            </g>
+          ))}
+      </svg>
+    </div>
+  )
+}

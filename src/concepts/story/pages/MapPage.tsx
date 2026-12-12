@@ -1,6 +1,6 @@
 import { useLocation } from 'react-router-dom'
 import { keyed } from '../../../lib/keyed'
-import type { CSSProperties } from 'react'
+import { useState, type CSSProperties } from 'react'
 import { Scene, Bubble } from '../components/kit'
 import { loadLabels } from '../../../data/map'
 import { parentMapAreas, parentLoadLabel } from '../../../data/parent/map'
@@ -9,6 +9,8 @@ import homeTexts from '../../../data/parent/home.json'
 import { useI18n } from '../../../hooks/useI18n'
 import type { MapArea } from '../../../data/types'
 import { LineIcon } from '../../../components/LineIcon'
+import { ErPlan } from '../components/ErPlan'
+import mapTexts from '../../../data/parent/map.json'
 import styles from '../pages.module.css'
 
 const roomTint: Record<MapArea['load'], string> = {
@@ -29,6 +31,16 @@ export function MapPage() {
   const from = (useLocation().state as { from?: string } | null)?.from
   const cameFrom = from && from !== '/' ? from : undefined
   const tx = keyed(homeTexts[lang], 'parent/home').mapPage
+  const areas = parentMapAreas(lang)
+  // the plan's words: Hebrew until the other languages are translated
+  type PlanTexts = { title: string; hint: string; disclaimer: string; labels: Record<string, string> }
+  const planAll = mapTexts as unknown as Record<string, { plan?: PlanTexts }>
+  const plan = keyed((planAll[lang].plan ?? planAll.he.plan) as PlanTexts, 'parent/map')
+  const [chosen, setChosen] = useState<string>()
+  const choose = (id: string) => {
+    setChosen(id)
+    document.getElementById(`area-${id}`)?.scrollIntoView({ block: 'center' })
+  }
   return (
     <div dir={dir} lang={lang} className={styles.trailLook} style={{ textAlign: 'start' }}>
     <Scene back={cameFrom} title={t('ui.tiles.map.title')} subtitle={tx.subtitle}>
@@ -36,13 +48,28 @@ export function MapPage() {
         <Bubble>{tx.bubble}</Bubble>
       </div>
 
+      <section aria-labelledby="er-plan-title" style={{ marginBottom: 'var(--space-5)' }}>
+        <h2 id="er-plan-title" className={styles.roomName}>{plan.title}</h2>
+        <p className={styles.planHint}>{plan.hint}</p>
+        <ErPlan
+          title={plan.title}
+          labels={plan.labels}
+          areaNames={Object.fromEntries(areas.map((a) => [a.id, a.name]))}
+          selected={chosen}
+          onSelect={choose}
+        />
+        <p className={styles.planHint}>{plan.disclaimer}</p>
+      </section>
+
       <div className={styles.rooms}>
-        {parentMapAreas(lang).map((area) => {
+        {areas.map((area) => {
           const load = loadLabels[area.load]
           return (
             <article
               key={area.id}
+              id={`area-${area.id}`}
               className={styles.room}
+              data-chosen={chosen === area.id || undefined}
               style={{ '--roomTint': roomTint[area.load] } as CSSProperties}
             >
               <div className={styles.roomTop}>

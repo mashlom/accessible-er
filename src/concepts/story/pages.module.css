@@ -2034,3 +2034,14 @@ button.dest {
 :global(html[data-a11y-contrast]) .procSheetHandle span {
   background-color: currentColor !important;
 }
+
+/* the ER plan above the rooms */
+.planHint {
+  margin: 6px 0 10px;
+  font-size: 15px;
+  color: #5a5348;
+}
+.room[data-chosen] {
+  outline: 3px solid #c2410c;
+  outline-offset: 2px;
+}
