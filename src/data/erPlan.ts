@@ -42,7 +42,7 @@ export const planRooms: PlanRoom[] = [
   { x: 845, y: 870, w: 165, h: 150, kind: 'main', area: 'triage' },
   { x: 690, y: 1210, w: 145, h: 200, kind: 'main', label: 'treatment2', area: 'treatment' },
   { x: 835, y: 1210, w: 175, h: 200, kind: 'main', label: 'shock', area: 'treatment' },
-  { x: 1230, y: 870, w: 140, h: 236, kind: 'staff', area: 'doctor' },
+  { x: 1230, y: 870, w: 140, h: 236, kind: 'main', area: 'doctor' },
   { x: 1379, y: 870, w: 127, h: 236, kind: 'staff' },
   { x: 1515, y: 857, w: 96, h: 372, kind: 'staff', label: 'store' },
   { x: 1112, y: 1242, w: 122, h: 223, kind: 'special', area: 'quiet-room' },
