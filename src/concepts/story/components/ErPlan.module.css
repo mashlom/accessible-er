@@ -16,9 +16,9 @@
 }
 
 .floor { fill: #cfe5df; }
-.hall { fill: #cfe5df; stroke: #2f6f66; stroke-width: 3; }
-.main { fill: #fff; stroke: #2f6f66; stroke-width: 4; }
-.special { fill: #fff4d6; stroke: #2f6f66; stroke-width: 4; }
+.hall { fill: #cfe5df; stroke: var(--h-purple, #6f4691); stroke-width: 3; }
+.main { fill: #fff; stroke: var(--h-purple, #6f4691); stroke-width: 3; }
+.special { fill: #fff4d6; stroke: var(--h-purple, #6f4691); stroke-width: 3; }
 .wc { fill: #dff0f7; stroke: #5b9bb5; stroke-width: 2; }
 .staff { fill: #e2ddd3; stroke: #b9b1a3; stroke-width: 2; }
 .other { fill: #f0ebe2; stroke: #b9b1a3; stroke-width: 2; }
@@ -26,9 +26,9 @@
 .seat { fill: #fff; stroke: #8a8174; stroke-width: 2; }
 .seatGuest { fill: #e2ddd3; stroke: #8a8174; stroke-width: 2; }
 .xray { fill: #fff; stroke: #5a5348; stroke-width: 2; }
-.badge { fill: #22665e; stroke: #f7f3ec; stroke-width: 4; }
+.badge { fill: var(--h-purple, #6f4691); stroke: #f7f3ec; stroke-width: 4; }
 
-.textMain { fill: #1f3b37; font-weight: 700; }
+.textMain { fill: var(--h-ink, #0f0341); font-weight: 700; }
 .textOther { fill: #5a5348; }
 .textWc { fill: #1d5a73; }
 .badgeText { fill: #fff; font-weight: 700; }
@@ -41,6 +41,8 @@
 .tap:hover .shape { filter: brightness(0.96); }
 .tap:focus-visible .shape,
 .tap[data-on] .shape {
-  stroke: #c2410c;
-  stroke-width: 6;
+  /* Shevi's "on" look: purple edge, lilac inside */
+  fill: var(--h-lilac, #efe7f6);
+  stroke: var(--h-purple, #6f4691);
+  stroke-width: 8;
 }
