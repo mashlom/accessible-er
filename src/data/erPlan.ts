@@ -27,7 +27,6 @@ export interface PlanRoom extends PlanBox {
 export const PLAN_VIEW = { w: 1650, h: 1600 }
 
 export const planRooms: PlanRoom[] = [
-  { x: 425, y: 1105, w: 265, h: 380, kind: 'staff' },
   { x: 140, y: 60, w: 410, h: 290, kind: 'other', label: 'clinics' },
   { x: 550, y: 60, w: 270, h: 180, kind: 'other', label: 'stay' },
   { x: 680, y: 265, w: 145, h: 95, kind: 'wc', area: 'restroom' },
@@ -58,6 +57,11 @@ export const planFloor: PlanBox[] = [
   // the whole ER behind the hall: what is not a room is a corridor
   { x: 690, y: 630, w: 940, h: 860 },
   { x: 340, y: 480, w: 85, h: 1010 },
+  // the clinics' side, by the floor plan: the corridor in front of the offices,
+  // the open waiting space by the clinics' desk, and the open space 022
+  { x: 20, y: 340, w: 670, h: 140 },
+  { x: 20, y: 660, w: 320, h: 120 },
+  { x: 425, y: 1095, w: 265, h: 395 },
   { x: 300, y: 1485, w: 1330, h: 80 },
   { x: 1112, y: 870, w: 118, h: 236 },
   { x: 975, y: 630, w: 135, h: 150 },
