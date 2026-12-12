@@ -18,7 +18,7 @@
 .floor { fill: #cfe5df; }
 .hall { fill: #cfe5df; stroke: var(--h-purple, #6f4691); stroke-width: 3; }
 .main { fill: #fff; stroke: var(--h-purple, #6f4691); stroke-width: 3; }
-.special { fill: #fff4d6; stroke: var(--h-purple, #6f4691); stroke-width: 3; }
+.special { fill: var(--h-lilac, #efe7f6); stroke: var(--h-purple, #6f4691); stroke-width: 3; }
 .wc { fill: #dff0f7; stroke: #5b9bb5; stroke-width: 2; }
 .staff { fill: #e2ddd3; stroke: #b9b1a3; stroke-width: 2; }
 .other { fill: #f0ebe2; stroke: #b9b1a3; stroke-width: 2; }
