@@ -1,4 +1,4 @@
-import { useEffect, useRef, type KeyboardEvent } from 'react'
+import { useEffect, useRef, useState, type KeyboardEvent } from 'react'
 import { PLAN_VIEW, planFloor, planRooms, type PlanRoom } from '../../../data/erPlan'
 import styles from './ErPlan.module.css'
 
@@ -39,8 +39,6 @@ interface Props {
   labels: Record<string, string>
   /** the names of the map areas, for rooms that belong to one */
   areaNames: Record<string, string>
-  /** the area chosen on the plan or in the list, highlighted */
-  selected?: string
   onSelect: (area: string) => void
   title: string
 }
@@ -49,22 +47,28 @@ interface Props {
  * The plan of the ER: rooms and corridors from src/data/erPlan.ts. A room
  * that belongs to a map area is a button: it opens that area's card.
  */
-export function ErPlan({ labels, areaNames, selected, onSelect, title }: Props) {
+export function ErPlan({ labels, areaNames, onSelect, title }: Props) {
+  // the room tapped on the plan (one area can be several rooms: only the tapped one is outlined)
+  const [picked, setPicked] = useState<string>()
   const nameOf = (r: PlanRoom) => (r.label ? labels[r.label] : r.area ? areaNames[r.area] : undefined)
-  const press = (area: string) => (e: KeyboardEvent) => {
-    if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault()
-      onSelect(area)
-    }
+  const pick = (key: string, area: string) => {
+    setPicked(key)
+    onSelect(area)
   }
-  const areaProps = (area: string, name: string) => ({
+  const areaProps = (key: string, area: string, name: string) => ({
     role: 'button',
     tabIndex: 0,
     'aria-label': name,
-    'aria-pressed': selected === area,
+    'aria-pressed': picked === key,
+    'data-on': picked === key || undefined,
     className: styles.tap,
-    onClick: () => onSelect(area),
-    onKeyDown: press(area),
+    onClick: () => pick(key, area),
+    onKeyDown: (e: KeyboardEvent) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault()
+        pick(key, area)
+      }
+    },
   })
 
   // on a narrow screen the plan scrolls sideways: open it with the entrance in the middle
@@ -85,8 +89,8 @@ export function ErPlan({ labels, areaNames, selected, onSelect, title }: Props) 
         ))}
 
         {/* the entrance hall with the glass arc, the guard and the reception desk */}
-        <g {...areaProps('entrance', areaNames.entrance)} data-on={selected === 'entrance' || undefined}>
-          <path d="M830,360 L960,360 Q1200,390 1350,600 L1350,630 L830,630 Z" className={styles.hall} />
+        <g {...areaProps('entrance', 'entrance', areaNames.entrance)}>
+          <path d="M830,360 L960,360 Q1200,390 1350,600 L1350,630 L830,630 Z" className={`${styles.hall} ${styles.shape}`} />
           <path d="M1070,375 Q1250,430 1345,595 L1290,630 Q1210,500 1080,460 Z" className={styles.other} />
           <text x={1210} y={505} fontSize={FS} textAnchor="middle" className={styles.textOther} transform="rotate(38 1210 505)">
             {labels.cardiology}
@@ -114,7 +118,7 @@ export function ErPlan({ labels, areaNames, selected, onSelect, title }: Props) 
           const name = nameOf(r)
           const box = (
             <>
-              <rect x={r.x} y={r.y} width={r.w} height={r.h} rx={6} className={styles[r.kind]} />
+              <rect x={r.x} y={r.y} width={r.w} height={r.h} rx={6} className={`${styles[r.kind]} ${styles.shape}`} />
               {name && (r.kind === 'wc' && r.w < 90 ? (
                 <text x={r.x + r.w / 2} y={r.y + r.h / 2} fontSize={FS} textAnchor="middle" dominantBaseline="middle" aria-hidden>
                   🚻
@@ -130,7 +134,7 @@ export function ErPlan({ labels, areaNames, selected, onSelect, title }: Props) 
             </>
           )
           return r.area ? (
-            <g key={i} {...areaProps(r.area, name ?? areaNames[r.area])} data-on={selected === r.area || undefined}>
+            <g key={i} {...areaProps(`room${i}`, r.area, name ?? areaNames[r.area])}>
               {box}
             </g>
           ) : (

@@ -35,14 +35,12 @@
 .entrance { fill: #22665e; font-weight: 700; }
 .corridor { fill: #2f6f66; }
 
-/* a room that opens its card */
+/* a room that opens its card; only the room's own shape is outlined */
+.shape {}
 .tap { cursor: pointer; outline: none; }
-.tap:hover rect,
-.tap:hover path:first-child { filter: brightness(0.96); }
-.tap:focus-visible rect,
-.tap:focus-visible path:first-child,
-.tap[data-on] rect,
-.tap[data-on] path:first-child {
+.tap:hover .shape { filter: brightness(0.96); }
+.tap:focus-visible .shape,
+.tap[data-on] .shape {
   stroke: #c2410c;
   stroke-width: 6;
 }

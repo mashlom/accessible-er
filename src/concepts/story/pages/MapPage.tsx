@@ -55,7 +55,6 @@ export function MapPage() {
           title={plan.title}
           labels={plan.labels}
           areaNames={Object.fromEntries(areas.map((a) => [a.id, a.name]))}
-          selected={chosen}
           onSelect={choose}
         />
         <p className={styles.planHint}>{plan.disclaimer}</p>
