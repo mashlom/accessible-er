@@ -39,6 +39,8 @@ interface Props {
   labels: Record<string, string>
   /** the names of the map areas, for rooms that belong to one */
   areaNames: Record<string, string>
+  /** the number of each area, the same as on its card below */
+  areaNums: Record<string, number>
   onSelect: (area: string) => void
   title: string
 }
@@ -47,7 +49,7 @@ interface Props {
  * The plan of the ER: rooms and corridors from src/data/erPlan.ts. A room
  * that belongs to a map area is a button: it opens that area's card.
  */
-export function ErPlan({ labels, areaNames, onSelect, title }: Props) {
+export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) {
   // the room tapped on the plan (one area can be several rooms: only the tapped one is outlined)
   const [picked, setPicked] = useState<string>()
   const nameOf = (r: PlanRoom) => (r.label ? labels[r.label] : r.area ? areaNames[r.area] : undefined)
@@ -163,16 +165,14 @@ export function ErPlan({ labels, areaNames, onSelect, title }: Props) {
           {labels.corridor}
         </text>
 
-        {planRooms
-          .filter((r) => r.num)
-          .map((r) => (
-            <g key={`n${r.num}`} aria-hidden>
-              <circle cx={r.x + r.w - 3} cy={r.y + 3} r={22} className={styles.badge} />
-              <text x={r.x + r.w - 3} y={r.y + 4} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.badgeText}>
-                {r.num}
-              </text>
-            </g>
-          ))}
+        {[...planRooms.filter((r) => r.area).map((r) => ({ x: r.x + r.w - 3, y: r.y + 3, area: r.area! })), { x: 1340, y: 610, area: 'entrance' }].map((b) => (
+          <g key={`${b.x},${b.y}`} aria-hidden>
+            <circle cx={b.x} cy={b.y} r={22} className={styles.badge} />
+            <text x={b.x} y={b.y + 1} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.badgeText}>
+              {areaNums[b.area]}
+            </text>
+          </g>
+        ))}
       </svg>
     </div>
   )

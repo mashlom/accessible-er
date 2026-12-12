@@ -55,13 +55,14 @@ export function MapPage() {
           title={plan.title}
           labels={plan.labels}
           areaNames={Object.fromEntries(areas.map((a) => [a.id, a.name]))}
+          areaNums={Object.fromEntries(areas.map((a, i) => [a.id, i + 1]))}
           onSelect={choose}
         />
         <p className={styles.planHint}>{plan.disclaimer}</p>
       </section>
 
       <div className={styles.rooms}>
-        {areas.map((area) => {
+        {areas.map((area, i) => {
           const load = loadLabels[area.load]
           return (
             <article
@@ -76,7 +77,7 @@ export function MapPage() {
                   <LineIcon id={`area-${area.id}`} emoji={area.emoji} size={22} />
                 </span>
                 <div>
-                  <h2 className={styles.roomName}>{area.name}</h2>
+                  <h2 className={styles.roomName}><span className={styles.roomNum} aria-hidden>{i + 1}</span>{area.name}</h2>
                   <span className={styles.loadBadge} style={{ color: load.color }}>
                     <span aria-hidden style={{ display: 'inline-flex' }}><LineIcon id={`load-${area.load}`} size={16} /></span>
                     {parentLoadLabel(lang, area.load)}

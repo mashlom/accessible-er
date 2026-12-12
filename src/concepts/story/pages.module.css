@@ -2045,3 +2045,17 @@ button.dest {
   outline: 3px solid #c2410c;
   outline-offset: 2px;
 }
+/* the area's number, the same as on the plan */
+.roomNum {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  margin-inline-end: 8px;
+  border-radius: 50%;
+  background: #22665e;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  vertical-align: middle;
+}

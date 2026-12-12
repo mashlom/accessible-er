@@ -22,8 +22,6 @@ export interface PlanRoom extends PlanBox {
   label?: string
   /** the map area (src/data/map.ts) a tap on the room opens */
   area?: string
-  /** the number of the room on Hagit's sketch */
-  num?: number
 }
 
 export const PLAN_VIEW = { w: 1650, h: 1500 }
@@ -40,18 +38,18 @@ export const planRooms: PlanRoom[] = [
   { x: 1110, y: 630, w: 170, h: 145, kind: 'staff' },
   { x: 1290, y: 630, w: 200, h: 145, kind: 'staff' },
   { x: 425, y: 890, w: 260, h: 205, kind: 'wc', area: 'restroom' },
-  { x: 690, y: 870, w: 155, h: 225, kind: 'main', label: 'treatment1', area: 'treatment', num: 2 },
-  { x: 845, y: 870, w: 165, h: 150, kind: 'main', label: 'triage', area: 'triage', num: 1 },
-  { x: 690, y: 1210, w: 145, h: 200, kind: 'main', label: 'treatment2', area: 'treatment', num: 3 },
-  { x: 835, y: 1210, w: 175, h: 200, kind: 'main', label: 'shock', area: 'treatment', num: 4 },
+  { x: 690, y: 870, w: 155, h: 225, kind: 'main', label: 'treatment1', area: 'treatment' },
+  { x: 845, y: 870, w: 165, h: 150, kind: 'main', area: 'triage' },
+  { x: 690, y: 1210, w: 145, h: 200, kind: 'main', label: 'treatment2', area: 'treatment' },
+  { x: 835, y: 1210, w: 175, h: 200, kind: 'main', label: 'shock', area: 'treatment' },
   { x: 1230, y: 870, w: 140, h: 236, kind: 'staff', area: 'doctor' },
   { x: 1379, y: 870, w: 127, h: 236, kind: 'staff' },
   { x: 1515, y: 857, w: 96, h: 372, kind: 'staff', label: 'store' },
-  { x: 1112, y: 1242, w: 122, h: 223, kind: 'special', label: 'special', area: 'quiet-room', num: 5 },
+  { x: 1112, y: 1242, w: 122, h: 223, kind: 'special', area: 'quiet-room' },
   { x: 1248, y: 1198, w: 56, h: 70, kind: 'wc', area: 'restroom' },
   { x: 1304, y: 1194, w: 123, h: 83, kind: 'staff' },
   { x: 1296, y: 1299, w: 175, h: 166, kind: 'staff' },
-  { x: 1471, y: 1242, w: 131, h: 223, kind: 'main', label: 'cast', area: 'treatment', num: 6 },
+  { x: 1471, y: 1242, w: 131, h: 223, kind: 'main', label: 'cast', area: 'treatment' },
 ]
 
 /** corridors and halls */
