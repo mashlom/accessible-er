@@ -55,10 +55,8 @@ export const planRooms: PlanRoom[] = [
 /** corridors and halls */
 export const planFloor: PlanBox[] = [
   { x: 300, y: 1485, w: 1330, h: 80 },
-  { x: 835, y: 500, w: 145, h: 130 },
   { x: 1112, y: 870, w: 118, h: 236 },
   { x: 975, y: 630, w: 135, h: 150 },
-  { x: 830, y: 360, w: 520, h: 140 },
   { x: 820, y: 775, w: 795, h: 95 },
   { x: 1010, y: 870, w: 102, h: 610 },
   { x: 690, y: 1095, w: 422, h: 115 },

@@ -38,6 +38,7 @@
 /* a room that opens its card; only the room's own shape is outlined */
 .shape {}
 .tap { cursor: pointer; outline: none; }
+.tap:focus { outline: none; }
 .tap:hover .shape { filter: brightness(0.96); }
 .tap:focus-visible .shape,
 .tap[data-on] .shape {
