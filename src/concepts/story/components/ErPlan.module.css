@@ -9,10 +9,10 @@
 }
 .logo {
   position: absolute;
-  top: 10px;
-  right: 10px;
+  top: 12px;
+  right: 12px;
   z-index: 1;
-  height: 44px;
+  height: 88px;
   width: auto;
   pointer-events: none;
 }
