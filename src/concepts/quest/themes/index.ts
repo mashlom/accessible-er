@@ -122,6 +122,10 @@ export interface WorldDesign {
       finale: Omit<Slot, 'h'>
       /** The trail from the last station to the ending: its end, and the control points relative to start / end */
       finaleTrail: { end: Pt; c1: Pt; c2: Pt }
+      /** with one station or none: the ending's own spot (on the path), and the group is not moved to the middle */
+      finaleFew?: { x: number; y: number; w: number; badge: Pt }
+      /** with one station: its own place (then the ending at finaleFew) */
+      stationFew?: { cx: number; top: number; visible: number; badge: Pt }
       vars: Scene['vars']
     }
   }

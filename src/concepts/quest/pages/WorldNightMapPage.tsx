@@ -157,20 +157,22 @@ function landscapeScene(design: WorldDesign, images: string[]): Scene {
   const first = Math.max(0, places.length - n)
   const slots: Slot[] = []
   for (let k = 0; k < n; k++) {
-    const pl = places[first + k]
+    const pl = n === 1 && spec.finaleFew && spec.stationFew ? spec.stationFew : places[first + k]
     const f = shapeOf(design, images[k])
     const w = pl.visible / f.visible
     const h = w / f.aspect
     slots.push({ x: pl.cx - w / 2, y: pl.top - f.lift * h, w, h, badge: pl.badge })
   }
   // the ending: in landscape the first stage's start, mirrored across the scene
-  slots.push({ ...spec.finale, h: spec.finale.w / shapeOf(design, images[n]).aspect })
+  const few = n <= 1 && spec.finaleFew
+  const fin = few || spec.finale
+  slots.push({ ...fin, h: fin.w / shapeOf(design, images[n]).aspect })
 
   // fewer stations than places: the stations and the ending only fill the left part of the scene, so the whole
   // group moves to the middle of the screen (the spacing between them stays). With every place taken it spans
   // the scene already, and stays as designed.
   let dx = 0
-  if (n < places.length) {
+  if (n < places.length && !few) {
     const fin = slots[n]
     const finVisible = fin.w * shapeOf(design, images[n]).visible
     const lefts = [Math.max(0, fin.x + (fin.w - finVisible) / 2)]
