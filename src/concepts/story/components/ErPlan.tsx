@@ -112,11 +112,12 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           <rect key={i} x={f.x} y={f.y} width={f.w} height={f.h} className={styles.floor} />
         ))}
 
-        {/* the entrance hall with the glass arc, the guard and the reception desk */}
+        {/* the entrance hall with the glass arc, the reception desk, and the guard
+            on the left of whoever comes in (on the right of the drawing) */}
         <g {...areaProps('entrance', 'entrance', areaNames.entrance)}>
           <path d={HALL} className={`${styles.hall} ${styles.shape}`} />
-          <rect x={850} y={392} width={100} height={40} rx={5} className={styles.other} />
-          <text x={900} y={413} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
+          <rect x={1048} y={400} width={100} height={40} rx={5} className={styles.other} />
+          <text x={1098} y={421} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
             {labels.guard}
           </text>
           <path d="M838,540 L962,540 Q980,540 980,558 L980,577 L838,577 Z" className={styles.counter} />
@@ -129,7 +130,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           <Label x={830} y={448} w={320} h={60} text={areaNames.entrance} className={styles.textMain} />
         </g>
         {/* above the doors, as on the floor plan */}
-        <text x={1025} y={345} fontSize={FS + 6} textAnchor="middle" className={styles.entrance}>
+        <text x={1000} y={345} fontSize={FS + 6} textAnchor="middle" className={styles.entrance}>
           {labels.entrance} ↓
         </text>
 
