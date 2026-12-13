@@ -11,6 +11,7 @@ import { lockBodyScroll } from '../../../lib/scrollLock'
 import { PARENT_WORLD } from '../useQuestTheme'
 import { designVars, getTheme } from '../themes'
 import { WorldTopRow } from '../components/WorldTopRow'
+import { WorldNightMapPage } from './WorldNightMapPage'
 import { useMoreBelow } from '../useMoreBelow'
 import { ButtonIcon, withoutEmoji } from '../components/ButtonIcon'
 import css from '../quest.module.css'
@@ -257,9 +258,9 @@ function CelebrateSheet({ image, question, choices, stars, buttons, parent, clos
   }, [])
   const land = { '--celebrate-bg': wide ? 'var(--w-background-wide, var(--w-background))' : 'var(--w-background)' } as React.CSSProperties
   return (
-    <div className={css.celebrateLand} style={land}>
-      {/* the same top row as on the maps */}
-      <WorldTopRow />
+    <>
+      {/* the second map with its stations under the sheet, as under the stations' sheets */}
+      {theme.design ? <WorldNightMapPage underSheet /> : <div className={css.celebrateLand} style={land}><WorldTopRow /></div>}
       {/* a tap outside the sheet closes it, as on the stations' sheets */}
       <div className={css.sheetBackdrop} onClick={close}>
         <div ref={moreRef} className={`${css.sheet} ${css.stageSheet} ${css.worldSheet} ${css.celebrateSheet}`} role="dialog" aria-modal="true" aria-labelledby="celebrate-title" onClick={(e) => e.stopPropagation()}>
@@ -289,7 +290,7 @@ function CelebrateSheet({ image, question, choices, stars, buttons, parent, clos
         </div>
       </div>
       {parent && createPortal(<CelebrateParentSheet onClose={closeParent}>{parent}</CelebrateParentSheet>, document.body)}
-    </div>
+    </>
   )
 }
 
