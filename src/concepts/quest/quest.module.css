@@ -2232,8 +2232,10 @@
 }
 
 .worldSheet .pickPic {
-  width: calc(110 * var(--u));
-  height: calc(110 * var(--u));
+  /* the picture as wide as the card (a station picture is 600×440): bigger than the old square, nothing cut */
+  width: 100%;
+  height: auto;
+  aspect-ratio: 600 / 440;
   border-radius: calc(14 * var(--u));
   font-size: calc(30 * var(--u));
 }
