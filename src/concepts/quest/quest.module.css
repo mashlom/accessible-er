@@ -4158,11 +4158,12 @@ path.worldTrailLit {
 
 /* the encyclopedia's details under their heading (the hospital world) */
 .encyclopediaMore { margin-top: 0.75rem; }
-.encyclopediaMore summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+/* a list item keeps the little arrow that says it opens */
+.encyclopediaMore summary { cursor: pointer; font-weight: 700; min-height: 44px; display: list-item; padding-block: 10px; box-sizing: border-box; }
 
 /* the book's child texts on the hospital's sheets */
 .bookInfo { text-align: start; margin-top: 0.5rem; }
 /* the sheet's own sizes: the text as the world's hint, the headings a step under the sheet's title */
-.bookInfo p, .bookInfo li { margin: 0 0 0.5rem; font-size: max(calc(15 * var(--u)), 15px); line-height: 1.5; color: var(--tok-text, #222); }
+.bookInfo p, .bookInfo li { white-space: pre-line; margin: 0 0 0.5rem; font-size: max(calc(15 * var(--u)), 15px); line-height: 1.5; color: var(--tok-text, #222); }
 .bookInfoLabel { margin: 0.75rem 0 0.25rem; font-size: max(calc(15 * var(--u)), 15px); font-weight: 700; color: var(--tok-text, #111); }
 .bookInfoList { margin: 0 0 0.5rem; padding-inline-start: 1.25rem; }

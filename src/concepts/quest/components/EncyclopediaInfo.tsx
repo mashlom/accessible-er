@@ -65,17 +65,18 @@ function EncyclopediaButton({ article }: { article: Article }) {
       </button>
       {open && createPortal(
         <div className={css.sheetBackdrop} onClick={close}>
-          <div className={`${css.sheet} ${css.worldSheet}`} dir={dir} lang={lang} role="dialog" aria-modal="true" aria-label={article.title} onClick={(e) => e.stopPropagation()}>
+          <div className={`${css.sheet} ${css.stageSheet} ${css.worldSheet}`} dir={dir} lang={lang} role="dialog" aria-modal="true" aria-label={article.title} onClick={(e) => e.stopPropagation()}>
             <button ref={closeRef} type="button" className={css.sheetHandle} onClick={close} aria-label={t('ui.buttons.close')}>
               <span aria-hidden />
             </button>
-            <section className={css.sheetCard}>
-              <h2>{article.title}</h2>
+            {/* the article in the child's sheet's own look: its title, its text, no card behind */}
+            <section className={css.bookInfo}>
+              <h1 className={css.stageSheetTitle}>{article.title}</h1>
               <p>{article.text}</p>
               {/* the details (names, numbers, history) wait under their own heading, so the short text reads first */}
               {article.more && (
                 <details className={css.encyclopediaMore}>
-                  <summary>{t('ui.labels.book.more')}</summary>
+                  <summary className={css.bookInfoLabel}>{t('ui.labels.book.more')}</summary>
                   <p>{article.more}</p>
                 </details>
               )}
