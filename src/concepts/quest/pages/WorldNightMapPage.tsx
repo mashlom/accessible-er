@@ -80,7 +80,8 @@ function portraitScene(design: WorldDesign, images: string[], screenH: number): 
     H = Math.max(screenH, Math.round(last.y + last.h + 60))
   } else {
     const needed = 130 + hmax + Math.max(0, n - 1) * STEP + 80 + fh + 60
-    H = Math.max(820, screenH, Math.round(needed))
+    // no floor over the screen's height: with one station the house stays on a short phone's screen too
+    H = Math.max(screenH, Math.round(needed))
     // flush with the right edge: the picture's cut side (12% in, on the right once mirrored) is at the edge
     const fx = 412 - fw * 0.88
     const fy = H - fh - 60
