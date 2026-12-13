@@ -262,3 +262,15 @@
   color: #b3261e;
   text-align: center;
 }
+
+/* the Laniado heart at the end of the purple head, on a white round so its colours stay clear */
+.cardLogo {
+  margin-inline-start: auto;
+  flex: none;
+  width: 52px;
+  height: 52px;
+  padding: 6px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 50%;
+}

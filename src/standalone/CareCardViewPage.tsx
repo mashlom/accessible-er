@@ -64,6 +64,8 @@ export function CareCardViewPage() {
               <div className={styles.cardTitle}>{heading.title}</div>
               {heading.age && <div className={styles.cardAge}>{heading.age}</div>}
             </div>
+            {/* the Laniado ER heart: the card is for this ER's staff */}
+            <img className={styles.cardLogo} src="/logos/laniado-heart.webp" alt="" />
           </div>
           <CareCardView lineIcons classes={{ rows: styles.rows, row: styles.row, label: styles.label, value: styles.value }} />
         </div>
