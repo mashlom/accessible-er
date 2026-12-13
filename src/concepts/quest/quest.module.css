@@ -4165,3 +4165,5 @@ path.worldTrailLit {
 .bookInfoList { margin: 0 0 0.5rem; padding-inline-start: 1.25rem; }
 /* the encyclopedia article: room under its title, as under the headings */
 .worldSheet.stageSheet .bookInfo .stageSheetTitle { margin-bottom: calc(10 * var(--u)); }
+/* a lone button in the row (a world without a shop): the full width */
+.celebrateSheetRow > :only-child { grid-column: 1 / -1; }

@@ -37,8 +37,8 @@ const noArrow = (text: string) => text.replace(/\s*[←→]\s*/g, ' ').trim()
 export function CelebratePage() {
   const [outcome, setOutcome] = useState<'discharge' | 'admission' | null>(null)
   const { theme } = useQuestTheme()
-  // the shop is open to everyone again (it was for the test mode only)
-  const withStore = true
+  // the shop is open to everyone; a designed world without its own shop items (the hospital) has none
+  const withStore = !theme.design || !!theme.shop
   const { t, lang } = useI18n()
   const { reset, doneProcedures } = useQuestProgress()
   const celebrateSkin = theme.stages['decision']
