@@ -4159,3 +4159,9 @@ path.worldTrailLit {
 /* the encyclopedia's details under their heading (the hospital world) */
 .encyclopediaMore { margin-top: 0.75rem; }
 .encyclopediaMore summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+
+/* the book's child texts on the hospital's sheets */
+.bookInfo { text-align: start; margin-top: 0.5rem; }
+.bookInfo p, .bookInfo li { margin: 0 0 0.5rem; font-size: 1rem; line-height: 1.5; color: var(--tok-text, #222); }
+.bookInfoLabel { margin: 0.75rem 0 0.25rem; font-size: 1rem; font-weight: 700; color: var(--tok-text, #111); }
+.bookInfoList { margin: 0 0 0.5rem; padding-inline-start: 1.25rem; }

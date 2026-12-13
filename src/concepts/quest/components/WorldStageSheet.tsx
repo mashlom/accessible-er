@@ -5,7 +5,7 @@ import { useQuestTheme } from '../useQuestTheme'
 import { useI18n } from '../../../hooks/useI18n'
 import { WorldMapPage, stationPicture, useWide } from '../pages/WorldMapPage'
 import { WorldNightMapPage } from '../pages/WorldNightMapPage'
-import { SheetInfo } from './EncyclopediaInfo'
+import { SheetInfo, StageBookInfo } from './EncyclopediaInfo'
 import { useMoreBelow } from '../useMoreBelow'
 import css from '../quest.module.css'
 
@@ -122,7 +122,7 @@ export function WorldStageSheet({ stageId, label, hint, children, isActive, onDo
             </div>
           )}
           <h1 className={css.stageSheetTitle} style={{ color: theme.accent }}>{label}</h1>
-          {(skin?.story ?? hint) && <p className={css.stageSheetHint}>{skin?.story ?? hint}</p>}
+          {theme.encyclopedia ? <StageBookInfo stageId={stageId} /> : (skin?.story ?? hint) && <p className={css.stageSheetHint}>{skin?.story ?? hint}</p>}
 
           {children}
 

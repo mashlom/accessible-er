@@ -1,6 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import encyclopedia from '../../../data/child/book/encyclopedia.json'
+import realInfo from '../../../data/child/book/real-info.json'
+import measureInfo from '../../../data/child/book/measure-info.json'
+import testsInfo from '../../../data/child/book/tests-info.json'
+import treatmentInfo from '../../../data/child/book/treatment-info.json'
 import { useI18n } from '../../../hooks/useI18n'
 import { lockBodyScroll } from '../../../lib/scrollLock'
 import { useQuestTheme } from '../useQuestTheme'
@@ -84,5 +88,61 @@ function EncyclopediaButton({ article }: { article: Article }) {
         document.body,
       )}
     </>
+  )
+}
+
+/* ---- The book's child texts on the hospital's sheets (the old "How it works" book) ---- */
+
+type Way = { what?: string; feel?: string; prepare?: string }
+type ProcInfo = Way & { canAsk?: string[]; armpit?: Way }
+type StageInfo = { meaning?: string; whatHappens?: string; challenge?: string; canAsk?: string[] }
+
+const inLang = <T,>(data: unknown, lang: string): Record<string, T> => {
+  const d = data as Record<string, Record<string, T>>
+  return d[lang] ?? d.he
+}
+
+function Asks({ items }: { items?: string[] }) {
+  const { t } = useI18n()
+  if (!items?.length) return null
+  return (
+    <>
+      <h2 className={css.bookInfoLabel}>{t('ui.tiles.requests.title')}</h2>
+      <ul className={css.bookInfoList}>{items.map((a) => <li key={a}>{a}</li>)}</ul>
+    </>
+  )
+}
+
+/** A station's sheet: what it means, what happens, what may be hard, what we can ask (the book's texts) */
+export function StageBookInfo({ stageId }: { stageId: string }) {
+  const { t, lang } = useI18n()
+  const info = inLang<StageInfo>(realInfo, lang)[stageId]
+  if (!info) return null
+  return (
+    <div className={css.bookInfo}>
+      {info.meaning && <p>{info.meaning}</p>}
+      {info.whatHappens && <><h2 className={css.bookInfoLabel}>{t('ui.labels.book.what')}</h2><p>{info.whatHappens}</p></>}
+      {info.challenge && <><h2 className={css.bookInfoLabel}>{t('ui.labels.book.feel')}</h2><p>{info.challenge}</p></>}
+      <Asks items={info.canAsk} />
+    </div>
+  )
+}
+
+/** A procedure's sheet: what happens, how it feels, how to get ready, what we can ask; null where the book has none */
+export function procBookInfo(procId: string, lang: string): ProcInfo | undefined {
+  const raw = inLang<ProcInfo>(measureInfo, lang)[procId] ?? inLang<ProcInfo>(testsInfo, lang)[procId] ?? inLang<ProcInfo>(treatmentInfo, lang)[procId]
+  // the temperature has two ways; the sheet tells the first (under the arm)
+  return raw?.armpit ? { ...raw, ...raw.armpit } : raw
+}
+
+export function ProcBookInfo({ info }: { info: ProcInfo }) {
+  const { t } = useI18n()
+  return (
+    <div className={css.bookInfo}>
+      {info.what && <><h2 className={css.bookInfoLabel}>{t('ui.labels.book.what')}</h2><p>{info.what}</p></>}
+      {info.feel && <><h2 className={css.bookInfoLabel}>{t('ui.labels.book.feel')}</h2><p>{info.feel}</p></>}
+      {info.prepare && <p>{info.prepare}</p>}
+      <Asks items={info.canAsk} />
+    </div>
   )
 }

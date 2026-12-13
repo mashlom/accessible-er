@@ -7,7 +7,7 @@ import { useQuestTheme } from '../useQuestTheme'
 import { useI18n } from '../../../hooks/useI18n'
 import { WorldMapPage } from '../pages/WorldMapPage'
 import { WorldNightMapPage } from '../pages/WorldNightMapPage'
-import { SheetInfo } from './EncyclopediaInfo'
+import { SheetInfo, ProcBookInfo, procBookInfo } from './EncyclopediaInfo'
 import { Bubbles, useWorldButtons } from './WorldStageSheet'
 import { ProcedureLineIcon } from './ProcedureLineIcon'
 import { useMoreBelow } from '../useMoreBelow'
@@ -66,6 +66,8 @@ export function WorldProcedureDetailSheet({ id }: { id: string }) {
   const variants = theme.procedureVariants?.[id] ?? procedure.storyVariants
   const steps = variants ? (variants[variant] ?? variants[0]).steps : (themedSteps ?? procedure.story)
   const narrative = theme.procedureNarratives?.[id]
+  // the hospital tells a procedure with the book's child texts in place of the story's steps
+  const bookInfo = theme.encyclopedia ? procBookInfo(id, lang) : undefined
 
   return (
     <>
@@ -90,8 +92,9 @@ export function WorldProcedureDetailSheet({ id }: { id: string }) {
           </div>
           <h1 className={css.stageSheetTitle} style={{ color: theme.accent }}>{title}</h1>
           {narrative && <p className={css.stageSheetHint}>{narrative}</p>}
+          {bookInfo && <ProcBookInfo info={bookInfo} />}
 
-          {steps && steps.length > 0 && (
+          {!bookInfo && steps && steps.length > 0 && (
             <div className={css.procBody}>
               {variants && variants.length > 1 && (
                 <div className={css.variantToggle} style={{ '--n': variants.length } as React.CSSProperties}>
