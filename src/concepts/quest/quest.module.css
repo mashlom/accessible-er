@@ -4163,3 +4163,5 @@ path.worldTrailLit {
 .bookInfo p, .bookInfo li { white-space: pre-line; margin: 0 0 0.5rem; font-size: max(calc(15 * var(--u)), 15px); line-height: 1.5; color: var(--tok-text, #222); }
 .bookInfoLabel { margin: 0.75rem 0 0.25rem; font-size: max(calc(15 * var(--u)), 15px); font-weight: 700; color: var(--tok-text, #111); }
 .bookInfoList { margin: 0 0 0.5rem; padding-inline-start: 1.25rem; }
+/* the encyclopedia article: room under its title, as under the headings */
+.worldSheet.stageSheet .bookInfo .stageSheetTitle { margin-bottom: calc(10 * var(--u)); }
