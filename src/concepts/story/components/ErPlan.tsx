@@ -92,7 +92,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
 
         {/* the entrance hall with the glass arc, the guard and the reception desk */}
         <g {...areaProps('entrance', 'entrance', areaNames.entrance)}>
-          <path d="M830,360 L960,360 Q1060,365 1150,385 L1150,610 L830,610 Z" className={`${styles.hall} ${styles.shape}`} />
+          <path d="M830,360 L960,360 Q1060,365 1150,385 L1150,640 L830,640 Z" className={`${styles.hall} ${styles.shape}`} />
           <rect x={960} y={388} width={100} height={40} rx={5} className={styles.other} />
           <text x={1010} y={409} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
             {labels.guard}
@@ -113,7 +113,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
         </text>
 
         {/* cardiology: a room of its own along the glass, beside the hall */}
-        <path d="M1150,385 Q1270,420 1350,600 L1350,630 L1150,630 Z" className={styles.other} />
+        <path d="M1150,385 Q1270,420 1350,600 L1350,640 L1150,640 Z" className={styles.other} />
         <text x={1240} y={560} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
           {labels.cardiology}
         </text>
@@ -130,7 +130,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           const name = nameOf(r)
           const box = (
             <>
-              <rect x={r.x} y={r.y} width={r.w} height={r.h} rx={6} className={`${styles[r.kind]} ${styles.shape}`} />
+              <rect x={r.x} y={r.y} width={r.w} height={r.h} className={`${styles[r.kind]} ${styles.shape}`} />
               {name && (r.kind === 'wc' && r.w < 90 ? (
                 <text x={r.x + r.w / 2} y={r.y + r.h / 2} fontSize={FS} textAnchor="middle" dominantBaseline="middle" aria-hidden>
                   🚻

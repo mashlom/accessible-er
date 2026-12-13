@@ -23,9 +23,9 @@
 .hall { fill: #cfe5df; stroke: var(--h-purple, #6f4691); stroke-width: 3; }
 .main { fill: #fff; stroke: var(--h-purple, #6f4691); stroke-width: 3; }
 .special { fill: var(--h-lilac, #efe7f6); stroke: var(--h-purple, #6f4691); stroke-width: 3; }
-.wc { fill: #dff0f7; stroke: #5b9bb5; stroke-width: 2; }
-.staff { fill: #e2ddd3; stroke: #b9b1a3; stroke-width: 2; }
-.other { fill: #f0ebe2; stroke: #b9b1a3; stroke-width: 2; }
+.wc { fill: #dff0f7; stroke: #5b9bb5; stroke-width: 3; }
+.staff { fill: #e2ddd3; stroke: #b9b1a3; stroke-width: 3; }
+.other { fill: #f0ebe2; stroke: #b9b1a3; stroke-width: 3; }
 .counter { fill: #f3eee4; stroke: #8a8174; stroke-width: 2; }
 .seat { fill: #fff; stroke: #8a8174; stroke-width: 2; }
 .seatGuest { fill: #e2ddd3; stroke: #8a8174; stroke-width: 2; }
@@ -46,8 +46,8 @@
 .tap:hover .shape { filter: brightness(0.96); }
 .tap:focus-visible .shape,
 .tap[data-on] .shape {
-  /* Shevi's "on" look: purple edge, lilac inside */
-  fill: var(--h-lilac, #efe7f6);
+  /* the chosen room: Shevi's purple edge, at the same width as every wall,
+     and a deeper lilac inside */
+  fill: #ddcdee;
   stroke: var(--h-purple, #6f4691);
-  stroke-width: 8;
 }
