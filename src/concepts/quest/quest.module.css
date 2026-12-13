@@ -4153,3 +4153,7 @@ path.worldTrailLit {
 :global(html[data-a11y-contrast]) .sheetHandle span {
   background-color: currentColor !important;
 }
+
+/* the encyclopedia's details under their heading (the hospital world) */
+.encyclopediaMore { margin-top: 0.75rem; }
+.encyclopediaMore summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }

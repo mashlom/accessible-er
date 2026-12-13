@@ -5,7 +5,7 @@ import { useQuestTheme } from '../useQuestTheme'
 import { useI18n } from '../../../hooks/useI18n'
 import { WorldMapPage, stationPicture, useWide } from '../pages/WorldMapPage'
 import { WorldNightMapPage } from '../pages/WorldNightMapPage'
-import { ParentInfo } from './ParentInfo'
+import { SheetInfo } from './EncyclopediaInfo'
 import { useMoreBelow } from '../useMoreBelow'
 import css from '../quest.module.css'
 
@@ -128,7 +128,7 @@ export function WorldStageSheet({ stageId, label, hint, children, isActive, onDo
 
           {/* the bottom of the sheet, always in view, tinted: the child's buttons and the parent's, close together */}
           <div className={css.sheetFooter}>
-            {!noParent && <ParentInfo stageId={stageId} inline />}
+            {!noParent && <SheetInfo stageId={stageId} />}
 
             <div className={css.stageSheetActions}>
               {isActive && (

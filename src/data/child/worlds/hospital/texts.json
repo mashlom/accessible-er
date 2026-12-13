@@ -1,0 +1,137 @@
+{
+  "he": {
+    "name": "בית החולים",
+    "stages": {
+      "reception": {
+        "label": "קבלה במזכירות",
+        "story": "בקבלה של המיון מקבלים מספר, והוא איתנו בכל התחנות."
+      },
+      "wait-before-triage": {
+        "label": "המתנה לאחות",
+        "story": "במיון מחכים בחדר ההמתנה עד שהאחות קוראת לנו. לפעמים יש שם הרבה אנשים ורעש."
+      },
+      "triage": {
+        "label": "בדיקה אצל האחות",
+        "story": "במיון האחות בודקת איך אנחנו מרגישים. היא שוקלת אותנו, מודדת חום, שמה אטב קטן על האצבע ושרוול רך על הזרוע."
+      },
+      "wait-doctor": {
+        "label": "המתנה לרופא",
+        "story": "במיון מחכים לרופא או לרופאה. לפעמים מחכים הרבה זמן, אבל לא שכחו אותנו."
+      },
+      "doctor": {
+        "label": "בדיקת רופא",
+        "story": "במיון הרופא או הרופאה מדברים איתנו ובודקים אותנו. בסוף הבדיקה הם יודעים מה כדאי לעשות."
+      },
+      "decision": {
+        "label": "חוזרים הביתה או נשארים בבית החולים",
+        "story": "בסוף הצוות אומר לנו מה הלאה. לרוב חוזרים הביתה, ולפעמים נשארים לישון בבית החולים כדי להמשיך לטפל בנו."
+      },
+      "tests": {
+        "label": "בדיקות",
+        "story": "במיון לפעמים צריך בדיקות, כמו בדיקת דם, בדיקת פיפי או צילום. עושים רק את הבדיקות שהרופא המליץ עליהן."
+      },
+      "treatment": {
+        "label": "טיפול במהלך הביקור",
+        "story": "במיון, אם צריך, מקבלים את הטיפול שהרופא המליץ עליו, כמו תרופה, מסכת אינהלציה או תחבושת."
+      },
+      "consult": {
+        "label": "ייעוץ מומחה",
+        "story": "במיון לפעמים מגיע עוד רופא, מומחה, לבדוק אותנו. זה לא אומר שמשהו רע. פשוט רוצים לדעת עוד."
+      },
+      "wait-results": {
+        "label": "המתנה לתוצאות",
+        "story": "אחרי הבדיקות מחכים לתשובות, ולפעמים זה לוקח זמן. כשיהיו תשובות, הרופא יבוא לספר לנו."
+      }
+    }
+  },
+  "en": {
+    "name": "Hospital",
+    "stages": {
+      "reception": {
+        "label": "Check-in at the reception desk",
+        "story": "At the ER's registration desk we get a number, and it stays with us at every station."
+      },
+      "wait-before-triage": {
+        "label": "Waiting for the nurse",
+        "story": "In the ER we wait in the waiting room until the nurse calls us. Sometimes it is busy and noisy there."
+      },
+      "triage": {
+        "label": "Check with the nurse",
+        "story": "In the ER the nurse checks how we feel. She weighs us, takes our temperature, puts a little clip on a finger and a soft cuff on the arm."
+      },
+      "wait-doctor": {
+        "label": "Waiting for the doctor",
+        "story": "In the ER we wait for the doctor. Sometimes we wait a long time, but nobody has forgotten us."
+      },
+      "doctor": {
+        "label": "Doctor's exam",
+        "story": "In the ER the doctor talks with us and checks us. At the end of the check, the doctor knows what is best to do."
+      },
+      "decision": {
+        "label": "Decision: going home or staying in hospital",
+        "story": "At the end the team tells us what comes next. Most often we go home, and sometimes we stay the night in the hospital so they can keep looking after us."
+      },
+      "tests": {
+        "label": "Tests",
+        "story": "In the ER sometimes we need tests, like a blood test, a urine test or an X-ray. We only do the tests the doctor decided on."
+      },
+      "treatment": {
+        "label": "Treatment during the visit",
+        "story": "In the ER, if we need it, we get the treatment the doctor decided on, like medicine, an inhalation or a bandage."
+      },
+      "consult": {
+        "label": "Specialist consultation",
+        "story": "In the ER sometimes another doctor, an expert, comes to check us. It doesn't mean something is wrong. They just want to know more."
+      },
+      "wait-results": {
+        "label": "Waiting for results",
+        "story": "After the tests we wait for the answers, and sometimes it takes a while. When there are answers, the doctor will come and tell us."
+      }
+    }
+  },
+  "ru": {
+    "name": "Больница",
+    "stages": {
+      "reception": {
+        "label": "Оформление в регистратуре",
+        "story": "В регистратуре приёмного покоя нам дают номер, и он с нами на всех остановках."
+      },
+      "wait-before-triage": {
+        "label": "Ожидание медсестры",
+        "story": "В приёмном покое мы ждём в зале ожидания, пока нас не позовёт медсестра. Иногда там много людей и шумно."
+      },
+      "triage": {
+        "label": "Осмотр у медсестры",
+        "story": "В приёмном покое медсестра проверяет, как мы себя чувствуем. Она взвешивает нас, измеряет температуру, надевает маленькую прищепку на палец и мягкую манжету на руку."
+      },
+      "wait-doctor": {
+        "label": "Ожидание врача",
+        "story": "В приёмном покое мы ждём врача. Иногда ждём долго, но про нас не забыли."
+      },
+      "doctor": {
+        "label": "Осмотр врача",
+        "story": "В приёмном покое врач разговаривает с нами и осматривает нас. В конце осмотра врач знает, что лучше сделать."
+      },
+      "decision": {
+        "label": "Решение: домой или госпитализация",
+        "story": "В конце врач говорит нам, что дальше. Чаще всего мы едем домой, а иногда остаёмся ночевать в больнице, чтобы нас продолжали лечить."
+      },
+      "tests": {
+        "label": "Обследования",
+        "story": "В приёмном покое иногда нужны анализы — например, анализ крови, анализ мочи или рентген. Делают только те анализы, которые назначил врач."
+      },
+      "treatment": {
+        "label": "Лечение во время визита",
+        "story": "В приёмном покое, если нужно, нам дают лечение, которое решил врач, — например, лекарство, ингаляцию или повязку."
+      },
+      "consult": {
+        "label": "Консультация специалиста",
+        "story": "В приёмном покое иногда приходит ещё один врач, специалист, чтобы нас осмотреть. Это не значит, что что-то плохо. Просто хотят узнать больше."
+      },
+      "wait-results": {
+        "label": "Ожидание результатов",
+        "story": "После анализов мы ждём результатов, и иногда это долго. Когда результаты будут готовы, врач придёт и расскажет нам."
+      }
+    }
+  }
+}

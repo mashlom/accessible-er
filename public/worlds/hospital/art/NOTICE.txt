@@ -1,0 +1,3 @@
+The hospital world's pictures (map backgrounds, stations, scenes, sheet floor, celebration, card) were
+delivered as PNG with a manifest and converted to WebP by scripts/art/import_world.py.
+Made with: Google Gemini (v2 set from Drive)

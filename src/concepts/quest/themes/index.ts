@@ -151,6 +151,8 @@ export interface QuestTheme {
   shopImage?: string
   /** The shop: paper-doll colouring pieces in public/worlds/<world>/shop/<item>.webp, the doll (doll.webp) unless
    *  the items stand on their own (the dinosaurs), and the order the items are offered in (issue #50) */
+  /** The encyclopedia's articles on the sheets, in place of the parent's button (the hospital world) */
+  encyclopedia?: boolean
   shop?: {
     doll: boolean
     items: string[]

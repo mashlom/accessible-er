@@ -7,7 +7,7 @@ import { useQuestTheme } from '../useQuestTheme'
 import { useI18n } from '../../../hooks/useI18n'
 import { WorldMapPage } from '../pages/WorldMapPage'
 import { WorldNightMapPage } from '../pages/WorldNightMapPage'
-import { ParentInfo } from './ParentInfo'
+import { SheetInfo } from './EncyclopediaInfo'
 import { Bubbles, useWorldButtons } from './WorldStageSheet'
 import { ProcedureLineIcon } from './ProcedureLineIcon'
 import { useMoreBelow } from '../useMoreBelow'
@@ -120,7 +120,7 @@ export function WorldProcedureDetailSheet({ id }: { id: string }) {
 
           {/* the bottom of the sheet, always in view, tinted: the child's buttons and the parent's, close together */}
           <div className={css.sheetFooter}>
-            <ParentInfo stageId={stageId} inline initialProc={id} />
+            <SheetInfo stageId={stageId} procId={id} />
 
             <div className={css.stageSheetActions}>
               {stageActive && (
