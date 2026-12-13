@@ -13,7 +13,7 @@
     },
     "hospital": {
       "title": "Госпитализация",
-      "what": "Иногда в больнице остаются на какое-то время. Там есть кровать и тумбочка для тебя, а у мамы или папы — кресло рядом с тобой. С тобой всегда будет взрослый из семьи. В отделении есть класс, где можно играть, учиться и мастерить, и есть игровая комната.",
+      "what": "Иногда в больнице остаются на какое-то время. Там есть кровать и тумбочка для тебя, а у мамы или папы — кресло рядом с тобой. В отделении есть класс, где можно играть, учиться и мастерить, и есть игровая комната.",
       "feel": "Сначала может быть непривычно: новое место и незнакомые звуки. Это нормально. Со временем к комнате привыкаешь, и становится легче.",
       "prepare": "Можно взять что-нибудь своё из дома: любимую игрушку, книжку, подушку. Можно спросить, как устроена комната и когда можно пойти в класс или в игровую.",
       "canAsk": [
@@ -37,7 +37,7 @@
     },
     "hospital": {
       "title": "Staying in the hospital",
-      "what": "Sometimes you stay in the hospital for a while. There is a bed and a bedside cabinet for you, and mum or dad has an armchair next to you. An adult from your family will always be with you. The ward also has a classroom where you can play, learn and make things, and there is a playroom.",
+      "what": "Sometimes you stay in the hospital for a while. There is a bed and a bedside cabinet for you, and mum or dad has an armchair next to you. The ward also has a classroom where you can play, learn and make things, and there is a playroom.",
       "feel": "At first it may feel strange: a new place and unfamiliar sounds. That is okay. Over time you get used to the room, and it gets easier.",
       "prepare": "You can bring something of your own from home: a favourite toy, a book or a pillow. You can ask how the room works, and when you can go to the classroom or the playroom.",
       "canAsk": [
@@ -61,7 +61,7 @@
     },
     "hospital": {
       "title": "שהייה בבית החולים",
-      "what": "לפעמים נשארים בבית החולים לזמן מה. יש שם מיטה וארונית בשבילך, ולאמא או לאבא יש כורסה לידך. תמיד יהיה איתך מבוגר מהמשפחה. במחלקה יש גם כיתה שאפשר לשחק בה, ללמוד וליצור, ויש משחקייה.",
+      "what": "לפעמים נשארים בבית החולים לזמן מה. יש שם מיטה וארונית בשבילך, ולאמא או לאבא יש כורסה לידך. במחלקה יש גם כיתה שאפשר לשחק בה, ללמוד וליצור, ויש משחקייה.",
       "feel": "בהתחלה זה יכול להרגיש מוזר: מקום חדש וקולות לא מוכרים. זה בסדר. עם הזמן מתרגלים לחדר, ונהיה יותר קל.",
       "prepare": "אפשר לקחת מהבית משהו שלך: צעצוע אהוב, ספר או כרית. אפשר לשאול איך החדר עובד, ומתי אפשר ללכת לכיתה או למשחקייה.",
       "canAsk": [
