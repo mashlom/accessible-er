@@ -108,7 +108,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
             {areaNames.entrance}
           </text>
         </g>
-        <text x={880} y={340} fontSize={FS + 6} textAnchor="middle" className={styles.entrance}>
+        <text x={900} y={340} fontSize={FS + 6} textAnchor="middle" className={styles.entrance}>
           {labels.entrance} ↓
         </text>
 
