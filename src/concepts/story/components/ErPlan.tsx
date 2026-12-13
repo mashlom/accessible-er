@@ -3,6 +3,7 @@ import { PLAN_VIEW, planFloor, planRooms, type PlanRoom } from '../../../data/er
 import styles from './ErPlan.module.css'
 
 /** label size in plan units: at the smallest width of the plan (960px) this is 15px */
+const HALL = 'M830,360 L960,360 Q1060,365 1150,385 L1150,640 L830,640 Z'
 const FS = 26
 
 /** Words of a label broken into lines that fit the room. */
@@ -92,7 +93,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
 
         {/* the entrance hall with the glass arc, the guard and the reception desk */}
         <g {...areaProps('entrance', 'entrance', areaNames.entrance)}>
-          <path d="M830,360 L960,360 Q1060,365 1150,385 L1150,640 L830,640 Z" className={`${styles.hall} ${styles.shape}`} />
+          <path d={HALL} className={`${styles.hall} ${styles.shape}`} />
           <rect x={960} y={388} width={100} height={40} rx={5} className={styles.other} />
           <text x={1010} y={409} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
             {labels.guard}
@@ -175,6 +176,12 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           {labels.corridor}
         </text>
 
+        {/* the chosen room's bold edge, drawn last so no neighbour's wall covers it */}
+        {picked === 'entrance' && <path d={HALL} className={styles.pickedEdge} aria-hidden />}
+        {picked?.startsWith('room') && (() => {
+          const r = planRooms[Number(picked.slice(4))]
+          return <rect x={r.x} y={r.y} width={r.w} height={r.h} className={styles.pickedEdge} aria-hidden />
+        })()}
         {[...planRooms.filter((r) => r.area).map((r) => ({ x: r.x + r.w / 2, y: r.y, area: r.area! })), { x: 990, y: 362, area: 'entrance' }].map((b) => (
           <g key={`${b.x},${b.y}`} aria-hidden>
             <circle cx={b.x} cy={b.y} r={22} className={styles.badge} />

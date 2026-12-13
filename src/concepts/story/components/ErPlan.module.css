@@ -46,8 +46,14 @@
 .tap:hover .shape { filter: brightness(0.96); }
 .tap:focus-visible .shape,
 .tap[data-on] .shape {
-  /* the chosen room: Shevi's purple edge, at the same width as every wall,
-     and a deeper lilac inside */
-  fill: #ddcdee;
+  /* the chosen room: lilac inside; its bold edge is .pickedEdge */
+  fill: var(--h-lilac, #efe7f6);
+}
+
+/* the bold purple edge of the chosen room, on top of every other line */
+.pickedEdge {
+  fill: none;
   stroke: var(--h-purple, #6f4691);
+  stroke-width: 8;
+  pointer-events: none;
 }
