@@ -6,11 +6,11 @@
   "encyclopedia": true,
   "shopImage": "/worlds/hospital/art/celebrate.webp",
   "bg": "",
-  "thumbnail": "/worlds/hospital/art/map-portrait.webp",
+  "thumbnail": "/worlds/hospital/art/thumb-bg.webp",
   "thumbnailOverlay": "/worlds/hospital/art/card.webp",
   "thumbnailPiece": {
-    "size": "500%",
-    "position": "center 2%"
+    "size": "cover",
+    "position": "center"
   },
   "accent": "#2f6fa3",
   "accentSoft": "#e6f1fa",
