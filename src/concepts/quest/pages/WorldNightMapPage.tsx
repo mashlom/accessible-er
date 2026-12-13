@@ -52,6 +52,8 @@ function portraitScene(design: WorldDesign, images: string[], screenH: number): 
   const hmax = Math.max(0, ...hs)
   // the stations are at least STEP apart vertically (more if the screen is taller)
   const STEP = 150
+  // under the last station: room for the floating buttons at the bottom of the screen ("hard for me", accessibility)
+  const FOOT = 120
   const slots: Slot[] = []
   let H: number
   let shift: number
@@ -76,15 +78,22 @@ function portraitScene(design: WorldDesign, images: string[], screenH: number): 
       const fx = 412 - fw * 0.88, fy = spec.shoreY - fh * 0.96 - shift
       slots.push({ x: fx, y: fy, w: fw, h: fh, badge: [fx + fw / 2, fy - 6], flip: spec.finaleFlip !== false })
     }
+    // the last station above the floating buttons: on a screen just tall enough it is lifted a little
     const last = slots[slots.length - 1]
-    H = Math.max(screenH, Math.round(last.y + last.h + 60))
+    const lift = Math.max(0, last.y + last.h + FOOT - screenH)
+    const prev = slots[slots.length - 2]
+    const room = prev ? Math.max(0, last.y - (prev.y + prev.h * 0.5)) : lift
+    const up = Math.min(lift, room)
+    last.y -= up
+    last.badge = [last.badge[0], last.badge[1] - up]
+    H = Math.max(screenH, Math.round(last.y + last.h + FOOT))
   } else {
-    const needed = 130 + hmax + Math.max(0, n - 1) * STEP + 80 + fh + 60
+    const needed = 130 + hmax + Math.max(0, n - 1) * STEP + 80 + fh + FOOT
     // no floor over the screen's height: with one station the house stays on a short phone's screen too
     H = Math.max(screenH, Math.round(needed))
     // flush with the right edge: the picture's cut side (12% in, on the right once mirrored) is at the edge
     const fx = 412 - fw * 0.88
-    const fy = H - fh - 60
+    const fy = H - fh - FOOT
     // room for the sea stations: from just under the title down to a bit above the house
     const top = 130
     const avail = fy - 80 - top
