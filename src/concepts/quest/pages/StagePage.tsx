@@ -100,7 +100,8 @@ export function StagePage() {
         doneIsChoice={isLastStage}
         backTo={mapOf}
       >
-        {inlineProc && inlineSteps && inlineSteps.length > 0 && (
+        {/* the hospital has no story steps on the doctor's sheet, as in the encyclopedia book */}
+        {!theme.encyclopedia && inlineProc && inlineSteps && inlineSteps.length > 0 && (
           <ol className={css.procedureSteps} style={{ color: theme.accent }}>
             {inlineSteps.map((step, i) => <li key={i}>{step}</li>)}
           </ol>
@@ -123,7 +124,8 @@ export function StagePage() {
         <h1 style={{ color: theme.accent }}>{label}</h1>
         {skin?.hint && <p className={css.stageHeroHint}>{skin.hint}</p>}
 
-        {inlineProc && inlineSteps && inlineSteps.length > 0 && (
+        {/* the hospital has no story steps on the doctor's sheet, as in the encyclopedia book */}
+        {!theme.encyclopedia && inlineProc && inlineSteps && inlineSteps.length > 0 && (
           <div className={css.procedureStoryBlock}>
             <ol className={css.procedureSteps} style={{ color: theme.accent }}>
               {inlineSteps.map((step, i) => <li key={i}>{step}</li>)}

@@ -122,9 +122,11 @@ export function WorldStageSheet({ stageId, label, hint, children, isActive, onDo
             </div>
           )}
           <h1 className={css.stageSheetTitle} style={{ color: theme.accent }}>{label}</h1>
-          {theme.encyclopedia ? <StageBookInfo stageId={stageId} /> : (skin?.story ?? hint) && <p className={css.stageSheetHint}>{skin?.story ?? hint}</p>}
-
-          {children}
+          {/* the hospital, as in the encyclopedia book: the procedures' circles first, then the stage's texts */}
+          {theme.encyclopedia ? <>{children}<StageBookInfo stageId={stageId} /></> : <>
+            {(skin?.story ?? hint) && <p className={css.stageSheetHint}>{skin?.story ?? hint}</p>}
+            {children}
+          </>}
 
           {/* the bottom of the sheet, always in view, tinted: the child's buttons and the parent's, close together */}
           <div className={css.sheetFooter}>
