@@ -1136,7 +1136,10 @@ button.dest {
   color: var(--h-ink);
 }
 .home .childWorldThumbs {
-  grid-template-columns: repeat(6, 1fr);
+  /* every shown world in one row, however many there are */
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  grid-template-columns: none;
 }
 .home .childWorldThumb {
   width: 100%;
