@@ -52,42 +52,53 @@ function portraitScene(design: WorldDesign, images: string[], screenH: number): 
   const hmax = Math.max(0, ...hs)
   // the stations are at least STEP apart vertically (more if the screen is taller)
   const STEP = 150
-  const first = places ? Math.max(0, places.length - n) : 0
-  // fixed places: tall enough that the highest one stays under the title (the picture is held at the ending, at
-  // the bottom, so a taller scene moves the picture, and the places on it, down)
-  const needed = places && n > 0
-    ? 1090 - places[first][1] + hmax / 2 + 0.04 * fh
-    : 130 + hmax + Math.max(0, n - 1) * STEP + 80 + fh + 60
-  const H = Math.max(820, screenH, Math.round(needed))
-  // flush with the right edge: the picture's cut side (12% in, on the right once mirrored) is at the edge
-  const fx = 412 - fw * 0.88
-  const fy = H - fh - 60
-  // room for the sea stations: from just under the title down to a bit above the house
-  const top = 130
-  const avail = fy - 80 - top
-
-  // the picture's units to the scene's: the background is moved by `shift` (below), so a point on it moves too
-  const shiftOf = () => spec.shoreY - (fy + fh * 0.96)
   const slots: Slot[] = []
-  for (let k = 0; k < n && places; k++) {
-    const [cx, cy] = places[first + k]
-    const h = hs[k]
-    const x = cx - w / 2, y = cy - h / 2 - shiftOf()
-    slots.push({ x, y, w, h, badge: [cx, y - 6] })
+  let H: number
+  let shift: number
+  if (places) {
+    // The picture never moves: it is held as designed, with the first place just under the title. The stations
+    // take the FIRST places, and the ending stands on the path right after them (or, with every place taken, at
+    // its own place / at the shore). Fewer stations, a shorter content: it stays at the top, with no empty grass
+    // over it, and a tall screen gets the rest of the path under it.
+    shift = places[0][1] - hmax / 2 - 130
+    for (let k = 0; k < n; k++) {
+      const [cx, cy] = places[k]
+      const h = hs[k]
+      const x = cx - w / 2, y = cy - h / 2 - shift
+      slots.push({ x, y, w, h, badge: [cx, y - 6] })
+    }
+    const spot = n < places.length ? places[n] : spec.finalePlace
+    if (spot) {
+      const fx = spot[0] - fw / 2, fy = spot[1] - fh / 2 - shift
+      slots.push({ x: fx, y: fy, w: fw, h: fh, badge: [spot[0], fy - 6] })
+    } else {
+      // the house at the shore, on the right edge (its cut side, 12% in, at the edge once mirrored)
+      const fx = 412 - fw * 0.88, fy = spec.shoreY - fh * 0.96 - shift
+      slots.push({ x: fx, y: fy, w: fw, h: fh, badge: [fx + fw / 2, fy - 6], flip: spec.finaleFlip !== false })
+    }
+    const last = slots[slots.length - 1]
+    H = Math.max(screenH, Math.round(last.y + last.h + 60))
+  } else {
+    const needed = 130 + hmax + Math.max(0, n - 1) * STEP + 80 + fh + 60
+    H = Math.max(820, screenH, Math.round(needed))
+    // flush with the right edge: the picture's cut side (12% in, on the right once mirrored) is at the edge
+    const fx = 412 - fw * 0.88
+    const fy = H - fh - 60
+    // room for the sea stations: from just under the title down to a bit above the house
+    const top = 130
+    const avail = fy - 80 - top
+    for (let k = 0; k < n; k++) {
+      const h = hs[k]
+      const y = n === 1 ? top + (avail - h) / 2 : top + k * ((avail - hmax) / (n - 1))
+      // the last station is on the left, so the house on the right has the shore to itself
+      const left = (n - 1 - k) % 2 === 0
+      const x = n === 1 ? 20 : left ? -20 : 412 - w + 20
+      slots.push({ x, y, w, h, badge: [x + w / 2, y - 6] })
+    }
+    slots.push({ x: fx, y: fy, w: fw, h: fh, badge: [fx + fw / 2, fy - 6], flip: spec.finaleFlip !== false })
+    // the house stands at the very edge of the land: the shore meets its foot
+    shift = spec.shoreY - (fy + fh * 0.96)
   }
-  for (let k = 0; k < n && !places; k++) {
-    const h = hs[k]
-    const y = n === 1 ? top + (avail - h) / 2 : top + k * ((avail - hmax) / (n - 1))
-    // the last station is on the left, so the house on the right has the shore to itself
-    const left = (n - 1 - k) % 2 === 0
-    const x = n === 1 ? 20 : left ? -20 : 412 - w + 20
-    slots.push({ x, y, w, h, badge: [x + w / 2, y - 6] })
-  }
-  slots.push({ x: fx, y: fy, w: fw, h: fh, badge: [fx + fw / 2, fy - 6], flip: spec.finaleFlip !== false })
-
-  // the house stands at the very edge of the land: at the right edge the shore meets the foot of the
-  // house, while the pier to its left (where the shore runs lower) reaches over the water
-  const shift = spec.shoreY - (fy + fh * 0.96)
 
   const dots: Pt[][] = []
   for (let k = 0; k < slots.length - 1; k++) {

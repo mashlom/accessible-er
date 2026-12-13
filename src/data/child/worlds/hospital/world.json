@@ -537,7 +537,11 @@
           "--star": 30,
           "--title-bg": "rgba(37, 85, 110, 0.55)",
           "--bg-y": -300
-        }
+        },
+        "finalePlace": [
+          300,
+          880
+        ]
       },
       "landscape": {
         "places": [
