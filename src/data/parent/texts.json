@@ -195,7 +195,7 @@
       "blood-test": {
         "title": "בדיקת דם",
         "duration": "t2-5",
-        "who": "אחות או טכנאי מעבדה",
+        "who": "אחות או רופא",
         "what": "לוקחים קצת דם מהיד, בדרך כלל עם מחט דקה. לפני כן אפשר לשים משחה שמפחיתה את התחושה. בדרך כלל, כשלוקחים דם, מכניסים לווריד צינורית רכה (קטטר), כדי שלא יצטרכו לדקור שוב את היד אם יהיה צריך לתת תרופה בעירוי.",
         "feel": "כואב קצת לרגע. יש מגע: גומייה על הזרוע ודקירה. דקירה קצרה, כמו צביטה קטנה. לפני כן שמים על הזרוע גומייה שלוחצת קצת, כדי שיהיה קל יותר למצוא את הווריד.",
         "prepare": "לבקש מראש משחה שמרדימה את העור. לסכם עם הילד על מה מסתכלים במקום על היד: סרטון, ההורה, או משקפי מציאות מדומה.",
@@ -551,7 +551,7 @@
       "blood-test": {
         "title": "Blood test",
         "duration": "t2-5",
-        "who": "A nurse or a lab technician",
+        "who": "A nurse or a doctor",
         "what": "A little blood is taken from the arm, usually with a thin needle. Before that, a cream that dulls the feeling can be put on. Usually, when blood is taken, a soft tube (a catheter) is put into the vein, so the arm won't need another needle if medicine has to be given through a drip.",
         "feel": "Hurts a little for a moment. Touch: a band on the arm and a poke. A short prick, like a small pinch. First a rubber band goes around the arm and presses a little, so the vein is easier to find.",
         "prepare": "Ask for numbing cream in advance. Agree with your child where they will look instead of at the arm: a video, you, or virtual reality (VR) glasses.",
@@ -908,7 +908,7 @@
       "blood-test": {
         "title": "Анализ крови",
         "duration": "t2-5",
-        "who": "Медсестра, медбрат или лаборант",
+        "who": "Медсестра, медбрат или врач",
         "what": "Из руки берут немного крови, обычно тонкой иглой. Перед этим можно нанести крем, который уменьшает ощущения. Обычно при анализе крови в вену ставят мягкую трубочку (катетер), чтобы потом не колоть руку снова, если понадобится вводить лекарство через капельницу.",
         "feel": "Немного больно на секунду. Прикосновение: резинка на руке и укол. Короткий укол, как маленький щипок. Сначала на руку надевают жгут, он немного давит, чтобы легче было найти вену.",
         "prepare": "Заранее попросить обезболивающий крем. Договориться с ребёнком, куда смотреть вместо руки: на видео, на родителя или в очки виртуальной реальности.",
