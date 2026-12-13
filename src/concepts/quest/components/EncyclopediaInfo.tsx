@@ -106,13 +106,15 @@ const inLang = <T,>(data: unknown, lang: string): Record<string, T> => {
   return d[lang] ?? d.he
 }
 
-function Asks({ items }: { items?: string[] }) {
+/** "what we can ask": the book's "you can…" line (how to get ready) opens it, then the list */
+function Asks({ items, intro }: { items?: string[]; intro?: string }) {
   const { t } = useI18n()
-  if (!items?.length) return null
+  if (!items?.length && !intro) return null
   return (
     <>
       <h2 className={css.bookInfoLabel}>{t('ui.tiles.requests.title')}</h2>
-      <ul className={css.bookInfoList}>{items.map((a) => <li key={a}>{a}</li>)}</ul>
+      {intro && <p>{intro}</p>}
+      {!!items?.length && <ul className={css.bookInfoList}>{items.map((a) => <li key={a}>{a}</li>)}</ul>}
     </>
   )
 }
@@ -150,8 +152,7 @@ export function ProcBookInfo({ info }: { info: ProcInfo }) {
     <div className={css.bookInfo}>
       {info.what && <><h2 className={css.bookInfoLabel}>{t('ui.labels.book.what')}</h2><p>{info.what}</p></>}
       {info.feel && <><h2 className={css.bookInfoLabel}>{t('ui.labels.book.feel')}</h2><p>{info.feel}</p></>}
-      {info.prepare && <p>{info.prepare}</p>}
-      <Asks items={info.canAsk} />
+      <Asks items={info.canAsk} intro={info.prepare} />
     </div>
   )
 }
