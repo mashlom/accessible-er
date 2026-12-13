@@ -83,7 +83,9 @@
         "clinicsCorridor": "מסדרון מרפאות",
         "toReception": "לקבלה",
         "headNurse": "חדר אחות אחראית",
-        "manager": "חדר מנהלת"
+        "manager": "חדר מנהלת",
+        "preAnesthesia": "טרום הרדמה",
+        "clinics": "מרפאות"
       }
     }
   },
@@ -171,7 +173,9 @@
         "clinicsCorridor": "Clinics' corridor",
         "toReception": "To reception",
         "headNurse": "Head nurse's room",
-        "manager": "Manager's room"
+        "manager": "Manager's room",
+        "preAnesthesia": "Pre-anesthesia",
+        "clinics": "Clinics"
       }
     }
   },
@@ -259,7 +263,9 @@
         "clinicsCorridor": "Коридор клиник",
         "toReception": "К регистратуре",
         "headNurse": "Кабинет старшей медсестры",
-        "manager": "Кабинет заве­дующей"
+        "manager": "Кабинет заве­дующей",
+        "preAnesthesia": "Подготовка к наркозу",
+        "clinics": "Клиники"
       }
     }
   }

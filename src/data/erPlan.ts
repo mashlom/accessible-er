@@ -32,6 +32,9 @@ export const planRooms: PlanRoom[] = [
   // and walls that continue each other sit on one line
   { x: 690, y: 270, w: 140, h: 85, kind: 'wc', area: 'restroom' },
   { x: 20, y: 480, w: 320, h: 180, kind: 'main', label: 'clinicsWaiting', area: 'outside' },
+  // the clinics along the corridor's other side (Hagit's sketch)
+  { x: 20, y: 780, w: 320, h: 220, kind: 'other', label: 'preAnesthesia' },
+  { x: 20, y: 1000, w: 320, h: 485, kind: 'other', label: 'clinics' },
   { x: 425, y: 500, w: 260, h: 145, kind: 'staff' },
   { x: 425, y: 645, w: 260, h: 145, kind: 'other', label: 'elevators' },
   { x: 685, y: 500, w: 145, h: 290, kind: 'other', label: 'stairs' },
