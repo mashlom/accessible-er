@@ -9,7 +9,8 @@ import homeTexts from '../../../data/parent/home.json'
 import { useI18n } from '../../../hooks/useI18n'
 import type { MapArea } from '../../../data/types'
 import { LineIcon } from '../../../components/LineIcon'
-import { ErPlan } from '../components/ErPlan'
+import { ErPlan, layerTint } from '../components/ErPlan'
+import { soundLabel } from '../../../data/careCard'
 import mapTexts from '../../../data/parent/map.json'
 import styles from '../pages.module.css'
 
@@ -37,6 +38,10 @@ export function MapPage() {
   const planAll = mapTexts as unknown as Record<string, { plan?: PlanTexts }>
   const plan = keyed((planAll[lang].plan ?? planAll.he.plan) as PlanTexts, 'parent/map')
   const [chosen, setChosen] = useState<string>()
+  // the plan's sensory layer: one channel at a time, pressed again it is off
+  type Channel = 'sound' | 'light' | 'smell' | 'people'
+  const [layer, setLayer] = useState<Channel>()
+  const channelName = (c: Channel) => (c === 'sound' ? soundLabel(lang) : t(`ui.text.sensoryLabels.${c}`))
   const choose = (id: string) => {
     setChosen(id)
     document.getElementById(`area-${id}`)?.scrollIntoView({ block: 'center' })
@@ -51,7 +56,28 @@ export function MapPage() {
       <section aria-labelledby="er-plan-title" style={{ marginBottom: 'var(--space-5)' }}>
         <h2 id="er-plan-title" className={styles.roomName}>{plan.title}</h2>
         <p className={styles.planHint}>{plan.hint}</p>
+        {/* the sensory layers: noise, light, smell, people (the rooms tinted by the level) */}
+        <div className={styles.planLayers} role="group" aria-label={t('ui.labels.adult.sensoryTitle')}>
+          {(['sound', 'light', 'smell', 'people'] as Channel[]).map((c) => (
+            <button key={c} type="button" className={styles.planLayer} aria-pressed={layer === c} onClick={() => setLayer(layer === c ? undefined : c)}>
+              <span aria-hidden style={{ display: 'inline-flex' }}><LineIcon id={`sense-${c}`} size={18} /></span>
+              {channelName(c)}
+            </button>
+          ))}
+        </div>
+        {layer && (
+          <p className={styles.planLegend} aria-hidden>
+            {[1, 3, 5].map((n) => (
+              <span key={n} className={styles.planLegendItem}>
+                <span className={styles.planLegendSwatch} style={{ background: layerTint(n) }} />
+                {n === 1 ? '0–1' : n === 3 ? '2–3' : '4–5'}
+              </span>
+            ))}
+            <span className={styles.planLegendItem}>/ 5</span>
+          </p>
+        )}
         <ErPlan
+          levels={layer ? Object.fromEntries(areas.map((a) => [a.id, a.sensory[layer]])) : undefined}
           title={plan.title}
           labels={plan.labels}
           areaNames={Object.fromEntries(areas.map((a) => [a.id, a.name]))}

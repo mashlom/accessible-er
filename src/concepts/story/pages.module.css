@@ -2095,3 +2095,17 @@ button.dest {
   font-weight: 700;
   cursor: pointer;
 }
+
+/* the plan's sensory layers: one chip per channel, and the legend of the tints */
+.planLayers { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+.planLayer {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 48px; padding: 0 16px;
+  border: 1.5px solid var(--h-purple, #6f4691); border-radius: 999px;
+  background: #fff; color: var(--h-purple, #6f4691);
+  font: inherit; font-size: 1rem; font-weight: 600; cursor: pointer;
+}
+.planLayer[aria-pressed='true'] { background: var(--h-purple, #6f4691); color: #fff; }
+.planLegend { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 0 0 10px; font-size: 1rem; }
+.planLegendItem { display: inline-flex; align-items: center; gap: 6px; }
+.planLegendSwatch { width: 22px; height: 22px; border-radius: 6px; border: 1.5px solid #b9b1a3; }

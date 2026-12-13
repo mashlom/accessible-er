@@ -65,13 +65,19 @@ interface Props {
   areaNums: Record<string, number>
   onSelect: (area: string) => void
   title: string
+  /** a sensory layer: each area's level (0–5) of the chosen channel, the rooms tinted by it */
+  levels?: Record<string, number>
 }
+
+/** the layer's tints: soft, so the names stay readable (the sensory bar's green, yellow and red) */
+export const layerTint = (n: number) => (n <= 1 ? '#cfe8d5' : n <= 3 ? '#f8e3b5' : '#f4c6c6')
 
 /**
  * The plan of the ER: rooms and corridors from src/data/erPlan.ts. A room
  * that belongs to a map area is a button: it opens that area's card.
  */
-export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) {
+export function ErPlan({ labels, areaNames, areaNums, onSelect, title, levels }: Props) {
+  const tint = (area?: string) => (levels && area && levels[area] !== undefined ? { fill: layerTint(levels[area]) } : undefined)
   // the room tapped on the plan (one area can be several rooms: only the tapped one is outlined)
   const [picked, setPicked] = useState<string>()
   const nameOf = (r: PlanRoom) => (r.label ? labels[r.label] : r.area ? areaNames[r.area] : undefined)
@@ -118,7 +124,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
         {/* the entrance hall with the glass arc, the reception desk, and the guard
             on the left of whoever comes in (on the right of the drawing) */}
         <g {...areaProps('entrance', 'entrance', areaNames.entrance)}>
-          <path d={HALL} className={`${styles.hall} ${styles.shape}`} />
+          <path d={HALL} className={`${styles.hall} ${styles.shape}`} style={tint('entrance')} />
           <rect x={1048} y={400} width={100} height={40} rx={5} className={styles.other} />
           <text x={1098} y={421} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
             {labels.guard}
@@ -168,7 +174,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           const name = nameOf(r)
           const box = (
             <>
-              <rect x={r.x} y={r.y} width={r.w} height={r.h} className={`${styles[r.kind]} ${styles.shape}`} />
+              <rect x={r.x} y={r.y} width={r.w} height={r.h} className={`${styles[r.kind]} ${styles.shape}`} style={tint(r.area)} />
               {name && (r.kind === 'wc' && r.w < 90 ? (
                 <text x={r.x + r.w / 2} y={r.y + r.h / 2} fontSize={FS} textAnchor="middle" dominantBaseline="middle" aria-hidden>
                   🚻
