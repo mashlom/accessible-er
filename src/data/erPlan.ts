@@ -51,7 +51,7 @@ export const planRooms: PlanRoom[] = [
   { x: 1235, y: 1195, w: 65, h: 75, kind: 'wc', area: 'restroom' },
   { x: 1300, y: 1195, w: 130, h: 75, kind: 'staff' },
   { x: 1235, y: 1270, w: 235, h: 195, kind: 'staff' },
-  { x: 1470, y: 1240, w: 130, h: 225, kind: 'main', label: 'cast', area: 'treatment' },
+  { x: 1470, y: 1230, w: 140, h: 235, kind: 'main', label: 'cast', area: 'treatment' },
 ]
 
 /** corridors and halls */
@@ -60,7 +60,7 @@ export const planFloor: PlanBox[] = [
   { x: 690, y: 355, w: 140, h: 145 },
   { x: 20, y: 660, w: 320, h: 120 },
   { x: 340, y: 480, w: 85, h: 1005 },
-  { x: 830, y: 640, w: 800, h: 150 },
-  { x: 425, y: 790, w: 1205, h: 695 },
-  { x: 340, y: 1485, w: 1290, h: 80 },
+  { x: 830, y: 640, w: 780, h: 150 },
+  { x: 425, y: 790, w: 1185, h: 695 },
+  { x: 340, y: 1485, w: 1270, h: 80 },
 ]
