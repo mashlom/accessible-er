@@ -301,7 +301,7 @@ npm run preview
 - **תמיד הריצו `npm run build` לפני commit** — ה־build כולל בדיקת טיפוסים.
 - **PWA** (`vite-plugin-pwa` ב־[vite.config.ts](vite.config.ts)): אפשר להתקין את האתר למסך הבית, והוא עובד בלי אינטרנט.
   הקוד, הטקסטים והתמונות הקטנות נשמרים בביקור הראשון; תמונות של עולם (`worlds/`, `anim/`, `discharge/`) נשמרות
-  כשפותחים אותן. האייקונים ב־`public/icons/app-*.png` צוירו לפרויקט. ה־service worker לא רץ ב־`npm run dev` —
+  כשפותחים אותן. האייקונים ב־`public/icons/app-*.png` צוירו בקוד לפרויקט, בדמות הלב מקוביות של לניאדו (בלי הקו הירוק). ה־service worker לא רץ ב־`npm run dev` —
   בודקים עם `npm run build && npm run preview`.
 
 ## דפים לצוות בלבד
