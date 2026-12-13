@@ -73,12 +73,12 @@ function EncyclopediaButton({ article }: { article: Article }) {
             <section className={css.bookInfo}>
               <h1 className={css.stageSheetTitle}>{article.title}</h1>
               <p>{article.text}</p>
-              {/* the details (names, numbers, history) wait under their own heading, so the short text reads first */}
+              {/* the details (names, numbers, history) under their own heading, open: a closed one was not found */}
               {article.more && (
-                <details className={css.encyclopediaMore}>
-                  <summary className={css.bookInfoLabel}>{t('ui.labels.book.more')}</summary>
+                <>
+                  <h2 className={css.bookInfoLabel}>{t('ui.labels.book.more')}</h2>
                   <p>{article.more}</p>
-                </details>
+                </>
               )}
             </section>
             <div className={css.stageSheetActions}>

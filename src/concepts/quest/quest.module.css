@@ -4156,10 +4156,6 @@ path.worldTrailLit {
   background-color: currentColor !important;
 }
 
-/* the encyclopedia's details under their heading (the hospital world) */
-.encyclopediaMore { margin-top: 0.75rem; }
-/* a list item keeps the little arrow that says it opens */
-.encyclopediaMore summary { cursor: pointer; font-weight: 700; min-height: 44px; display: list-item; padding-block: 10px; box-sizing: border-box; }
 
 /* the book's child texts on the hospital's sheets */
 .bookInfo { text-align: start; margin-top: 0.5rem; }
