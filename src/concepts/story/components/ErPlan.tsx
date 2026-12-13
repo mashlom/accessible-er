@@ -134,6 +134,12 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           {labels.entrance} ↓
         </text>
 
+        {/* the clinics' desk, by their waiting room (Hagit's sketch) */}
+        <rect x={60} y={690} width={240} height={34} rx={5} className={styles.counter} />
+        <text x={180} y={752} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
+          {labels.clinicsDesk}
+        </text>
+
         {/* cardiology: a room of its own along the glass, beside the hall */}
         <path d="M1150,385 Q1270,420 1350,600 L1350,640 L1150,640 Z" className={styles.other} />
         <text x={1240} y={560} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>

@@ -81,7 +81,9 @@
         "corridor": "מסדרון",
         "mobileXray": "רנטגן נייד",
         "clinicsCorridor": "מסדרון מרפאות",
-        "toReception": "לקבלה"
+        "toReception": "לקבלה",
+        "headNurse": "חדר אחות אחראית",
+        "manager": "חדר מנהלת"
       }
     }
   },
@@ -167,7 +169,9 @@
         "corridor": "Corridor",
         "mobileXray": "Mobile X-ray",
         "clinicsCorridor": "Clinics' corridor",
-        "toReception": "To reception"
+        "toReception": "To reception",
+        "headNurse": "Head nurse's room",
+        "manager": "Manager's room"
       }
     }
   },
@@ -253,7 +257,9 @@
         "corridor": "Коридор",
         "mobileXray": "Передвижной рентген",
         "clinicsCorridor": "Коридор клиник",
-        "toReception": "К регистратуре"
+        "toReception": "К регистратуре",
+        "headNurse": "Кабинет старшей медсестры",
+        "manager": "Кабинет заве­дующей"
       }
     }
   }
