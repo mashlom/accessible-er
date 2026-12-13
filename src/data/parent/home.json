@@ -130,6 +130,14 @@
         "להסתכל על מפת המיון עם המקומות השקטים;",
         "ללחוץ על [קשה לנו כרגע](/calm) ולקרוא טיפים קצרים לרגעים קשים."
       ]
+    },
+    "install": {
+      "button": "להתקנה בטלפון",
+      "iosTitle": "איך מתקינים באייפון",
+      "iosStep1": "לוחצים על \"שיתוף\" בתחתית המסך",
+      "iosStep2": "בוחרים \"הוספה למסך הבית\"",
+      "iosNote": "האפליקציה תופיע במסך הטלפון ותעבוד גם בלי אינטרנט.",
+      "ok": "הבנתי"
     }
   },
   "en": {
@@ -263,6 +271,14 @@
         "look at the ER map with its quiet places;",
         "tap [It's hard for us](/calm) and read short tips for hard moments."
       ]
+    },
+    "install": {
+      "button": "Install on your phone",
+      "iosTitle": "How to install on iPhone",
+      "iosStep1": "Tap “Share” at the bottom of the screen",
+      "iosStep2": "Choose “Add to Home Screen”",
+      "iosNote": "The app will appear on your phone’s screen and work without internet.",
+      "ok": "Got it"
     }
   },
   "ru": {
@@ -396,6 +412,14 @@
         "посмотреть карту приёмного покоя с тихими местами;",
         "нажать [Нам тяжело](/calm) и прочитать короткие советы для трудных моментов."
       ]
+    },
+    "install": {
+      "button": "Установить на телефон",
+      "iosTitle": "Как установить на iPhone",
+      "iosStep1": "Нажмите «Поделиться» внизу экрана",
+      "iosStep2": "Выберите «На экран „Домой“»",
+      "iosNote": "Приложение появится на экране телефона и будет работать без интернета.",
+      "ok": "Понятно"
     }
   }
 }

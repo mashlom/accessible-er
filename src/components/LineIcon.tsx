@@ -23,6 +23,7 @@ const PATHS: Record<string, string[]> = {
   ],
   // Shevi's house, as on the last sheet's "going home" answer (quest ButtonIcon)
   'going-home': ['M4 11l8-7 8 7M6 10v9h4v-5h4v5h4v-9'],
+  install: ['M7 2.5h10a1.5 1.5 0 0 1 1.5 1.5v16a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 20V4A1.5 1.5 0 0 1 7 2.5z', 'M12 7v7', 'M9 11.5l3 3 3-3', 'M10.5 18.5h3'],
   feedback: ['M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z'],
 
   // the stages of the visit (the trail), stage-<id>

@@ -49,6 +49,8 @@ export function QrPage() {
           {url}
         </p>
         <p style={{ color: 'var(--s-ink-soft)' }}>{staff.scan}</p>
+        {/* the app can be installed (PWA) */}
+        <p style={{ color: 'var(--s-ink-soft)' }}>{staff.install}</p>
       </div>
 
       <div className={`${styles.actions} ${styles.actionsSingle} app-no-print`}>

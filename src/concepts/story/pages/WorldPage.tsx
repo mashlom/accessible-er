@@ -1,4 +1,5 @@
 import { keyed } from '../../../lib/keyed'
+import { InstallButton } from '../components/InstallButton'
 import { isTestMode } from '../../../lib/testMode'
 import { useState, type CSSProperties } from 'react'
 import { Link } from '../../nav'
@@ -210,6 +211,9 @@ export function WorldPage() {
           </span>
         </button>
       </div>
+
+      {/* the app can be installed (PWA): only where the browser can, and not once installed */}
+      <InstallButton tx={tx.install} className={`${styles.reasonStrip} ${styles.homeBanner}`} />
 
       {/* the credits of the animations and the pictures (CC BY 4.0 and the AI disclosure) */}
       <footer className={styles.footNote}>
