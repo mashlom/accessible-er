@@ -115,8 +115,8 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
         {/* the entrance hall with the glass arc, the guard and the reception desk */}
         <g {...areaProps('entrance', 'entrance', areaNames.entrance)}>
           <path d={HALL} className={`${styles.hall} ${styles.shape}`} />
-          <rect x={960} y={388} width={100} height={40} rx={5} className={styles.other} />
-          <text x={1010} y={409} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
+          <rect x={850} y={392} width={100} height={40} rx={5} className={styles.other} />
+          <text x={900} y={413} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
             {labels.guard}
           </text>
           <path d="M838,540 L962,540 Q980,540 980,558 L980,577 L838,577 Z" className={styles.counter} />
@@ -128,7 +128,8 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           ))}
           <Label x={830} y={448} w={320} h={60} text={areaNames.entrance} className={styles.textMain} />
         </g>
-        <text x={1095} y={345} fontSize={FS + 6} textAnchor="middle" className={styles.entrance}>
+        {/* above the doors, as on the floor plan */}
+        <text x={1025} y={345} fontSize={FS + 6} textAnchor="middle" className={styles.entrance}>
           {labels.entrance} ↓
         </text>
 
@@ -201,7 +202,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           const r = planRooms[Number(picked.slice(4))]
           return <rect x={r.x} y={r.y} width={r.w} height={r.h} className={styles.pickedEdge} aria-hidden />
         })()}
-        {[...planRooms.filter((r) => r.area).map((r) => ({ x: r.x + r.w / 2, y: r.y, area: r.area! })), { x: 990, y: 362, area: 'entrance' }].map((b) => (
+        {[...planRooms.filter((r) => r.area).map((r) => ({ x: r.x + r.w / 2, y: r.y, area: r.area! })), { x: 880, y: 360, area: 'entrance' }].map((b) => (
           <g key={`${b.x},${b.y}`} aria-hidden>
             <circle cx={b.x} cy={b.y} r={22} className={styles.badge} />
             <text x={b.x} y={b.y + 1} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.badgeText}>
