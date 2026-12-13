@@ -31,6 +31,8 @@ export function SheetInfo({ stageId, procId }: { stageId: string; procId?: strin
   const key = procId ? PROC_KEY[procId] : stageId
   const all = encyclopedia as unknown as Record<string, Record<string, Article>>
   const article = theme.encyclopedia && key ? (all[lang] ?? all.he)[key] ?? all.he[key] : undefined
+  // the hospital has no parent's button: everything is on the child's sheet; without an article, no button at all
+  if (theme.encyclopedia && !article) return null
   if (!article) return <ParentInfo stageId={stageId} inline initialProc={procId} />
   return <EncyclopediaButton article={article} />
 }
