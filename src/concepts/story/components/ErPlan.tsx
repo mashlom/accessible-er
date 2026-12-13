@@ -134,9 +134,16 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           {labels.entrance} ↓
         </text>
 
-        {/* the clinics' desk, by their waiting room (Hagit's sketch) */}
-        <rect x={60} y={690} width={240} height={34} rx={5} className={styles.counter} />
-        <text x={180} y={752} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
+        {/* the clinics' desk: a long counter, chairs for visitors in front and
+            for the staff behind, as on the floor plan */}
+        <rect x={95} y={597} width={230} height={38} rx={5} className={styles.counter} />
+        {[118, 148, 186, 216, 256, 286].map((cx) => (
+          <circle key={cx} cx={cx} cy={582} r={10} className={styles.seatGuest} />
+        ))}
+        {[112, 178, 250].map((cx) => (
+          <circle key={cx} cx={cx} cy={652} r={10} className={styles.seat} />
+        ))}
+        <text x={180} y={700} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textMain}>
           {labels.clinicsDesk}
         </text>
 

@@ -31,7 +31,7 @@ export const planRooms: PlanRoom[] = [
   // snapped to the floor plan's walls: rooms that touch share one edge,
   // and walls that continue each other sit on one line
   { x: 690, y: 270, w: 140, h: 85, kind: 'wc', area: 'restroom' },
-  { x: 20, y: 480, w: 320, h: 180, kind: 'main', label: 'clinicsWaiting', area: 'outside' },
+  { x: 20, y: 385, w: 320, h: 170, kind: 'main', label: 'clinicsWaiting', area: 'outside' },
   // the clinics along the corridor's other side (Hagit's sketch)
   { x: 20, y: 780, w: 320, h: 220, kind: 'other', label: 'preAnesthesia' },
   { x: 20, y: 1000, w: 320, h: 485, kind: 'other', label: 'clinics' },
@@ -61,7 +61,7 @@ export const planRooms: PlanRoom[] = [
 export const planFloor: PlanBox[] = [
   { x: 20, y: 340, w: 670, h: 160 },
   { x: 690, y: 355, w: 140, h: 145 },
-  { x: 20, y: 660, w: 320, h: 120 },
+  { x: 20, y: 570, w: 320, h: 210 },
   { x: 340, y: 480, w: 85, h: 1005 },
   { x: 830, y: 640, w: 780, h: 150 },
   { x: 425, y: 790, w: 1185, h: 695 },
