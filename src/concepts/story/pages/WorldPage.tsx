@@ -133,6 +133,11 @@ export function WorldPage() {
             <LanguagePicker align="start" />
           </div>
           <span className={styles.homeEyebrow} dir={dir}>{tx.eyebrow}</span>
+          {/* the Laniado pediatric ER logo at the right edge: the whole logo on a wide screen, the heart on a phone */}
+          <picture className={styles.homeLogo}>
+            <source media="(min-width: 600px)" srcSet="/logos/laniado-er.webp" />
+            <img src="/logos/laniado-heart.webp" alt={tx.logoAlt} />
+          </picture>
         </div>
         <h1 className={styles.homeTitle}>{tx.title}</h1>
         <About a={tx.about} />
