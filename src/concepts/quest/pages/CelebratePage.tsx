@@ -12,6 +12,7 @@ import { PARENT_WORLD } from '../useQuestTheme'
 import { designVars, getTheme } from '../themes'
 import { WorldTopRow } from '../components/WorldTopRow'
 import { WorldNightMapPage } from './WorldNightMapPage'
+import { outcomeBookInfo, ProcBookInfo } from '../components/EncyclopediaInfo'
 import { useMoreBelow } from '../useMoreBelow'
 import { ButtonIcon, withoutEmoji } from '../components/ButtonIcon'
 import css from '../quest.module.css'
@@ -142,7 +143,19 @@ export function CelebratePage() {
 
   // a designed world: the outcome's sheet looks as the other parent sheets do — the cards, then a bottom block
   // with the buttons
-  const parentSheet = outcome && (
+  // the hospital world (the book's texts): the outcome in the child's words, from the book, and no parent's links
+  const bookOutcome = theme.encyclopedia && outcome ? outcomeBookInfo(outcome, lang) : undefined
+  const parentSheet = outcome && (bookOutcome ? (
+    <>
+      <h1 className={css.stageSheetTitle}>{bookOutcome.title}</h1>
+      <ProcBookInfo info={bookOutcome} />
+      <div className={css.sheetFooter}>
+        <button type="button" className={`${css.worldBtn} ${css.worldBtnBack}`} onClick={() => setOutcome(null)}>
+          {noArrow(t('ui.buttons.back'))}
+        </button>
+      </div>
+    </>
+  ) : (
     <>
       <h1 className={css.stageSheetTitle}>
         {outcome === 'discharge' ? t('ui.text.towardsDischarge') : t('ui.text.towardsAdmission')}
@@ -162,7 +175,7 @@ export function CelebratePage() {
         </button>
       </div>
     </>
-  )
+  ))
 
   // a designed world: the celebration is a sheet like the stations', over the world's landscape
   // a designed world: the last sheet only asks what happens now (going home is only one of the two); the chosen
@@ -289,13 +302,14 @@ function CelebrateSheet({ image, question, choices, stars, buttons, parent, clos
           </div>
         </div>
       </div>
-      {parent && createPortal(<CelebrateParentSheet onClose={closeParent}>{parent}</CelebrateParentSheet>, document.body)}
+      {parent && createPortal(<CelebrateParentSheet onClose={closeParent} child={!!theme.encyclopedia}>{parent}</CelebrateParentSheet>, document.body)}
     </>
   )
 }
 
 /** The parent's sheet of the celebration: what happens now, in the parent's colours */
-function CelebrateParentSheet({ onClose, children }: { onClose: () => void; children: ReactNode }) {
+function CelebrateParentSheet({ onClose, children, child }: { onClose: () => void; children: ReactNode; child?: boolean }) {
+  const { theme } = useQuestTheme()
   const { t, lang, dir } = useI18n()
   const closeRef = useRef<HTMLButtonElement>(null)
   // the shadow over the bottom block while there is more to scroll, as on the other sheets
@@ -315,7 +329,8 @@ function CelebrateParentSheet({ onClose, children }: { onClose: () => void; chil
       <div
         ref={moreRef}
         className={`${css.sheet} ${css.worldSheet} ${css.celebrateSheetParent}`}
-        style={designVars(getTheme(PARENT_WORLD).design)}
+        // the hospital world tells the outcome to the child: the sheet in the world's own colours
+        style={designVars(child ? theme.design : getTheme(PARENT_WORLD).design)}
         // drawn in the page body (outside the shell): it takes the language's direction itself
         dir={dir}
         lang={lang}

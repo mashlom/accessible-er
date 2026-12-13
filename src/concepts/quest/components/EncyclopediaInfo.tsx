@@ -5,6 +5,7 @@ import realInfo from '../../../data/child/book/real-info.json'
 import measureInfo from '../../../data/child/book/measure-info.json'
 import testsInfo from '../../../data/child/book/tests-info.json'
 import treatmentInfo from '../../../data/child/book/treatment-info.json'
+import decisionInfo from '../../../data/child/book/decision-info.json'
 import { useI18n } from '../../../hooks/useI18n'
 import { lockBodyScroll } from '../../../lib/scrollLock'
 import { useQuestTheme } from '../useQuestTheme'
@@ -136,6 +137,11 @@ export function procBookInfo(procId: string, lang: string): ProcInfo | undefined
   const raw = inLang<ProcInfo>(measureInfo, lang)[procId] ?? inLang<ProcInfo>(testsInfo, lang)[procId] ?? inLang<ProcInfo>(treatmentInfo, lang)[procId]
   // the temperature has two ways; the sheet tells the first (under the arm)
   return raw?.armpit ? { ...raw, ...raw.armpit } : raw
+}
+
+/** the book's going home / staying in hospital, in the child's words (the hospital world's happy end) */
+export function outcomeBookInfo(outcome: 'discharge' | 'admission', lang: string): (ProcInfo & { title: string }) | undefined {
+  return inLang<ProcInfo & { title: string }>(decisionInfo, lang)[outcome === 'discharge' ? 'discharge' : 'hospital']
 }
 
 export function ProcBookInfo({ info }: { info: ProcInfo }) {
