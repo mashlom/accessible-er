@@ -1,10 +1,23 @@
 /* The ER plan on the map page. It steps out of the page column into the
    free margins, up to its full 960px; only a narrower screen scrolls
    sideways, so the labels never get smaller than 15px. */
-.scroll {
+.frame {
   --plan-w: min(960px, calc(100vw - 32px));
+  position: relative;
   width: var(--plan-w);
   margin-inline-start: calc((100% - var(--plan-w)) / 2);
+}
+.logo {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+  height: 44px;
+  width: auto;
+  pointer-events: none;
+}
+.scroll {
+  width: 100%;
   overflow-x: auto;
   border-radius: 16px;
   background: #f7f3ec;

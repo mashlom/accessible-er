@@ -49,11 +49,7 @@ export function MapPage() {
       </div>
 
       <section aria-labelledby="er-plan-title" style={{ marginBottom: 'var(--space-5)' }}>
-        <div className={styles.planHead}>
-          <h2 id="er-plan-title" className={styles.roomName}>{plan.title}</h2>
-          {/* the Laniado ER heart: this is their ER's plan */}
-          <img className={styles.planLogo} src="/logos/laniado-heart.webp" alt="" />
-        </div>
+        <h2 id="er-plan-title" className={styles.roomName}>{plan.title}</h2>
         <p className={styles.planHint}>{plan.hint}</p>
         <ErPlan
           title={plan.title}

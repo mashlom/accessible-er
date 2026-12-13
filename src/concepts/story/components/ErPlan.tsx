@@ -106,6 +106,9 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
   }, [])
 
   return (
+    <div className={styles.frame}>
+    {/* the Laniado ER heart in the plan's top right corner; it stays there while the plan scrolls */}
+    <img className={styles.logo} src="/logos/laniado-heart.webp" alt="" />
     <div className={styles.scroll} ref={scroller}>
       <svg viewBox={`0 ${PLAN_VIEW.top} ${PLAN_VIEW.w} ${PLAN_VIEW.h}`} className={styles.plan} role="group" aria-label={title}>
         {planFloor.map((f, i) => (
@@ -225,6 +228,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           </g>
         ))}
       </svg>
+    </div>
     </div>
   )
 }
