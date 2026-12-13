@@ -3,7 +3,12 @@
     "weight": {
       "what": "Нужно встать на весы и минутку постоять на них. Весы показывают, сколько мы весим.",
       "feel": "Совсем не больно. Нужно только минутку постоять спокойно.",
-      "prepare": "Можно попросить маму или папу сначала встать на весы, чтобы посмотреть, как это."
+      "prepare": "Можно попросить маму или папу сначала встать на весы, чтобы посмотреть, как это.",
+      "canAsk": [
+        "Чтобы мама или папа сначала встали на весы и показали",
+        "Держаться за руку, когда встаёшь на весы",
+        "Посчитать вместе до трёх"
+      ]
     },
     "temperature": {
       "armpit": {
@@ -17,24 +22,44 @@
         "what": "Термометр кладут под язык и закрывают рот, пока термометр не запищит. Это занимает около минуты.",
         "feel": "Как будто во рту конфета. Рот нужно держать закрытым, но это не больно.",
         "prepare": "Пока можно дышать носом, а когда термометр запищит, сказать медсестре."
-      }
+      },
+      "canAsk": [
+        "Выбрать, мерить во рту или под мышкой",
+        "Сначала подержать градусник в руках",
+        "Посчитать вместе до трёх"
+      ]
     },
     "saturation": {
       "what": "На палец надевают маленькую прищепку с лампочкой. Свет проходит через палец, и прибор показывает, сколько кислорода в крови.",
       "feel": "Прищепка немного сжимает палец. Это не больно, просто немного странно. Можно попросить сначала надеть её маме или папе и посмотреть.",
-      "prepare": "Можно попросить объяснить, что делает прибор, и спокойно посидеть минуту или две."
+      "prepare": "Можно попросить объяснить, что делает прибор, и спокойно посидеть минуту или две.",
+      "canAsk": [
+        "Чтобы сначала надели прищепку на палец маме или папе",
+        "Несколько секунд спокойно посмотреть на огонёк",
+        "Переставить прищепку на другой палец"
+      ]
     },
     "blood-pressure": {
       "what": "На руку надевают мягкую манжету. Она надувается и сжимает руку, как нарукавники в бассейне, а потом медленно отпускает.",
       "feel": "Руку сжимает несколько секунд. Это немного неприятно, но быстро проходит.",
-      "prepare": "Можно попросить, чтобы сказали, когда начнут надувать, и подышать вместе с медсестрой."
+      "prepare": "Можно попросить, чтобы сказали, когда начнут надувать, и подышать вместе с медсестрой.",
+      "canAsk": [
+        "Чтобы сначала показали на руке мамы или папы, как надувается манжета",
+        "Выбрать правую или левую руку",
+        "Считать вместе, пока не закончится"
+      ]
     }
   },
   "en": {
     "weight": {
       "what": "You step onto a scale and stand on it for a moment. The scale shows how much you weigh.",
       "feel": "It doesn't hurt at all. You just need to stand still for a moment.",
-      "prepare": "You can ask mum or dad to step on the scale first, to see what it is like."
+      "prepare": "You can ask mum or dad to step on the scale first, to see what it is like.",
+      "canAsk": [
+        "Mum or dad steps on the scale first, to show you",
+        "Hold a hand while you step onto the scale",
+        "Count to three together"
+      ]
     },
     "temperature": {
       "armpit": {
@@ -48,24 +73,44 @@
         "what": "The thermometer goes under the tongue, and you close your mouth until it beeps. It takes about a minute.",
         "feel": "It is like having a sweet in your mouth. You need to keep your mouth closed, but it does not hurt.",
         "prepare": "Meanwhile you can breathe through your nose, and tell the nurse when the thermometer beeps."
-      }
+      },
+      "canAsk": [
+        "Choose: in the mouth or under the arm",
+        "Hold the thermometer first",
+        "Count to three together"
+      ]
     },
     "saturation": {
       "what": "A small clip with a light goes on a finger. The light passes through the finger, and the device shows how much oxygen is in the blood.",
       "feel": "The clip squeezes the finger a little. It does not hurt, it just feels a bit strange. You can ask to see it on mum or dad first.",
-      "prepare": "You can ask them to explain what the device does, and sit quietly for a minute or two."
+      "prepare": "You can ask them to explain what the device does, and sit quietly for a minute or two.",
+      "canAsk": [
+        "Put the clip on mum's or dad's finger first",
+        "Look at the light calmly for a few seconds",
+        "Move the clip to another finger"
+      ]
     },
     "blood-pressure": {
       "what": "A soft cuff goes on your arm. It puffs up and squeezes your arm, like armbands in a swimming pool, and then slowly lets go.",
       "feel": "The arm feels squeezed for a few seconds. It is a little uncomfortable, but it passes quickly.",
-      "prepare": "You can ask them to tell you when they start inflating, and breathe together with the nurse."
+      "prepare": "You can ask them to tell you when they start inflating, and breathe together with the nurse.",
+      "canAsk": [
+        "Show first on mum's or dad's arm how the cuff fills with air",
+        "Choose the right or the left arm",
+        "Count together until it's over"
+      ]
     }
   },
   "he": {
     "weight": {
       "what": "עולים על משקל ועומדים עליו רגע. המשקל מראה כמה אנחנו שוקלים.",
       "feel": "לא כואב בכלל. רק צריך לעמוד רגע בשקט.",
-      "prepare": "אפשר לבקש שאמא או אבא יעלו קודם על המשקל, כדי לראות איך זה."
+      "prepare": "אפשר לבקש שאמא או אבא יעלו קודם על המשקל, כדי לראות איך זה.",
+      "canAsk": [
+        "שאמא או אבא יעלו קודם על המשקל ויראו",
+        "להחזיק יד כשעולים על המשקל",
+        "לספור יחד עד שלוש"
+      ]
     },
     "temperature": {
       "armpit": {
@@ -79,17 +124,32 @@
         "what": "שמים את המדחום מתחת ללשון וסוגרים את הפה, עד שהוא מצפצף. זה לוקח בערך דקה.",
         "feel": "זה כאילו יש סוכריה בפה. צריך לשמור על הפה סגור, אבל זה לא כואב.",
         "prepare": "אפשר לנשום דרך האף בזמן הזה, ולהגיד לאחות כשהמדחום מצפצף."
-      }
+      },
+      "canAsk": [
+        "לבחור אם למדוד בפה או מתחת לבית השחי",
+        "להחזיק קודם את המדחום ביד",
+        "לספור יחד עד שלוש"
+      ]
     },
     "saturation": {
       "what": "שמים על האצבע אטב קטן עם אור. האור עובר דרך האצבע, והמכשיר מראה כמה חמצן יש בדם.",
       "feel": "האטב לוחץ קצת על האצבע. זה לא כואב, רק קצת מוזר. אפשר לבקש לראות אותו קודם על אמא או אבא.",
-      "prepare": "אפשר לבקש שיסבירו מה המכשיר עושה, ולשבת בשקט דקה או שתיים."
+      "prepare": "אפשר לבקש שיסבירו מה המכשיר עושה, ולשבת בשקט דקה או שתיים.",
+      "canAsk": [
+        "לשים קודם את האטב על האצבע של אמא או אבא",
+        "להסתכל על האור כמה שניות, בשקט",
+        "להעביר את האטב לאצבע אחרת"
+      ]
     },
     "blood-pressure": {
       "what": "שמים על היד שרוול רך. הוא מתנפח ולוחץ על היד, כמו מצופים בבריכה, ואז משתחרר לאט.",
       "feel": "היד מרגישה לחוצה כמה שניות. זה קצת לא נעים, אבל עובר מהר.",
-      "prepare": "אפשר לבקש שיגידו מתי מתחילים לנפח, ולנשום יחד עם האחות."
+      "prepare": "אפשר לבקש שיגידו מתי מתחילים לנפח, ולנשום יחד עם האחות.",
+      "canAsk": [
+        "שיראו קודם על היד של אמא או אבא איך השרוול מתנפח",
+        "לבחור יד ימין או שמאל",
+        "לספור יחד עד שזה נגמר"
+      ]
     }
   }
 }

@@ -4,31 +4,58 @@
       "title": "Анализ крови",
       "what": "Немного крови берут из пальца или из руки тонкой иголкой. Сам укол короткий.",
       "feel": "Чувствуется один укол, и немного щиплет. Потом место прижимают ваткой.",
-      "prepare": "Можно попросить, чтобы сказали перед иголкой, посмотреть на что-то другое или попросить очки виртуальной реальности."
+      "prepare": "Можно попросить, чтобы сказали перед иголкой, посмотреть на что-то другое или попросить очки виртуальной реальности.",
+      "canAsk": [
+        "Тихая комната до и после",
+        "Обезболивающий крем, и подождать, пока он подействует",
+        "Чтобы говорил и объяснял только один человек",
+        "Что-нибудь, чтобы отвлечься: видео, мыльные пузыри, счёт",
+        "Очки виртуальной реальности"
+      ]
     },
     "urine": {
       "title": "Анализ мочи",
       "what": "Нужно немного мочи в маленький стаканчик. Иногда дают специальную баночку.",
       "feel": "Это совсем не больно. Если нужно подождать, может быть немного неловко.",
-      "prepare": "Можно попросить объяснить, как это сделать, и попросить маму или папу помочь."
+      "prepare": "Можно попросить объяснить, как это сделать, и попросить маму или папу помочь.",
+      "canAsk": [
+        "Чтобы объяснили с картинками",
+        "Туалет потише",
+        "Не торопиться"
+      ]
     },
     "xray": {
       "title": "Рентген",
       "what": "Нужно постоять или полежать не двигаясь, пока аппарат делает снимок. Это занимает несколько секунд.",
       "feel": "Не больно. Нужно замереть на секунду, и это может быть трудно.",
-      "prepare": "Можно попросить, чтобы сказали «сейчас» и «можно дышать». Иногда надевают тяжёлый фартук, чтобы защитить тело."
+      "prepare": "Можно попросить, чтобы сказали «сейчас» и «можно дышать». Иногда надевают тяжёлый фартук, чтобы защитить тело.",
+      "canAsk": [
+        "Заранее зайти и посмотреть комнату",
+        "Чтобы объяснили заранее, что будет",
+        "Потренироваться «не двигаться», как в игре"
+      ]
     },
     "ultrasound": {
       "title": "УЗИ",
       "what": "По коже водят маленьким датчиком с небольшим количеством геля. На экране видно, что внутри тела.",
       "feel": "Гель холодный, но не больно. Датчик может немного давить.",
-      "prepare": "Можно попросить сказать, что сейчас будет, и смотреть на экран вместе с врачом."
+      "prepare": "Можно попросить сказать, что сейчас будет, и смотреть на экран вместе с врачом.",
+      "canAsk": [
+        "Немного подогреть гель",
+        "Смотреть на экран вместе",
+        "Остановиться или делать медленнее, если давит",
+        "Короткие перерывы"
+      ]
     },
     "ct": {
       "title": "КТ (компьютерная томография)",
       "what": "КТ — это особый снимок, который делает много фотографий тела. Ты лежишь на кушетке, и она медленно въезжает в большое кольцо.",
       "feel": "Внутри кольца может быть шумно и тесно. Иногда просят задержать дыхание на несколько секунд.",
-      "prepare": "Можно попросить сказать, когда начнут и когда можно дышать. Можно взять любимую игрушку."
+      "prepare": "Можно попросить сказать, когда начнут и когда можно дышать. Можно взять любимую игрушку.",
+      "canAsk": [
+        "Чтобы объяснили каждый шаг с картинками",
+        "Наушники или беруши"
+      ]
     }
   },
   "en": {
@@ -36,31 +63,58 @@
       "title": "Blood test",
       "what": "A little blood is taken from a finger or the arm, with a thin needle. The poke itself is short.",
       "feel": "You feel one prick and a little sting. Then the spot is pressed with cotton wool.",
-      "prepare": "You can ask them to tell you before the needle, look at something else, or ask for virtual reality glasses."
+      "prepare": "You can ask them to tell you before the needle, look at something else, or ask for virtual reality glasses.",
+      "canAsk": [
+        "A quiet room before and after",
+        "A numbing cream, and wait for it to work",
+        "Only one person who talks and explains",
+        "Something to distract you: a video, bubbles, counting",
+        "Virtual reality (VR) glasses"
+      ]
     },
     "urine": {
       "title": "Urine test",
       "what": "You need a little urine in a small cup. Sometimes a special pot is given.",
       "feel": "It does not hurt at all. If you have to wait, it can feel a little awkward.",
-      "prepare": "You can ask them to explain how to do it, and ask mum or dad to help."
+      "prepare": "You can ask them to explain how to do it, and ask mum or dad to help.",
+      "canAsk": [
+        "An explanation with pictures",
+        "A quieter toilet",
+        "No rushing"
+      ]
     },
     "xray": {
       "title": "X-ray",
       "what": "You need to stand or lie without moving while the machine takes a picture. It takes a few seconds.",
       "feel": "It does not hurt. You need to stay still for a second, and that can be hard.",
-      "prepare": "You can ask them to say \"now\" and \"you can breathe\". Sometimes a heavy apron is put on to protect the body."
+      "prepare": "You can ask them to say \"now\" and \"you can breathe\". Sometimes a heavy apron is put on to protect the body.",
+      "canAsk": [
+        "Go in and see the room beforehand",
+        "To be told beforehand what will happen",
+        "Practise “not moving” like a game"
+      ]
     },
     "ultrasound": {
       "title": "Ultrasound",
       "what": "A small probe with a little gel is moved over the skin. On the screen you can see what is inside the body.",
       "feel": "The gel is cold, but it does not hurt. The probe may press a little.",
-      "prepare": "You can ask them to say what is about to happen, and look at the screen together with the doctor."
+      "prepare": "You can ask them to say what is about to happen, and look at the screen together with the doctor.",
+      "canAsk": [
+        "Warm the gel up a little",
+        "Watch the screen together",
+        "Stop or go slower if the pressing bothers you",
+        "Short breaks"
+      ]
     },
     "ct": {
       "title": "CT scan",
       "what": "A CT scan is a special scan that takes many pictures of the body. You lie on a table, and it slowly moves into a big ring.",
       "feel": "Inside the ring it can be loud and tight. Sometimes you are asked to hold your breath for a few seconds.",
-      "prepare": "You can ask them to tell you when it starts and when you can breathe. You can take a favourite toy."
+      "prepare": "You can ask them to tell you when it starts and when you can breathe. You can take a favourite toy.",
+      "canAsk": [
+        "An explanation of each step with pictures",
+        "Headphones or earplugs"
+      ]
     }
   },
   "he": {
@@ -68,31 +122,58 @@
       "title": "בדיקת דם",
       "what": "לוקחים קצת דם מהאצבע או מהיד, עם מחט דקה. הדקירה עצמה קצרה.",
       "feel": "מרגישים דקירה אחת וצריבה קטנה. אחר כך לוחצים על המקום עם צמר גפן.",
-      "prepare": "אפשר לבקש שיגידו לפני הדקירה, להסתכל על משהו אחר, או לבקש משקפי מציאות מדומה."
+      "prepare": "אפשר לבקש שיגידו לפני הדקירה, להסתכל על משהו אחר, או לבקש משקפי מציאות מדומה.",
+      "canAsk": [
+        "חדר שקט לפני ואחרי",
+        "משחה שמרדימה את העור, ולחכות שתשפיע",
+        "שרק אדם אחד ידבר ויסביר",
+        "משהו שיסיח את הדעת: סרטון, בועות, ספירה",
+        "משקפי מציאות מדומה"
+      ]
     },
     "urine": {
       "title": "בדיקת פיפי",
       "what": "צריך קצת פיפי בכוס קטנה. לפעמים נותנים קופסה מיוחדת.",
       "feel": "זה לא כואב בכלל. אם צריך לחכות, זה יכול להיות קצת מביך.",
-      "prepare": "אפשר לבקש שיסבירו איך עושים את זה, ולבקש מאמא או מאבא לעזור."
+      "prepare": "אפשר לבקש שיסבירו איך עושים את זה, ולבקש מאמא או מאבא לעזור.",
+      "canAsk": [
+        "שיסבירו בתמונות",
+        "שירותים שקטים יותר",
+        "לא למהר"
+      ]
     },
     "xray": {
       "title": "צילום רנטגן",
       "what": "צריך לעמוד או לשכב בלי לזוז, בזמן שהמכשיר מצלם. זה לוקח כמה שניות.",
       "feel": "לא כואב. רק צריך לא לזוז לרגע, וזה יכול להיות קשה.",
-      "prepare": "אפשר לבקש שיגידו \"עכשיו\" ו\"אפשר לנשום\". לפעמים שמים סינר כבד כדי להגן על הגוף."
+      "prepare": "אפשר לבקש שיגידו \"עכשיו\" ו\"אפשר לנשום\". לפעמים שמים סינר כבד כדי להגן על הגוף.",
+      "canAsk": [
+        "להיכנס ולראות את החדר לפני",
+        "שיסבירו מראש מה יהיה",
+        "לתרגל \"לא לזוז\" כמו משחק"
+      ]
     },
     "ultrasound": {
       "title": "אולטרסאונד",
       "what": "מעבירים על העור חיישן קטן עם קצת ג'ל. על המסך רואים מה יש בתוך הגוף.",
       "feel": "הג'ל קר, אבל זה לא כואב. החיישן יכול ללחוץ קצת.",
-      "prepare": "אפשר לבקש שיגידו מה עומד לקרות, ולהסתכל על המסך יחד עם הצוות."
+      "prepare": "אפשר לבקש שיגידו מה עומד לקרות, ולהסתכל על המסך יחד עם הצוות.",
+      "canAsk": [
+        "לחמם קצת את הג׳ל",
+        "להסתכל יחד על המסך",
+        "לעצור או להאט אם הלחיצה מפריעה",
+        "הפסקות קצרות"
+      ]
     },
     "ct": {
       "title": "סי־טי",
       "what": "סי־טי הוא צילום מיוחד שמצלם הרבה תמונות של הגוף. שוכבים על מיטה, והיא נכנסת לאט לתוך טבעת גדולה.",
       "feel": "בתוך הטבעת יכול להיות רועש וצפוף. לפעמים מבקשים לעצור את הנשימה לכמה שניות.",
-      "prepare": "אפשר לבקש שיגידו מתי מתחילים ומתי אפשר לנשום. אפשר לקחת צעצוע אהוב."
+      "prepare": "אפשר לבקש שיגידו מתי מתחילים ומתי אפשר לנשום. אפשר לקחת צעצוע אהוב.",
+      "canAsk": [
+        "שיסבירו כל שלב בתמונות",
+        "אוזניות או אטמי אוזניים"
+      ]
     }
   }
 }

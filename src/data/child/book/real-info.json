@@ -15,7 +15,8 @@
       "challenge": "Тесно и шумно, и непонятно, сколько ждать.",
       "canAsk": [
         "Место, где тише и меньше людей",
-        "Узнать, сколько примерно ещё ждать"
+        "Узнать, сколько примерно ещё ждать",
+        "Очки виртуальной реальности, чтобы время прошло быстрее"
       ]
     },
     "triage": {
@@ -34,7 +35,8 @@
       "challenge": "Ждём и не знаем, сколько. В людном месте легко почувствовать перегрузку.",
       "canAsk": [
         "Спокойный уголок для ожидания",
-        "Примерное время ожидания"
+        "Примерное время ожидания",
+        "Очки виртуальной реальности, чтобы время прошло быстрее"
       ]
     },
     "doctor": {
@@ -62,9 +64,11 @@
       "whatHappens": "Делают назначенное лечение: капельницу, лекарство, ингаляцию, гипс, повязку или швы. Обычно можно попросить то, что поможет, чтобы было легче. Есть процедуры с прикосновениями, а есть с иголкой или гипсом.",
       "challenge": "Процедуры с прикосновениями, иголкой или долгое сидение на одном месте.",
       "canAsk": [
-        "Обезболивающий крем перед уколом",
-        "Что-нибудь, чтобы отвлечься, и один человек, который всё объясняет",
-        "Заранее рассказать о каждой процедуре"
+        "Заранее посмотреть картинки про каждую процедуру",
+        "Чтобы говорил и объяснял только один человек",
+        "Обезболивающее для ранки, перед тем как её заклеят или зашьют",
+        "Что-нибудь, чтобы отвлечься: видео, мыльные пузыри, счёт",
+        "Очки виртуальной реальности"
       ]
     },
     "consult": {
@@ -84,7 +88,8 @@
       "canAsk": [
         "Короткие новости о том, что уже известно",
         "Тихое место, чтобы ждать",
-        "Примерное время до ответа"
+        "Примерное время до ответа",
+        "Очки виртуальной реальности, чтобы время прошло быстрее"
       ]
     },
     "decision": {
@@ -114,7 +119,8 @@
       "challenge": "Crowded and noisy, and it is not clear how long the wait will be.",
       "canAsk": [
         "A place that is quieter and less busy",
-        "To know roughly how much longer we wait"
+        "To know roughly how much longer we wait",
+        "Virtual reality (VR) glasses, to help the time pass"
       ]
     },
     "triage": {
@@ -133,7 +139,8 @@
       "challenge": "Waiting without knowing how long. In a busy place it is easy to feel overwhelmed.",
       "canAsk": [
         "A calm corner to wait in",
-        "A rough idea of how long the wait is"
+        "A rough idea of how long the wait is",
+        "Virtual reality (VR) glasses, to help the time pass"
       ]
     },
     "doctor": {
@@ -161,9 +168,11 @@
       "whatHappens": "The planned treatment is given: a drip, medicine, an inhalation, a cast, a bandage or stitches. You can usually ask for things that help make it easier. Some treatments involve touch, and some involve a needle or a cast.",
       "challenge": "Procedures with touch, a needle, or sitting still for a long time.",
       "canAsk": [
-        "A numbing cream before a needle",
-        "Something to distract you, and one person who explains everything",
-        "Being told in advance about each procedure"
+        "Look at pictures of each treatment beforehand",
+        "Only one person who talks and explains",
+        "Something that numbs the spot before a wound is glued or stitched",
+        "Something to distract you: a video, bubbles, counting",
+        "Virtual reality (VR) glasses"
       ]
     },
     "consult": {
@@ -183,7 +192,8 @@
       "canAsk": [
         "Short updates on what is already known",
         "A quiet place to wait",
-        "A rough idea of how long until the answer"
+        "A rough idea of how long until the answer",
+        "Virtual reality (VR) glasses, to help the time pass"
       ]
     },
     "decision": {
@@ -213,7 +223,8 @@
       "challenge": "צפוף ורועש, ולא ברור כמה זמן מחכים.",
       "canAsk": [
         "מקום שקט יותר ופחות צפוף",
-        "לדעת בערך כמה עוד מחכים"
+        "לדעת בערך כמה עוד מחכים",
+        "משקפי מציאות מדומה, כדי שהזמן יעבור מהר יותר"
       ]
     },
     "triage": {
@@ -232,7 +243,8 @@
       "challenge": "מחכים ולא יודעים כמה. במקום עמוס קל להרגיש מוצפים.",
       "canAsk": [
         "פינה רגועה לחכות בה",
-        "לדעת בערך כמה זמן מחכים"
+        "לדעת בערך כמה זמן מחכים",
+        "משקפי מציאות מדומה, כדי שהזמן יעבור מהר יותר"
       ]
     },
     "doctor": {
@@ -260,9 +272,11 @@
       "whatHappens": "נותנים את הטיפול שנקבע: עירוי, תרופה, מסכת אינהלציה, גבס, תחבושת או תפרים. בדרך כלל אפשר לבקש דברים שיעזרו שיהיה יותר קל. יש טיפולים עם מגע, ויש טיפולים עם מחט או גבס.",
       "challenge": "טיפולים עם מגע, מחט, או ישיבה במקום אחד הרבה זמן.",
       "canAsk": [
-        "משחה משככת כאב לפני זריקה",
-        "משהו שיסיח את הדעת, ואדם אחד שמסביר הכול",
-        "שיספרו מראש על כל טיפול"
+        "לראות מראש תמונות של כל טיפול",
+        "שרק אדם אחד ידבר ויסביר",
+        "משהו שמרדים את המקום, לפני שמדביקים או תופרים את הפצע",
+        "משהו שיסיח את הדעת: סרטון, בועות, ספירה",
+        "משקפי מציאות מדומה"
       ]
     },
     "consult": {
@@ -282,7 +296,8 @@
       "canAsk": [
         "עדכונים קצרים על מה שכבר ידוע",
         "מקום שקט לחכות בו",
-        "זמן משוער עד התשובה"
+        "זמן משוער עד התשובה",
+        "משקפי מציאות מדומה, כדי שהזמן יעבור מהר יותר"
       ]
     },
     "decision": {

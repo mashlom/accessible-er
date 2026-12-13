@@ -9,7 +9,8 @@
       "canAsk": [
         "Чтобы сказали, перед тем как подключат трубку",
         "Что-нибудь, чтобы скоротать время, и один человек, который всё объясняет",
-        "Заклеить трубочку наклейкой, чтобы на неё не смотреть"
+        "Заклеить трубочку наклейкой, чтобы на неё не смотреть",
+        "Что-нибудь, чтобы отвлечься: видео, мыльные пузыри, счёт"
       ]
     },
     "medication": {
@@ -33,7 +34,6 @@
       "canAsk": [
         "Держать маску вместе с мамой или папой",
         "Попросить уменьшить поток воздуха, если щекочет глаза или лицо",
-        "Сидеть на коленях у мамы или папы",
         "Очки виртуальной реальности во время ингаляции"
       ]
     },
@@ -57,7 +57,7 @@
       "prepare": "Хорошо знать, что гипс бережёт кость и помогает ей срастись. Можно заранее подумать, хочется ли сидеть или лежать и будут ли рядом мама или папа. Важно знать: когда начинают накладывать гипс, посередине не останавливаются.",
       "canAsk": [
         "Выбрать, сидеть или лежать",
-        "Выбрать, будут ли рядом мама или папа",
+        "Чтобы мама или папа были рядом",
         "Чтобы тебе медленно объясняли каждый шаг перед началом"
       ]
     },
@@ -85,7 +85,8 @@
       "canAsk": [
         "Ask them to tell you before they connect the tube",
         "Something to help pass the time, and one person who explains everything",
-        "A sticker over the tube, so you do not have to look at it"
+        "A sticker over the tube, so you do not have to look at it",
+        "Something to distract you: a video, bubbles, counting"
       ]
     },
     "medication": {
@@ -109,7 +110,6 @@
       "canAsk": [
         "Hold the mask together with mum or dad",
         "Ask for less airflow if it tickles your eyes or face",
-        "Sit on mum's or dad's lap",
         "Virtual reality glasses during the inhalation"
       ]
     },
@@ -133,7 +133,7 @@
       "prepare": "It is good to know that the cast keeps the bone safe and helps it join. You can think ahead about whether you want to sit or lie down, and whether mum or dad will be with you. Good to know: once they start putting on the cast, they do not stop halfway.",
       "canAsk": [
         "Choose whether to sit or lie down",
-        "Choose whether mum or dad will be with you",
+        "Mum or dad staying close",
         "Ask for each step to be explained slowly before it starts"
       ]
     },
@@ -161,7 +161,8 @@
       "canAsk": [
         "שיגידו לפני שמחברים את הצינור",
         "משהו שיעזור להעביר את הזמן, ואדם אחד שמסביר הכול",
-        "מדבקה על הצינורית, כדי לא להסתכל עליה"
+        "מדבקה על הצינורית, כדי לא להסתכל עליה",
+        "משהו שיסיח את הדעת: סרטון, בועות, ספירה"
       ]
     },
     "medication": {
@@ -185,7 +186,6 @@
       "canAsk": [
         "להחזיק את המסכה יחד עם אמא או אבא",
         "להחליש את האוויר אם זה מדגדג בעיניים או בפנים",
-        "לשבת על הברכיים של אמא או אבא",
         "משקפי מציאות מדומה בזמן האינהלציה"
       ]
     },
@@ -209,7 +209,7 @@
       "prepare": "טוב לדעת שהגבס שומר על העצם ועוזר לה להתחבר. אפשר לחשוב מראש אם רוצים לשבת או לשכב, ואם אמא או אבא יהיו לידך. חשוב לדעת: כשמתחילים לשים את הגבס, לא עוצרים באמצע.",
       "canAsk": [
         "לבחור אם לשבת או לשכב",
-        "לבחור אם אמא או אבא יהיו לידך",
+        "שאמא או אבא יישארו לידך",
         "שיסבירו לאט כל שלב לפני שמתחילים"
       ]
     },
