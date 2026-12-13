@@ -180,7 +180,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           <circle key={cy} cx={1175} cy={cy} r={11} className={styles.seat} />
         ))}
         {/* narrow on purpose: the name in two lines under the counter */}
-        <Label x={1090} y={1050} w={140} h={60} text={labels.nurses} className={styles.textMain} />
+        <Label x={1040} y={1050} w={140} h={60} text={labels.nurses} className={styles.textMain} />
 
         {/* the mobile X-ray parks in the corridor */}
         <rect x={1460} y={1132} width={44} height={44} rx={8} className={styles.xray} />
