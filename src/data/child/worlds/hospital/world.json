@@ -8,6 +8,10 @@
   "bg": "",
   "thumbnail": "/worlds/hospital/art/map-portrait.webp",
   "thumbnailOverlay": "/worlds/hospital/art/card.webp",
+  "thumbnailPiece": {
+    "size": "500%",
+    "position": "center 2%"
+  },
   "accent": "#2f6fa3",
   "accentSoft": "#e6f1fa",
   "accentText": "#ffffff",
