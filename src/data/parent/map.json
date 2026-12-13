@@ -144,6 +144,31 @@
       "calm": "Calm",
       "medium": "Medium",
       "busy": "Busy"
+    },
+    "plan": {
+      "title": "ER plan",
+      "hint": "Tap a room to read about it",
+      "disclaimer": "For illustration only. For directions, ask the staff",
+      "labels": {
+        "entrance": "Entrance",
+        "guard": "Guard",
+        "cardiology": "Cardiology",
+        "clinicsWaiting": "Clinics' waiting room",
+        "clinicsWaitingNote": "(empty for now)",
+        "clinicsDesk": "Clinics' office",
+        "elevators": "Elevators",
+        "stairs": "Stairs",
+        "treatment1": "Treatment room 1",
+        "treatment2": "Treatment room 2",
+        "shock": "Shock and resus room",
+        "cast": "Cast room",
+        "nurses": "Nurses' station",
+        "store": "Store",
+        "corridor": "Corridor",
+        "mobileXray": "Mobile X-ray",
+        "clinicsCorridor": "Clinics' corridor",
+        "toReception": "To reception"
+      }
     }
   },
   "ru": {
@@ -172,7 +197,7 @@
         "next": "Возвращаемся внутрь, когда зовут"
       },
       "quiet-room": {
-        "name": "Адаптированная комната",
+        "name": "Адап­ти­ро­ван­ная комната",
         "note": "Более тихая процедурная рядом с регистратурой, с сенсорными панелями и меньшим количеством раздражителей. Здесь можно получить и процедуры, например капельницу или мониторинг, в спокойной обстановке. Персонал направляет сюда детей, которым это подходит, — по необходимости и если комната свободна. Можно рассказать персоналу об особых потребностях ребёнка.",
         "next": "Возвращаемся к тому этапу, где были, — теперь спокойнее"
       },
@@ -205,6 +230,31 @@
       "calm": "Тихо",
       "medium": "Средне",
       "busy": "Людно"
+    },
+    "plan": {
+      "title": "Схема приёмного покоя",
+      "hint": "Нажмите на комнату, чтобы прочитать о ней",
+      "disclaimer": "Только для наглядности. Как пройти, спросите у персонала",
+      "labels": {
+        "entrance": "Вход",
+        "guard": "Охрана",
+        "cardiology": "Кардиология",
+        "clinicsWaiting": "Зал ожидания клиник",
+        "clinicsWaitingNote": "(сейчас пустой)",
+        "clinicsDesk": "Регистратура клиник",
+        "elevators": "Лифты",
+        "stairs": "Лестница",
+        "treatment1": "Проце­дурная 1",
+        "treatment2": "Проце­дурная 2",
+        "shock": "Противо­шоковая и реанимация",
+        "cast": "Гипсовая",
+        "nurses": "Пост медсестёр",
+        "store": "Склад",
+        "corridor": "Коридор",
+        "mobileXray": "Передвижной рентген",
+        "clinicsCorridor": "Коридор клиник",
+        "toReception": "К регистратуре"
+      }
     }
   }
 }

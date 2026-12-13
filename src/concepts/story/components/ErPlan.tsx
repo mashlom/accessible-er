@@ -6,13 +6,34 @@ import styles from './ErPlan.module.css'
 const HALL = 'M830,360 L960,360 Q1060,365 1150,385 L1150,640 L830,640 Z'
 const FS = 26
 
-/** Words of a label broken into lines that fit the room. */
+/** Words of a label broken into lines that fit the room. A word too long for
+    the room breaks at its soft hyphens (U+00AD in the text), with a "-". */
+const SHY = '\u00ad'
+const fits = (t: string, width: number) => t.length * FS * 0.62 <= width - 16
 function lines(text: string, width: number): string[] {
+  const words: string[] = []
+  for (const word of text.split(' ')) {
+    const bare = word.split(SHY).join('')
+    if (fits(bare, width) || !word.includes(SHY)) {
+      words.push(bare)
+      continue
+    }
+    let cur = ''
+    const parts = word.split(SHY)
+    parts.forEach((part, i) => {
+      const last = i === parts.length - 1
+      if (cur && !fits(`${cur}${part}${last ? '' : '-'}`, width)) {
+        words.push(`${cur}-`)
+        cur = part
+      } else cur += part
+    })
+    words.push(cur)
+  }
   const out: string[] = []
   let cur = ''
-  for (const word of text.split(' ')) {
+  for (const word of words) {
     const next = cur ? `${cur} ${word}` : word
-    if (cur && next.length * FS * 0.56 > width - 16) {
+    if (cur && (cur.endsWith('-') || !fits(next, width))) {
       out.push(cur)
       cur = word
     } else cur = next
@@ -105,11 +126,9 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
           {[875, 937].map((cx) => (
             <circle key={cx} cx={cx} cy={594} r={10} className={styles.seat} />
           ))}
-          <text x={1005} y={478} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textMain}>
-            {areaNames.entrance}
-          </text>
+          <Label x={830} y={448} w={320} h={60} text={areaNames.entrance} className={styles.textMain} />
         </g>
-        <text x={900} y={340} fontSize={FS + 6} textAnchor="middle" className={styles.entrance}>
+        <text x={1095} y={345} fontSize={FS + 6} textAnchor="middle" className={styles.entrance}>
           {labels.entrance} ↓
         </text>
 
@@ -123,7 +142,7 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
         <text x={900} y={1532} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.corridor}>
           {labels.clinicsCorridor}
         </text>
-        <text x={1560} y={1532} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.entrance}>
+        <text x={1480} y={1532} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.entrance}>
           {labels.toReception} →
         </text>
 
@@ -137,10 +156,10 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
                   🚻
                 </text>
               ) : (
-                <Label x={r.x} y={r.y} w={r.w} h={r.h} text={name} className={r.kind === 'main' || r.kind === 'special' ? styles.textMain : r.kind === 'wc' ? styles.textWc : styles.textOther} />
+                <Label x={r.x} y={r.y} w={r.w} h={r.label === 'clinicsWaiting' ? r.h - FS * 1.4 : r.h} text={name} className={r.kind === 'main' || r.kind === 'special' ? styles.textMain : r.kind === 'wc' ? styles.textWc : styles.textOther} />
               ))}
               {r.label === 'clinicsWaiting' && (
-                <text x={r.x + r.w / 2} y={r.y + r.h / 2 + FS * 1.5} fontSize={FS} textAnchor="middle" className={styles.textOther}>
+                <text x={r.x + r.w / 2} y={r.y + (r.h - FS * 1.4) / 2 + (lines(name ?? "", r.w).length * FS * 1.2) / 2 + FS * 0.9} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textOther}>
                   {labels.clinicsWaitingNote}
                 </text>
               )}
@@ -160,19 +179,19 @@ export function ErPlan({ labels, areaNames, areaNums, onSelect, title }: Props) 
         {[915, 962, 1009].map((cy) => (
           <circle key={cy} cx={1175} cy={cy} r={11} className={styles.seat} />
         ))}
-        <text x={1160} y={1092} fontSize={FS} textAnchor="middle" className={styles.textMain}>
-          {labels.nurses}
-        </text>
+        {/* narrow on purpose: the name in two lines under the counter */}
+        <Label x={1090} y={1050} w={140} h={60} text={labels.nurses} className={styles.textMain} />
 
         {/* the mobile X-ray parks in the corridor */}
         <rect x={1460} y={1132} width={44} height={44} rx={8} className={styles.xray} />
         <text x={1482} y={1155} fontSize={FS} textAnchor="middle" dominantBaseline="middle" aria-hidden>
           🩻
         </text>
-        <text x={1390} y={1158} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.textMain}>
+        {/* ends just before the icon, whatever the language */}
+        <text x={1448} y={1158} fontSize={FS} textAnchor="end" direction="ltr" dominantBaseline="middle" className={styles.textMain}>
           {labels.mobileXray}
         </text>
-        <text x={870} y={1160} fontSize={FS} textAnchor="middle" className={styles.corridor}>
+        <text x={870} y={1130} fontSize={FS} textAnchor="middle" dominantBaseline="middle" className={styles.corridor}>
           {labels.corridor}
         </text>
 
