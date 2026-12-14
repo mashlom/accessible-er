@@ -2097,13 +2097,16 @@ button.dest {
 }
 
 /* the plan's sensory layers: one chip per channel, and the legend of the tints */
-.planLayers { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+.planHead { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 10px; }
+.planHead .planHint { margin-bottom: 0; }
+.planLayers { display: grid; grid-template-columns: repeat(2, auto); gap: 6px; flex: none; }
+@media (min-width: 640px) { .planLayers { grid-template-columns: repeat(4, auto); } }
 .planLayer {
-  display: inline-flex; align-items: center; gap: 6px;
-  min-height: 48px; padding: 0 16px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  min-height: 48px; padding: 0 10px;
   border: 1.5px solid var(--h-purple, #6f4691); border-radius: 999px;
   background: #fff; color: var(--h-purple, #6f4691);
-  font: inherit; font-size: 1rem; font-weight: 600; cursor: pointer;
+  font: inherit; font-size: 15px; font-weight: 600; cursor: pointer;
 }
 .planLayer[aria-pressed='true'] { background: var(--h-purple, #6f4691); color: #fff; }
 .planLegend { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 0 0 10px; font-size: 1rem; }

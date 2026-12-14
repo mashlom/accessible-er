@@ -54,8 +54,11 @@ export function MapPage() {
       </div>
 
       <section aria-labelledby="er-plan-title" style={{ marginBottom: 'var(--space-5)' }}>
+        <div className={styles.planHead}>
+        <div>
         <h2 id="er-plan-title" className={styles.roomName}>{plan.title}</h2>
         <p className={styles.planHint}>{plan.hint}</p>
+        </div>
         {/* the sensory layers: noise, light, smell, people (the rooms tinted by the level) */}
         <div className={styles.planLayers} role="group" aria-label={t('ui.labels.adult.sensoryTitle')}>
           {(['sound', 'light', 'smell', 'people'] as Channel[]).map((c) => (
@@ -64,6 +67,7 @@ export function MapPage() {
               {channelName(c)}
             </button>
           ))}
+        </div>
         </div>
         {layer && (
           <p className={styles.planLegend} aria-hidden>
