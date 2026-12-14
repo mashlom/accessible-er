@@ -35,14 +35,14 @@ export function WhoIsWho({ theme, onClose }: { theme: QuestTheme; onClose: () =>
         </div>
         <p className={css.castIntro}>{t('ui.cast.intro')}</p>
         {/* the picture's empty top (kept there for the mockup's text boxes) is cut off; */}
-        {/* the picture runs left to right in every language; the numbers under it follow the figures */}
+        {/* the picture runs left to right in every language; the numbers above it follow the figures */}
         <div className={css.castPicture} dir="ltr">
-          <img src={cast.picture} alt="" style={{ aspectRatio: `${cast.width} / ${Math.round(cast.height * 0.72)}` }} />
           <div className={css.castNums} aria-hidden>
             {cast.slots.map((s, i) => (
               <span key={s.role} style={{ left: `${s.x}%` }}>{i + 1}</span>
             ))}
           </div>
+          <img src={cast.picture} alt="" style={{ aspectRatio: `${cast.width} / ${Math.round(cast.height * 0.72)}` }} />
         </div>
         <ol className={css.castList}>
           {cast.slots.map((s, i) => (

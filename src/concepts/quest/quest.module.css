@@ -4190,7 +4190,7 @@ path.worldTrailLit {
 .castIntro { margin: 4px 0 12px; font-size: 16px; color: #4b5563; }
 .castPicture { position: relative; }
 .castPicture img { display: block; width: 100%; height: auto; object-fit: cover; object-position: bottom; border-radius: 14px; }
-.castNums { position: relative; height: 34px; margin-top: 6px; }
+.castNums { position: relative; height: 34px; margin-bottom: 6px; }
 .castNums span, .castNum {
   display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
   background: var(--cast-accent); color: #fff; font-size: 16px; font-weight: 700; line-height: 1;
