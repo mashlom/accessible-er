@@ -28,6 +28,12 @@ export function WhoIsWho({ theme, onClose }: { theme: QuestTheme; onClose: () =>
   const cut = Math.max(0, Math.min(...cast.slots.map((s) => s.head ?? 30)) - 9)
   // numbered right to left (the Hebrew reading order), and the list from 1 down (Maria 14.12)
   const order = [...cast.slots].reverse()
+  // the label follows the figure: a man or a woman in this picture (Maria 14.12); a language without the form uses the one it has
+  const label = (s: { role: string; g?: string }, k: 'role' | 'description') => {
+    const roles = t<Record<string, Record<string, Record<string, string>>>>('ui.cast.roles')
+    const forms = roles?.[s.role] ?? {}
+    return (forms[s.g ?? 'm'] ?? forms.m ?? forms.f)?.[k] ?? ''
+  }
   const names = worldText(theme.id, lang as WorldLang)?.cast ?? {}
   return createPortal(
     <div className={css.sheetBackdrop} onClick={onClose}>
@@ -52,9 +58,9 @@ export function WhoIsWho({ theme, onClose }: { theme: QuestTheme; onClose: () =>
             <li key={s.role}>
               <span className={css.castNum} aria-hidden>{i + 1}</span>
               <span>
-                {names[s.role] && <b>{names[s.role]}</b>}
-                <span className={css.castRole}>{t(`ui.cast.roles.${s.role}.role`)}</span>
-                <span className={css.castDesc}>{t(`ui.cast.roles.${s.role}.description`)}</span>
+                {names[s.role] && names[s.role] !== label(s, 'role') && <b>{names[s.role]}</b>}
+                <span className={css.castRole}>{label(s, 'role')}</span>
+                <span className={css.castDesc}>{label(s, 'description')}</span>
               </span>
             </li>
           ))}

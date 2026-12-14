@@ -484,5 +484,5 @@
       "boots": "feet"
     }
   },
-  "cast": {"picture": "/worlds/safari/art/cast.webp", "width": 1672, "height": 1001, "accent": "rgb(170,100,40)", "slots": [{"role": "specialist", "x": 11.18, "head": 34.0}, {"role": "doctor", "x": 29.07, "head": 32.2}, {"role": "treatment", "x": 46.17, "head": 34.9}, {"role": "nurse", "x": 60.17, "head": 57.9}, {"role": "parent", "x": 74.88, "head": 36.7}, {"role": "child", "x": 90.61, "head": 43.9}], "proposal": true}
+  "cast": {"picture": "/worlds/safari/art/cast.webp", "width": 1672, "height": 1001, "accent": "rgb(170,100,40)", "slots": [{"role": "specialist", "x": 11.18, "head": 34.0, "g": "m"}, {"role": "treatment", "x": 27.93, "head": 34.9, "g": "f"}, {"role": "doctor", "x": 44.92, "head": 32.2, "g": "m"}, {"role": "nurse", "x": 60.17, "head": 57.9, "g": "m"}, {"role": "parent", "x": 74.88, "head": 36.7, "g": "f"}, {"role": "child", "x": 90.61, "head": 43.9, "g": "m"}], "proposal": true}
 }

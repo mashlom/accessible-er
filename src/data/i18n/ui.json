@@ -424,32 +424,54 @@
       "intro": "How the characters in this world match the people in the ER.",
       "roles": {
         "specialist": {
-          "role": "Specialist doctor",
-          "description": "Comes to advise when a second opinion is needed"
+          "m": {
+            "role": "Specialist doctor",
+            "description": "Comes to advise when a second opinion is needed"
+          }
         },
         "doctor": {
-          "role": "Doctor",
-          "description": "Examines and decides what to do"
+          "m": {
+            "role": "Doctor",
+            "description": "Examines and decides what to do"
+          }
         },
         "treatment": {
-          "role": "Treatment and tests team",
-          "description": "Tests, medicine, bandage and cast"
+          "m": {
+            "role": "Treatment and tests team",
+            "description": "Tests, medicine, bandage and cast"
+          }
         },
         "nurse": {
-          "role": "The nurse",
-          "description": "Weighs, measures and checks how the child feels"
+          "m": {
+            "role": "The nurse",
+            "description": "Weighs, measures and checks how the child feels"
+          }
         },
         "parent": {
-          "role": "The parent",
-          "description": "Stays with the child at every station"
+          "m": {
+            "role": "The father",
+            "description": "Stays with the child at every station"
+          },
+          "f": {
+            "role": "The mother",
+            "description": "Stays with the child at every station"
+          }
         },
         "child": {
-          "role": "The child",
-          "description": "Comes for the visit"
+          "m": {
+            "role": "The boy",
+            "description": "Comes for the visit"
+          },
+          "f": {
+            "role": "The girl",
+            "description": "Comes for the visit"
+          }
         },
         "reception": {
-          "role": "Reception team",
-          "description": "Welcomes the child at reception and registers them"
+          "m": {
+            "role": "Receptionist",
+            "description": "Welcomes the child at reception and registers them"
+          }
         }
       }
     }
@@ -879,32 +901,58 @@
       "intro": "Какие люди в приёмном покое стоят за персонажами этого мира.",
       "roles": {
         "specialist": {
-          "role": "Врач-специалист",
-          "description": "Консультирует, когда нужно второе мнение"
+          "m": {
+            "role": "Врач-специалист",
+            "description": "Консультирует, когда нужно второе мнение"
+          }
         },
         "doctor": {
-          "role": "Врач",
-          "description": "Осматривает и решает, что делать"
+          "m": {
+            "role": "Врач",
+            "description": "Осматривает и решает, что делать"
+          }
         },
         "treatment": {
-          "role": "Лечение и обследования",
-          "description": "Обследования, лекарство, повязка и гипс"
+          "m": {
+            "role": "Лечение и обследования",
+            "description": "Обследования, лекарство, повязка и гипс"
+          }
         },
         "nurse": {
-          "role": "Медсестра",
-          "description": "Взвешивает, измеряет и проверяет самочувствие ребёнка"
+          "m": {
+            "role": "Медбрат",
+            "description": "Взвешивает, измеряет и проверяет самочувствие ребёнка"
+          },
+          "f": {
+            "role": "Медсестра",
+            "description": "Взвешивает, измеряет и проверяет самочувствие ребёнка"
+          }
         },
         "parent": {
-          "role": "Родитель",
-          "description": "Сопровождает ребёнка на каждой станции"
+          "m": {
+            "role": "Папа",
+            "description": "Сопровождает ребёнка на каждой станции"
+          },
+          "f": {
+            "role": "Мама",
+            "description": "Сопровождает ребёнка на каждой станции"
+          }
         },
         "child": {
-          "role": "Ребёнок",
-          "description": "Приходит на приём"
+          "m": {
+            "role": "Мальчик",
+            "description": "Приходит на приём"
+          },
+          "f": {
+            "role": "Девочка",
+            "description": "Приходит на приём"
+          }
         },
         "reception": {
-          "role": "Команда приёма",
-          "description": "Встречает ребёнка в приёмной и регистрирует"
+          "m": {
+            "role": "Регистратор",
+            "description": "Встречает ребёнка в приёмной и регистрирует"
+          }
         }
       }
     }
@@ -1340,32 +1388,74 @@
       "intro": "כך הדמויות בעולם הזה מתאימות לאנשים במיון.",
       "roles": {
         "specialist": {
-          "role": "רופא מומחה",
-          "description": "מגיע לייעוץ כשצריך חוות דעת נוספת"
+          "m": {
+            "role": "הרופא המומחה",
+            "description": "מגיע לייעוץ כשצריך חוות דעת נוספת"
+          },
+          "f": {
+            "role": "הרופאה המומחית",
+            "description": "מגיעה לייעוץ כשצריך חוות דעת נוספת"
+          }
         },
         "doctor": {
-          "role": "הרופא",
-          "description": "בודק ומחליט מה עושים"
+          "m": {
+            "role": "הרופא",
+            "description": "בודק ומחליט מה עושים"
+          },
+          "f": {
+            "role": "הרופאה",
+            "description": "בודקת ומחליטה מה עושים"
+          }
         },
         "treatment": {
-          "role": "צוות טיפול ובדיקות",
-          "description": "בדיקות, תרופה, תחבושת וגבס"
+          "m": {
+            "role": "איש הצוות",
+            "description": "בדיקות, תרופה, תחבושת וגבס"
+          },
+          "f": {
+            "role": "אשת הצוות",
+            "description": "בדיקות, תרופה, תחבושת וגבס"
+          }
         },
         "nurse": {
-          "role": "האחות",
-          "description": "שוקלת, מודדת ובודקת איך הילד מרגיש"
+          "m": {
+            "role": "האח",
+            "description": "שוקל, מודד ובודק איך הילד מרגיש"
+          },
+          "f": {
+            "role": "האחות",
+            "description": "שוקלת, מודדת ובודקת איך הילד מרגיש"
+          }
         },
         "parent": {
-          "role": "ההורה",
-          "description": "מלווה את הילד בכל התחנות"
+          "m": {
+            "role": "האבא",
+            "description": "מלווה את הילד בכל התחנות"
+          },
+          "f": {
+            "role": "האמא",
+            "description": "מלווה את הילד בכל התחנות"
+          }
         },
         "child": {
-          "role": "הילד",
-          "description": "מגיע לביקור"
+          "m": {
+            "role": "הילד",
+            "description": "מגיע לביקור"
+          },
+          "f": {
+            "role": "הילדה",
+            "description": "מגיעה לביקור"
+          }
         },
         "reception": {
-          "role": "צוות הקבלה",
-          "description": "מקבל את הילד בקבלה ורושם אותו"
+          "m": {
+            "role": "המזכיר",
+            "description": "מקבל את הילד בקבלה ורושם אותו"
+          },
+          "f": {
+            "role": "המזכירה",
+            "description": "מקבלת את הילד בקבלה ורושמת אותו"
+          }
         }
       }
     }
