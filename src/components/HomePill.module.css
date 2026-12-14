@@ -39,3 +39,6 @@
 
 /* in the bar, the pill keeps its own width at its own side */
 .pill { justify-self: start; }
+/* a 48px touch target around the 40px pill (the look stays) */
+.pill::after { content: ''; position: absolute; inset: -5px; }
+:where(.pill) { position: relative; }

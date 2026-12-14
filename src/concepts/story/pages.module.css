@@ -2116,3 +2116,6 @@ button.dest {
 .planLegend { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 0 0 10px; font-size: 1rem; }
 .planLegendItem { display: inline-flex; align-items: center; gap: 6px; }
 .planLegendSwatch { width: 22px; height: 22px; border-radius: 6px; border: 1.5px solid #b9b1a3; }
+/* a 48px touch target around the 40px "we are here" (the look stays) */
+.trailLook .stopFoot .hereBtn { position: relative; }
+.trailLook .stopFoot .hereBtn::after { content: ''; position: absolute; inset: -5px; }

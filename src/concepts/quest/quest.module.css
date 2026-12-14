@@ -1484,14 +1484,15 @@
   display: inline-grid;
   place-items: center;
   /* 23×23 circle in the 412-wide mockup */
-  width: calc(var(--badge) * var(--u));
-  height: calc(var(--badge) * var(--u));
+  /* never under 15px text, so the circle never under 24px */
+  width: max(calc(var(--badge) * var(--u)), 24px);
+  height: max(calc(var(--badge) * var(--u)), 24px);
   box-sizing: border-box;
   border-radius: 50%;
   background: #e4f6fa;
   border: 1px solid #000;
   color: #000;
-  font-size: calc(var(--badge-fs) * var(--u));
+  font-size: max(calc(var(--badge-fs) * var(--u)), 15px);
   font-weight: 600;
   line-height: 1;
 }

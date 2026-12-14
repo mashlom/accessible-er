@@ -102,3 +102,6 @@
   inset-inline-end: auto;
   inset-inline-start: 0;
 }
+/* a 48px touch target around the 40px button (the look stays) */
+.trigger::after { content: ''; position: absolute; inset: -5px; }
+:where(.trigger) { position: relative; }
