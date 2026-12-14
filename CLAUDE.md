@@ -204,8 +204,7 @@ src/
   ניסוח של עולם לכפתורים (`ui.done`, `ui.decision`, `ui.decisionTitle`, `ui.headline`)
   ב־`texts.json` שלו. אין להמציא תוכן רפואי; הנוסחים לשלב השני עוברים בדיקה של צוות MLR.
 - **נעילת גלילה:** `lockBodyScroll()` (מונה) — אל תכתבו `overflow` על ה־body ישירות.
-- **מדיה:** ציורי האוקיינוס נוצרו ב־AI גנרטיבי (ראו "מדיה ואנימציות"), והרישיון עדיין
-  **לא סגור**.
+- **מדיה:** ציורי האוקיינוס נוצרו ב־AI גנרטיבי (ראו "מדיה ואנימציות").
 
 ### ניווט אחורה
 
@@ -240,15 +239,15 @@ src/
 | אנימציות האייקונים (`public/anim/*.json`) | [Noto Animated Emoji](https://googlefonts.github.io/noto-emoji-animation/) של Google | CC BY 4.0 — **מחייב ייחוס** |
 | דמות רוני (`Roni.tsx`) | נכתבה לפרויקט | חלק מהריפו |
 | שאר האיורים | אימוג'י מהמערכת + SVG/CSS | — |
-| איורי עולם האביר (`public/worlds/knight/art/*`) | נוצרו ב־OpenAI GPT Image ונכנסו עם `scripts/art/import_world.py` | **טרם נסגר** — מותר מסחרית ובלי ייחוס לפי תנאי השירות, בלי ערובה לזכויות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
-| איורי עולם הדינוזאורים (`public/worlds/dino/art/*`) | נוצרו ב־OpenAI GPT Image ונכנסו עם `scripts/art/import_world.py` | **טרם נסגר** — מותר מסחרית ובלי ייחוס לפי תנאי השירות, בלי ערובה לזכויות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
-| איורי בית הבובות (`public/worlds/dollhouse/art/*`) | נוצרו ב־OpenAI GPT Image ונכנסו עם `scripts/art/import_world.py` | **טרם נסגר** — מותר מסחרית ובלי ייחוס לפי תנאי השירות, בלי ערובה לזכויות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
-| איורי עולם הפיות (`public/worlds/fairy/art/*`) | נוצרו ב־OpenAI GPT Image ונכנסו עם `scripts/art/import_world.py` | **טרם נסגר** — מותר מסחרית ובלי ייחוס לפי תנאי השירות, בלי ערובה לזכויות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
-| איורי עולם הספארי (`public/worlds/safari/art/*`) | נוצרו ב־Google Gemini ונכנסו עם `scripts/art/import_world.py` | **טרם נסגר** — מותר מסחרית ובלי ייחוס לפי תנאי השירות, בלי ערובה לזכויות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
-| איורי עולם החלל (`public/worlds/space/art/*`) | נוצרו ב־Google Gemini ונכנסו עם `scripts/art/import_world.py` | **טרם נסגר** — מותר מסחרית ובלי ייחוס לפי תנאי השירות, בלי ערובה לזכויות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
-| כרטיסי "קשה לי" (`public/hard-cards/*`) | נוצרו ב־AI באותו מחולל של איורי העולמות (יונתן), מהפרומפט ב־`docs/art-prompts/hard-cards.md` | **טרם נסגר** — ראו `NOTICE.txt` |
+| איורי עולם האביר (`public/worlds/knight/art/*`) | נוצרו ב־OpenAI GPT Image ונכנסו עם `scripts/art/import_world.py` | מותר מסחרית ובלי ייחוס לפי תנאי השירות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
+| איורי עולם הדינוזאורים (`public/worlds/dino/art/*`) | נוצרו ב־OpenAI GPT Image ונכנסו עם `scripts/art/import_world.py` | מותר מסחרית ובלי ייחוס לפי תנאי השירות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
+| איורי בית הבובות (`public/worlds/dollhouse/art/*`) | נוצרו ב־OpenAI GPT Image ונכנסו עם `scripts/art/import_world.py` | מותר מסחרית ובלי ייחוס לפי תנאי השירות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
+| איורי עולם הפיות (`public/worlds/fairy/art/*`) | נוצרו ב־OpenAI GPT Image ונכנסו עם `scripts/art/import_world.py` | מותר מסחרית ובלי ייחוס לפי תנאי השירות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
+| איורי עולם הספארי (`public/worlds/safari/art/*`) | נוצרו ב־Google Gemini ונכנסו עם `scripts/art/import_world.py` | מותר מסחרית ובלי ייחוס לפי תנאי השירות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
+| איורי עולם החלל (`public/worlds/space/art/*`) | נוצרו ב־Google Gemini ונכנסו עם `scripts/art/import_world.py` | מותר מסחרית ובלי ייחוס לפי תנאי השירות; ראו `NOTICE.txt` של העולם; מצוין ב־README ובתחתית דף הבית |
+| כרטיסי "קשה לי" (`public/hard-cards/*`) | נוצרו ב־AI באותו מחולל של איורי העולמות (יונתן), מהפרומפט ב־`docs/art-prompts/hard-cards.md` | לפי תנאי השירות של המחולל; ראו `NOTICE.txt` |
 | איור קבלת הפנים (`public/welcome/hospital.png`) | מהפיגמה של שבי ("השביל שלנו- חדש") | **טרם נבדק** — לברר עם שבי את המקור |
-| ציורי עולם האוקיינוס (`public/worlds/ocean/*`) | נוצרו ב־Gemini (גרסה חינמית) ועובדו ע״י שבי | **טרם נסגר** — ראו [NOTICE.txt](public/worlds/ocean/NOTICE.txt); חובה לציין ב־README ובתחתית דף הבית שנוצרו ב־AI |
+| ציורי עולם האוקיינוס (`public/worlds/ocean/*`) | נוצרו ב־Gemini (גרסה חינמית) ועובדו ע״י שבי | לפי תנאי השירות; ראו [NOTICE.txt](public/worlds/ocean/NOTICE.txt); חובה לציין ב־README ובתחתית דף הבית שנוצרו ב־AI |
 
 CC BY 4.0 מחייב ייחוס, ולכן הקרדיט מופיע בשלושה מקומות שאסור להסיר:
 [public/anim/NOTICE.txt](public/anim/NOTICE.txt), [README.md](README.md), ותחתית
