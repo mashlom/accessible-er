@@ -26,6 +26,8 @@ export function WhoIsWho({ theme, onClose }: { theme: QuestTheme; onClose: () =>
   if (!cast) return null
   // how much of the picture's top to cut: down to 9% above the highest head
   const cut = Math.max(0, Math.min(...cast.slots.map((s) => s.head ?? 30)) - 9)
+  // numbered right to left (the Hebrew reading order), and the list from 1 down (Maria 14.12)
+  const order = [...cast.slots].reverse()
   const names = worldText(theme.id, lang as WorldLang)?.cast ?? {}
   return createPortal(
     <div className={css.sheetBackdrop} onClick={onClose}>
@@ -40,13 +42,13 @@ export function WhoIsWho({ theme, onClose }: { theme: QuestTheme; onClose: () =>
             highest head; each number sits right above its figure's head. Left to right in every language. */}
         <div className={css.castPicture} dir="ltr">
           <img src={cast.picture} alt="" style={{ aspectRatio: `${cast.width} / ${Math.round(cast.height * (1 - cut / 100))}` }} />
-          {cast.slots.map((s, i) => (
+          {order.map((s, i) => (
             <span key={s.role} className={css.castPin} aria-hidden
               style={{ left: `${s.x}%`, top: `${(((s.head ?? cut + 8) - cut) / (100 - cut)) * 100}%` }}>{i + 1}</span>
           ))}
         </div>
         <ol className={css.castList}>
-          {cast.slots.map((s, i) => (
+          {order.map((s, i) => (
             <li key={s.role}>
               <span className={css.castNum} aria-hidden>{i + 1}</span>
               <span>
