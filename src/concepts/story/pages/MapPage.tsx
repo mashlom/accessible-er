@@ -60,6 +60,7 @@ export function MapPage() {
         <p className={styles.planHint}>{plan.hint}</p>
         </div>
         {/* the sensory layers: noise, light, smell, people (the rooms tinted by the level) */}
+        <div className={styles.planControls}>
         <div className={styles.planLayers} role="group" aria-label={t('ui.labels.adult.sensoryTitle')}>
           {(['sound', 'light', 'smell', 'people'] as Channel[]).map((c) => (
             <button key={c} type="button" className={styles.planLayer} aria-pressed={layer === c} onClick={() => setLayer(layer === c ? undefined : c)}>
@@ -67,7 +68,6 @@ export function MapPage() {
               {channelName(c)}
             </button>
           ))}
-        </div>
         </div>
         {layer && (
           <p className={styles.planLegend} aria-hidden>
@@ -80,6 +80,8 @@ export function MapPage() {
             <span className={styles.planLegendItem}>/ 5</span>
           </p>
         )}
+        </div>
+        </div>
         <ErPlan
           levels={layer ? Object.fromEntries(areas.map((a) => [a.id, a.sensory[layer]])) : undefined}
           title={plan.title}

@@ -2099,8 +2099,10 @@ button.dest {
 /* the plan's sensory layers: one chip per channel, and the legend of the tints */
 .planHead { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 10px; }
 .planHead .planHint { margin-bottom: 0; }
-.planLayers { display: grid; grid-template-columns: repeat(2, auto); gap: 6px; flex: none; }
-@media (min-width: 640px) { .planLayers { grid-template-columns: repeat(4, auto); } }
+.planControls { flex: none; display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+.planControls .planLegend { margin: 0; justify-content: center; gap: 10px; font-size: 15px; }
+.planLayers { display: grid; grid-template-columns: repeat(2, minmax(100px, 1fr)); gap: 6px; }
+@media (min-width: 640px) { .planLayers { grid-template-columns: repeat(4, minmax(120px, 1fr)); } }
 .planLayer {
   display: inline-flex; align-items: center; justify-content: center; gap: 4px;
   min-height: 48px; padding: 0 10px;
