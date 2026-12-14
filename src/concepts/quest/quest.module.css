@@ -4064,7 +4064,6 @@ path.worldTrailLit {
 .hardTitle { margin: 0; font-size: 28px; font-weight: 700; color: var(--hc-text); }
 .hardHint { margin: 4px 0 0; font-size: 16px; color: var(--hc-text2); }
 .hardCards { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-@media (min-width: 720px) { .hardCards { grid-template-columns: repeat(5, 1fr); gap: 16px; } }
 .hardCard {
   width: 100%;
   min-height: 180px;
@@ -4117,7 +4116,6 @@ path.worldTrailLit {
 .hardBigHe { justify-self: center; font-size: 24px; font-weight: 600; opacity: 0.8; }
 /* wide screens: the cards keep a child's size (no stretching), the buttons a normal width, all in the middle */
 .hardSheet > * { max-width: 960px; margin-inline: auto; }
-@media (min-width: 720px) { .hardCards { grid-template-columns: repeat(5, minmax(0, 170px)); justify-content: center; } }
 .hardFoot { max-width: 360px; }
 /* the cards of one row are the same height, the pictures on one line */
 .hardCards { grid-auto-rows: 1fr; }
@@ -4216,3 +4214,10 @@ path.worldTrailLit {
   z-index: 6;
 }
 .worldTitleLink { font-weight: 700; }
+
+/* the cards always in two rows (3 + 2, the second row centred), so the words fit under each picture (Maria 14.12) */
+.hardCards { display: flex; flex-wrap: wrap; justify-content: center; max-width: 620px; margin-inline: auto; }
+.hardCards > li { flex: 0 0 calc((100% - 21px) / 3); min-width: 0; }
+.hardCards > li > * { min-width: 0; width: 100%; padding-inline: 4px; overflow-wrap: anywhere; hyphens: auto; }
+/* the intro sentence on a phone: a wider pill, so it takes fewer lines and stays above the first station */
+.worldTitleIntro:not(.worldTitleTop) { left: calc(20 * var(--u)); width: calc(372 * var(--u)); }
