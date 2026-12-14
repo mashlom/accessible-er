@@ -4203,3 +4203,8 @@ path.worldTrailLit {
 .castRole { color: var(--cast-accent); font-weight: 700; }
 .castDesc { color: #4b5563; }
 @media (min-width: 640px) { .castList { grid-template-columns: 1fr 1fr; column-gap: 20px; } }
+
+/* the map's headline as the button of "who is who": it looks the same */
+.worldTitleBtn { all: unset; position: absolute; inset: 0; display: grid; place-items: center; padding-inline: 5%; border-radius: inherit; cursor: pointer; text-align: center; }
+.worldTitleBtn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.worldTitleIntro .worldTitleBtn { position: static; padding: 0; }

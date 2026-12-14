@@ -8,6 +8,7 @@ import { useI18n } from '../../../hooks/useI18n'
 import { dotsAlong } from './trails'
 import type { Pt, Scene, Trail, WorldDesign } from '../themes'
 import { WorldTopRow } from '../components/WorldTopRow'
+import { WhoIsWho } from '../components/WhoIsWho'
 import css from '../quest.module.css'
 
 export type { Pt, Scene, Slot } from '../themes'
@@ -220,6 +221,7 @@ export function WorldMapView({ portrait, landscape, items, underSheet, progress,
   const sceneRef = useRef<HTMLDivElement>(null)
   // the station under the mouse (a touch screen has none): it gets the pointer and the hover shadow
   const [hover, setHover] = useState<number | null>(null)
+  const [cast, setCast] = useState(false)
   const { W, H, slots, dots, lines, vars } = wide ? landscape : portrait
   // the portrait scene of an extended picture spreads out sideways on a wider screen: k times its width in units
   const { kx, ky, Hs, width: spreadWidth } = useSpread(ext && !wide, H)
@@ -246,7 +248,9 @@ export function WorldMapView({ portrait, landscape, items, underSheet, progress,
       className={wide ? `${css.worldTitle} ${css.worldTitleTop} ${css.worldTitleIntro}` : `${css.worldTitle} ${css.worldTitleIntro}`}
       style={{ '--title-shrink': intro.length > 80 ? 0.88 : 1 } as React.CSSProperties}
     >
-      <span>{intro}</span>
+      {theme.cast ? (
+        <button type="button" className={css.worldTitleBtn} onClick={() => setCast(true)} aria-haspopup="dialog"><span>{intro}</span></button>
+      ) : <span>{intro}</span>}
     </h1>
   ) : (() => {
     const text = headline ?? t<string>('ui.text.worldHeadline')
@@ -255,7 +259,14 @@ export function WorldMapView({ portrait, landscape, items, underSheet, progress,
     const shrink = text.length > 22 ? 0.78 : 1
     return (
       <h1 className={wide ? `${css.worldTitle} ${css.worldTitleTop}` : css.worldTitle} style={{ '--title-shrink': shrink } as React.CSSProperties}>
-        <span>{text.slice(0, cut + 1)}<strong>{text.slice(cut + 1)}</strong></span>
+        {/* a tap on the headline opens "who is who" (the world's characters and their ER roles), Maria 14.12 */}
+        {theme.cast ? (
+          <button type="button" className={css.worldTitleBtn} onClick={() => setCast(true)} aria-haspopup="dialog">
+            <span>{text.slice(0, cut + 1)}<strong>{text.slice(cut + 1)}</strong></span>
+          </button>
+        ) : (
+          <span>{text.slice(0, cut + 1)}<strong>{text.slice(cut + 1)}</strong></span>
+        )}
       </h1>
     )
   })()
@@ -270,6 +281,7 @@ export function WorldMapView({ portrait, landscape, items, underSheet, progress,
       // behind a sheet the map is only a picture: seen, but not reachable by touch, keyboard or screen reader
       {...(underSheet ? { inert: '', 'aria-hidden': true } : {})}
     >
+      {cast && <WhoIsWho theme={theme} onClose={() => setCast(false)} />}
       {wide && !ext && theme.design?.mirrorAbove !== false && (
         // the scene sits on the bottom of the screen; only what is above it is filled with the mirrored picture
         <div className={`${css.worldTileV} ${css.worldTileVTop}`} aria-hidden>
