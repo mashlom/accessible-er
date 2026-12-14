@@ -132,12 +132,14 @@ export function WorldPage() {
           <div className={styles.homeLang}>
             <LanguagePicker align="start" />
           </div>
-          <span className={styles.homeEyebrow} dir={dir}>{tx.eyebrow}</span>
           {/* the Laniado pediatric ER logo at the right edge: the whole logo on a wide screen, the heart on a phone */}
           <picture className={styles.homeLogo}>
             <source media="(min-width: 600px)" srcSet="/logos/laniado-er.webp" />
             <img src="/logos/laniado-heart.webp" alt={tx.logoAlt} />
           </picture>
+          {/* ALUT's logo at the right edge, the same height */}
+          <img className={styles.homeLogoAlut} src="/logos/alut.webp" alt={tx.alutAlt} />
+          <span className={styles.homeEyebrow} dir={dir}>{tx.eyebrow}</span>
         </div>
         <h1 className={styles.homeTitle}>{tx.title}</h1>
         <About a={tx.about} />
@@ -205,8 +207,6 @@ export function WorldPage() {
 
       {/* the credits of the animations and the pictures (CC BY 4.0 and the AI disclosure) */}
       <footer className={styles.footNote}>
-        {/* the content is ALUT's and the ER team's: ALUT's logo here, on the parent's page only (never on a child's screen) */}
-        <img className={styles.footLogo} src="/logos/alut.webp" alt={tx.alutAlt} />
         <p>{tx.credits.disclaimer}</p>
         <details className={styles.footCredits}>
           <summary>{tx.credits.short}</summary>
