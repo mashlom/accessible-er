@@ -482,5 +482,5 @@
       "helmet": "head"
     }
   },
-  "cast": {"picture": "/worlds/space/art/cast.webp", "width": 1672, "height": 1001, "accent": "rgb(90,80,170)", "slots": [{"role": "specialist", "x": 9.45, "head": 33.1, "g": "m"}, {"role": "treatment", "x": 22.07, "head": 44.8, "g": "f"}, {"role": "doctor", "x": 40.79, "head": 35.2, "g": "m"}, {"role": "nurse", "x": 58.79, "head": 51.3, "g": "m"}, {"role": "parent", "x": 74.52, "head": 35.8, "g": "f"}, {"role": "child", "x": 90.61, "head": 49.6, "g": "f"}], "proposal": true}
+  "cast": {"picture": "/worlds/space/art/cast.webp", "width": 1672, "height": 1001, "accent": "rgb(90,80,170)", "slots": [{"role": "specialist", "x": 9.45, "head": 33.1, "g": "m"}, {"role": "treatment", "x": 22.07, "head": 44.8, "g": "f"}, {"role": "doctor", "x": 40.79, "head": 35.2, "g": "m"}, {"role": "nurse", "x": 58.79, "head": 51.3, "g": "m"}, {"role": "parent", "x": 74.52, "head": 35.8, "g": "f"}, {"role": "child", "x": 90.61, "head": 49.6, "g": "f"}]}
 }
