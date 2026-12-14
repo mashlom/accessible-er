@@ -1,6 +1,5 @@
 import { keyed } from '../../../lib/keyed'
 import { InstallButton } from '../components/InstallButton'
-import { isTestMode } from '../../../lib/testMode'
 import { useState, type CSSProperties } from 'react'
 import { Link } from '../../nav'
 import { openHelper } from '../../../components/helper/helperStore'
@@ -172,17 +171,6 @@ export function WorldPage() {
               ))}
             </span>
           </a>
-          {/* "Reading in the ER" (the books, #/book) shows only in the test mode (?test=true); the books themselves stay */}
-          {isTestMode() && (
-            // under the worlds, the whole row: the book, its line and where it leads, no title and no arrow
-            <a href="#/book" className={`${styles.childCard} ${styles.childCardBook}`}>
-              {/* the words at the start side, the book at the end side, as the worlds' card */}
-              <span className={styles.childCardBookText}>
-                <span className={styles.childCardJourney}>{tx.read.desc}</span>
-              </span>
-              <span className={styles.childCardIcon} aria-hidden>📖</span>
-            </a>
-          )}
         </div>
       </section>
 
@@ -217,6 +205,8 @@ export function WorldPage() {
 
       {/* the credits of the animations and the pictures (CC BY 4.0 and the AI disclosure) */}
       <footer className={styles.footNote}>
+        {/* the content is ALUT's and the ER team's: ALUT's logo here, on the parent's page only (never on a child's screen) */}
+        <img className={styles.footLogo} src="/logos/alut.webp" alt={tx.alutAlt} />
         <p>{tx.credits.disclaimer}</p>
         <details className={styles.footCredits}>
           <summary>{tx.credits.short}</summary>

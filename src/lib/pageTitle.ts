@@ -34,7 +34,6 @@ const SCREENS: [string[], (lang: Language, params: Record<string, string | undef
   [['/settings', '/talk/settings'], (l) => ui(l, 'ui.staffSign.title')],
   [['/card', '/card/view'], (l) => ui(l, 'ui.tiles.card.title')],
   [['/talk'], (l) => home(l).talk.title],
-  [['/book/*'], (l) => home(l).read.title],
   [['/quest'], (l) => ui(l, 'ui.shell.chooseWorld')],
   [['/quest/:w/procedures'], (l) => ui(l, 'ui.labels.adult.nextStep')],
   [['/quest/:w/shop'], (l) => ui(l, 'ui.shop.title')],

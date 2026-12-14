@@ -10,7 +10,6 @@ import { ConceptBase, useHistoryTrail } from './concepts/nav'
 import StoryConcept from './concepts/story/StoryConcept'
 import TalkConcept from './concepts/talk/TalkConcept'
 import QuestConcept from './concepts/quest/QuestConcept'
-import BookConcept from './concepts/book/BookConcept'
 import { CareCardPage } from './standalone/CareCardPage'
 import { CareCardViewPage } from './standalone/CareCardViewPage'
 import { StandaloneCardShell } from './components/StandaloneCardShell'
@@ -120,15 +119,6 @@ export default function App() {
         element={
           <ConceptBase base="/quest">
             <QuestConcept />
-          </ConceptBase>
-        }
-      />
-
-      <Route
-        path="/book/*"
-        element={
-          <ConceptBase base="/book">
-            <BookConcept />
           </ConceptBase>
         }
       />

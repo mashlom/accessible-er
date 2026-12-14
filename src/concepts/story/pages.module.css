@@ -2114,3 +2114,5 @@ button.dest {
 .planLegend { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 0 0 10px; font-size: 1rem; }
 .planLegendItem { display: inline-flex; align-items: center; gap: 6px; }
 .planLegendSwatch { width: 22px; height: 22px; border-radius: 6px; border: 1.5px solid #b9b1a3; }
+/* ALUT's logo in the home page's footer */
+.footLogo { display: block; width: 120px; height: auto; margin: 0 auto 12px; }

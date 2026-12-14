@@ -2,6 +2,7 @@
   "he": {
     "eyebrow": "מלר״ד ילדים • לניאדו",
     "logoAlt": "הלוגו של מלר״ד ילדים לניאדו",
+    "alutAlt": "אלו״ט, האגודה הלאומית לילדים ובוגרים עם אוטיזם",
     "title": "מה שלומי?",
     "welcome": {
       "title": "היי, טוב שבאתם!",
@@ -143,6 +144,7 @@
   "en": {
     "eyebrow": "Children's ER • Laniado",
     "logoAlt": "Laniado Children's ER logo",
+    "alutAlt": "ALUT, the Israeli Society for Children and Adults with Autism",
     "title": "How are you?",
     "welcome": {
       "title": "Hi! We're glad you're here!",
@@ -284,6 +286,7 @@
   "ru": {
     "eyebrow": "Детский приёмный покой • Ланиадо",
     "logoAlt": "Логотип детского приёмного покоя Ланиадо",
+    "alutAlt": "АЛУТ, Израильская ассоциация детей и взрослых с аутизмом",
     "title": "Как вы?",
     "welcome": {
       "title": "Привет! Хорошо, что вы здесь!",
