@@ -481,5 +481,6 @@
     "place": {
       "helmet": "head"
     }
-  }
+  },
+  "cast": {"picture": "/worlds/space/art/cast.webp", "width": 1672, "height": 1001, "accent": "rgb(90,80,170)", "slots": [{"role": "specialist", "x": 9.45}, {"role": "doctor", "x": 26.26}, {"role": "treatment", "x": 42.7}, {"role": "nurse", "x": 58.79}, {"role": "parent", "x": 74.52}, {"role": "child", "x": 90.61}], "proposal": true}
 }

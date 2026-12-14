@@ -4177,3 +4177,29 @@ path.worldTrailLit {
   font: inherit; font-size: max(calc(15 * var(--u)), 15px); font-weight: 700; cursor: pointer;
 }
 .bookTab[aria-selected='true'] { background: var(--tok-action, #2f6fa3); color: #fff; }
+
+/* "Who is who" (the parent's sheet): the world's characters and the ER role of each */
+.castDialog {
+  position: relative; margin: auto; width: min(720px, calc(100% - 24px)); max-height: calc(100dvh - 24px); overflow: auto;
+  box-sizing: border-box; padding: 16px 16px 24px; border-radius: 20px; background: #fff; color: #1f2a37;
+  align-self: center;
+}
+.castHead { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.castHead h2 { margin: 0; font-size: 22px; }
+.castClose { flex: none; width: 48px; height: 48px; border: 0; border-radius: 50%; background: #f1f1f4; font-size: 20px; cursor: pointer; color: inherit; }
+.castIntro { margin: 4px 0 12px; font-size: 16px; color: #4b5563; }
+.castPicture { position: relative; }
+.castPicture img { display: block; width: 100%; height: auto; object-fit: cover; object-position: bottom; border-radius: 14px; }
+.castNums { position: relative; height: 34px; margin-top: 6px; }
+.castNums span, .castNum {
+  display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--cast-accent); color: #fff; font-size: 16px; font-weight: 700; line-height: 1;
+}
+.castNums span { position: absolute; top: 0; translate: -50% 0; }
+.castList { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 12px; }
+.castList li { display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.4; }
+.castNum { flex: none; }
+.castList li > span:last-child { display: grid; }
+.castRole { color: var(--cast-accent); font-weight: 700; }
+.castDesc { color: #4b5563; }
+@media (min-width: 640px) { .castList { grid-template-columns: 1fr 1fr; column-gap: 20px; } }

@@ -478,5 +478,6 @@
       "flower-crown": "head",
       "shoes": "feet"
     }
-  }
+  },
+  "cast": {"picture": "/worlds/fairy/art/cast.webp", "width": 1672, "height": 1001, "accent": "rgb(160,80,150)", "slots": [{"role": "specialist", "x": 11.9}, {"role": "doctor", "x": 28.35}, {"role": "treatment", "x": 42.64}, {"role": "nurse", "x": 58.79}, {"role": "parent", "x": 75.6}, {"role": "child", "x": 90.97}], "proposal": true}
 }

@@ -673,5 +673,41 @@
       }
     },
     "extended": true
+  },
+  "cast": {
+    "picture": "/worlds/hospital/art/cast.webp",
+    "width": 2075,
+    "height": 1129,
+    "accent": "rgb(47,111,176)",
+    "slots": [
+      {
+        "role": "specialist",
+        "x": 10.27
+      },
+      {
+        "role": "doctor",
+        "x": 23.61
+      },
+      {
+        "role": "treatment",
+        "x": 36.48
+      },
+      {
+        "role": "nurse",
+        "x": 49.73
+      },
+      {
+        "role": "parent",
+        "x": 63.13
+      },
+      {
+        "role": "child",
+        "x": 76.53
+      },
+      {
+        "role": "reception",
+        "x": 89.59
+      }
+    ]
   }
 }

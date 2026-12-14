@@ -166,6 +166,10 @@ export interface QuestTheme {
      *  the rest goes between */
     place?: Record<string, 'head' | 'feet'>
   }
+  /** "Who is who": one picture of the world's characters, left to right, and the ER role each stands for
+   *  (Yonatan's cast pictures, 14.12). The texts are drawn by the app (ui.json cast.roles, the names in texts.json).
+   *  proposal: the characters are a proposal not yet confirmed by the product owner (dino, fairy, knight, safari, space). */
+  cast?: { picture: string; width: number; height: number; accent: string; proposal?: boolean; slots: { role: string; x: number }[] }
   /** Instruction text on the procedure select screen */
   procedurePrompt?: string
   /** CSS colour used for UI accents in this world */

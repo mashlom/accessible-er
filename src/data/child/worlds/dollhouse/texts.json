@@ -228,6 +228,14 @@
       "dress-3": "שמלת נסיכה",
       "shoes-1": "נעלי בובה",
       "shoes-2": "מגפיים"
+    },
+    "cast": {
+      "specialist": "הינשופה החכמה",
+      "doctor": "הדובי הרופא",
+      "treatment": "הארנבון",
+      "nurse": "החייל השומר",
+      "parent": "האמא",
+      "child": "הילדה עם הצמות"
     }
   },
   "en": {
@@ -459,6 +467,14 @@
       "dress-3": "Princess dress",
       "shoes-1": "Strap shoes",
       "shoes-2": "Boots"
+    },
+    "cast": {
+      "specialist": "The wise owl",
+      "doctor": "The teddy-bear doctor",
+      "treatment": "The bunny",
+      "nurse": "The toy soldier",
+      "parent": "The mother doll",
+      "child": "The doll with pigtails"
     }
   },
   "ru": {
@@ -690,6 +706,14 @@
       "dress-3": "Платье принцессы",
       "shoes-1": "Туфли с ремешком",
       "shoes-2": "Сапожки"
+    },
+    "cast": {
+      "specialist": "Мудрая сова",
+      "doctor": "Мишка-доктор",
+      "treatment": "Зайчик",
+      "nurse": "Солдатик",
+      "parent": "Кукла-мама",
+      "child": "Кукла с косичками"
     }
   }
 }

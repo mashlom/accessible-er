@@ -418,6 +418,40 @@
         "I want to go home"
       ],
       "childCards": "Cards your child can show"
+    },
+    "cast": {
+      "title": "Who is who",
+      "intro": "How the characters in this world match the people in the ER.",
+      "roles": {
+        "specialist": {
+          "role": "Specialist doctor",
+          "description": "Comes to advise when a second opinion is needed"
+        },
+        "doctor": {
+          "role": "Doctor",
+          "description": "Examines and decides what to do"
+        },
+        "treatment": {
+          "role": "Treatment and tests team",
+          "description": "Tests, medicine, bandage and cast"
+        },
+        "nurse": {
+          "role": "The nurse",
+          "description": "Weighs, measures and checks how the child feels"
+        },
+        "parent": {
+          "role": "The parent",
+          "description": "Stays with the child at every station"
+        },
+        "child": {
+          "role": "The child",
+          "description": "Comes for the visit"
+        },
+        "reception": {
+          "role": "Reception team",
+          "description": "Welcomes the child at reception and registers them"
+        }
+      }
     }
   },
   "ru": {
@@ -839,6 +873,40 @@
         "Хочу домой"
       ],
       "childCards": "Карточки, которые ребёнок может показать"
+    },
+    "cast": {
+      "title": "Кто есть кто",
+      "intro": "Какие люди в приёмном покое стоят за персонажами этого мира.",
+      "roles": {
+        "specialist": {
+          "role": "Врач-специалист",
+          "description": "Консультирует, когда нужно второе мнение"
+        },
+        "doctor": {
+          "role": "Врач",
+          "description": "Осматривает и решает, что делать"
+        },
+        "treatment": {
+          "role": "Лечение и обследования",
+          "description": "Обследования, лекарство, повязка и гипс"
+        },
+        "nurse": {
+          "role": "Медсестра",
+          "description": "Взвешивает, измеряет и проверяет самочувствие ребёнка"
+        },
+        "parent": {
+          "role": "Родитель",
+          "description": "Сопровождает ребёнка на каждой станции"
+        },
+        "child": {
+          "role": "Ребёнок",
+          "description": "Приходит на приём"
+        },
+        "reception": {
+          "role": "Команда приёма",
+          "description": "Встречает ребёнка в приёмной и регистрирует"
+        }
+      }
     }
   },
   "he": {
@@ -1266,6 +1334,40 @@
         "רוצה הביתה"
       ],
       "childCards": "כרטיסים שהילד יכול להראות"
+    },
+    "cast": {
+      "title": "מי זה מי",
+      "intro": "כך הדמויות בעולם הזה מתאימות לאנשים במיון.",
+      "roles": {
+        "specialist": {
+          "role": "רופא מומחה",
+          "description": "מגיע לייעוץ כשצריך חוות דעת נוספת"
+        },
+        "doctor": {
+          "role": "הרופא",
+          "description": "בודק ומחליט מה עושים"
+        },
+        "treatment": {
+          "role": "צוות טיפול ובדיקות",
+          "description": "בדיקות, תרופה, תחבושת וגבס"
+        },
+        "nurse": {
+          "role": "האחות",
+          "description": "שוקלת, מודדת ובודקת איך הילד מרגיש"
+        },
+        "parent": {
+          "role": "ההורה",
+          "description": "מלווה את הילד בכל התחנות"
+        },
+        "child": {
+          "role": "הילד",
+          "description": "מגיע לביקור"
+        },
+        "reception": {
+          "role": "צוות הקבלה",
+          "description": "מקבל את הילד בקבלה ורושם אותו"
+        }
+      }
     }
   }
 }

@@ -228,6 +228,12 @@
       "boots": "מגפיים",
       "banner": "דגל",
       "toy-horse": "סוס על מקל"
+    },
+    "cast": {
+      "specialist": "מומחה מועצת החכמים",
+      "doctor": "הקוסם הגדול",
+      "treatment": "הנפחית",
+      "nurse": "המרפאת"
     }
   },
   "en": {
@@ -459,6 +465,12 @@
       "boots": "Boots",
       "banner": "Banner",
       "toy-horse": "Toy horse on a stick"
+    },
+    "cast": {
+      "specialist": "The Council of Sages expert",
+      "doctor": "The Great Wizard",
+      "treatment": "The smith",
+      "nurse": "The healer"
     }
   },
   "ru": {
@@ -690,6 +702,12 @@
       "boots": "Сапоги",
       "banner": "Знамя",
       "toy-horse": "Лошадка на палочке"
+    },
+    "cast": {
+      "specialist": "Эксперт Совета мудрецов",
+      "doctor": "Великий волшебник",
+      "treatment": "Кузнец",
+      "nurse": "Целительница"
     }
   }
 }

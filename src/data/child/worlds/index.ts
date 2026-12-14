@@ -19,6 +19,8 @@ export interface WorldText {
    *  and intro: the sentence at the top of the first map that says the ER visit is like this world's journey) */
   /** The shop's paper-doll pieces: each item's name (issue #50) */
   shop?: Record<string, string>
+  /** "Who is who": each character's name by its ER role (world.json cast) */
+  cast?: Record<string, string>
   ui?: { done?: string; decision?: string; decisionTitle?: string; headline?: string; intro?: string }
 }
 

@@ -229,6 +229,14 @@
       "underwater-torch": "פנס צלילה",
       "net-bag": "שקית רשת לצדפים",
       "diving-helmet": "קסדת צלילה"
+    },
+    "cast": {
+      "specialist": "המומחה בבסיס",
+      "doctor": "קברניט הצוללת",
+      "treatment": "המהנדסת",
+      "nurse": "הימאית",
+      "parent": "האמא",
+      "child": "הצוללן הקטן"
     }
   },
   "en": {
@@ -461,6 +469,14 @@
       "underwater-torch": "Underwater torch",
       "net-bag": "Net bag for shells",
       "diving-helmet": "Diving helmet"
+    },
+    "cast": {
+      "specialist": "The expert at the base",
+      "doctor": "The submarine captain",
+      "treatment": "The engineer",
+      "nurse": "The bosun",
+      "parent": "The mother",
+      "child": "The little diver"
     }
   },
   "ru": {
@@ -693,6 +709,14 @@
       "underwater-torch": "Подводный фонарик",
       "net-bag": "Сетка для ракушек",
       "diving-helmet": "Водолазный шлем"
+    },
+    "cast": {
+      "specialist": "Специалист на базе",
+      "doctor": "Капитан подводной лодки",
+      "treatment": "Инженер",
+      "nurse": "Морячка",
+      "parent": "Мама",
+      "child": "Маленький водолаз"
     }
   }
 }

@@ -228,6 +228,12 @@
       "flower-basket": "סל פרחים",
       "bag-of-stars": "שקית כוכבים",
       "lantern": "פנס קטן"
+    },
+    "cast": {
+      "specialist": "הפיה החכמה",
+      "doctor": "פיית הריפוי",
+      "treatment": "ארנבון הגן",
+      "nurse": "עוזרת האלפים"
     }
   },
   "en": {
@@ -459,6 +465,12 @@
       "flower-basket": "Flower basket",
       "bag-of-stars": "Bag of stars",
       "lantern": "Little lantern"
+    },
+    "cast": {
+      "specialist": "The wise fairy",
+      "doctor": "The healing fairy",
+      "treatment": "The garden bunny",
+      "nurse": "The elf helper"
     }
   },
   "ru": {
@@ -690,6 +702,12 @@
       "flower-basket": "Корзинка с цветами",
       "bag-of-stars": "Мешочек со звёздами",
       "lantern": "Фонарик"
+    },
+    "cast": {
+      "specialist": "Мудрая фея",
+      "doctor": "Фея-целительница",
+      "treatment": "Садовый зайчик",
+      "nurse": "Помощница-эльф"
     }
   }
 }

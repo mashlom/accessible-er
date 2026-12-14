@@ -229,6 +229,12 @@
       "map": "מפה",
       "water-bottle": "בקבוק מים",
       "trousers": "מכנסיים"
+    },
+    "cast": {
+      "specialist": "מומחה הסוואנה",
+      "doctor": "מנהיג הספארי",
+      "treatment": "המרפאה בצמחים",
+      "nurse": "המדריך"
     }
   },
   "en": {
@@ -461,6 +467,12 @@
       "map": "Map",
       "water-bottle": "Water bottle",
       "trousers": "Trousers"
+    },
+    "cast": {
+      "specialist": "The savanna expert",
+      "doctor": "The safari leader",
+      "treatment": "The herbalist",
+      "nurse": "The guide"
     }
   },
   "ru": {
@@ -693,6 +705,12 @@
       "map": "Карта",
       "water-bottle": "Фляжка",
       "trousers": "Брюки"
+    },
+    "cast": {
+      "specialist": "Эксперт по саванне",
+      "doctor": "Руководитель сафари",
+      "treatment": "Травница",
+      "nurse": "Проводник"
     }
   }
 }

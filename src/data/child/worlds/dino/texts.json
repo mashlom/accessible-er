@@ -228,6 +228,12 @@
       "parasaurolophus": "פרזאורולופוס",
       "pterodactyl": "פטרודקטיל",
       "velociraptor": "ולוצירפטור"
+    },
+    "cast": {
+      "specialist": "מומחה השטח",
+      "doctor": "המדריך הראשי",
+      "treatment": "חובש השמורה",
+      "nurse": "שומר השמורה"
     }
   },
   "en": {
@@ -459,6 +465,12 @@
       "parasaurolophus": "Parasaurolophus",
       "pterodactyl": "Pterodactyl",
       "velociraptor": "Velociraptor"
+    },
+    "cast": {
+      "specialist": "The field expert",
+      "doctor": "The head guide",
+      "treatment": "The reserve medic",
+      "nurse": "The reserve ranger"
     }
   },
   "ru": {
@@ -690,6 +702,12 @@
       "parasaurolophus": "Паразауролоф",
       "pterodactyl": "Птеродактиль",
       "velociraptor": "Велоцираптор"
+    },
+    "cast": {
+      "specialist": "Полевой эксперт",
+      "doctor": "Главный проводник",
+      "treatment": "Медик заповедника",
+      "nurse": "Рейнджер заповедника"
     }
   }
 }

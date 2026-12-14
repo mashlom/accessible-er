@@ -228,6 +228,12 @@
       "mission-badge": "סמל המשימה",
       "flag": "דגל",
       "robot": "רובוט קטן"
+    },
+    "cast": {
+      "specialist": "מומחה חדר הפיקוד",
+      "doctor": "מפקד החללית",
+      "treatment": "הטכנאית",
+      "nurse": "מהנדס הטיסה"
     }
   },
   "en": {
@@ -459,6 +465,12 @@
       "mission-badge": "Mission badge",
       "flag": "Flag",
       "robot": "Little robot friend"
+    },
+    "cast": {
+      "specialist": "The Command Centre expert",
+      "doctor": "The ship commander",
+      "treatment": "The technician",
+      "nurse": "The flight engineer"
     }
   },
   "ru": {
@@ -690,6 +702,12 @@
       "mission-badge": "Нашивка экспедиции",
       "flag": "Флаг",
       "robot": "Робот-друг"
+    },
+    "cast": {
+      "specialist": "Эксперт Центра управления",
+      "doctor": "Командир корабля",
+      "treatment": "Техник",
+      "nurse": "Бортинженер"
     }
   }
 }
