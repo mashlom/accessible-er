@@ -4208,5 +4208,11 @@ path.worldTrailLit {
 .worldTitleBtn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 
 /* "meet the characters": a link line under the headline, so it is clear the pill opens "who is who" */
-.worldTitleWithLink { height: auto; min-height: calc(var(--title-h) * var(--u)); padding-block: 6px; }
-.worldTitleLink { display: block; margin-top: 2px; font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+/* the headline opens "who is who": a dark pill like the top row's buttons, and the invitation goes on in the same words' font */
+.worldTitleWithLink, .worldTitleIntro:has(.worldTitleBtn) {
+  height: auto; min-height: calc(var(--title-h) * var(--u)); padding-block: 6px;
+  background: rgba(0, 0, 0, 0.55); border: 2px solid rgba(255, 255, 255, 0.7);
+  /* a longer pill may reach the first station: it stays over its number */
+  z-index: 6;
+}
+.worldTitleLink { font-weight: 700; }

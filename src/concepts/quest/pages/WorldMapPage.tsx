@@ -249,7 +249,7 @@ export function WorldMapView({ portrait, landscape, items, underSheet, progress,
       style={{ '--title-shrink': intro.length > 80 ? 0.88 : 1 } as React.CSSProperties}
     >
       {theme.cast ? (
-        <button type="button" className={css.worldTitleBtn} onClick={() => setCast(true)} aria-haspopup="dialog"><span>{intro}</span><span className={css.worldTitleLink}>{t('ui.cast.link')}</span></button>
+        <button type="button" className={css.worldTitleBtn} onClick={() => setCast(true)} aria-haspopup="dialog"><span>{intro} <span className={css.worldTitleLink}>{t('ui.cast.link')}</span></span></button>
       ) : <span>{intro}</span>}
     </h1>
   ) : (() => {
@@ -262,8 +262,7 @@ export function WorldMapView({ portrait, landscape, items, underSheet, progress,
         {/* a tap on the headline opens "who is who" (the world's characters and their ER roles), Maria 14.12 */}
         {theme.cast ? (
           <button type="button" className={css.worldTitleBtn} onClick={() => setCast(true)} aria-haspopup="dialog">
-            <span>{text.slice(0, cut + 1)}<strong>{text.slice(cut + 1)}</strong></span>
-            <span className={css.worldTitleLink}>{t('ui.cast.link')}</span>
+            <span>{text.slice(0, cut + 1)}<strong>{text.slice(cut + 1)}</strong>{/[.!?…]$/.test(text) ? '' : '.'} <span className={css.worldTitleLink}>{t('ui.cast.link')}</span></span>
           </button>
         ) : (
           <span>{text.slice(0, cut + 1)}<strong>{text.slice(cut + 1)}</strong></span>
