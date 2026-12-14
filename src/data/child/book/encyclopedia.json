@@ -11,9 +11,8 @@
       "draft": true
     },
     "wait-doctor": {
-      "title": "מה עושים בזמן ההמתנה?",
-      "text": "אפשר לשחק, לקרוא, לנשום לאט או לבקש משקפי מציאות מדומה. יקראו לנו כשיגיע התור שלנו.",
-      "draft": true
+      "title": "איך נולד בית החולים לניאדו?",
+      "text": "את בית החולים הקים הרב יקותיאל יהודה הלברשטאם, האדמו״ר מצאנז. בתקופה קשה הוא הבטיח: אם יינצל, יבנה בית חולים שבו יטפלו בכל אדם, מי שלא יהיה. בית החולים נפתח בנתניה בשנת 1976. היום יש בו גם מיון ילדים, אותו מיון שבו נמצאים עכשיו."
     },
     "doctor": {
       "title": "איך עובד הסטטוסקופ?",
@@ -128,9 +127,8 @@
       "draft": true
     },
     "wait-doctor": {
-      "title": "What do we do while we wait?",
-      "text": "You can play, read, breathe slowly or ask for virtual reality glasses. They will call us when it is our turn.",
-      "draft": true
+      "title": "How did Laniado Hospital begin?",
+      "text": "It was founded by Rabbi Yekutiel Yehuda Halberstam, the Rebbe of Sanz. In a hard time he made a promise: if he survived, he would build a hospital where every person would be treated, whoever they are. The hospital opened in Netanya in 1976. Today it also has a children’s emergency room, the very one you are in now."
     },
     "doctor": {
       "title": "How does a stethoscope work?",
@@ -245,9 +243,8 @@
       "draft": true
     },
     "wait-doctor": {
-      "title": "Что делать, пока ждём?",
-      "text": "Можно поиграть, почитать, медленно подышать или попросить очки виртуальной реальности. Нас позовут, когда подойдёт наша очередь.",
-      "draft": true
+      "title": "Как появилась больница Ланиадо?",
+      "text": "Её основал раввин Йекутиэль Йехуда Хальберштам, ребе из Цанза. В трудное время он дал обещание: если выживет, построит больницу, где будут лечить каждого человека, кто бы он ни был. Больница открылась в Нетании в 1976 году. Сейчас в ней есть и детский приёмный покой, тот самый, где ты сейчас."
     },
     "doctor": {
       "title": "Как работает стетоскоп?",
