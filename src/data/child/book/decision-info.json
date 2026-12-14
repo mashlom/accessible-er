@@ -17,7 +17,6 @@
       "canAsk": [
         "Взять что-нибудь своё из дома: любимую игрушку, книжку, подушку",
         "Спросить, как устроена комната и когда можно пойти в класс или в игровую",
-        "Спросить, когда можно пойти в игровую",
         "Спросить, что делают в классе отделения",
         "Спросить, какие дети будут рядом и чем они занимаются"
       ]
@@ -26,9 +25,8 @@
   "en": {
     "discharge": {
       "title": "Going home",
-      "what": "Going home means you are leaving the hospital and going back home. The doctor decides that you can go, and explains what to do at home: which medicine to take and when to come back.",
+      "what": "Going home means you are leaving the hospital and going back home. The doctor decides that you can go, and explains what to do at home: which medicine to take and when to come back. While you wait to talk with the doctor, you can pack your things for the way home.",
       "feel": "You may feel happy and excited. Sometimes you are still tired, and that is okay.",
-      "prepare": "You can pack your things in advance, and ask them to explain again what to do at home.",
       "canAsk": [
         "Ask them to explain what to do at home",
         "Ask when you need to come back",
@@ -42,7 +40,6 @@
       "canAsk": [
         "Bring something of your own from home: a favourite toy, a book or a pillow",
         "Ask how the room works, and when you can go to the classroom or the playroom",
-        "Ask when you can go to the playroom",
         "Ask what children do in the ward classroom",
         "Ask who the children next to you will be and what they are doing"
       ]
@@ -51,9 +48,8 @@
   "he": {
     "discharge": {
       "title": "חוזרים הביתה",
-      "what": "חוזרים הביתה כשהרופא מחליט שאפשר ללכת. הוא מסביר מה עושים בבית: איזו תרופה לקחת ומתי לחזור.",
+      "what": "חוזרים הביתה כשהרופא מחליט שאפשר ללכת. הוא מסביר מה עושים בבית: איזו תרופה לקחת ומתי לחזור. בזמן שמחכים לשיחה עם הרופא, אפשר לארוז את הדברים לדרך.",
       "feel": "אפשר לשמוח ולהתרגש. לפעמים עדיין עייפים, וזה בסדר.",
-      "prepare": "אפשר לארוז את הדברים מראש, ולבקש שיסבירו שוב מה עושים בבית.",
       "canAsk": [
         "לבקש שיסבירו מה עושים בבית",
         "לשאול מתי צריך לחזור",
@@ -67,7 +63,6 @@
       "canAsk": [
         "לקחת מהבית משהו שלך: צעצוע אהוב, ספר או כרית",
         "לשאול איך החדר עובד, ומתי אפשר ללכת לכיתה או למשחקייה",
-        "לשאול מתי אפשר ללכת למשחקייה",
         "לשאול מה עושים בכיתה של המחלקה",
         "לשאול מי הילדים שיהיו לידך ומה הם עושים"
       ]
