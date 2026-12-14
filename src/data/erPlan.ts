@@ -61,7 +61,7 @@ export const planRooms: PlanRoom[] = [
 export const planFloor: PlanBox[] = [
   { x: 20, y: 340, w: 670, h: 160 },
   { x: 690, y: 355, w: 140, h: 145 },
-  { x: 20, y: 570, w: 320, h: 210 },
+  { x: 20, y: 555, w: 320, h: 225 },
   { x: 340, y: 480, w: 85, h: 1005 },
   { x: 830, y: 640, w: 780, h: 150 },
   { x: 425, y: 790, w: 1185, h: 695 },
