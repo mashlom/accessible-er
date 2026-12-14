@@ -2,7 +2,7 @@
   "he": {
     "reception": {
       "title": "למה צריך תיק ביקור?",
-      "text": "לכל מי שמגיע לבית החולים פותחים תיק. התיק שמור במחשב, וכל האחיות והרופאים שמטפלים בך יכולים לראות אותו. למשל, רופא כותב שצריך בדיקת דם, והאחות רואה את זה ויודעת מה לעשות.\n\nבשביל זה כל המחשבים בבית החולים מחוברים לרשת אחת. גם אם האינטרנט נופל, המידע נשאר זמין לכל מי שמטפל בך.",
+      "text": "לכל מי שמגיע לבית החולים פותחים תיק. התיק שמור במחשב, וכל האחיות והרופאים שמטפלים בך יכולים לראות אותו. למשל, רופא כותב שצריך לתת לך תרופה, והאחות רואה את זה ויודעת מה לעשות. בשביל זה כל המחשבים בבית החולים מחוברים לרשת אחת.",
       "draft": true
     },
     "wait-before-triage": {
@@ -119,7 +119,7 @@
   "en": {
     "reception": {
       "title": "Why do we need a visit file?",
-      "text": "Everyone who comes to the hospital gets a file. The file is kept on the computer, and all the nurses and doctors who look after you can see it. For example, a doctor writes that a blood test is needed, and the nurse sees it and knows what to do.\n\nThat is why all the computers in the hospital are connected to one network. Even if the internet goes down, the information stays available to everyone who looks after you.",
+      "text": "Everyone who comes to the hospital gets a file. The file is kept on the computer, and all the nurses and doctors who look after you can see it. For example, a doctor writes that you need to be given a medicine, and the nurse sees it and knows what to do. That is why all the computers in the hospital are connected to one network.",
       "draft": true
     },
     "wait-before-triage": {

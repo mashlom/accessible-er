@@ -115,7 +115,7 @@
     },
     "wait-before-triage": {
       "meaning": "After the desk we wait in the waiting room until the nurse calls us.",
-      "whatHappens": "We sit and wait. It can be crowded and noisy, with lots of adults and children. It is a good time to get ready for what the nurse will do.",
+      "whatHappens": "We sit and wait. It can be crowded and noisy, with lots of adults and children. It is a good time to get ready for what the nurse will do. To do this, tap the next station and read about the measurements at the nurse.",
       "challenge": "Crowded and noisy, and it is not clear how long the wait will be.",
       "canAsk": [
         "A place that is quieter and less busy",
@@ -219,7 +219,7 @@
     },
     "wait-before-triage": {
       "meaning": "אחרי הדלפק מחכים בחדר ההמתנה, עד שהאחות קוראת לנו.",
-      "whatHappens": "יושבים ומחכים. יכול להיות צפוף ורועש, עם הרבה מבוגרים וילדים. זה זמן טוב להתכונן למה שהאחות תעשה.",
+      "whatHappens": "יושבים ומחכים. יכול להיות צפוף ורועש, עם הרבה מבוגרים וילדים. זה זמן טוב להתכונן למה שהאחות תעשה. לשם כך אפשר ללחוץ על התחנה הבאה ולקרוא על המדידות אצל האחות.",
       "challenge": "צפוף ורועש, ולא ברור כמה זמן מחכים.",
       "canAsk": [
         "מקום שקט יותר ופחות צפוף",
