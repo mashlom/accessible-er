@@ -135,7 +135,7 @@
     },
     "wait-doctor": {
       "meaning": "The nurse has checked us, and things are stable. Now we wait for our turn with the doctor.",
-      "whatHappens": "We wait in the waiting room or by the desk. It can be crowded. You can use the time to get ready. For example, read how a stethoscope works.",
+      "whatHappens": "We wait in the waiting room or by the desk. It can be crowded. You can use the time to get ready. For example, open the next station and read in \"It is interesting\" how a stethoscope works.",
       "challenge": "Waiting without knowing how long. In a busy place it is easy to feel overwhelmed.",
       "canAsk": [
         "A calm corner to wait in",
@@ -239,7 +239,7 @@
     },
     "wait-doctor": {
       "meaning": "האחות בדקה אותנו, והמצב יציב. עכשיו מחכים לתור אצל הרופא.",
-      "whatHappens": "מחכים בחדר ההמתנה או ליד העמדה. יכול להיות צפוף. אפשר לנצל את הזמן כדי להתכונן. למשל, לקרוא איך עובד סטטוסקופ.",
+      "whatHappens": "מחכים בחדר ההמתנה או ליד העמדה. יכול להיות צפוף. אפשר לנצל את הזמן כדי להתכונן. למשל, לפתוח את התחנה הבאה ולקרוא ב\"מעניין\" איך עובד סטטוסקופ.",
       "challenge": "מחכים ולא יודעים כמה. במקום עמוס קל להרגיש מוצפים.",
       "canAsk": [
         "פינה רגועה לחכות בה",
