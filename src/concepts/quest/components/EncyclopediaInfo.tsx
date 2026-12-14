@@ -6,6 +6,7 @@ import measureInfo from '../../../data/child/book/measure-info.json'
 import testsInfo from '../../../data/child/book/tests-info.json'
 import treatmentInfo from '../../../data/child/book/treatment-info.json'
 import decisionInfo from '../../../data/child/book/decision-info.json'
+import parentTexts from '../../../data/parent/texts.json'
 import { useI18n } from '../../../hooks/useI18n'
 import { lockBodyScroll } from '../../../lib/scrollLock'
 import { useQuestTheme } from '../useQuestTheme'
@@ -98,7 +99,7 @@ function EncyclopediaButton({ article }: { article: Article }) {
 /* ---- The book's child texts on the hospital's sheets (the old "How it works" book) ---- */
 
 type Way = { label?: string; what?: string; feel?: string; prepare?: string }
-type ProcInfo = Way & { canAsk?: string[]; armpit?: Way; mouth?: Way }
+type ProcInfo = Way & { hurtTouch?: string; canAsk?: string[]; armpit?: Way; mouth?: Way }
 type StageInfo = { meaning?: string; whatHappens?: string; challenge?: string; canAsk?: string[] }
 
 const inLang = <T,>(data: unknown, lang: string): Record<string, T> => {
@@ -136,7 +137,13 @@ export function StageBookInfo({ stageId }: { stageId: string }) {
 
 /** A procedure's sheet: what happens, how it feels, how to get ready, what we can ask; null where the book has none */
 export function procBookInfo(procId: string, lang: string): ProcInfo | undefined {
-  return inLang<ProcInfo>(measureInfo, lang)[procId] ?? inLang<ProcInfo>(testsInfo, lang)[procId] ?? inLang<ProcInfo>(treatmentInfo, lang)[procId]
+  const info = inLang<ProcInfo>(measureInfo, lang)[procId] ?? inLang<ProcInfo>(testsInfo, lang)[procId] ?? inLang<ProcInfo>(treatmentInfo, lang)[procId]
+  if (!info) return undefined
+  // does it hurt, is there touch: the first two sentences of the parent's text ("Не больно. Прикосновение: …"), one source
+  const feel = inLang<{ procedures?: Record<string, { feel?: string }> }>({ he: parentTexts.he, en: parentTexts.en, ru: parentTexts.ru }, lang) as unknown as { procedures?: Record<string, { feel?: string }> }
+  const parentFeel = feel.procedures?.[procId]?.feel
+  const hurtTouch = parentFeel?.split(/(?<=\.)\s+/).slice(0, 2).join(' ')
+  return { ...info, hurtTouch }
 }
 
 /** the book's going home / staying in hospital, in the child's words (the hospital world's happy end) */
@@ -162,7 +169,10 @@ export function ProcBookInfo({ info }: { info: ProcInfo }) {
         </div>
       )}
       {way.what && <><h2 className={css.bookInfoLabel}>{t('ui.labels.book.what')}</h2><p>{way.what}</p></>}
-      {way.feel && <><h2 className={css.bookInfoLabel}>{t('ui.labels.book.feel')}</h2><p>{way.feel}</p></>}
+      {/* does it hurt, is there touch: the first lines of the parent's text, as in the other worlds */}
+      {(info.hurtTouch || way.feel) && <h2 className={css.bookInfoLabel}>{t('ui.labels.book.feel')}</h2>}
+      {info.hurtTouch && <p><b>{info.hurtTouch}</b></p>}
+      {way.feel && <p>{way.feel}</p>}
       <Asks items={info.canAsk} intro={way.prepare} />
     </div>
   )
