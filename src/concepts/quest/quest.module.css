@@ -4206,3 +4206,7 @@ path.worldTrailLit {
 /* the map's headline as the button of "who is who": it looks the same */
 .worldTitleBtn { all: unset; box-sizing: border-box; display: grid; place-items: center; width: 100%; height: 100%; border-radius: inherit; cursor: pointer; text-align: center; }
 .worldTitleBtn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+/* "meet the characters": a link line under the headline, so it is clear the pill opens "who is who" */
+.worldTitleWithLink { height: auto; min-height: calc(var(--title-h) * var(--u)); padding-block: 6px; }
+.worldTitleLink { display: block; margin-top: 2px; font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }

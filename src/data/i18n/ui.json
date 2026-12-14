@@ -473,7 +473,8 @@
             "description": "Welcomes the child at reception and registers them"
           }
         }
-      }
+      },
+      "link": "Meet the characters"
     }
   },
   "ru": {
@@ -954,7 +955,8 @@
             "description": "Встречает ребёнка в приёмной и регистрирует"
           }
         }
-      }
+      },
+      "link": "Познакомьтесь с героями"
     }
   },
   "he": {
@@ -1457,7 +1459,8 @@
             "description": "מקבלת את הילד בקבלה ורושמת אותו"
           }
         }
-      }
+      },
+      "link": "הכירו את הדמויות"
     }
   }
 }
