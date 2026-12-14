@@ -97,8 +97,8 @@ function EncyclopediaButton({ article }: { article: Article }) {
 
 /* ---- The book's child texts on the hospital's sheets (the old "How it works" book) ---- */
 
-type Way = { what?: string; feel?: string; prepare?: string }
-type ProcInfo = Way & { canAsk?: string[]; armpit?: Way }
+type Way = { label?: string; what?: string; feel?: string; prepare?: string }
+type ProcInfo = Way & { canAsk?: string[]; armpit?: Way; mouth?: Way }
 type StageInfo = { meaning?: string; whatHappens?: string; challenge?: string; canAsk?: string[] }
 
 const inLang = <T,>(data: unknown, lang: string): Record<string, T> => {
@@ -136,9 +136,7 @@ export function StageBookInfo({ stageId }: { stageId: string }) {
 
 /** A procedure's sheet: what happens, how it feels, how to get ready, what we can ask; null where the book has none */
 export function procBookInfo(procId: string, lang: string): ProcInfo | undefined {
-  const raw = inLang<ProcInfo>(measureInfo, lang)[procId] ?? inLang<ProcInfo>(testsInfo, lang)[procId] ?? inLang<ProcInfo>(treatmentInfo, lang)[procId]
-  // the temperature has two ways; the sheet tells the first (under the arm)
-  return raw?.armpit ? { ...raw, ...raw.armpit } : raw
+  return inLang<ProcInfo>(measureInfo, lang)[procId] ?? inLang<ProcInfo>(testsInfo, lang)[procId] ?? inLang<ProcInfo>(treatmentInfo, lang)[procId]
 }
 
 /** the book's going home / staying in hospital, in the child's words (the hospital world's happy end) */
@@ -148,11 +146,24 @@ export function outcomeBookInfo(outcome: 'discharge' | 'admission', lang: string
 
 export function ProcBookInfo({ info }: { info: ProcInfo }) {
   const { t } = useI18n()
+  // the temperature has two ways (under the arm, in the mouth): a tab for each, as in the book
+  const ways = [info.armpit, info.mouth].filter((w): w is Way => !!w)
+  const [tab, setTab] = useState(0)
+  const way: Way = ways.length ? ways[tab] : info
   return (
     <div className={css.bookInfo}>
-      {info.what && <><h2 className={css.bookInfoLabel}>{t('ui.labels.book.what')}</h2><p>{info.what}</p></>}
-      {info.feel && <><h2 className={css.bookInfoLabel}>{t('ui.labels.book.feel')}</h2><p>{info.feel}</p></>}
-      <Asks items={info.canAsk} intro={info.prepare} />
+      {ways.length > 1 && (
+        <div className={css.bookTabs} role="tablist">
+          {ways.map((w, i) => (
+            <button key={i} type="button" role="tab" aria-selected={tab === i} className={css.bookTab} onClick={() => setTab(i)}>
+              {w.label}
+            </button>
+          ))}
+        </div>
+      )}
+      {way.what && <><h2 className={css.bookInfoLabel}>{t('ui.labels.book.what')}</h2><p>{way.what}</p></>}
+      {way.feel && <><h2 className={css.bookInfoLabel}>{t('ui.labels.book.feel')}</h2><p>{way.feel}</p></>}
+      <Asks items={info.canAsk} intro={way.prepare} />
     </div>
   )
 }

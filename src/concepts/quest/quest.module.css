@@ -4167,3 +4167,12 @@ path.worldTrailLit {
 .worldSheet.stageSheet .bookInfo .stageSheetTitle { margin-bottom: calc(10 * var(--u)); }
 /* a lone button in the row (a world without a shop): the full width */
 .celebrateSheetRow > :only-child { grid-column: 1 / -1; }
+/* the book's ways of one procedure (the temperature: under the arm / in the mouth), as tabs */
+.bookTabs { display: flex; gap: 8px; margin: 4px 0 6px; }
+.bookTab {
+  flex: 1; min-height: 48px; padding: 0 12px;
+  border: 1.5px solid var(--tok-action, #2f6fa3); border-radius: 14px;
+  background: #fff; color: var(--tok-action, #2f6fa3);
+  font: inherit; font-size: max(calc(15 * var(--u)), 15px); font-weight: 700; cursor: pointer;
+}
+.bookTab[aria-selected='true'] { background: var(--tok-action, #2f6fa3); color: #fff; }
