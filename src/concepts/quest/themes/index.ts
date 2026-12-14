@@ -168,8 +168,9 @@ export interface QuestTheme {
   }
   /** "Who is who": one picture of the world's characters, left to right, and the ER role each stands for
    *  (Yonatan's cast pictures, 14.12). The texts are drawn by the app (ui.json cast.roles, the names in texts.json).
+   *  x, head: the figure's centre and the top of its head, in % of the picture (for the number above the head).
    *  proposal: the characters are a proposal not yet confirmed by the product owner (dino, fairy, knight, safari, space). */
-  cast?: { picture: string; width: number; height: number; accent: string; proposal?: boolean; slots: { role: string; x: number }[] }
+  cast?: { picture: string; width: number; height: number; accent: string; proposal?: boolean; slots: { role: string; x: number; head?: number }[] }
   /** Instruction text on the procedure select screen */
   procedurePrompt?: string
   /** CSS colour used for UI accents in this world */

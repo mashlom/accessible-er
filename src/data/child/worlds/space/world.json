@@ -482,5 +482,5 @@
       "helmet": "head"
     }
   },
-  "cast": {"picture": "/worlds/space/art/cast.webp", "width": 1672, "height": 1001, "accent": "rgb(90,80,170)", "slots": [{"role": "specialist", "x": 9.45}, {"role": "doctor", "x": 26.26}, {"role": "treatment", "x": 42.7}, {"role": "nurse", "x": 58.79}, {"role": "parent", "x": 74.52}, {"role": "child", "x": 90.61}], "proposal": true}
+  "cast": {"picture": "/worlds/space/art/cast.webp", "width": 1672, "height": 1001, "accent": "rgb(90,80,170)", "slots": [{"role": "specialist", "x": 9.45, "head": 33.1}, {"role": "doctor", "x": 26.26, "head": 35.2}, {"role": "treatment", "x": 42.7, "head": 44.8}, {"role": "nurse", "x": 58.79, "head": 51.3}, {"role": "parent", "x": 74.52, "head": 35.8}, {"role": "child", "x": 90.61, "head": 49.6}], "proposal": true}
 }

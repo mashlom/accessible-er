@@ -479,5 +479,5 @@
       "velociraptor"
     ]
   },
-  "cast": {"picture": "/worlds/dino/art/cast.webp", "width": 1672, "height": 1001, "accent": "rgb(90,120,50)", "slots": [{"role": "specialist", "x": 9.57}, {"role": "doctor", "x": 26.56}, {"role": "treatment", "x": 43.06}, {"role": "nurse", "x": 59.33}, {"role": "parent", "x": 76.08}, {"role": "child", "x": 92.7}], "proposal": true}
+  "cast": {"picture": "/worlds/dino/art/cast.webp", "width": 1672, "height": 1001, "accent": "rgb(90,120,50)", "slots": [{"role": "specialist", "x": 9.57, "head": 34.6}, {"role": "doctor", "x": 26.56, "head": 32.5}, {"role": "treatment", "x": 43.06, "head": 37.9}, {"role": "nurse", "x": 59.33, "head": 33.4}, {"role": "parent", "x": 76.08, "head": 38.5}, {"role": "child", "x": 92.7, "head": 52.8}], "proposal": true}
 }

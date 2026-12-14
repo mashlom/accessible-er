@@ -646,5 +646,5 @@
       "flippers": "feet"
     }
   },
-  "cast": {"picture": "/worlds/ocean/art/cast.webp", "width": 1672, "height": 1129, "accent": "rgb(15,110,140)", "slots": [{"role": "specialist", "x": 12.62}, {"role": "doctor", "x": 29.37}, {"role": "treatment", "x": 42.7}, {"role": "nurse", "x": 58.43}, {"role": "parent", "x": 72.79}, {"role": "child", "x": 88.52}]}
+  "cast": {"picture": "/worlds/ocean/art/cast.webp", "width": 1672, "height": 1129, "accent": "rgb(15,110,140)", "slots": [{"role": "specialist", "x": 12.62, "head": 40.1}, {"role": "doctor", "x": 29.37, "head": 36.4}, {"role": "treatment", "x": 42.7, "head": 40.9}, {"role": "nurse", "x": 58.43, "head": 43.8}, {"role": "parent", "x": 72.79, "head": 40.9}, {"role": "child", "x": 88.52, "head": 51.3}]}
 }

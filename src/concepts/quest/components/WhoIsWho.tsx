@@ -24,6 +24,8 @@ export function WhoIsWho({ theme, onClose }: { theme: QuestTheme; onClose: () =>
   }, [onClose])
   const cast = theme.cast
   if (!cast) return null
+  // how much of the picture's top to cut: down to 9% above the highest head
+  const cut = Math.max(0, Math.min(...cast.slots.map((s) => s.head ?? 30)) - 9)
   const names = worldText(theme.id, lang as WorldLang)?.cast ?? {}
   return createPortal(
     <div className={css.sheetBackdrop} onClick={onClose}>
@@ -34,15 +36,14 @@ export function WhoIsWho({ theme, onClose }: { theme: QuestTheme; onClose: () =>
           <button ref={closeRef} type="button" className={css.castClose} onClick={onClose} aria-label={t('ui.buttons.close')}>✕</button>
         </div>
         <p className={css.castIntro}>{t('ui.cast.intro')}</p>
-        {/* the picture's empty top (kept there for the mockup's text boxes) is cut off; */}
-        {/* the picture runs left to right in every language; the numbers above it follow the figures */}
+        {/* the picture's empty top (kept there for the mockup's text boxes) is cut off down to a little above the
+            highest head; each number sits right above its figure's head. Left to right in every language. */}
         <div className={css.castPicture} dir="ltr">
-          <div className={css.castNums} aria-hidden>
-            {cast.slots.map((s, i) => (
-              <span key={s.role} style={{ left: `${s.x}%` }}>{i + 1}</span>
-            ))}
-          </div>
-          <img src={cast.picture} alt="" style={{ aspectRatio: `${cast.width} / ${Math.round(cast.height * 0.72)}` }} />
+          <img src={cast.picture} alt="" style={{ aspectRatio: `${cast.width} / ${Math.round(cast.height * (1 - cut / 100))}` }} />
+          {cast.slots.map((s, i) => (
+            <span key={s.role} className={css.castPin} aria-hidden
+              style={{ left: `${s.x}%`, top: `${(((s.head ?? cut + 8) - cut) / (100 - cut)) * 100}%` }}>{i + 1}</span>
+          ))}
         </div>
         <ol className={css.castList}>
           {cast.slots.map((s, i) => (
